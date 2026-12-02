@@ -4,19 +4,104 @@
 // репозиторієм і не повинна залежати від коду іншого репо.
 
 const LibraryShared = (() => {
+  // Повний менеджер навігації по папках бібліотеки.
+  // rootBaseDir — спільний корінь без мови ("data").
+  // Інші опції ті самі, що й у renderLibraryGrid (gridEl, emptyEl,
+  // renderPreview, onError), плюс опційний backBtnEl/backLabelEl,
+  // якщо хочеш оновлювати текст кнопки "Назад" при заглибленні.
+  function initLibraryBrowser({
+    rootBaseDir,
+    gridEl,
+    emptyEl,
+    renderPreview,
+    onError,
+  }) {
+    function getPathFromUrl() {
+      const params = new URLSearchParams(location.search);
+      const raw = params.get("path") || "";
+      return raw ? raw.split("/").filter(Boolean) : [];
+    }
+
+    function buildDirPath(segments) {
+      const lang = window.I18N ? window.I18N.getLang() : "uk";
+      return [rootBaseDir, lang, ...segments].map(encodeURIComponent).join("/");
+      // якщо твої назви папок зберігаються як є (з кирилицею/емодзі)
+      // у реальних іменах директорій на диску, а fetch() сам
+      // енкодить URL — залиш encodeURIComponent; якщо файли сервер
+      // віддає по "сирих" байтах шляху без енкоду, прибери його тут.
+    }
+
+    async function renderCurrent() {
+      const segments = getPathFromUrl();
+      const dirPath = buildDirPath(segments);
+      await renderLibraryGrid({
+        dirPath,
+        gridEl,
+        emptyEl,
+        renderPreview,
+        onError,
+        onOpenFolder: (folderName) => {
+          const next = [...segments, folderName];
+          const url = `${location.pathname}?path=${encodeURIComponent(next.join("/"))}`;
+          history.pushState({ path: next }, "", url);
+          renderCurrent();
+        },
+      });
+      document.dispatchEvent(new Event("library:pathchange"));
+    }
+
+    window.addEventListener("popstate", renderCurrent);
+
+    return { renderCurrent, getPathFromUrl };
+  }
+
   function isInApp() {
     return typeof window.AndroidNav !== "undefined";
   }
 
-  function setupBackButton(selector, i18nKey) {
+  function setupBackButton(
+    selector,
+    backToAppKey,
+    getPathSegments,
+    goUp,
+    backToRootKey,
+  ) {
     const btn = document.querySelector(selector);
-    if (!btn || !isInApp()) return;
+    if (!btn) return;
 
-    btn.textContent = tr(i18nKey);
-    btn.addEventListener("click", (e) => {
-      e.preventDefault();
-      window.AndroidNav.goBack();
-    });
+    const originalText = btn.textContent;
+    const originalHref = btn.getAttribute("href");
+
+    function refresh() {
+      const segments = getPathSegments ? getPathSegments() : [];
+      if (segments.length > 0) {
+        const parentLabel =
+          segments.length > 1
+            ? segments[segments.length - 2]
+            : tr(backToRootKey);
+        btn.textContent = `← ${parentLabel}`;
+        btn.onclick = (e) => {
+          e.preventDefault();
+          goUp();
+        };
+      } else if (isInApp()) {
+        btn.textContent = tr(backToAppKey);
+        btn.onclick = (e) => {
+          e.preventDefault();
+          window.AndroidNav.goBack();
+        };
+      } else {
+        // Корінь, поза апкою: повертаємо початковий стан кнопки з HTML
+        btn.textContent = originalText;
+        btn.onclick = null;
+        if (originalHref) btn.setAttribute("href", originalHref);
+      }
+    }
+
+    refresh();
+    window.addEventListener("popstate", refresh);
+    document.addEventListener("library:pathchange", refresh);
+    return refresh;
   }
 
   function isImage(value) {
@@ -94,22 +179,30 @@ const LibraryShared = (() => {
     return `${baseDir}/${lang}`;
   }
 
-  // Завантажує manifest.json (список імен файлів) і кожен урок
-  // з поточної мовної теки baseDir/<lang>/.
-  async function loadLessons(baseDir) {
-    const dataDir = resolveDataDir(baseDir);
-    const manifestRes = await fetch(`${dataDir}/manifest.json`);
+  function isFolderEntry(name) {
+    return !/\.(json|html)$/i.test(name);
+  }
+
+  // Завантажує manifest.json поточної директорії і ділить вміст
+  // на уроки (файли) та підпапки (записи без розширення).
+  // Повертає { lessons: [...], folders: [...] } — folders це просто
+  // масив рядків-назв (вони ж імена директорій + відображувані назви).
+  async function loadLessons(dirPath) {
+    const manifestRes = await fetch(`${dirPath}/manifest.json`);
     if (!manifestRes.ok) {
       throw new Error(
         `Не вдалося завантажити manifest.json (${manifestRes.status})`,
       );
     }
-    const fileNames = await manifestRes.json();
+    const entries = await manifestRes.json();
+
+    const fileNames = entries.filter((name) => !isFolderEntry(name));
+    const folders = entries.filter(isFolderEntry);
 
     const lessons = await Promise.all(
       fileNames.map(async (name) => {
         try {
-          const res = await fetch(`${dataDir}/${name}`);
+          const res = await fetch(`${dirPath}/${name}`);
           if (!res.ok) return null;
           const data = await res.json();
           data.__file = name;
@@ -119,7 +212,7 @@ const LibraryShared = (() => {
         }
       }),
     );
-    return lessons.filter(Boolean);
+    return { lessons: lessons.filter(Boolean), folders };
   }
 
   // Перемальовує сітку карток уроків у gridEl для поточної мови.
@@ -133,21 +226,25 @@ const LibraryShared = (() => {
   // Повертає проміс, який виконується після завершення перемальовки
   // (зручно, якщо виклику потрібно знати, що рендер закінчився).
   async function renderLibraryGrid({
-    baseDir,
+    dirPath,
     gridEl,
     emptyEl,
     renderPreview,
     onError,
+    onOpenFolder,
   }) {
     gridEl.innerHTML = "";
     emptyEl.style.display = "none";
 
     try {
-      const lessons = await loadLessons(baseDir);
-      if (lessons.length === 0) {
+      const { lessons, folders } = await loadLessons(dirPath);
+      if (lessons.length === 0 && folders.length === 0) {
         emptyEl.style.display = "block";
         return;
       }
+      folders.forEach((folderName) => {
+        gridEl.appendChild(renderFolderCard(folderName, onOpenFolder));
+      });
       lessons.forEach((lesson) => {
         gridEl.appendChild(renderLessonCard(lesson, renderPreview));
       });
@@ -208,6 +305,19 @@ const LibraryShared = (() => {
         await shareLessonLink(lesson);
       });
 
+    return card;
+  }
+
+  function renderFolderCard(folderName, onOpenFolder) {
+    const card = document.createElement("div");
+    card.className = "lesson-card folder-card";
+    card.innerHTML = `
+      <div class="lesson-card-preview-fallback">📁</div>
+      <div class="lesson-card-body">
+        <div class="lesson-card-title">${escapeHtml(folderName)}</div>
+      </div>
+    `;
+    card.addEventListener("click", () => onOpenFolder(folderName));
     return card;
   }
 
@@ -291,8 +401,10 @@ const LibraryShared = (() => {
     pickPreviewImage,
     loadLessons,
     renderLessonCard,
+    renderFolderCard,
     renderLibraryGrid,
     watchLanguageChanges,
+    initLibraryBrowser,
     showToast,
     escapeHtml,
     isInApp,

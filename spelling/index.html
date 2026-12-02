@@ -59,7 +59,7 @@
 			}
 
 			const gridOptions = {
-				baseDir: "data",
+				rootBaseDir: "data",
 				gridEl,
 				emptyEl,
 				renderPreview,
@@ -69,9 +69,21 @@
 				},
 			};
 
-			LibraryShared.setupBackButton("#backBtn", "library.spelling.backToApp");
-			LibraryShared.renderLibraryGrid(gridOptions);
-			LibraryShared.watchLanguageChanges(gridOptions);
+			const browser = LibraryShared.initLibraryBrowser(gridOptions);
+
+			LibraryShared.setupBackButton(
+				"#backBtn",
+				"library.spelling.backToApp",
+				browser.getPathFromUrl,
+				() => history.back(),
+				"library.spelling.pageTitle",
+			);
+
+			browser.renderCurrent();
+
+			if (window.I18N) {
+				window.I18N.onChange(() => browser.renderCurrent());
+			}
 		</script>
 	</body>
 </html>
