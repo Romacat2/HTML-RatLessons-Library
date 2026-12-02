@@ -1,0 +1,167 @@
+{
+  "id": "lesson_1796254798713_3",
+  "title": "Fruits (simple)",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pink_lady_and_cross_section.jpg/1920px-Pink_lady_and_cross_section.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "strawberry", "correct": false }, { "value": "watermelon", "correct": false }, { "value": "apple", "correct": true }
+      ]
+    },
+    {
+      "question": "apple",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Ananas", "correct": false }, { "value": "Kirsche", "correct": false }, { "value": "Apfel", "correct": true }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Cavendish_bananas_DS.jpg/1280px-Cavendish_bananas_DS.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "banana", "correct": true }, { "value": "cherry", "correct": false }, { "value": "orange", "correct": false }
+      ]
+    },
+    {
+      "question": "banana",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Trauben", "correct": false }, { "value": "Banane", "correct": true }, { "value": "Orange", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Perpendicular_orange.png/500px-Perpendicular_orange.png?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "apple", "correct": false }, { "value": "grapes", "correct": false }, { "value": "orange", "correct": true }
+      ]
+    },
+    {
+      "question": "orange",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Orange", "correct": true }, { "value": "Trauben", "correct": false }, { "value": "Apfel", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Lemon_-_whole_and_split.jpg/1280px-Lemon_-_whole_and_split.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "lemon", "correct": true }, { "value": "apple", "correct": false }, { "value": "grapes", "correct": false }
+      ]
+    },
+    {
+      "question": "lemon",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Zitrone", "correct": true }, { "value": "Apfel", "correct": false }, { "value": "Ananas", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Ripatella_4644.jpg/960px-Ripatella_4644.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "pear", "correct": false }, { "value": "grapes", "correct": true }, { "value": "lemon", "correct": false }
+      ]
+    },
+    {
+      "question": "grapes",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Kirsche", "correct": false }, { "value": "Zitrone", "correct": false }, { "value": "Trauben", "correct": true }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Garden_strawberry_%28Fragaria_%C3%97_ananassa%29_single2.jpg/1280px-Garden_strawberry_%28Fragaria_%C3%97_ananassa%29_single2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "strawberry", "correct": true }, { "value": "orange", "correct": false }, { "value": "cherry", "correct": false }
+      ]
+    },
+    {
+      "question": "strawberry",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Erdbeere", "correct": true }, { "value": "Kirsche", "correct": false }, { "value": "Wassermelone", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Pineapple_and_cross_section.jpg/960px-Pineapple_and_cross_section.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "banana", "correct": false }, { "value": "pear", "correct": false }, { "value": "pineapple", "correct": true }
+      ]
+    },
+    {
+      "question": "pineapple",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Wassermelone", "correct": false }, { "value": "Ananas", "correct": true }, { "value": "Erdbeere", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Watermelon_cross_BNC.jpg/1280px-Watermelon_cross_BNC.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "pineapple", "correct": false }, { "value": "cherry", "correct": false }, { "value": "watermelon", "correct": true }
+      ]
+    },
+    {
+      "question": "watermelon",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Wassermelone", "correct": true }, { "value": "Apfel", "correct": false }, { "value": "Banane", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Owoce_wisni.jpg/960px-Owoce_wisni.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "cherry", "correct": true }, { "value": "pineapple", "correct": false }, { "value": "strawberry", "correct": false }
+      ]
+    },
+    {
+      "question": "cherry",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Kirsche", "correct": true }, { "value": "Zitrone", "correct": false }, { "value": "Birne", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Pears.jpg/500px-Pears.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "pear", "correct": true }, { "value": "cherry", "correct": false }, { "value": "watermelon", "correct": false }
+      ]
+    },
+    {
+      "question": "pear",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Ananas", "correct": false }, { "value": "Birne", "correct": true }, { "value": "Orange", "correct": false }
+      ]
+    }
+  ],
+  "type": "lessons"
+}
