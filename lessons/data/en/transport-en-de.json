@@ -1,0 +1,207 @@
+{
+  "id": "lesson_1796303032682_t1002",
+  "title": "Transport (einfach)",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/White_Toyota_Corolla_sedan_in_San_Jose_California_dllu.jpg/1280px-White_Toyota_Corolla_sedan_in_San_Jose_California_dllu.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "train", "correct": false },
+        { "value": "car", "correct": true },
+        { "value": "caar", "correct": false }
+      ]
+    },
+    {
+      "question": "car",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Bus", "correct": false },
+        { "value": "Auto", "correct": true },
+        { "value": "Fahrrad", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/%28SGP-Singapore%29_SBS_Transit_SG3042Y_298_2024-12-23.jpg/1280px-%28SGP-Singapore%29_SBS_Transit_SG3042Y_298_2024-12-23.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "bicycle", "correct": false },
+        { "value": "tram", "correct": false },
+        { "value": "bus", "correct": true }
+      ]
+    },
+    {
+      "question": "bus",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Motorrad", "correct": false },
+        { "value": "Bus", "correct": true },
+        { "value": "Fahrrad", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/New_Zealand_DX_class_locomotive._%2824769239234%29.jpg/1280px-New_Zealand_DX_class_locomotive._%2824769239234%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "airplane", "correct": false },
+        { "value": "truck", "correct": false },
+        { "value": "train", "correct": true }
+      ]
+    },
+    {
+      "question": "train",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Zug", "correct": true },
+        { "value": "Fahrrad", "correct": false },
+        { "value": "Motorrad", "correct": false }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/3/36/United_Airlines_Boeing_777-200_Meulemans.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "airplan", "correct": false },
+        { "value": "motorcycle", "correct": false },
+        { "value": "airplane", "correct": true }
+      ]
+    },
+    {
+      "question": "airplane",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Schiff", "correct": false },
+        { "value": "Flugzeug", "correct": true },
+        { "value": "Straßenbahn", "correct": false }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/0/05/M%C3%A6rsk_Triple_E.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "ship", "correct": true },
+        { "value": "airplane", "correct": false },
+        { "value": "motorcycle", "correct": false }
+      ]
+    },
+    {
+      "question": "ship",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Straßenbahn", "correct": false },
+        { "value": "Auto", "correct": false },
+        { "value": "Schiff", "correct": true }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Left_side_of_Flying_Pigeon.jpg/1280px-Left_side_of_Flying_Pigeon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "bus", "correct": false },
+        { "value": "ship", "correct": false },
+        { "value": "bicycle", "correct": true }
+      ]
+    },
+    {
+      "question": "bicycle",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Motorrad", "correct": false },
+        { "value": "Hubschrauber", "correct": false },
+        { "value": "Fahrrad", "correct": true }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/5/50/Istockphoto-114285168-612x612.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "motorcicle", "correct": false },
+        { "value": "motorcycle", "correct": true },
+        { "value": "bus", "correct": false }
+      ]
+    },
+    {
+      "question": "motorcycle",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Fahrrad", "correct": false },
+        { "value": "Motorrad", "correct": true },
+        { "value": "Straßenbahn", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/2000_Peterbilt_379.jpg/960px-2000_Peterbilt_379.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "car", "correct": false },
+        { "value": "ship", "correct": false },
+        { "value": "truck", "correct": true }
+      ]
+    },
+    {
+      "question": "truck",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Lastwagen", "correct": true },
+        { "value": "Flugzeug", "correct": false },
+        { "value": "Straßenbahn", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/LAPD_Bell_206_Jetranger.jpg/960px-LAPD_Bell_206_Jetranger.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "airplane", "correct": false },
+        { "value": "helicopter", "correct": true },
+        { "value": "train", "correct": false }
+      ]
+    },
+    {
+      "question": "helicopter",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Flugzeug", "correct": false },
+        { "value": "Hubschrauber", "correct": true },
+        { "value": "Fahrrad", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Tramway_Caen_1008_et_1022.jpg/1280px-Tramway_Caen_1008_et_1022.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "train", "correct": false },
+        { "value": "tram", "correct": true },
+        { "value": "tramm", "correct": false }
+      ]
+    },
+    {
+      "question": "tram",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Lastwagen", "correct": false },
+        { "value": "Straßenbahn", "correct": true },
+        { "value": "Schiff", "correct": false }
+      ]
+    }
+  ],
+  "type": "lessons"
+}

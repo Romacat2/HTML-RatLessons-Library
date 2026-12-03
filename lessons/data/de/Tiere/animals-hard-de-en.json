@@ -1,0 +1,167 @@
+{
+  "id": "lesson_1796299629229_4",
+  "title": "Animals (hard)",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg/1280px-Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "whale", "correct": true }, { "value": "squirrel", "correct": false }, { "value": "bat", "correct": false }
+      ]
+    },
+    {
+      "question": "whale",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Pinguin", "correct": false }, { "value": "Igel", "correct": false }, { "value": "Wal", "correct": true }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/081_White_rhinoceros_%28male%29_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg/1280px-081_White_rhinoceros_%28male%29_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "bat", "correct": false }, { "value": "whale", "correct": false }, { "value": "rhinoceros", "correct": true }
+      ]
+    },
+    {
+      "question": "rhinoceros",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Nashorn", "correct": true }, { "value": "Fledermaus", "correct": false }, { "value": "Wal", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Portrait_Hippopotamus_in_the_water.jpg/1280px-Portrait_Hippopotamus_in_the_water.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "hippopotamus", "correct": true }, { "value": "penguin", "correct": false }, { "value": "owl", "correct": false }
+      ]
+    },
+    {
+      "question": "hippopotamus",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Pinguin", "correct": false }, { "value": "Eichhörnchen", "correct": false }, { "value": "Nilpferd", "correct": true }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Eichh%C3%B6rnchen_D%C3%BCsseldorf_Hofgarten_edit.jpg/1280px-Eichh%C3%B6rnchen_D%C3%BCsseldorf_Hofgarten_edit.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "hedgehog", "correct": false }, { "value": "turtle", "correct": false }, { "value": "squirrel", "correct": true }
+      ]
+    },
+    {
+      "question": "squirrel",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Eichhörnchen", "correct": true }, { "value": "Krake", "correct": false }, { "value": "Wal", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2008_Hedgehog_1020932.jpg/960px-2008_Hedgehog_1020932.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "penguin", "correct": false }, { "value": "hedgehog", "correct": true }, { "value": "hippopotamus", "correct": false }
+      ]
+    },
+    {
+      "question": "hedgehog",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Schildkröte", "correct": false }, { "value": "Eule", "correct": false }, { "value": "Igel", "correct": true }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Florida_Box_Turtle_Digon3.jpg/1280px-Florida_Box_Turtle_Digon3.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "rhinoceros", "correct": false }, { "value": "whale", "correct": false }, { "value": "turtle", "correct": true }
+      ]
+    },
+    {
+      "question": "turtle",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Krake", "correct": false }, { "value": "Schildkröte", "correct": true }, { "value": "Igel", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Octopus_Vulgaris.jpg/960px-Octopus_Vulgaris.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "octopus", "correct": true }, { "value": "bat", "correct": false }, { "value": "squirrel", "correct": false }
+      ]
+    },
+    {
+      "question": "octopus",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Schildkröte", "correct": false }, { "value": "Krake", "correct": true }, { "value": "Eichhörnchen", "correct": false }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/6/69/Manchot_01.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "rhinoceros", "correct": false }, { "value": "turtle", "correct": false }, { "value": "penguin", "correct": true }
+      ]
+    },
+    {
+      "question": "penguin",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Pinguin", "correct": true }, { "value": "Krake", "correct": false }, { "value": "Nashorn", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Uhu-muc.jpg/960px-Uhu-muc.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "rhinoceros", "correct": false }, { "value": "penguin", "correct": false }, { "value": "owl", "correct": true }
+      ]
+    },
+    {
+      "question": "owl",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Wal", "correct": false }, { "value": "Eule", "correct": true }, { "value": "Pinguin", "correct": false }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Nyctalus_noctula.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "owl", "correct": false }, { "value": "bat", "correct": true }, { "value": "octopus", "correct": false }
+      ]
+    },
+    {
+      "question": "bat",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Fledermaus", "correct": true }, { "value": "Nashorn", "correct": false }, { "value": "Eichhörnchen", "correct": false }
+      ]
+    }
+  ],
+  "type": "lessons"
+}

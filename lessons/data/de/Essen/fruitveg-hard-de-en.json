@@ -1,0 +1,167 @@
+{
+  "id": "lesson_1796300605856_4",
+  "title": "Fruits and vegetables (hard)",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Broccoli_and_cross_section_edit.jpg/1280px-Broccoli_and_cross_section_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "broccoli", "correct": true }, { "value": "papaya", "correct": false }, { "value": "eggplant", "correct": false }
+      ]
+    },
+    {
+      "question": "broccoli",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Brokkoli", "correct": true }, { "value": "Blumenkohl", "correct": false }, { "value": "Aubergine", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Avocado_Hass_-_single_and_halved.jpg/1280px-Avocado_Hass_-_single_and_halved.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "avocado", "correct": true }, { "value": "papaya", "correct": false }, { "value": "artichoke", "correct": false }
+      ]
+    },
+    {
+      "question": "avocado",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Avocado", "correct": true }, { "value": "Kiwi", "correct": false }, { "value": "Kürbis", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Artichoke_Cynara_cardunculus_Plants_2000px.jpg/960px-Artichoke_Cynara_cardunculus_Plants_2000px.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "asparagus", "correct": false }, { "value": "artichoke", "correct": true }, { "value": "cauliflower", "correct": false }
+      ]
+    },
+    {
+      "question": "artichoke",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Artischocke", "correct": true }, { "value": "Granatapfel", "correct": false }, { "value": "Aubergine", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Pumpkins.jpg/500px-Pumpkins.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "pumpkin", "correct": true }, { "value": "broccoli", "correct": false }, { "value": "cauliflower", "correct": false }
+      ]
+    },
+    {
+      "question": "pumpkin",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Kürbis", "correct": true }, { "value": "Artischocke", "correct": false }, { "value": "Granatapfel", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Eleven_long_purple_eggplants.jpg/960px-Eleven_long_purple_eggplants.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "eggplant", "correct": true }, { "value": "pomegranate", "correct": false }, { "value": "papaya", "correct": false }
+      ]
+    },
+    {
+      "question": "eggplant",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Papaya", "correct": false }, { "value": "Aubergine", "correct": true }, { "value": "Brokkoli", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Papaya_-_longitudinal_section.jpg/500px-Papaya_-_longitudinal_section.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "asparagus", "correct": false }, { "value": "kiwi", "correct": false }, { "value": "papaya", "correct": true }
+      ]
+    },
+    {
+      "question": "papaya",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Papaya", "correct": true }, { "value": "Aubergine", "correct": false }, { "value": "Blumenkohl", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Pomegranate_fruit_-_whole_and_piece_with_arils.jpg/1280px-Pomegranate_fruit_-_whole_and_piece_with_arils.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "pomegranate", "correct": true }, { "value": "broccoli", "correct": false }, { "value": "eggplant", "correct": false }
+      ]
+    },
+    {
+      "question": "pomegranate",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Kiwi", "correct": false }, { "value": "Granatapfel", "correct": true }, { "value": "Brokkoli", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Kiwi_%28Actinidia_chinensis%29_2_Luc_Viatour.jpg/500px-Kiwi_%28Actinidia_chinensis%29_2_Luc_Viatour.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "kiwi", "correct": true }, { "value": "avocado", "correct": false }, { "value": "cauliflower", "correct": false }
+      ]
+    },
+    {
+      "question": "kiwi",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Kiwi", "correct": true }, { "value": "Granatapfel", "correct": false }, { "value": "Papaya", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/AsparagusPlumosus2.jpg/960px-AsparagusPlumosus2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "asparagus", "correct": true }, { "value": "pomegranate", "correct": false }, { "value": "broccoli", "correct": false }
+      ]
+    },
+    {
+      "question": "asparagus",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Artischocke", "correct": false }, { "value": "Spargel", "correct": true }, { "value": "Blumenkohl", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Chou-fleur_02.jpg/960px-Chou-fleur_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "cauliflower", "correct": true }, { "value": "avocado", "correct": false }, { "value": "kiwi", "correct": false }
+      ]
+    },
+    {
+      "question": "cauliflower",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Kürbis", "correct": false }, { "value": "Granatapfel", "correct": false }, { "value": "Blumenkohl", "correct": true }
+      ]
+    }
+  ],
+  "type": "lessons"
+}
