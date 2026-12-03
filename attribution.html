@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="uk">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title data-i18n="library.attribution.title">Авторство зображень — Roma's Rat Games</title>
+		<link rel="icon" href="icons/favicon.png">
+		<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+		<link rel="stylesheet" href="style.css">
+		<meta name="theme-color" content="#121212">
+		<script src="locales/uk.js"></script>
+		<script src="locales/en.js"></script>
+		<script src="locales/de.js"></script>
+		<script src="i18n.js"></script>
+		<script>I18N.detectAndLoad();</script>
+		<script src="nav.js"></script>
+		<style>
+			.hero {
+				margin-top: -1rem;
+				align-items: stretch;
+				max-width: 100%;
+			}
+			
+			.page-title {
+				font-size: clamp(2rem, 6vw, 3rem);
+				line-height: 1.1;
+				margin: 0;
+				text-align: center;
+			}
+			
+			.policy-doc {
+				max-width: 720px;
+				margin: 0 auto;
+				padding: 1.5rem 1rem 3rem;
+				text-align: left;
+			}
+			
+			.policy-intro {
+				margin: 0 auto;
+				padding: 1.5rem 1rem 3rem;
+				text-align: left;
+			}
+			
+			.policy-updated {
+				text-align: center;
+				opacity: 0.6;
+				font-size: 0.9rem;
+				margin: 0.5rem 0 2rem;
+			}
+			
+			.policy-section {
+				margin-bottom: 1.8rem;
+				padding: 1.2rem 1.4rem;
+				border-radius: 18px;
+				border: 2px solid color-mix(in srgb, var(--text) 18%, transparent);
+				background: color-mix(in srgb, var(--text) 6%, transparent);
+			}
+			
+			.policy-section h2 {
+				margin: 0 0 0.6rem;
+				font-size: 1.15rem;
+			}
+			
+			.policy-section p,
+			.policy-section ul {
+				margin: 0.4rem 0;
+				opacity: 0.85;
+				line-height: 1.5;
+			}
+			
+			.policy-section ul {
+				padding-left: 1.3rem;
+			}
+			
+			.policy-section a {
+				color: inherit;
+				text-decoration: underline;
+			}
+			
+			/* Attribution-specific styles */
+			.attribution-topic {
+				margin-bottom: 1.8rem;
+				padding: 1.2rem 1.4rem;
+				border-radius: 18px;
+				border: 2px solid color-mix(in srgb, var(--text) 18%, transparent);
+				background: color-mix(in srgb, var(--text) 6%, transparent);
+			}
+			
+			.attribution-topic h2 {
+				margin: 0 0 0.8rem;
+				font-size: 1.15rem;
+			}
+			
+			.attribution-list {
+				list-style: none;
+				margin: 0;
+				padding: 0;
+				display: flex;
+				flex-direction: column;
+				gap: 0.9rem;
+			}
+			
+			.attribution-item {
+				padding: 0.7rem 0.9rem;
+				border-radius: 12px;
+				background: color-mix(in srgb, var(--text) 5%, transparent);
+			}
+			
+			.attribution-item .item-title {
+				font-weight: 600;
+				opacity: 0.95;
+				margin: 0 0 0.25rem;
+			}
+			
+			.attribution-item .item-meta {
+				margin: 0;
+				font-size: 0.92rem;
+				opacity: 0.75;
+				line-height: 1.5;
+			}
+			
+			.attribution-item .item-meta span {
+				opacity: 0.6;
+			}
+		</style>
+	</head>
+	<body>
+		<nav>
+			<div></div>
+			<app-nav></app-nav>
+		</nav>
+		<div class="main-content">
+			<div class="hero">
+				<p class="hero-text" style="font-size: clamp(1.4rem, 3vw, 1.8rem);" data-i18n="library.attribution.heroText">🐀 Roma's Rat Games</p>
+				<h1 class="page-title" data-i18n="library.attribution.pageTitle">Авторство зображень</h1>
+				<p class="policy-updated" data-i18n="library.attribution.lastUpdated">Останнє оновлення: 3 грудня 2026</p>
+
+				<div class="policy-doc">
+					<p class="policy-intro" data-i18n="library.attribution.intro">
+						RatLessons використовує фотографії з Wikimedia Commons для ілюстрування слів в уроках. Нижче наведено перелік цих зображень із зазначенням автора та ліцензії для кожного з них, згрупований за темами уроків. Записи подано англійською мовою, оскільки саме так вказано авторство на сторінках самих файлів.
+					</p>
+
+					<div class="attribution-topic">
+						<h2>Transport (simple)</h2>
+						<ul class="attribution-list">
+							<li class="attribution-item">
+								<p class="item-title">White Toyota Corolla sedan — car</p>
+								<p class="item-meta">Daniel Lu <span>—</span> CC BY-SA 4.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">SBS Transit SG3042Y — bus</p>
+								<p class="item-meta">S5A-0043 <span>—</span> CC BY 4.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">New Zealand DX class locomotive — train</p>
+								<p class="item-meta">Bernard Spragg. NZ <span>—</span> CC0 1.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">United Airlines Boeing 777-200 — airplane</p>
+								<p class="item-meta">Jules Meulemans <span>—</span> GNU Free Documentation License</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Mærsk Triple E — ship</p>
+								<p class="item-meta">Igor Mak <span>—</span> CC0 1.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Flying Pigeon — bicycle</p>
+								<p class="item-meta">齐健 <span>—</span> CC BY 2.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Motorcycle</p>
+								<p class="item-meta">Devanand.j <span>—</span> CC BY-SA 4.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">2000 Peterbilt 379 — truck</p>
+								<p class="item-meta">Calreyn88 <span>—</span> CC BY-SA 4.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">LAPD Bell 206 Jetranger — helicopter</p>
+								<p class="item-meta">Mfield, Matthew Field <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Tramway Caen 1008 et 1022 — tram</p>
+								<p class="item-meta">Bmazerolles <span>—</span> CC BY-SA 4.0</p>
+							</li>
+						</ul>
+					</div>
+
+					<div class="attribution-topic">
+						<h2>School supplies (simple)</h2>
+						<ul class="attribution-list">
+							<li class="attribution-item">
+								<p class="item-title">Pencils HB — pencil</p>
+								<p class="item-meta">Dmgerman <span>—</span> CC BY 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">BIC Cristal pen — pen</p>
+								<p class="item-meta">Trounce <span>—</span> CC BY 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Exercisebook — notebook</p>
+								<p class="item-meta">SergeantBolt <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">American studbook — book</p>
+								<p class="item-meta">Ealdgyth <span>—</span> CC BY 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">School bag — backpack</p>
+								<p class="item-meta">Gamingforfun365 <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Pelikan Radiergummi — eraser</p>
+								<p class="item-meta">Stefan-Xp <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Measurement unit — ruler</p>
+								<p class="item-meta">Gowolves109 <span>—</span> CC0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Scissors collection — scissors</p>
+								<p class="item-meta">Becky Stern <span>—</span> CC BY-SA 2.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Colouring pencils — crayons</p>
+								<p class="item-meta">MichaelMaggs <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Skolni penal — pencil case</p>
+								<p class="item-meta">Honza Groh <span>—</span> CC BY 3.0</p>
+							</li>
+						</ul>
+					</div>
+
+					<div class="attribution-topic">
+						<h2>Clothes (simple)</h2>
+						<ul class="attribution-list">
+							<li class="attribution-item">
+								<p class="item-title">Blue Business Shirt — shirt</p>
+								<p class="item-meta">ChristianGlaeser <span>—</span> CC BY-SA 2.0 DE</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Trousers — trousers</p>
+								<p class="item-meta">Themightyquill &amp; Ed Yourdon <span>—</span> CC BY-SA 2.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Dress MET — dress</p>
+								<p class="item-meta">Музей Метрополітену <span>—</span> CC0 1.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Dr. Martens, black, old — shoes</p>
+								<p class="item-meta">Tarquin~commonswiki <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Amsterdam — Hats — hat</p>
+								<p class="item-meta">Jorge Royan <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Tan leather jacket — jacket</p>
+								<p class="item-meta">Dr. Blofeld (Blofeld of SPECTRE) <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Socken farbig — socks</p>
+								<p class="item-meta">Scott Bauer <span>—</span> Public Domain</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Handschuhe Nadelbindung — gloves</p>
+								<p class="item-meta">own work <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Seascarf — scarf</p>
+								<p class="item-meta">Durova <span>—</span> CC BY-SA 4.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Spódnica (tył), Żywiec — skirt</p>
+								<p class="item-meta">Krystyna Wodecka <span>—</span> CC BY-SA 4.0</p>
+							</li>
+						</ul>
+					</div>
+
+					<div class="attribution-topic">
+						<h2>Animals (simple)</h2>
+						<ul class="attribution-list">
+							<li class="attribution-item">
+								<p class="item-title">Felis silvestris silvestris — cat</p>
+								<p class="item-meta">Michael Gäbler <span>—</span> CC BY 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Милка — dog</p>
+								<p class="item-meta">Cat19y <span>—</span> CC BY-SA 4.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Sus scrofa scrofa — pig</p>
+								<p class="item-meta">Joshua Lutz <span>—</span> Public Domain</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Grey horse — horse</p>
+								<p class="item-meta">Athineos <span>—</span> Public Domain</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Cow female black white — cow</p>
+								<p class="item-meta">Keith Weller/USDA <span>—</span> Public Domain</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Flock of sheep — sheep</p>
+								<p class="item-meta">Keith Weller <span>—</span> Public Domain</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Domestic goat kid in capeweed — goat</p>
+								<p class="item-meta">Anil Öztaş <span>—</span> CC BY-SA 4.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Hen — chicken</p>
+								<p class="item-meta">Grendelkhan <span>—</span> CC BY-SA 4.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Ducks in Plymouth, Massachusetts — duck</p>
+								<p class="item-meta">Diliff <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Oryctolagus cuniculus Rcdo — rabbit</p>
+								<p class="item-meta">JM Ligero Loarte <span>—</span> CC BY 3.0</p>
+							</li>
+						</ul>
+					</div>
+
+					<div class="attribution-topic">
+						<h2>Animals (medium)</h2>
+						<ul class="attribution-list">
+							<li class="attribution-item">
+								<p class="item-title">Tursiops truncatus — dolphin</p>
+								<p class="item-meta">NASA <span>—</span> Public Domain</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">African Bush Elephant — elephant</p>
+								<p class="item-meta">Muhammad Mahdi Karim <span>—</span> GNU Free Documentation License</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">The lion king Snyggve in the Serengeti — lion</p>
+								<p class="item-meta">Giles Laurent <span>—</span> CC BY-SA 4.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Bengal tiger — tiger</p>
+								<p class="item-meta">Charles J. Sharp <span>—</span> CC BY-SA 4.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Kodiak bear — bear</p>
+								<p class="item-meta">Yathin S Krishnappa <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Eurasian Wolf in Skansen Zoo — wolf</p>
+								<p class="item-meta">Esquilo <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Portrait of a red fox — fox</p>
+								<p class="item-meta">ClaudiaTen <span>—</span> CC BY-SA 4.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Cervus elaphus — deer</p>
+								<p class="item-meta">Jörg Hempel <span>—</span> CC BY-SA 3.0 DE</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Giraffe, Mikumi National Park — giraffe</p>
+								<p class="item-meta">Muhammad Mahdi Karim <span>—</span> GNU Free Documentation License</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Plains Zebra Equus quagga — zebra</p>
+								<p class="item-meta">Muhammad Mahdi Karim <span>—</span> GNU Free Documentation License</p>
+							</li>
+						</ul>
+					</div>
+
+					<div class="attribution-topic">
+						<h2>Animals (hard)</h2>
+						<ul class="attribution-list">
+							<li class="attribution-item">
+								<p class="item-title">Anim1754 — Flickr — NOAA Photo Library — whale</p>
+								<p class="item-meta">NOAA Photo Library <span>—</span> Public Domain</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">White rhinoceros (male), Kalahari Desert — rhinoceros</p>
+								<p class="item-meta">Giles Laurent <span>—</span> CC BY-SA 4.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Portrait Hippopotamus in the water — hippopotamus</p>
+								<p class="item-meta">Muhammad Mahdi Karim <span>—</span> CC BY-SA 4.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Eichhörnchen, Düsseldorf Hofgarten — squirrel</p>
+								<p class="item-meta">Ray eye <span>—</span> CC BY-SA 2.0 DE</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Hedgehog — hedgehog</p>
+								<p class="item-meta">Nevit Dilmen <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Florida Box Turtle — turtle</p>
+								<p class="item-meta">Jonathan Zander <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Octopus vulgaris — octopus</p>
+								<p class="item-meta">Theasereje <span>—</span> CC BY-SA 4.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Manchot — penguin</p>
+								<p class="item-meta">NOAA <span>—</span> Public Domain</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Uhu-muc — owl</p>
+								<p class="item-meta">Softeis <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Nyctalus noctula — bat</p>
+								<p class="item-meta">Mnolf <span>—</span> CC BY-SA 3.0</p>
+							</li>
+						</ul>
+					</div>
+
+					<div class="attribution-topic">
+						<h2>Fruits and vegetables (hard)</h2>
+						<ul class="attribution-list">
+							<li class="attribution-item">
+								<p class="item-title">Broccoli and cross section — broccoli</p>
+								<p class="item-meta">Fir0002 <span>—</span> CC BY-NC 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Avocado Hass — single and halved — avocado</p>
+								<p class="item-meta">Ivar Leidus <span>—</span> CC BY-SA 4.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Artichoke, Cynara cardunculus — artichoke</p>
+								<p class="item-meta">Acabashi <span>—</span> CC BY-SA 4.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Pumpkins — pumpkin</p>
+								<p class="item-meta">Martin Doege <span>—</span> GNU Free Documentation License</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Eleven long purple eggplants — eggplant</p>
+								<p class="item-meta">JVRKPRASAD <span>—</span> CC BY-SA 4.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Papaya — longitudinal section — papaya</p>
+								<p class="item-meta">Ivar Leidus <span>—</span> CC BY-SA 4.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Pomegranate fruit — whole and piece with arils — pomegranate</p>
+								<p class="item-meta">Ivar Leidus <span>—</span> CC BY-SA 4.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Kiwi (Actinidia chinensis) — kiwi</p>
+								<p class="item-meta">Luc Viatour <span>—</span> CC BY-SA 2.5</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">AsparagusPlumosus2 — asparagus</p>
+								<p class="item-meta">Fanghong <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Chou-fleur — cauliflower</p>
+								<p class="item-meta">Coyau <span>—</span> CC BY-SA 3.0</p>
+							</li>
+						</ul>
+					</div>
+
+					<div class="attribution-topic">
+						<h2>Fruits (simple)</h2>
+						<ul class="attribution-list">
+							<li class="attribution-item">
+								<p class="item-title">Pink lady and cross section — apple</p>
+								<p class="item-meta">fir0002 <span>—</span> CC BY-NC 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Cavendish bananas — banana</p>
+								<p class="item-meta">flickr <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Perpendicular orange — orange</p>
+								<p class="item-meta">Ekko <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Lemon — whole and split — lemon</p>
+								<p class="item-meta">Ivar Leidus <span>—</span> CC BY-SA 4.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Ripatella — grapes</p>
+								<p class="item-meta">Wolfgang Lendl <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Garden strawberry (Fragaria × ananassa) — strawberry</p>
+								<p class="item-meta">Ivar Leidus <span>—</span> CC BY-SA 4.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Pineapple and cross section — pineapple</p>
+								<p class="item-meta">fir0002 <span>—</span> CC BY-NC 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Watermelon cross BNC — watermelon</p>
+								<p class="item-meta">Prathyush Thomas <span>—</span> Free Art License</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Owoce wiśni — cherry</p>
+								<p class="item-meta">Agnieszka Kwiecień, Nova <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Pears — pear</p>
+								<p class="item-meta">USDA <span>—</span> Public Domain</p>
+							</li>
+						</ul>
+					</div>
+
+					<div class="attribution-topic">
+						<h2>Food (simple)</h2>
+						<ul class="attribution-list">
+							<li class="attribution-item">
+								<p class="item-title">Wiener Würstchen — sausage</p>
+								<p class="item-meta">Frank C. Müller <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Glass of Milk — milk</p>
+								<p class="item-meta">NIAID <span>—</span> CC BY 2.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Assorted bread — bread</p>
+								<p class="item-meta">Klaus Höpfner <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Emmentaler — cheese</p>
+								<p class="item-meta">Zerohund~commonswiki <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Máslo — butter</p>
+								<p class="item-meta">Kagor <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Eggs — egg</p>
+								<p class="item-meta">Simm <span>—</span> CC BY-SA 2.5</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Miel cristalizada — honey</p>
+								<p class="item-meta">Ruffiana <span>—</span> CC BY-SA 4.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Sugar — sugar</p>
+								<p class="item-meta">Ayelie <span>—</span> CC BY-SA 2.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">Salt — grinding — salt</p>
+								<p class="item-meta">Kagor <span>—</span> CC BY-SA 3.0</p>
+							</li>
+							<li class="attribution-item">
+								<p class="item-title">All-Purpose Flour — flour</p>
+								<p class="item-meta">Veganbaking.net <span>—</span> CC BY-SA 2.0</p>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+		<script>I18N.init();</script>
+	</body>
+</html>

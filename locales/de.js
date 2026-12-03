@@ -1,4 +1,5 @@
 window.I18N_DICT_DE = {
+  "library.attribution": "Bildnachweise",
   // --- index.html (Bibliothek, Startseite) ---
   "library.index.title": "Lektionsbibliothek — Roma's Rat Games",
   "library.index.heroText": "🐀 Roma's Rat Games",
@@ -75,4 +76,12 @@ window.I18N_DICT_DE = {
   "library.privacy.contact.heading": "Kontakt",
   "library.privacy.contact.body":
     'Bei Fragen zu dieser Richtlinie kontaktieren Sie: <a href="mailto:romablackrat@ukr.net">romablackrat@ukr.net</a>',
+
+  // --- attribution ---
+  "library.attribution.title": "Bildnachweise — Roma's Rat Games",
+  "library.attribution.pageTitle": "Bildnachweise",
+  "library.attribution.heroText": "🐀 Roma's Rat Games",
+  "library.attribution.lastUpdated": "Zuletzt aktualisiert: 3. Dezember 2026",
+  "library.attribution.intro":
+    "RatLessons verwendet Fotografien von Wikimedia Commons, um die Wörter in den Lektionen zu illustrieren. Nachfolgend finden Sie eine Liste dieser Bilder mit Angabe des Urhebers und der Lizenz für jedes einzelne, gruppiert nach Lektionsthemen. Die Einträge sind auf Englisch angegeben, da die Urheberangaben auf den Dateiseiten selbst in dieser Sprache stehen.",
 };

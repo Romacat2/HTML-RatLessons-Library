@@ -1,4 +1,5 @@
 window.I18N_DICT_UK = {
+  "library.attribution": "Авторство зображень",
   // --- index.html (бібліотека, головна) ---
   "library.index.title": "Бібліотека уроків — Roma's Rat Games",
   "library.index.heroText": "🐀 Roma's Rat Games",
@@ -73,4 +74,12 @@ window.I18N_DICT_UK = {
   "library.privacy.contact.heading": "Контакт",
   "library.privacy.contact.body":
     'З питань щодо цієї політики звертайтесь: <a href="mailto:romablackrat@ukr.net">romablackrat@ukr.net</a>',
+
+  // --- atribution ---
+  "library.attribution.title": "Авторство зображень — Roma's Rat Games",
+  "library.attribution.pageTitle": "Авторство зображень",
+  "library.attribution.heroText": "🐀 Roma's Rat Games",
+  "library.attribution.lastUpdated": "Останнє оновлення: 3 грудня 2026",
+  "library.attribution.intro":
+    "RatLessons використовує фотографії з Wikimedia Commons для ілюстрування слів в уроках. Нижче наведено перелік цих зображень із зазначенням автора та ліцензії для кожного з них, згрупований за темами уроків. Записи подано англійською мовою, оскільки саме так вказано авторство на сторінках самих файлів.",
 };

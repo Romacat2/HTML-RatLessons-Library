@@ -4,9 +4,7 @@ class AppNav extends HTMLElement {
     const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");
 
     const savedTheme = localStorage.getItem("theme");
-    let isDark = savedTheme
-      ? savedTheme === "dark"
-      : systemTheme.matches;
+    let isDark = savedTheme ? savedTheme === "dark" : systemTheme.matches;
 
     // Назви мов показуємо кожну її ж рідною мовою, щоб користувач
     // міг себе зорієнтувати навіть якщо поточна мова інтерфейсу
@@ -23,8 +21,18 @@ class AppNav extends HTMLElement {
     let currentLang = hasI18n ? window.I18N.getLang() : "uk";
 
     const langOptionsHtml = langs
-      .map((lang) => `<button type="button" class="lang-dropdown-option" data-lang-option="${lang}">${LANG_LABELS[lang] || lang}</button>`)
+      .map(
+        (lang) =>
+          `<button type="button" class="lang-dropdown-option" data-lang-option="${lang}">${LANG_LABELS[lang] || lang}</button>`,
+      )
       .join("");
+
+    const navScript = [...document.scripts].find((script) =>
+      script.src.endsWith("/nav.js"),
+    );
+
+    const attributionUrl = new URL("attribution.html", navScript.src).href;
+    const isAttributionPage = location.pathname.endsWith("/attribution.html");
 
     this.innerHTML = `
       <div class="nav-lang-dropdown" id="navLangDropdown">
@@ -38,6 +46,16 @@ class AppNav extends HTMLElement {
       <div class="switch-container" id="themeSwitch">
         <div class="switch-thumb" id="switchThumb">🌙</div>
       </div>
+      ${
+        !isAttributionPage
+          ? `
+        <a href="${attributionUrl}"
+           class="nav-attribution"
+           data-i18n="library.attribution">
+        </a>
+      `
+          : ""
+      }
     `;
 
     const style = document.createElement("style");
@@ -110,12 +128,36 @@ class AppNav extends HTMLElement {
         background: color-mix(in srgb, #4caf50 22%, transparent);
         color: #4caf50;
       }
+
+      .nav-attribution {
+        position: fixed;
+        bottom: 8px;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 0.7rem;
+        font-weight: 400;
+        opacity: 0.55;
+        white-space: nowrap;
+        z-index: 10;
+
+        color: var(--text);
+        text-decoration: none;
+        cursor: pointer;
+      }
+
+      .nav-attribution:hover {
+        opacity: 1;
+        text-decoration: underline;
+      }
     `;
     this.appendChild(style);
 
     const markSelectedLang = () => {
       this.querySelectorAll("[data-lang-option]").forEach((btn) => {
-        btn.classList.toggle("is-selected", btn.dataset.langOption === currentLang);
+        btn.classList.toggle(
+          "is-selected",
+          btn.dataset.langOption === currentLang,
+        );
       });
       const label = this.querySelector("#navLangLabel");
       if (label) label.textContent = LANG_LABELS[currentLang] || currentLang;
@@ -164,7 +206,8 @@ class AppNav extends HTMLElement {
     });
 
     const applyTheme = () => {
-      document.querySelector('meta[name="theme-color"]')
+      document
+        .querySelector('meta[name="theme-color"]')
         ?.setAttribute("content", isDark ? "#121212" : "#f4f4f4");
       root.style.setProperty("--bg", isDark ? "#121212" : "#f4f4f4");
       root.style.setProperty("--text", isDark ? "#e0e0e0" : "#222");
@@ -173,9 +216,7 @@ class AppNav extends HTMLElement {
       const sw = this.querySelector("#themeSwitch");
 
       thumb.textContent = isDark ? "🌙" : "🌞";
-      thumb.style.transform = isDark
-        ? "translateX(0)"
-        : "translateX(30px)";
+      thumb.style.transform = isDark ? "translateX(0)" : "translateX(30px)";
 
       sw.style.backgroundColor = isDark ? "#444" : "#ccc";
     };

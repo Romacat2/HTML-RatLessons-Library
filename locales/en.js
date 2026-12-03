@@ -1,4 +1,5 @@
 window.I18N_DICT_EN = {
+  "library.attribution": "Image Attribution",
   // --- index.html (library, home) ---
   "library.index.title": "Lesson Library — Roma's Rat Games",
   "library.index.heroText": "🐀 Roma's Rat Games",
@@ -73,4 +74,12 @@ window.I18N_DICT_EN = {
   "library.privacy.contact.heading": "Contact",
   "library.privacy.contact.body":
     'For questions about this policy, contact: <a href="mailto:romablackrat@ukr.net">romablackrat@ukr.net</a>',
+
+  // --- attribution ---
+  "library.attribution.title": "Image Attribution — Roma's Rat Games",
+  "library.attribution.pageTitle": "Image Attribution",
+  "library.attribution.heroText": "🐀 Roma's Rat Games",
+  "library.attribution.lastUpdated": "Last updated: December 3, 2026",
+  "library.attribution.intro":
+    "RatLessons uses photographs from Wikimedia Commons to illustrate the words in its lessons. Below is a list of these images with the author and license for each, grouped by lesson topic. Entries are given in English, since that is how attribution is listed on the files' own pages.",
 };
