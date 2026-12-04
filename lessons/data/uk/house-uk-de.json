@@ -1,0 +1,387 @@
+{
+  "id": "lesson_1796427831868_548b8",
+  "title": "Дім (простий)",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/248_Ashley_Ave_-_2017.jpg/960px-248_Ashley_Ave_-_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Boden",
+          "correct": false
+        },
+        {
+          "value": "Schornstein",
+          "correct": false
+        },
+        {
+          "value": "Haus",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Haus",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "будинок",
+          "correct": true
+        },
+        {
+          "value": "підлога",
+          "correct": false
+        },
+        {
+          "value": "димар",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Roof_gablet_on_Bayleaf_House_-_geograph.org.uk_-_1259724.jpg/960px-Roof_gablet_on_Bayleaf_House_-_geograph.org.uk_-_1259724.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Zaun",
+          "correct": false
+        },
+        {
+          "value": "Dachziegel",
+          "correct": false
+        },
+        {
+          "value": "Dach",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Dach",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "вікно",
+          "correct": false
+        },
+        {
+          "value": "дах",
+          "correct": true
+        },
+        {
+          "value": "стіна",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Santorin_%28GR%29%2C_Fira_--_2017_--_2624.jpg/500px-Santorin_%28GR%29%2C_Fira_--_2017_--_2624.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Dachziegel",
+          "correct": false
+        },
+        {
+          "value": "Fenster",
+          "correct": true
+        },
+        {
+          "value": "Wand",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Fenster",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "будинок",
+          "correct": false
+        },
+        {
+          "value": "вікно",
+          "correct": true
+        },
+        {
+          "value": "дах",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Door_MET_cdi25-120-539.jpg/960px-Door_MET_cdi25-120-539.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Dach",
+          "correct": false
+        },
+        {
+          "value": "Wand",
+          "correct": false
+        },
+        {
+          "value": "Tür",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Tür",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "двері",
+          "correct": true
+        },
+        {
+          "value": "стіна",
+          "correct": false
+        },
+        {
+          "value": "дах",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Brick_wall_old.jpg/500px-Brick_wall_old.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Wand",
+          "correct": true
+        },
+        {
+          "value": "Tür",
+          "correct": false
+        },
+        {
+          "value": "Fenster",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Wand",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "паркан",
+          "correct": false
+        },
+        {
+          "value": "стіна",
+          "correct": true
+        },
+        {
+          "value": "двері",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Paris_9e_Le_Salon_des_Miroirs_426.jpg/1280px-Paris_9e_Le_Salon_des_Miroirs_426.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Boden",
+          "correct": true
+        },
+        {
+          "value": "Dach",
+          "correct": false
+        },
+        {
+          "value": "Dachziegel",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Boden",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "підлога",
+          "correct": true
+        },
+        {
+          "value": "димар",
+          "correct": false
+        },
+        {
+          "value": "сходи",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Stairway_in_ford_plant_in_LA_from_HABS.jpg/960px-Stairway_in_ford_plant_in_LA_from_HABS.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Dach",
+          "correct": false
+        },
+        {
+          "value": "Haus",
+          "correct": false
+        },
+        {
+          "value": "Treppe",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Treppe",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "підлога",
+          "correct": false
+        },
+        {
+          "value": "дах",
+          "correct": false
+        },
+        {
+          "value": "сходи",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/ChimneyProvidenceProspectPark.jpg/960px-ChimneyProvidenceProspectPark.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Zaun",
+          "correct": false
+        },
+        {
+          "value": "Tür",
+          "correct": false
+        },
+        {
+          "value": "Schornstein",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Schornstein",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "стіна",
+          "correct": false
+        },
+        {
+          "value": "димар",
+          "correct": true
+        },
+        {
+          "value": "вікно",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Westtown.jpg/960px-Westtown.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Dach",
+          "correct": false
+        },
+        {
+          "value": "Zaun",
+          "correct": true
+        },
+        {
+          "value": "Schornstein",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Zaun",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "будинок",
+          "correct": false
+        },
+        {
+          "value": "черепиця",
+          "correct": false
+        },
+        {
+          "value": "паркан",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Lisbon%2C_Portugal_-_Lisboa%2C_Portugal_%2838514858094%29.jpg/500px-Lisbon%2C_Portugal_-_Lisboa%2C_Portugal_%2838514858094%29.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Dachziegel",
+          "correct": true
+        },
+        {
+          "value": "Treppe",
+          "correct": false
+        },
+        {
+          "value": "Fenster",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Dachziegel",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "двері",
+          "correct": false
+        },
+        {
+          "value": "сходи",
+          "correct": false
+        },
+        {
+          "value": "черепиця",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "type": "lessons"
+}
