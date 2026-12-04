@@ -1,0 +1,207 @@
+{
+  "id": "lesson_furniture_uk_de",
+  "title": "Möbel (einfach)",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Dinner_table_side_pine_wood_large_table_side.png/960px-Dinner_table_side_pine_wood_large_table_side.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Stuhl", "correct": false },
+        { "value": "Tisch", "correct": true },
+        { "value": "Bett", "correct": false }
+      ]
+    },
+    {
+      "question": "Tisch",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "подушка", "correct": false },
+        { "value": "стіл", "correct": true },
+        { "value": "ліжко", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Set_of_fourteen_side_chairs_MET_DP110780.jpg/960px-Set_of_fourteen_side_chairs_MET_DP110780.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Tisch", "correct": false },
+        { "value": "Stuhl", "correct": true },
+        { "value": "Sofa", "correct": false }
+      ]
+    },
+    {
+      "question": "Stuhl",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "диван", "correct": false },
+        { "value": "стілець", "correct": true },
+        { "value": "ваза", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Bed_in_hotel_room_5.jpg/960px-Bed_in_hotel_room_5.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Schrank", "correct": false },
+        { "value": "Bett", "correct": true },
+        { "value": "Sofa", "correct": false }
+      ]
+    },
+    {
+      "question": "Bett",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "шафа", "correct": false },
+        { "value": "ліжко", "correct": true },
+        { "value": "килим", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/WLANL_-_mchangsp_-_Zitbank_Allen%2C_L..C._van_der_Vlugt_%281933%29.jpg/1280px-WLANL_-_mchangsp_-_Zitbank_Allen%2C_L..C._van_der_Vlugt_%281933%29.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Bett", "correct": false },
+        { "value": "Sofa", "correct": true },
+        { "value": "Stuhl", "correct": false }
+      ]
+    },
+    {
+      "question": "Sofa",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "стілець", "correct": false },
+        { "value": "диван", "correct": true },
+        { "value": "лампа", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sliding-wardrobe.jpg/960px-Sliding-wardrobe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Schrank", "correct": true },
+        { "value": "Tisch", "correct": false },
+        { "value": "Vase", "correct": false }
+      ]
+    },
+    {
+      "question": "Schrank",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "подушка", "correct": false },
+        { "value": "шафа", "correct": true },
+        { "value": "штора", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Floor_lamp_%285906%29.JPG/330px-Floor_lamp_%285906%29.JPG?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Vase", "correct": false },
+        { "value": "Lampe", "correct": true },
+        { "value": "Kissen", "correct": false }
+      ]
+    },
+    {
+      "question": "Lampe",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "килим", "correct": false },
+        { "value": "лампа", "correct": true },
+        { "value": "диван", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Average_White_Pillow.jpg/960px-Average_White_Pillow.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Kissen", "correct": true },
+        { "value": "Vorhang", "correct": false },
+        { "value": "Teppich", "correct": false }
+      ]
+    },
+    {
+      "question": "Kissen",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "ваза", "correct": false },
+        { "value": "подушка", "correct": true },
+        { "value": "стіл", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Window_with_transluscent_curtains.jpg/960px-Window_with_transluscent_curtains.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Kissen", "correct": false },
+        { "value": "Vorhang", "correct": true },
+        { "value": "Schrank", "correct": false }
+      ]
+    },
+    {
+      "question": "Vorhang",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "ліжко", "correct": false },
+        { "value": "штора", "correct": true },
+        { "value": "ваза", "correct": false }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/c/cd/%D0%A2%D1%83%D1%80%D0%BA%D0%BC%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%BE%D0%B2%D1%91%D1%80.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Vorhang", "correct": false },
+        { "value": "Teppich", "correct": true },
+        { "value": "Sofa", "correct": false }
+      ]
+    },
+    {
+      "question": "Teppich",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "стілець", "correct": false },
+        { "value": "килим", "correct": true },
+        { "value": "шафа", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Bronze_Chinese_vase.JPG/960px-Bronze_Chinese_vase.JPG?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Lampe", "correct": false },
+        { "value": "Vase", "correct": true },
+        { "value": "Kissen", "correct": false }
+      ]
+    },
+    {
+      "question": "Vase",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "лампа", "correct": false },
+        { "value": "ваза", "correct": true },
+        { "value": "штора", "correct": false }
+      ]
+    }
+  ],
+  "type": "lessons"
+}
