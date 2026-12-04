@@ -1,0 +1,207 @@
+{
+  "id": "lesson_dishes_de_en",
+  "title": "Dishes (simple)",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Eq_it-na_pizza-margherita_sep2005_sml.jpg/960px-Eq_it-na_pizza-margherita_sep2005_sml.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "soup", "correct": false },
+        { "value": "pizza", "correct": true },
+        { "value": "sandwich", "correct": false }
+      ]
+    },
+    {
+      "question": "pizza",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Suppe", "correct": false },
+        { "value": "Pizza", "correct": true },
+        { "value": "Salat", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Goroh_014.jpg/960px-Goroh_014.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "pizza", "correct": false },
+        { "value": "soup", "correct": true },
+        { "value": "omelette", "correct": false }
+      ]
+    },
+    {
+      "question": "soup",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Sandwich", "correct": false },
+        { "value": "Suppe", "correct": true },
+        { "value": "Burger", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Bacon%2C_lettuce%2C_tomato%2C_and_avocado.jpg/960px-Bacon%2C_lettuce%2C_tomato%2C_and_avocado.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "burger", "correct": false },
+        { "value": "sandwich", "correct": true },
+        { "value": "salad", "correct": false }
+      ]
+    },
+    {
+      "question": "sandwich",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Sushi", "correct": false },
+        { "value": "Sandwich", "correct": true },
+        { "value": "Pfannkuchen", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Salad_platter.jpg/1280px-Salad_platter.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "sandwich", "correct": false },
+        { "value": "salad", "correct": true },
+        { "value": "pasta", "correct": false }
+      ]
+    },
+    {
+      "question": "salad",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Nudeln", "correct": false },
+        { "value": "Salat", "correct": true },
+        { "value": "Pizza", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Tallarines_argentinos_con_salsa_de_carne.jpg/960px-Tallarines_argentinos_con_salsa_de_carne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "soup", "correct": false },
+        { "value": "pasta", "correct": true },
+        { "value": "omelette", "correct": false }
+      ]
+    },
+    {
+      "question": "pasta",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Bratkartoffeln", "correct": false },
+        { "value": "Nudeln", "correct": true },
+        { "value": "Suppe", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Blini_Tanya.jpg/1280px-Blini_Tanya.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "omelette", "correct": false },
+        { "value": "pancakes", "correct": true },
+        { "value": "sushi", "correct": false }
+      ]
+    },
+    {
+      "question": "pancakes",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Burger", "correct": false },
+        { "value": "Pfannkuchen", "correct": true },
+        { "value": "Sandwich", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/FoodOmelete.jpg/960px-FoodOmelete.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "pancakes", "correct": false },
+        { "value": "omelette", "correct": true },
+        { "value": "salad", "correct": false }
+      ]
+    },
+    {
+      "question": "omelette",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Sushi", "correct": false },
+        { "value": "Omelett", "correct": true },
+        { "value": "Pizza", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Homemade_sushi_rolls%2C_2009_%282%29.jpg/960px-Homemade_sushi_rolls%2C_2009_%282%29.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "burger", "correct": false },
+        { "value": "sushi", "correct": true },
+        { "value": "pasta", "correct": false }
+      ]
+    },
+    {
+      "question": "sushi",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Pfannkuchen", "correct": false },
+        { "value": "Sushi", "correct": true },
+        { "value": "Suppe", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/NYC-Diner-Bacon-Cheeseburger.jpg/960px-NYC-Diner-Bacon-Cheeseburger.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "sandwich", "correct": false },
+        { "value": "burger", "correct": true },
+        { "value": "fried potatoes", "correct": false }
+      ]
+    },
+    {
+      "question": "burger",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Salat", "correct": false },
+        { "value": "Burger", "correct": true },
+        { "value": "Nudeln", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Bratkartoffeln_1024_768.jpg/500px-Bratkartoffeln_1024_768.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "burger", "correct": false },
+        { "value": "fried potatoes", "correct": true },
+        { "value": "pancakes", "correct": false }
+      ]
+    },
+    {
+      "question": "fried potatoes",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "Omelett", "correct": false },
+        { "value": "Bratkartoffeln", "correct": true },
+        { "value": "Sandwich", "correct": false }
+      ]
+    }
+  ],
+  "type": "lessons"
+}

@@ -1,0 +1,207 @@
+{
+  "id": "lesson_space_en_de",
+  "title": "Weltraum (einfach)",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Soyuz_TMA-9_launch.jpg/500px-Soyuz_TMA-9_launch.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Satellit", "correct": false },
+        { "value": "Rakete", "correct": true },
+        { "value": "Komet", "correct": false }
+      ]
+    },
+    {
+      "question": "Rakete",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "satellite", "correct": false },
+        { "value": "rocket", "correct": true },
+        { "value": "galaxy", "correct": false }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/7/76/Mars_Hubble.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Mond", "correct": false },
+        { "value": "Planet", "correct": true },
+        { "value": "Stern", "correct": false }
+      ]
+    },
+    {
+      "question": "Planet",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "telescope", "correct": false },
+        { "value": "planet", "correct": true },
+        { "value": "comet", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Starsinthesky.jpg/1280px-Starsinthesky.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Galaxie", "correct": false },
+        { "value": "Sterne", "correct": true },
+        { "value": "Sonne", "correct": false }
+      ]
+    },
+    {
+      "question": "Sterne",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "moon", "correct": false },
+        { "value": "stars", "correct": true },
+        { "value": "sun", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/FullMoon2010.jpg/960px-FullMoon2010.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Planet", "correct": false },
+        { "value": "Mond", "correct": true },
+        { "value": "Sonne", "correct": false }
+      ]
+    },
+    {
+      "question": "Mond",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "astronaut", "correct": false },
+        { "value": "moon", "correct": true },
+        { "value": "planet", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg/1280px-The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg?utm_source=uk.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Mond", "correct": false },
+        { "value": "Sonne", "correct": true },
+        { "value": "Stern", "correct": false }
+      ]
+    },
+    {
+      "question": "Sonne",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "galaxy", "correct": false },
+        { "value": "sun", "correct": true },
+        { "value": "satellite", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bruce_McCandless_II_during_EVA_in_1984.jpg/960px-Bruce_McCandless_II_during_EVA_in_1984.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Rakete", "correct": false },
+        { "value": "Astronaut", "correct": true },
+        { "value": "Teleskop", "correct": false }
+      ]
+    },
+    {
+      "question": "Astronaut",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "rocket", "correct": false },
+        { "value": "astronaut", "correct": true },
+        { "value": "comet", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Sputnik_asm.jpg/960px-Sputnik_asm.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Komet", "correct": false },
+        { "value": "Satellit", "correct": true },
+        { "value": "Galaxie", "correct": false }
+      ]
+    },
+    {
+      "question": "Satellit",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "stars", "correct": false },
+        { "value": "satellite", "correct": true },
+        { "value": "moon", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Comet_Hale-Bopp_1995O1.jpg/960px-Comet_Hale-Bopp_1995O1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Satellit", "correct": false },
+        { "value": "Komet", "correct": true },
+        { "value": "Planet", "correct": false }
+      ]
+    },
+    {
+      "question": "Komet",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "telescope", "correct": false },
+        { "value": "comet", "correct": true },
+        { "value": "sun", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Lunette_mg_2368.jpg/1280px-Lunette_mg_2368.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Satellit", "correct": false },
+        { "value": "Teleskop", "correct": true },
+        { "value": "Rakete", "correct": false }
+      ]
+    },
+    {
+      "question": "Teleskop",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "galaxy", "correct": false },
+        { "value": "telescope", "correct": true },
+        { "value": "astronaut", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/NGC_4414_%28NASA-med%29.jpg/960px-NGC_4414_%28NASA-med%29.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Sterne", "correct": false },
+        { "value": "Galaxie", "correct": true },
+        { "value": "Komet", "correct": false }
+      ]
+    },
+    {
+      "question": "Galaxie",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "planet", "correct": false },
+        { "value": "galaxy", "correct": true },
+        { "value": "rocket", "correct": false }
+      ]
+    }
+  ],
+  "type": "lessons"
+}
