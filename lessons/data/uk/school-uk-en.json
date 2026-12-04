@@ -7,19 +7,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "олівець", "correct": true },
-        { "value": "олівеш", "correct": false },
-        { "value": "лінійка", "correct": false }
+        { "value": "ruler", "correct": false },
+        { "value": "backpack", "correct": false },
+        { "value": "pencil", "correct": true }
       ]
     },
     {
-      "question": "олівець",
+      "question": "pencil",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "en-us",
       "options": [
-        { "value": "pencil", "correct": true },
-        { "value": "backpack", "correct": false },
-        { "value": "ruler", "correct": false }
+        { "value": "гумка", "correct": false },
+        { "value": "олівець", "correct": true },
+        { "value": "лінійка", "correct": false }
       ]
     },
     {
@@ -27,19 +27,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "ручка", "correct": true },
-        { "value": "ножиці", "correct": false },
-        { "value": "рюкзак", "correct": false }
+        { "value": "scissors", "correct": false },
+        { "value": "backpack", "correct": false },
+        { "value": "pen", "correct": true }
       ]
     },
     {
-      "question": "ручка",
+      "question": "pen",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "en-us",
       "options": [
-        { "value": "crayons", "correct": false },
-        { "value": "pen", "correct": true },
-        { "value": "pencil case", "correct": false }
+        { "value": "кольорові олівці", "correct": false },
+        { "value": "пенал", "correct": false },
+        { "value": "ручка", "correct": true }
       ]
     },
     {
@@ -47,19 +47,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "олівець", "correct": false },
-        { "value": "ножиці", "correct": false },
-        { "value": "зошит", "correct": true }
+        { "value": "pencil", "correct": false },
+        { "value": "scissors", "correct": false },
+        { "value": "notebook", "correct": true }
       ]
     },
     {
-      "question": "зошит",
+      "question": "notebook",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "en-us",
       "options": [
-        { "value": "notebook", "correct": true },
-        { "value": "crayons", "correct": false },
-        { "value": "pencil case", "correct": false }
+        { "value": "кольорові олівці", "correct": false },
+        { "value": "пенал", "correct": false },
+        { "value": "зошит", "correct": true }
       ]
     },
     {
@@ -67,19 +67,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "кольорові олівці", "correct": false },
-        { "value": "книга", "correct": true },
-        { "value": "кныга", "correct": false }
-      ]
-    },
-    {
-      "question": "книга",
-      "audio": true,
-      "lang": "uk-ua",
-      "options": [
         { "value": "crayons", "correct": false },
         { "value": "book", "correct": true },
         { "value": "scissors", "correct": false }
+      ]
+    },
+    {
+      "question": "book",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        { "value": "кольорові олівці", "correct": false },
+        { "value": "ножиці", "correct": false },
+        { "value": "книга", "correct": true }
       ]
     },
     {
@@ -87,19 +87,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "рюкзак", "correct": true },
-        { "value": "кольорові олівці", "correct": false },
-        { "value": "пенал", "correct": false }
+        { "value": "backpack", "correct": true },
+        { "value": "crayons", "correct": false },
+        { "value": "pencil case", "correct": false }
       ]
     },
     {
-      "question": "рюкзак",
+      "question": "backpack",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "en-us",
       "options": [
-        { "value": "eraser", "correct": false },
-        { "value": "book", "correct": false },
-        { "value": "backpack", "correct": true }
+        { "value": "гумка", "correct": false },
+        { "value": "книга", "correct": false },
+        { "value": "рюкзак", "correct": true }
       ]
     },
     {
@@ -107,19 +107,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "гумка", "correct": true },
-        { "value": "кольорові олівці", "correct": false },
-        { "value": "лінійка", "correct": false }
+        { "value": "eraser", "correct": true },
+        { "value": "crayons", "correct": false },
+        { "value": "ruler", "correct": false }
       ]
     },
     {
-      "question": "гумка",
+      "question": "eraser",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "en-us",
       "options": [
-        { "value": "pencil case", "correct": false },
-        { "value": "pen", "correct": false },
-        { "value": "eraser", "correct": true }
+        { "value": "пенал", "correct": false },
+        { "value": "ручка", "correct": false },
+        { "value": "гумка", "correct": true }
       ]
     },
     {
@@ -127,19 +127,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "лінійко", "correct": false },
-        { "value": "лінійка", "correct": true },
-        { "value": "пенал", "correct": false }
+        { "value": "notebook", "correct": false },
+        { "value": "ruler", "correct": true },
+        { "value": "pencil case", "correct": false }
       ]
     },
     {
-      "question": "лінійка",
+      "question": "ruler",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "en-us",
       "options": [
-        { "value": "backpack", "correct": false },
-        { "value": "ruler", "correct": true },
-        { "value": "crayons", "correct": false }
+        { "value": "рюкзак", "correct": false },
+        { "value": "лінійка", "correct": true },
+        { "value": "кольорові олівці", "correct": false }
       ]
     },
     {
@@ -147,19 +147,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "ножиці", "correct": true },
-        { "value": "рюкзак", "correct": false },
-        { "value": "олівець", "correct": false }
+        { "value": "scissors", "correct": true },
+        { "value": "backpack", "correct": false },
+        { "value": "pencil", "correct": false }
       ]
     },
     {
-      "question": "ножиці",
+      "question": "scissors",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "en-us",
       "options": [
-        { "value": "pen", "correct": false },
-        { "value": "scissors", "correct": true },
-        { "value": "pencil case", "correct": false }
+        { "value": "ручка", "correct": false },
+        { "value": "ножиці", "correct": true },
+        { "value": "пенал", "correct": false }
       ]
     },
     {
@@ -167,19 +167,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "кольорові олівці", "correct": true },
-        { "value": "зошит", "correct": false },
-        { "value": "олівець", "correct": false }
+        { "value": "crayons", "correct": true },
+        { "value": "notebook", "correct": false },
+        { "value": "pencil", "correct": false }
       ]
     },
     {
-      "question": "кольорові олівці",
+      "question": "crayons",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "en-us",
       "options": [
-        { "value": "eraser", "correct": false },
-        { "value": "crayons", "correct": true },
-        { "value": "backpack", "correct": false }
+        { "value": "гумка", "correct": false },
+        { "value": "кольорові олівці", "correct": true },
+        { "value": "рюкзак", "correct": false }
       ]
     },
     {
@@ -187,19 +187,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "пенал", "correct": true },
-        { "value": "кольорові олівці", "correct": false },
-        { "value": "пенла", "correct": false }
+        { "value": "pencil case", "correct": true },
+        { "value": "notebook", "correct": false },
+        { "value": "ruler", "correct": false }
       ]
     },
     {
-      "question": "пенал",
+      "question": "pencil case",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "en-us",
       "options": [
-        { "value": "pencil case", "correct": true },
-        { "value": "ruler", "correct": false },
-        { "value": "backpack", "correct": false }
+        { "value": "лінійка", "correct": false },
+        { "value": "пенал", "correct": true },
+        { "value": "книга", "correct": false }
       ]
     }
   ],

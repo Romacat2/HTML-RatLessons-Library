@@ -1,0 +1,207 @@
+{
+  "id": "lesson_history_en_de",
+  "title": "Historical (simple)",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Spear_03.jpg/960px-Spear_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Speer", "correct": true },
+        { "value": "Schwert", "correct": false },
+        { "value": "Bogen", "correct": false }
+      ]
+    },
+    {
+      "question": "Speer",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "spear", "correct": true },
+        { "value": "sword", "correct": false },
+        { "value": "bow", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Sword-BHM_213.38-P6141243-white.jpg/960px-Sword-BHM_213.38-P6141243-white.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Speer", "correct": false },
+        { "value": "Schwert", "correct": true },
+        { "value": "Helm", "correct": false }
+      ]
+    },
+    {
+      "question": "Schwert",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "helmet", "correct": false },
+        { "value": "sword", "correct": true },
+        { "value": "bow", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Plate_with_Heraldic_Shield_of_a_Rampant_Lion_MET_sf41-100-309s1.jpg/960px-Plate_with_Heraldic_Shield_of_a_Rampant_Lion_MET_sf41-100-309s1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Schild", "correct": true },
+        { "value": "Krone", "correct": false },
+        { "value": "Schwert", "correct": false }
+      ]
+    },
+    {
+      "question": "Schild",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "crown", "correct": false },
+        { "value": "shield", "correct": true },
+        { "value": "castle", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Philadelphia_Museum_of_Art_Barbute_noBG.jpg/960px-Philadelphia_Museum_of_Art_Barbute_noBG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Krone", "correct": false },
+        { "value": "Schild", "correct": false },
+        { "value": "Helm", "correct": true }
+      ]
+    },
+    {
+      "question": "Helm",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "helmet", "correct": true },
+        { "value": "shield", "correct": false },
+        { "value": "candle", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Yumi-p1000624.jpg/330px-Yumi-p1000624.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Speer", "correct": false },
+        { "value": "Bogen", "correct": true },
+        { "value": "Schwert", "correct": false }
+      ]
+    },
+    {
+      "question": "Bogen",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "bow", "correct": true },
+        { "value": "spear", "correct": false },
+        { "value": "scroll", "correct": false }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/6/64/Saint_Edward%27s_Crown.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Helm", "correct": false },
+        { "value": "Krone", "correct": true },
+        { "value": "Schild", "correct": false }
+      ]
+    },
+    {
+      "question": "Krone",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "castle", "correct": false },
+        { "value": "crown", "correct": true },
+        { "value": "helmet", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Galleon-spanish.jpg/960px-Galleon-spanish.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Burg", "correct": false },
+        { "value": "Segelschiff", "correct": true },
+        { "value": "Kerze", "correct": false }
+      ]
+    },
+    {
+      "question": "Segelschiff",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "sailing ship", "correct": true },
+        { "value": "castle", "correct": false },
+        { "value": "scroll", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Neuschwanstein_Castle_LOC_print.jpg/1280px-Neuschwanstein_Castle_LOC_print.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Segelschiff", "correct": false },
+        { "value": "Krone", "correct": false },
+        { "value": "Burg", "correct": true }
+      ]
+    },
+    {
+      "question": "Burg",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "sailing ship", "correct": false },
+        { "value": "castle", "correct": true },
+        { "value": "shield", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Brennende_Kerze.JPG/960px-Brennende_Kerze.JPG?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Kerze", "correct": true },
+        { "value": "Schild", "correct": false },
+        { "value": "Schriftrolle", "correct": false }
+      ]
+    },
+    {
+      "question": "Kerze",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "scroll", "correct": false },
+        { "value": "candle", "correct": true },
+        { "value": "sword", "correct": false }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Torah_Hebraica.png/960px-Torah_Hebraica.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        { "value": "Kerze", "correct": false },
+        { "value": "Bogen", "correct": false },
+        { "value": "Schriftrolle", "correct": true }
+      ]
+    },
+    {
+      "question": "Schriftrolle",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "candle", "correct": false },
+        { "value": "scroll", "correct": true },
+        { "value": "crown", "correct": false }
+      ]
+    }
+  ],
+  "type": "lessons"
+}

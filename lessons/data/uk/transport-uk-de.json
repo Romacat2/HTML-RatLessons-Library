@@ -7,19 +7,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "афтомобіль", "correct": false },
-        { "value": "мотоцикл", "correct": false },
-        { "value": "автомобіль", "correct": true }
+        { "value": "Motorrad", "correct": false },
+        { "value": "Auto", "correct": true },
+        { "value": "Zug", "correct": false }
       ]
     },
     {
-      "question": "автомобіль",
+      "question": "Auto",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "de-de",
       "options": [
-        { "value": "Auto", "correct": true },
-        { "value": "Hubschrauber", "correct": false },
-        { "value": "Zug", "correct": false }
+        { "value": "гелікоптер", "correct": false },
+        { "value": "автомобіль", "correct": true },
+        { "value": "потяг", "correct": false }
       ]
     },
     {
@@ -27,19 +27,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "автобус", "correct": true },
-        { "value": "мотоцикл", "correct": false },
-        { "value": "корабель", "correct": false }
+        { "value": "Bus", "correct": true },
+        { "value": "Motorrad", "correct": false },
+        { "value": "Schiff", "correct": false }
       ]
     },
     {
-      "question": "автобус",
+      "question": "Bus",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "de-de",
       "options": [
-        { "value": "Lastwagen", "correct": false },
-        { "value": "Bus", "correct": true },
-        { "value": "Flugzeug", "correct": false }
+        { "value": "вантажівка", "correct": false },
+        { "value": "автобус", "correct": true },
+        { "value": "літак", "correct": false }
       ]
     },
     {
@@ -47,19 +47,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "потяг", "correct": true },
-        { "value": "корабель", "correct": false },
-        { "value": "гелікоптер", "correct": false }
+        { "value": "Zug", "correct": true },
+        { "value": "Schiff", "correct": false },
+        { "value": "Hubschrauber", "correct": false }
       ]
     },
     {
-      "question": "потяг",
+      "question": "Zug",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "de-de",
       "options": [
-        { "value": "Zug", "correct": true },
-        { "value": "Hubschrauber", "correct": false },
-        { "value": "Auto", "correct": false }
+        { "value": "гелікоптер", "correct": false },
+        { "value": "потяг", "correct": true },
+        { "value": "автомобіль", "correct": false }
       ]
     },
     {
@@ -67,19 +67,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "трамвай", "correct": false },
-        { "value": "літак", "correct": true },
-        { "value": "літан", "correct": false }
+        { "value": "Straßenbahn", "correct": false },
+        { "value": "Flugzeug", "correct": true },
+        { "value": "Motorrad", "correct": false }
       ]
     },
     {
-      "question": "літак",
+      "question": "Flugzeug",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "de-de",
       "options": [
-        { "value": "Motorrad", "correct": false },
-        { "value": "Flugzeug", "correct": true },
-        { "value": "Auto", "correct": false }
+        { "value": "мотоцикл", "correct": false },
+        { "value": "літак", "correct": true },
+        { "value": "автомобіль", "correct": false }
       ]
     },
     {
@@ -87,19 +87,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "літак", "correct": false },
-        { "value": "потяг", "correct": false },
-        { "value": "корабель", "correct": true }
+        { "value": "Straßenbahn", "correct": false },
+        { "value": "Auto", "correct": false },
+        { "value": "Schiff", "correct": true }
       ]
     },
     {
-      "question": "корабель",
+      "question": "Schiff",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "de-de",
       "options": [
-        { "value": "Zug", "correct": false },
-        { "value": "Schiff", "correct": true },
-        { "value": "Straßenbahn", "correct": false }
+        { "value": "потяг", "correct": false },
+        { "value": "корабель", "correct": true },
+        { "value": "трамвай", "correct": false }
       ]
     },
     {
@@ -107,19 +107,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "автомобіль", "correct": false },
-        { "value": "потяг", "correct": false },
-        { "value": "велосипед", "correct": true }
+        { "value": "Schiff", "correct": false },
+        { "value": "Hubschrauber", "correct": false },
+        { "value": "Fahrrad", "correct": true }
       ]
     },
     {
-      "question": "велосипед",
+      "question": "Fahrrad",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "de-de",
       "options": [
-        { "value": "Straßenbahn", "correct": false },
-        { "value": "Motorrad", "correct": false },
-        { "value": "Fahrrad", "correct": true }
+        { "value": "трамвай", "correct": false },
+        { "value": "мотоцикл", "correct": false },
+        { "value": "велосипед", "correct": true }
       ]
     },
     {
@@ -127,19 +127,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "мотоцикл", "correct": true },
-        { "value": "мотоцыкл", "correct": false },
-        { "value": "велосипед", "correct": false }
+        { "value": "Bus", "correct": false },
+        { "value": "Motorrad", "correct": true },
+        { "value": "Fahrrad", "correct": false }
       ]
     },
     {
-      "question": "мотоцикл",
+      "question": "Motorrad",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "de-de",
       "options": [
-        { "value": "Auto", "correct": false },
-        { "value": "Motorrad", "correct": true },
-        { "value": "Schiff", "correct": false }
+        { "value": "автомобіль", "correct": false },
+        { "value": "мотоцикл", "correct": true },
+        { "value": "корабель", "correct": false }
       ]
     },
     {
@@ -147,19 +147,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "трамвай", "correct": false },
-        { "value": "вантажівка", "correct": true },
-        { "value": "мотоцикл", "correct": false }
+        { "value": "Schiff", "correct": false },
+        { "value": "Lastwagen", "correct": true },
+        { "value": "Hubschrauber", "correct": false }
       ]
     },
     {
-      "question": "вантажівка",
+      "question": "Lastwagen",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "de-de",
       "options": [
-        { "value": "Lastwagen", "correct": true },
-        { "value": "Fahrrad", "correct": false },
-        { "value": "Hubschrauber", "correct": false }
+        { "value": "гелікоптер", "correct": false },
+        { "value": "вантажівка", "correct": true },
+        { "value": "велосипед", "correct": false }
       ]
     },
     {
@@ -167,19 +167,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "гелікоптер", "correct": true },
-        { "value": "потяг", "correct": false },
-        { "value": "велосипед", "correct": false }
+        { "value": "Auto", "correct": false },
+        { "value": "Lastwagen", "correct": false },
+        { "value": "Hubschrauber", "correct": true }
       ]
     },
     {
-      "question": "гелікоптер",
+      "question": "Hubschrauber",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "de-de",
       "options": [
-        { "value": "Straßenbahn", "correct": false },
-        { "value": "Hubschrauber", "correct": true },
-        { "value": "Bus", "correct": false }
+        { "value": "трамвай", "correct": false },
+        { "value": "гелікоптер", "correct": true },
+        { "value": "автобус", "correct": false }
       ]
     },
     {
@@ -187,19 +187,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "трамвый", "correct": false },
-        { "value": "трамвай", "correct": true },
-        { "value": "автобус", "correct": false }
-      ]
-    },
-    {
-      "question": "трамвай",
-      "audio": true,
-      "lang": "uk-ua",
-      "options": [
         { "value": "Fahrrad", "correct": false },
         { "value": "Bus", "correct": false },
         { "value": "Straßenbahn", "correct": true }
+      ]
+    },
+    {
+      "question": "Straßenbahn",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        { "value": "велосипед", "correct": false },
+        { "value": "трамвай", "correct": true },
+        { "value": "автобус", "correct": false }
       ]
     }
   ],

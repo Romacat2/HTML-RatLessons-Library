@@ -7,19 +7,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "кольорові олівці", "correct": false },
-        { "value": "олівеш", "correct": false },
-        { "value": "олівець", "correct": true }
+        { "value": "Buntstifte", "correct": false },
+        { "value": "Lineal", "correct": false },
+        { "value": "Bleistift", "correct": true }
       ]
     },
     {
-      "question": "олівець",
+      "question": "Bleistift",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "de-de",
       "options": [
-        { "value": "Radiergummi", "correct": false },
-        { "value": "Bleistift", "correct": true },
-        { "value": "Buch", "correct": false }
+        { "value": "гумка", "correct": false },
+        { "value": "олівець", "correct": true },
+        { "value": "книга", "correct": false }
       ]
     },
     {
@@ -27,19 +27,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "кольорові олівці", "correct": false },
-        { "value": "ручка", "correct": true },
-        { "value": "пенал", "correct": false }
+        { "value": "Federmappe", "correct": false },
+        { "value": "Kugelschreiber", "correct": true },
+        { "value": "Rucksack", "correct": false }
       ]
     },
     {
-      "question": "ручка",
+      "question": "Kugelschreiber",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "de-de",
       "options": [
-        { "value": "Lineal", "correct": false },
-        { "value": "Bleistift", "correct": false },
-        { "value": "Kugelschreiber", "correct": true }
+        { "value": "лінійка", "correct": false },
+        { "value": "олівець", "correct": false },
+        { "value": "ручка", "correct": true }
       ]
     },
     {
@@ -53,13 +53,13 @@
       ]
     },
     {
-      "question": "зошит",
+      "question": "Heft",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "de-de",
       "options": [
-        { "value": "Schere", "correct": false },
-        { "value": "Heft", "correct": true },
-        { "value": "Radiergummi", "correct": false }
+        { "value": "ножиці", "correct": false },
+        { "value": "зошит", "correct": true },
+        { "value": "гумка", "correct": false }
       ]
     },
     {
@@ -67,19 +67,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "книга", "correct": true },
-        { "value": "гумка", "correct": false },
-        { "value": "кныга", "correct": false }
+        { "value": "Lineal", "correct": false },
+        { "value": "Buch", "correct": true },
+        { "value": "Rucksack", "correct": false }
       ]
     },
     {
-      "question": "книга",
+      "question": "Buch",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "de-de",
       "options": [
-        { "value": "Schere", "correct": false },
-        { "value": "Bleistift", "correct": false },
-        { "value": "Buch", "correct": true }
+        { "value": "ножиці", "correct": false },
+        { "value": "олівець", "correct": false },
+        { "value": "книга", "correct": true }
       ]
     },
     {
@@ -87,19 +87,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "книга", "correct": false },
-        { "value": "ножиці", "correct": false },
-        { "value": "рюкзак", "correct": true }
+        { "value": "Bleistift", "correct": false },
+        { "value": "Kugelschreiber", "correct": false },
+        { "value": "Rucksack", "correct": true }
       ]
     },
     {
-      "question": "рюкзак",
+      "question": "Rucksack",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "de-de",
       "options": [
-        { "value": "Bleistift", "correct": false },
-        { "value": "Rucksack", "correct": true },
-        { "value": "Federmappe", "correct": false }
+        { "value": "рюкзак", "correct": true },
+        { "value": "книга", "correct": false },
+        { "value": "ручка", "correct": false }
       ]
     },
     {
@@ -107,19 +107,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "зошит", "correct": false },
-        { "value": "олівець", "correct": false },
-        { "value": "гумка", "correct": true }
+        { "value": "Buntstifte", "correct": false },
+        { "value": "Radiergummi", "correct": true },
+        { "value": "Federmappe", "correct": false }
       ]
     },
     {
-      "question": "гумка",
+      "question": "Radiergummi",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "de-de",
       "options": [
-        { "value": "Radiergummi", "correct": true },
-        { "value": "Schere", "correct": false },
-        { "value": "Lineal", "correct": false }
+        { "value": "лінійка", "correct": false },
+        { "value": "гумка", "correct": true },
+        { "value": "пенал", "correct": false }
       ]
     },
     {
@@ -127,19 +127,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "зошит", "correct": false },
-        { "value": "лінійко", "correct": false },
-        { "value": "лінійка", "correct": true }
+        { "value": "Lineal", "correct": true },
+        { "value": "Heft", "correct": false },
+        { "value": "Radiergummi", "correct": false }
       ]
     },
     {
-      "question": "лінійка",
+      "question": "Lineal",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "de-de",
       "options": [
-        { "value": "Buch", "correct": false },
-        { "value": "Lineal", "correct": true },
-        { "value": "Buntstifte", "correct": false }
+        { "value": "книга", "correct": false },
+        { "value": "лінійка", "correct": true },
+        { "value": "зошит", "correct": false }
       ]
     },
     {
@@ -147,19 +147,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "ручка", "correct": false },
-        { "value": "кольорові олівці", "correct": false },
-        { "value": "ножиці", "correct": true }
+        { "value": "Federmappe", "correct": false },
+        { "value": "Buch", "correct": false },
+        { "value": "Schere", "correct": true }
       ]
     },
     {
-      "question": "ножиці",
+      "question": "Schere",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "de-de",
       "options": [
-        { "value": "Radiergummi", "correct": false },
-        { "value": "Schere", "correct": true },
-        { "value": "Buntstifte", "correct": false }
+        { "value": "ножиці", "correct": true },
+        { "value": "олівець", "correct": false },
+        { "value": "книга", "correct": false }
       ]
     },
     {
@@ -167,19 +167,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "кольорові олівці", "correct": true },
-        { "value": "книга", "correct": false },
-        { "value": "ножиці", "correct": false }
+        { "value": "Kugelschreiber", "correct": false },
+        { "value": "Heft", "correct": false },
+        { "value": "Buntstifte", "correct": true }
       ]
     },
     {
-      "question": "кольорові олівці",
+      "question": "Buntstifte",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "de-de",
       "options": [
-        { "value": "Buch", "correct": false },
-        { "value": "Buntstifte", "correct": true },
-        { "value": "Lineal", "correct": false }
+        { "value": "ручка", "correct": false },
+        { "value": "кольорові олівці", "correct": true },
+        { "value": "гумка", "correct": false }
       ]
     },
     {
@@ -187,19 +187,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "пенла", "correct": false },
-        { "value": "зошит", "correct": false },
-        { "value": "пенал", "correct": true }
+        { "value": "Schere", "correct": false },
+        { "value": "Federmappe", "correct": true },
+        { "value": "Rucksack", "correct": false }
       ]
     },
     {
-      "question": "пенал",
+      "question": "Federmappe",
       "audio": true,
-      "lang": "uk-ua",
+      "lang": "de-de",
       "options": [
-        { "value": "Schere", "correct": false },
-        { "value": "Federmappe", "correct": true },
-        { "value": "Buntstifte", "correct": false }
+        { "value": "пенал", "correct": true },
+        { "value": "зошит", "correct": false },
+        { "value": "рюкзак", "correct": false }
       ]
     }
   ],

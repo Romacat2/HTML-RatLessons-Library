@@ -1,5 +1,5 @@
 {
-  "id": "lesson_1796303032682_t1001",
+  "id": "lesson_1796303032682_t1002",
   "title": "Transport (simple)",
   "exercises": [
     {
@@ -7,19 +7,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "Autoo", "correct": false },
-        { "value": "Auto", "correct": true },
-        { "value": "Lastwagen", "correct": false }
+        { "value": "train", "correct": false },
+        { "value": "car", "correct": true },
+        { "value": "caar", "correct": false }
       ]
     },
     {
-      "question": "Auto",
+      "question": "car",
       "audio": true,
-      "lang": "de-de",
+      "lang": "en-us",
       "options": [
-        { "value": "ship", "correct": false },
-        { "value": "car", "correct": true },
-        { "value": "motorcycle", "correct": false }
+        { "value": "Bus", "correct": false },
+        { "value": "Auto", "correct": true },
+        { "value": "Fahrrad", "correct": false }
       ]
     },
     {
@@ -27,19 +27,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "Bus", "correct": true },
-        { "value": "Hubschrauber", "correct": false },
-        { "value": "Motorrad", "correct": false }
+        { "value": "bicycle", "correct": false },
+        { "value": "tram", "correct": false },
+        { "value": "bus", "correct": true }
       ]
     },
     {
-      "question": "Bus",
+      "question": "bus",
       "audio": true,
-      "lang": "de-de",
+      "lang": "en-us",
       "options": [
-        { "value": "tram", "correct": false },
-        { "value": "helicopter", "correct": false },
-        { "value": "bus", "correct": true }
+        { "value": "Motorrad", "correct": false },
+        { "value": "Bus", "correct": true },
+        { "value": "Fahrrad", "correct": false }
       ]
     },
     {
@@ -47,19 +47,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "Zug", "correct": true },
-        { "value": "Flugzeug", "correct": false },
-        { "value": "Hubschrauber", "correct": false }
+        { "value": "airplane", "correct": false },
+        { "value": "truck", "correct": false },
+        { "value": "train", "correct": true }
       ]
     },
     {
-      "question": "Zug",
+      "question": "train",
       "audio": true,
-      "lang": "de-de",
+      "lang": "en-us",
       "options": [
-        { "value": "airplane", "correct": false },
-        { "value": "bicycle", "correct": false },
-        { "value": "train", "correct": true }
+        { "value": "Zug", "correct": true },
+        { "value": "Fahrrad", "correct": false },
+        { "value": "Motorrad", "correct": false }
       ]
     },
     {
@@ -67,19 +67,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "Hubschrauber", "correct": false },
-        { "value": "Flugzeug ", "correct": false },
-        { "value": "Flugzeug", "correct": true }
+        { "value": "airplan", "correct": false },
+        { "value": "motorcycle", "correct": false },
+        { "value": "airplane", "correct": true }
       ]
     },
     {
-      "question": "Flugzeug",
+      "question": "airplane",
       "audio": true,
-      "lang": "de-de",
+      "lang": "en-us",
       "options": [
-        { "value": "helicopter", "correct": false },
-        { "value": "airplane", "correct": true },
-        { "value": "car", "correct": false }
+        { "value": "Schiff", "correct": false },
+        { "value": "Flugzeug", "correct": true },
+        { "value": "Straßenbahn", "correct": false }
       ]
     },
     {
@@ -87,19 +87,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "Straßenbahn", "correct": false },
-        { "value": "Fahrrad", "correct": false },
-        { "value": "Schiff", "correct": true }
+        { "value": "ship", "correct": true },
+        { "value": "airplane", "correct": false },
+        { "value": "motorcycle", "correct": false }
       ]
     },
     {
-      "question": "Schiff",
+      "question": "ship",
       "audio": true,
-      "lang": "de-de",
+      "lang": "en-us",
       "options": [
-        { "value": "car", "correct": false },
-        { "value": "train", "correct": false },
-        { "value": "ship", "correct": true }
+        { "value": "Straßenbahn", "correct": false },
+        { "value": "Auto", "correct": false },
+        { "value": "Schiff", "correct": true }
       ]
     },
     {
@@ -107,19 +107,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "Schiff", "correct": false },
-        { "value": "Hubschrauber", "correct": false },
-        { "value": "Fahrrad", "correct": true }
+        { "value": "bus", "correct": false },
+        { "value": "ship", "correct": false },
+        { "value": "bicycle", "correct": true }
       ]
     },
     {
-      "question": "Fahrrad",
+      "question": "bicycle",
       "audio": true,
-      "lang": "de-de",
+      "lang": "en-us",
       "options": [
-        { "value": "bicycle", "correct": true },
-        { "value": "motorcycle", "correct": false },
-        { "value": "bus", "correct": false }
+        { "value": "Motorrad", "correct": false },
+        { "value": "Hubschrauber", "correct": false },
+        { "value": "Fahrrad", "correct": true }
       ]
     },
     {
@@ -127,19 +127,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "Bus", "correct": false },
-        { "value": "Motorad", "correct": false },
-        { "value": "Motorrad", "correct": true }
+        { "value": "motorcicle", "correct": false },
+        { "value": "motorcycle", "correct": true },
+        { "value": "bus", "correct": false }
       ]
     },
     {
-      "question": "Motorrad",
+      "question": "motorcycle",
       "audio": true,
-      "lang": "de-de",
+      "lang": "en-us",
       "options": [
-        { "value": "motorcycle", "correct": true },
-        { "value": "tram", "correct": false },
-        { "value": "bicycle", "correct": false }
+        { "value": "Fahrrad", "correct": false },
+        { "value": "Motorrad", "correct": true },
+        { "value": "Straßenbahn", "correct": false }
       ]
     },
     {
@@ -147,19 +147,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "Schiff", "correct": false },
-        { "value": "Lastwagen", "correct": true },
-        { "value": "Hubschrauber", "correct": false }
+        { "value": "car", "correct": false },
+        { "value": "ship", "correct": false },
+        { "value": "truck", "correct": true }
       ]
     },
     {
-      "question": "Lastwagen",
+      "question": "truck",
       "audio": true,
-      "lang": "de-de",
+      "lang": "en-us",
       "options": [
-        { "value": "helicopter", "correct": false },
-        { "value": "ship", "correct": false },
-        { "value": "truck", "correct": true }
+        { "value": "Lastwagen", "correct": true },
+        { "value": "Flugzeug", "correct": false },
+        { "value": "Straßenbahn", "correct": false }
       ]
     },
     {
@@ -167,19 +167,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "Auto", "correct": false },
-        { "value": "Lastwagen", "correct": false },
-        { "value": "Hubschrauber", "correct": true }
+        { "value": "airplane", "correct": false },
+        { "value": "helicopter", "correct": true },
+        { "value": "train", "correct": false }
       ]
     },
     {
-      "question": "Hubschrauber",
+      "question": "helicopter",
       "audio": true,
-      "lang": "de-de",
+      "lang": "en-us",
       "options": [
-        { "value": "car", "correct": false },
-        { "value": "bus", "correct": false },
-        { "value": "helicopter", "correct": true }
+        { "value": "Flugzeug", "correct": false },
+        { "value": "Hubschrauber", "correct": true },
+        { "value": "Fahrrad", "correct": false }
       ]
     },
     {
@@ -187,19 +187,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "Strassenban", "correct": false },
-        { "value": "Fahrrad", "correct": false },
-        { "value": "Straßenbahn", "correct": true }
+        { "value": "train", "correct": false },
+        { "value": "tram", "correct": true },
+        { "value": "tramm", "correct": false }
       ]
     },
     {
-      "question": "Straßenbahn",
+      "question": "tram",
       "audio": true,
-      "lang": "de-de",
+      "lang": "en-us",
       "options": [
-        { "value": "tram", "correct": true },
-        { "value": "truck", "correct": false },
-        { "value": "bus", "correct": false }
+        { "value": "Lastwagen", "correct": false },
+        { "value": "Straßenbahn", "correct": true },
+        { "value": "Schiff", "correct": false }
       ]
     }
   ],

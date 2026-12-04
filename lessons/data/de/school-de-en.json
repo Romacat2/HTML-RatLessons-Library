@@ -1,5 +1,5 @@
 {
-  "id": "lesson_1796311135531_s2001",
+  "id": "lesson_1796311135531_s2002",
   "title": "School supplies (simple)",
   "exercises": [
     {
@@ -7,19 +7,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "Schere", "correct": false },
-        { "value": "Bleistift", "correct": true },
-        { "value": "Bleistif", "correct": false }
+        { "value": "pencel", "correct": false },
+        { "value": "pencil", "correct": true },
+        { "value": "scissors", "correct": false }
       ]
     },
     {
-      "question": "Bleistift",
+      "question": "pencil",
       "audio": true,
-      "lang": "de-de",
+      "lang": "en-us",
       "options": [
-        { "value": "book", "correct": false },
-        { "value": "notebook", "correct": false },
-        { "value": "pencil", "correct": true }
+        { "value": "Federmappe", "correct": false },
+        { "value": "Bleistift", "correct": true },
+        { "value": "Schere", "correct": false }
       ]
     },
     {
@@ -27,19 +27,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "Rucksack", "correct": false },
-        { "value": "Schere", "correct": false },
-        { "value": "Kugelschreiber", "correct": true }
+        { "value": "pencil case", "correct": false },
+        { "value": "pen", "correct": true },
+        { "value": "pencil", "correct": false }
       ]
     },
     {
-      "question": "Kugelschreiber",
+      "question": "pen",
       "audio": true,
-      "lang": "de-de",
+      "lang": "en-us",
       "options": [
-        { "value": "ruler", "correct": false },
-        { "value": "pen", "correct": true },
-        { "value": "eraser", "correct": false }
+        { "value": "Bleistift", "correct": false },
+        { "value": "Buch", "correct": false },
+        { "value": "Kugelschreiber", "correct": true }
       ]
     },
     {
@@ -47,19 +47,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "Federmappe", "correct": false },
-        { "value": "Heft", "correct": true },
-        { "value": "Buntstifte", "correct": false }
+        { "value": "backpack", "correct": false },
+        { "value": "notebook", "correct": true },
+        { "value": "pencil", "correct": false }
       ]
     },
     {
-      "question": "Heft",
+      "question": "notebook",
       "audio": true,
-      "lang": "de-de",
+      "lang": "en-us",
       "options": [
-        { "value": "pencil", "correct": false },
-        { "value": "ruler", "correct": false },
-        { "value": "notebook", "correct": true }
+        { "value": "Lineal", "correct": false },
+        { "value": "Heft", "correct": true },
+        { "value": "Radiergummi", "correct": false }
       ]
     },
     {
@@ -67,19 +67,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "Lineal", "correct": false },
-        { "value": "Buch", "correct": true },
-        { "value": "Buuch", "correct": false }
+        { "value": "backpack", "correct": false },
+        { "value": "book", "correct": true },
+        { "value": "boook", "correct": false }
       ]
     },
     {
-      "question": "Buch",
+      "question": "book",
       "audio": true,
-      "lang": "de-de",
+      "lang": "en-us",
       "options": [
-        { "value": "ruler", "correct": false },
-        { "value": "book", "correct": true },
-        { "value": "pencil", "correct": false }
+        { "value": "Heft", "correct": false },
+        { "value": "Buch", "correct": true },
+        { "value": "Federmappe", "correct": false }
       ]
     },
     {
@@ -87,19 +87,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "Bleistift", "correct": false },
-        { "value": "Kugelschreiber", "correct": false },
-        { "value": "Rucksack", "correct": true }
+        { "value": "backpack", "correct": true },
+        { "value": "ruler", "correct": false },
+        { "value": "scissors", "correct": false }
       ]
     },
     {
-      "question": "Rucksack",
+      "question": "backpack",
       "audio": true,
-      "lang": "de-de",
+      "lang": "en-us",
       "options": [
-        { "value": "backpack", "correct": true },
-        { "value": "book", "correct": false },
-        { "value": "pen", "correct": false }
+        { "value": "Federmappe", "correct": false },
+        { "value": "Rucksack", "correct": true },
+        { "value": "Buntstifte", "correct": false }
       ]
     },
     {
@@ -107,19 +107,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "Buntstifte", "correct": false },
-        { "value": "Radiergummi", "correct": true },
-        { "value": "Federmappe", "correct": false }
+        { "value": "crayons", "correct": false },
+        { "value": "eraser", "correct": true },
+        { "value": "ruler", "correct": false }
       ]
     },
     {
-      "question": "Radiergummi",
+      "question": "eraser",
       "audio": true,
-      "lang": "de-de",
+      "lang": "en-us",
       "options": [
-        { "value": "ruler", "correct": false },
-        { "value": "eraser", "correct": true },
-        { "value": "pencil case", "correct": false }
+        { "value": "Radiergummi", "correct": true },
+        { "value": "Schere", "correct": false },
+        { "value": "Federmappe", "correct": false }
       ]
     },
     {
@@ -127,19 +127,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "Lineal", "correct": true },
-        { "value": "Lineaal", "correct": false },
-        { "value": "Radiergummi", "correct": false }
+        { "value": "rular", "correct": false },
+        { "value": "ruler", "correct": true },
+        { "value": "book", "correct": false }
       ]
     },
     {
-      "question": "Lineal",
+      "question": "ruler",
       "audio": true,
-      "lang": "de-de",
+      "lang": "en-us",
       "options": [
-        { "value": "book", "correct": false },
-        { "value": "ruler", "correct": true },
-        { "value": "notebook", "correct": false }
+        { "value": "Lineal", "correct": true },
+        { "value": "Radiergummi", "correct": false },
+        { "value": "Schere", "correct": false }
       ]
     },
     {
@@ -147,19 +147,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "Federmappe", "correct": false },
-        { "value": "Buch", "correct": false },
-        { "value": "Schere", "correct": true }
+        { "value": "backpack", "correct": false },
+        { "value": "scissors", "correct": true },
+        { "value": "eraser", "correct": false }
       ]
     },
     {
-      "question": "Schere",
+      "question": "scissors",
       "audio": true,
-      "lang": "de-de",
+      "lang": "en-us",
       "options": [
-        { "value": "scissors", "correct": true },
-        { "value": "pencil", "correct": false },
-        { "value": "book", "correct": false }
+        { "value": "Schere", "correct": true },
+        { "value": "Buch", "correct": false },
+        { "value": "Bleistift", "correct": false }
       ]
     },
     {
@@ -167,19 +167,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "Kugelschreiber", "correct": false },
-        { "value": "Heft", "correct": false },
-        { "value": "Buntstifte", "correct": true }
+        { "value": "pencil", "correct": false },
+        { "value": "crayons", "correct": true },
+        { "value": "ruler", "correct": false }
       ]
     },
     {
-      "question": "Buntstifte",
+      "question": "crayons",
       "audio": true,
-      "lang": "de-de",
+      "lang": "en-us",
       "options": [
-        { "value": "pen", "correct": false },
-        { "value": "crayons", "correct": true },
-        { "value": "eraser", "correct": false }
+        { "value": "Buntstifte", "correct": true },
+        { "value": "Rucksack", "correct": false },
+        { "value": "Federmappe", "correct": false }
       ]
     },
     {
@@ -187,19 +187,19 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "Schere", "correct": false },
-        { "value": "Federmape", "correct": false },
-        { "value": "Federmappe", "correct": true }
+        { "value": "pencil", "correct": false },
+        { "value": "pencil case", "correct": true },
+        { "value": "pencil caes", "correct": false }
       ]
     },
     {
-      "question": "Federmappe",
+      "question": "pencil case",
       "audio": true,
-      "lang": "de-de",
+      "lang": "en-us",
       "options": [
-        { "value": "pencil case", "correct": true },
-        { "value": "notebook", "correct": false },
-        { "value": "backpack", "correct": false }
+        { "value": "Federmappe", "correct": true },
+        { "value": "Bleistift", "correct": false },
+        { "value": "Schere", "correct": false }
       ]
     }
   ],
