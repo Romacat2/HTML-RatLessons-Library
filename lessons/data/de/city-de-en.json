@@ -1,0 +1,387 @@
+{
+  "id": "lesson_1796496495393_2bcb7",
+  "title": "Stadt (einfach)",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Brooklyn_Bridge_Postdlf.jpg/960px-Brooklyn_Bridge_Postdlf.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "bridge",
+          "correct": true
+        },
+        {
+          "value": "sidewalk",
+          "correct": false
+        },
+        {
+          "value": "bench",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "bridge",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "Brunnen",
+          "correct": false
+        },
+        {
+          "value": "Brücke",
+          "correct": true
+        },
+        {
+          "value": "Straße",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Broadway_38th_Street_at_dus.jpg/500px-Broadway_38th_Street_at_dus.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "street",
+          "correct": true
+        },
+        {
+          "value": "fountain",
+          "correct": false
+        },
+        {
+          "value": "bench",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "street",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "Bank",
+          "correct": false
+        },
+        {
+          "value": "Straße",
+          "correct": true
+        },
+        {
+          "value": "Zebrastreifen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Modern_British_LED_Traffic_Light.jpg/960px-Modern_British_LED_Traffic_Light.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "traffic light",
+          "correct": true
+        },
+        {
+          "value": "square",
+          "correct": false
+        },
+        {
+          "value": "bridge",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "traffic light",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "Bushaltestelle",
+          "correct": false
+        },
+        {
+          "value": "Ampel",
+          "correct": true
+        },
+        {
+          "value": "Bank",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/%D0%9B%D0%B0%D0%B2%D0%BE%D1%87%D0%BA%D0%B0_%D0%BD%D0%B0_%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B5.jpg/500px-%D0%9B%D0%B0%D0%B2%D0%BE%D1%87%D0%BA%D0%B0_%D0%BD%D0%B0_%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B5.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "traffic light",
+          "correct": false
+        },
+        {
+          "value": "bench",
+          "correct": true
+        },
+        {
+          "value": "crosswalk",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "bench",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "Ampel",
+          "correct": false
+        },
+        {
+          "value": "Brücke",
+          "correct": false
+        },
+        {
+          "value": "Bank",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Hatanp%C3%A4%C3%A4_Arboretum_2020.jpg/1280px-Hatanp%C3%A4%C3%A4_Arboretum_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "park",
+          "correct": true
+        },
+        {
+          "value": "street",
+          "correct": false
+        },
+        {
+          "value": "crosswalk",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "park",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "Bank",
+          "correct": false
+        },
+        {
+          "value": "Park",
+          "correct": true
+        },
+        {
+          "value": "Ampel",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD._%D0%A5%D0%B0%D1%80%D0%BA%D1%96%D0%B2..JPG/960px-%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD._%D0%A5%D0%B0%D1%80%D0%BA%D1%96%D0%B2..JPG?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "fountain",
+          "correct": true
+        },
+        {
+          "value": "street",
+          "correct": false
+        },
+        {
+          "value": "traffic light",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "fountain",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "Brunnen",
+          "correct": true
+        },
+        {
+          "value": "Bushaltestelle",
+          "correct": false
+        },
+        {
+          "value": "Straße",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/%D7%AA%D7%9C_%D7%90%D7%91%D7%99%D7%91_%D7%94%D7%A7%D7%98%D7%A0%D7%94_-_%D7%A9%D7%93%D7%A8%D7%95%D7%AA_%D7%A8%D7%95%D7%98%D7%A9%D7%99%D7%9C%D7%93_%282%29.JPG/500px-%D7%AA%D7%9C_%D7%90%D7%91%D7%99%D7%91_%D7%94%D7%A7%D7%98%D7%A0%D7%94_-_%D7%A9%D7%93%D7%A8%D7%95%D7%AA_%D7%A8%D7%95%D7%98%D7%A9%D7%99%D7%9C%D7%93_%282%29.JPG?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "crosswalk",
+          "correct": true
+        },
+        {
+          "value": "street",
+          "correct": false
+        },
+        {
+          "value": "park",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "crosswalk",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "Platz",
+          "correct": false
+        },
+        {
+          "value": "Zebrastreifen",
+          "correct": true
+        },
+        {
+          "value": "Straße",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gehweg.jpg/960px-Gehweg.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sidewalk",
+          "correct": true
+        },
+        {
+          "value": "fountain",
+          "correct": false
+        },
+        {
+          "value": "square",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sidewalk",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "Bushaltestelle",
+          "correct": false
+        },
+        {
+          "value": "Straße",
+          "correct": false
+        },
+        {
+          "value": "Gehweg",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Piazza_della_Signoria.jpg/960px-Piazza_della_Signoria.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "park",
+          "correct": false
+        },
+        {
+          "value": "square",
+          "correct": true
+        },
+        {
+          "value": "bus stop",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "square",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "Platz",
+          "correct": true
+        },
+        {
+          "value": "Brunnen",
+          "correct": false
+        },
+        {
+          "value": "Ampel",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/People_waiting_at_bus_stop.jpg/960px-People_waiting_at_bus_stop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "bus stop",
+          "correct": true
+        },
+        {
+          "value": "sidewalk",
+          "correct": false
+        },
+        {
+          "value": "fountain",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "bus stop",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "Bank",
+          "correct": false
+        },
+        {
+          "value": "Bushaltestelle",
+          "correct": true
+        },
+        {
+          "value": "Ampel",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "lessons"
+}

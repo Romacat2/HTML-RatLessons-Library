@@ -1,0 +1,387 @@
+{
+  "id": "lesson_1796476592185_26b66",
+  "title": "Рослини (прості)",
+  "exercises": [
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/5/53/Coastal_redwood.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "tree",
+          "correct": true
+        },
+        {
+          "value": "bush",
+          "correct": false
+        },
+        {
+          "value": "grass",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "tree",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "трава",
+          "correct": false
+        },
+        {
+          "value": "дерево",
+          "correct": true
+        },
+        {
+          "value": "гриб",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Tulipa_suaveolens_floriade_to_Canberra.jpg/960px-Tulipa_suaveolens_floriade_to_Canberra.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "flower",
+          "correct": true
+        },
+        {
+          "value": "branch",
+          "correct": false
+        },
+        {
+          "value": "tree",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "flower",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "квітка",
+          "correct": true
+        },
+        {
+          "value": "дерево",
+          "correct": false
+        },
+        {
+          "value": "насіння",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Shatili%2C_Flora%2C_Grass_meadows%2C_Georgia.jpg/960px-Shatili%2C_Flora%2C_Grass_meadows%2C_Georgia.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "leaf",
+          "correct": false
+        },
+        {
+          "value": "grass",
+          "correct": true
+        },
+        {
+          "value": "flower",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "grass",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "гілка",
+          "correct": false
+        },
+        {
+          "value": "трава",
+          "correct": true
+        },
+        {
+          "value": "кущ",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Leaves-scan.jpg/500px-Leaves-scan.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "leaf",
+          "correct": true
+        },
+        {
+          "value": "tree",
+          "correct": false
+        },
+        {
+          "value": "bush",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "leaf",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "трава",
+          "correct": false
+        },
+        {
+          "value": "ліс",
+          "correct": false
+        },
+        {
+          "value": "листок",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Amanita_muscaria_%28round_cap%29.jpg/960px-Amanita_muscaria_%28round_cap%29.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "mushroom",
+          "correct": true
+        },
+        {
+          "value": "forest",
+          "correct": false
+        },
+        {
+          "value": "tree",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "mushroom",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "ліс",
+          "correct": false
+        },
+        {
+          "value": "гриб",
+          "correct": true
+        },
+        {
+          "value": "квітка",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Cytisus_scoparius2.jpg/960px-Cytisus_scoparius2.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "seed",
+          "correct": false
+        },
+        {
+          "value": "bush",
+          "correct": true
+        },
+        {
+          "value": "grass",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "bush",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "кущ",
+          "correct": true
+        },
+        {
+          "value": "корінь",
+          "correct": false
+        },
+        {
+          "value": "дерево",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Visible_roots.jpg/960px-Visible_roots.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "mushroom",
+          "correct": false
+        },
+        {
+          "value": "root",
+          "correct": true
+        },
+        {
+          "value": "flower",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "root",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "квітка",
+          "correct": false
+        },
+        {
+          "value": "корінь",
+          "correct": true
+        },
+        {
+          "value": "кущ",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/%D0%A0%D0%B0%D0%B7%D0%BD%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%B8%D0%B5_%D1%81%D0%B5%D0%BC%D1%8F%D0%BD.jpg/960px-%D0%A0%D0%B0%D0%B7%D0%BD%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%B8%D0%B5_%D1%81%D0%B5%D0%BC%D1%8F%D0%BD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "grass",
+          "correct": false
+        },
+        {
+          "value": "flower",
+          "correct": false
+        },
+        {
+          "value": "seed",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "seed",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "гриб",
+          "correct": false
+        },
+        {
+          "value": "насіння",
+          "correct": true
+        },
+        {
+          "value": "листок",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Buddleja_davidii_branch.jpg/1920px-Buddleja_davidii_branch.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "flower",
+          "correct": false
+        },
+        {
+          "value": "branch",
+          "correct": true
+        },
+        {
+          "value": "tree",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "branch",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "кущ",
+          "correct": false
+        },
+        {
+          "value": "гілка",
+          "correct": true
+        },
+        {
+          "value": "корінь",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Brussels_Zonienwoud.jpg/960px-Brussels_Zonienwoud.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "tree",
+          "correct": false
+        },
+        {
+          "value": "forest",
+          "correct": true
+        },
+        {
+          "value": "grass",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "forest",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "гриб",
+          "correct": false
+        },
+        {
+          "value": "листок",
+          "correct": false
+        },
+        {
+          "value": "ліс",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "type": "lessons"
+}
