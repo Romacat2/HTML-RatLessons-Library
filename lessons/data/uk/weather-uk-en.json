@@ -1,0 +1,387 @@
+{
+  "id": "lesson_1796476503542_62879",
+  "title": "Погода (проста)",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Eiskristalle_in_der_Eish%C3%B6hle.JPG/1280px-Eiskristalle_in_der_Eish%C3%B6hle.JPG?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ice",
+          "correct": true
+        },
+        {
+          "value": "lightning",
+          "correct": false
+        },
+        {
+          "value": "rainbow",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "ice",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "сонце",
+          "correct": false
+        },
+        {
+          "value": "лід",
+          "correct": true
+        },
+        {
+          "value": "вітер",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Wea00816.jpg/1280px-Wea00816.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sun",
+          "correct": false
+        },
+        {
+          "value": "wind",
+          "correct": false
+        },
+        {
+          "value": "storm",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "storm",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "сонце",
+          "correct": false
+        },
+        {
+          "value": "шторм",
+          "correct": true
+        },
+        {
+          "value": "туман",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/0/0f/%D0%A6%D0%92%D0%9A_%D0%B2_%D1%82%D1%83%D0%BC%D0%B0%D0%BD%D1%96.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "fog",
+          "correct": true
+        },
+        {
+          "value": "ice",
+          "correct": false
+        },
+        {
+          "value": "rain",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "fog",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "туман",
+          "correct": true
+        },
+        {
+          "value": "блискавка",
+          "correct": false
+        },
+        {
+          "value": "сонце",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Cherry_tree_moving_in_the_wind_1.gif?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "wind",
+          "correct": true
+        },
+        {
+          "value": "rainbow",
+          "correct": false
+        },
+        {
+          "value": "storm",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "wind",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "веселка",
+          "correct": false
+        },
+        {
+          "value": "блискавка",
+          "correct": false
+        },
+        {
+          "value": "вітер",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Lightning_02.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "wind",
+          "correct": false
+        },
+        {
+          "value": "lightning",
+          "correct": true
+        },
+        {
+          "value": "ice",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "lightning",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "веселка",
+          "correct": false
+        },
+        {
+          "value": "блискавка",
+          "correct": true
+        },
+        {
+          "value": "сніг",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/WhereRainbowRises.jpg/500px-WhereRainbowRises.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "rain",
+          "correct": false
+        },
+        {
+          "value": "rainbow",
+          "correct": true
+        },
+        {
+          "value": "fog",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "rainbow",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "блискавка",
+          "correct": false
+        },
+        {
+          "value": "сніг",
+          "correct": false
+        },
+        {
+          "value": "веселка",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Clouds_over_Africa.jpg/1280px-Clouds_over_Africa.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "cloud",
+          "correct": true
+        },
+        {
+          "value": "fog",
+          "correct": false
+        },
+        {
+          "value": "ice",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "cloud",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "хмара",
+          "correct": true
+        },
+        {
+          "value": "туман",
+          "correct": false
+        },
+        {
+          "value": "дощ",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/D%C3%BCsseldorf_Hofgarten_2009.jpg/960px-D%C3%BCsseldorf_Hofgarten_2009.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "snow",
+          "correct": true
+        },
+        {
+          "value": "lightning",
+          "correct": false
+        },
+        {
+          "value": "storm",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "snow",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "веселка",
+          "correct": false
+        },
+        {
+          "value": "сніг",
+          "correct": true
+        },
+        {
+          "value": "дощ",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Hard_rain_on_a_roof.jpg/1280px-Hard_rain_on_a_roof.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "rain",
+          "correct": true
+        },
+        {
+          "value": "wind",
+          "correct": false
+        },
+        {
+          "value": "rainbow",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "rain",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "блискавка",
+          "correct": false
+        },
+        {
+          "value": "шторм",
+          "correct": false
+        },
+        {
+          "value": "дощ",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/-_panoramio_%28785%29.jpg/960px--_panoramio_%28785%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sun",
+          "correct": true
+        },
+        {
+          "value": "rain",
+          "correct": false
+        },
+        {
+          "value": "rainbow",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sun",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "хмара",
+          "correct": false
+        },
+        {
+          "value": "туман",
+          "correct": false
+        },
+        {
+          "value": "сонце",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "type": "lessons"
+}
