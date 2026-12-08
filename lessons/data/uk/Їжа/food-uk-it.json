@@ -1,0 +1,387 @@
+{
+  "id": "lesson_6798374872363_8b1fa2",
+  "title": "Cibo 🇮🇹",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Wiener_Wuerstchen_%28fcm%29.jpg/960px-Wiener_Wuerstchen_%28fcm%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "salsiccia",
+          "correct": true
+        },
+        {
+          "value": "uovo",
+          "correct": false
+        },
+        {
+          "value": "latte",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "salsiccia",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "ковбаса",
+          "correct": true
+        },
+        {
+          "value": "цукор",
+          "correct": false
+        },
+        {
+          "value": "сир",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Glass_of_Milk_%2833657535532%29.jpg/960px-Glass_of_Milk_%2833657535532%29.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "farina",
+          "correct": false
+        },
+        {
+          "value": "latte",
+          "correct": true
+        },
+        {
+          "value": "pane",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "latte",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "мед",
+          "correct": false
+        },
+        {
+          "value": "молоко",
+          "correct": true
+        },
+        {
+          "value": "яйце",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Assorted_bread.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "zucchero",
+          "correct": false
+        },
+        {
+          "value": "farina",
+          "correct": false
+        },
+        {
+          "value": "pane",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "pane",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "ковбаса",
+          "correct": false
+        },
+        {
+          "value": "хліб",
+          "correct": true
+        },
+        {
+          "value": "цукор",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Emmentaler.jpg/500px-Emmentaler.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "formaggio",
+          "correct": true
+        },
+        {
+          "value": "burro",
+          "correct": false
+        },
+        {
+          "value": "salsiccia",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "formaggio",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "мед",
+          "correct": false
+        },
+        {
+          "value": "сир",
+          "correct": true
+        },
+        {
+          "value": "масло",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Maslo_002.jpg/500px-Maslo_002.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "miele",
+          "correct": false
+        },
+        {
+          "value": "farina",
+          "correct": false
+        },
+        {
+          "value": "burro",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "burro",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "масло",
+          "correct": true
+        },
+        {
+          "value": "сіль",
+          "correct": false
+        },
+        {
+          "value": "яйце",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Eggs-5486.JPG/500px-Eggs-5486.JPG?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "uovo",
+          "correct": true
+        },
+        {
+          "value": "zucchero",
+          "correct": false
+        },
+        {
+          "value": "formaggio",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "uovo",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "цукор",
+          "correct": false
+        },
+        {
+          "value": "масло",
+          "correct": false
+        },
+        {
+          "value": "яйце",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/MielCristalizada.jpg/500px-MielCristalizada.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "miele",
+          "correct": true
+        },
+        {
+          "value": "uovo",
+          "correct": false
+        },
+        {
+          "value": "salsiccia",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "miele",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "ковбаса",
+          "correct": false
+        },
+        {
+          "value": "мед",
+          "correct": true
+        },
+        {
+          "value": "молоко",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sugar-01.jpg/960px-Sugar-01.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "formaggio",
+          "correct": false
+        },
+        {
+          "value": "miele",
+          "correct": false
+        },
+        {
+          "value": "zucchero",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "zucchero",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "борошно",
+          "correct": false
+        },
+        {
+          "value": "цукор",
+          "correct": true
+        },
+        {
+          "value": "яйце",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Salt_-_grinding_1.jpg/960px-Salt_-_grinding_1.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sale",
+          "correct": true
+        },
+        {
+          "value": "formaggio",
+          "correct": false
+        },
+        {
+          "value": "pane",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sale",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "цукор",
+          "correct": false
+        },
+        {
+          "value": "сир",
+          "correct": false
+        },
+        {
+          "value": "сіль",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/All-Purpose_Flour_%284107895947%29.jpg/1280px-All-Purpose_Flour_%284107895947%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "farina",
+          "correct": true
+        },
+        {
+          "value": "zucchero",
+          "correct": false
+        },
+        {
+          "value": "salsiccia",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "farina",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "хліб",
+          "correct": false
+        },
+        {
+          "value": "борошно",
+          "correct": true
+        },
+        {
+          "value": "масло",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "lessons"
+}

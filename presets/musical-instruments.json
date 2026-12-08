@@ -1,0 +1,185 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "lessons/data/de/Musikinstrumente",
+    "en": "lessons/data/en/Musical instruments",
+    "es": "lessons/data/es/Instrumentos musicales",
+    "fr": "lessons/data/fr/Instruments de musique",
+    "it": "lessons/data/it/Strumenti musicali",
+    "pl": "lessons/data/pl/Instrumenty muzyczne",
+    "pt": "lessons/data/pt/Instrumentos musicais",
+    "uk": "lessons/data/uk/Музичні інструменти"
+  },
+  "titles": {
+    "de": "Musikinstrumente",
+    "en": "Musical instruments",
+    "es": "Instrumentos musicales",
+    "fr": "Instruments de musique",
+    "it": "Strumenti musicali",
+    "pl": "Instrumenty muzyczne",
+    "pt": "Instrumentos musicais",
+    "uk": "Музичні інструменти"
+  },
+  "words": [
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Guitar_1.jpg?utm_source=uk.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "photo_description": "Guitar 1",
+      "author": "PJ",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Gitarre",
+        "en": "guitar",
+        "es": "guitarra",
+        "fr": "guitare",
+        "it": "chitarra",
+        "pl": "gitara",
+        "pt": "guitarra",
+        "uk": "гітара"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Steinway_%26_Sons_upright_piano%2C_model_K-52_%28mahogany_finish%29%2C_manufactured_at_Steinway%27s_factory_in_New_York_City.jpg/960px-Steinway_%26_Sons_upright_piano%2C_model_K-52_%28mahogany_finish%29%2C_manufactured_at_Steinway%27s_factory_in_New_York_City.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Steinway & Sons upright piano, model K-52",
+      "author": "© Steinway & Sons",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Klavier",
+        "en": "piano",
+        "es": "piano",
+        "fr": "piano",
+        "it": "pianoforte",
+        "pl": "pianino",
+        "pt": "piano",
+        "uk": "піаніно"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Violin_VL100.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "Violin VL100",
+      "author": "Just plain Bill",
+      "license": "CC0",
+      "translations": {
+        "de": "Geige",
+        "en": "violin",
+        "es": "violín",
+        "fr": "violon",
+        "it": "violino",
+        "pl": "skrzypce",
+        "pt": "violino",
+        "uk": "скрипка"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/DrumMozartRegiment.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "DrumMozartRegiment",
+      "author": "NPS",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Trommel",
+        "en": "drum",
+        "es": "tambor",
+        "fr": "tambour",
+        "it": "tamburo",
+        "pl": "bęben",
+        "pt": "tambor",
+        "uk": "барабан"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Indian_bamboo_flute.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "Indian bamboo flute",
+      "author": "Wikicheng",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Flöte",
+        "en": "flute",
+        "es": "flauta",
+        "fr": "flûte",
+        "it": "flauto",
+        "pl": "flet",
+        "pt": "flauta",
+        "uk": "флейта"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Trumpet_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "photo_description": "Trumpet 1",
+      "author": "PJ",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Trompete",
+        "en": "trumpet",
+        "es": "trompeta",
+        "fr": "trompette",
+        "it": "tromba",
+        "pl": "trąbka",
+        "pt": "trompete",
+        "uk": "труба"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/4_Saxophone_Amati_white_background.jpg/960px-4_Saxophone_Amati_white_background.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "4 Saxophone Amati white background",
+      "author": "Amati Kraslice",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Saxophon",
+        "en": "saxophone",
+        "es": "saxofón",
+        "fr": "saxophone",
+        "it": "sassofono",
+        "pl": "saksofon",
+        "pt": "saxofone",
+        "uk": "саксофон"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/A_musical_instrument._A_harp.jpg/960px-A_musical_instrument._A_harp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "A musical instrument. A harp",
+      "author": "Eacquahdennis",
+      "license": "CC BY 4.0",
+      "translations": {
+        "de": "Harfe",
+        "en": "harp",
+        "es": "arpa",
+        "fr": "harpe",
+        "it": "arpa",
+        "pl": "harfa",
+        "pt": "harpa",
+        "uk": "арфа"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/A_converter_free-bass_piano-accordion_and_a_Russian_bayan.jpg/960px-A_converter_free-bass_piano-accordion_and_a_Russian_bayan.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "A converter free-bass piano-accordion and a Russian bayan",
+      "author": "Necz0r, Henry Doktorski",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Akkordeon",
+        "en": "accordion",
+        "es": "acordeón",
+        "fr": "accordéon",
+        "it": "fisarmonica",
+        "pl": "akordeon",
+        "pt": "acordeão",
+        "uk": "акордеон"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cello_front_side.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "Cello front side",
+      "author": "Georg Feitscher",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Violoncello",
+        "en": "cello",
+        "es": "violonchelo",
+        "fr": "violoncelle",
+        "it": "violoncello",
+        "pl": "wiolonczela",
+        "pt": "violoncelo",
+        "uk": "віолончель"
+      }
+    }
+  ]
+}

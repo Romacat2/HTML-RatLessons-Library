@@ -1,13 +1,24 @@
 {
-  "id": "lesson_1796299629229_4",
-  "title": "Animals (hard)",
+  "id": "lesson_3943776923867_c6b808",
+  "title": "Animals (hard) 🇬🇧",
   "exercises": [
     {
       "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg/1280px-Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "whale", "correct": true }, { "value": "squirrel", "correct": false }, { "value": "bat", "correct": false }
+        {
+          "value": "owl",
+          "correct": false
+        },
+        {
+          "value": "turtle",
+          "correct": false
+        },
+        {
+          "value": "whale",
+          "correct": true
+        }
       ]
     },
     {
@@ -15,7 +26,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "Pinguin", "correct": false }, { "value": "Igel", "correct": false }, { "value": "Wal", "correct": true }
+        {
+          "value": "Wal",
+          "correct": true
+        },
+        {
+          "value": "Nashorn",
+          "correct": false
+        },
+        {
+          "value": "Krake",
+          "correct": false
+        }
       ]
     },
     {
@@ -23,7 +45,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "bat", "correct": false }, { "value": "whale", "correct": false }, { "value": "rhinoceros", "correct": true }
+        {
+          "value": "penguin",
+          "correct": false
+        },
+        {
+          "value": "rhinoceros",
+          "correct": true
+        },
+        {
+          "value": "whale",
+          "correct": false
+        }
       ]
     },
     {
@@ -31,7 +64,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "Nashorn", "correct": true }, { "value": "Fledermaus", "correct": false }, { "value": "Wal", "correct": false }
+        {
+          "value": "Schildkröte",
+          "correct": false
+        },
+        {
+          "value": "Nashorn",
+          "correct": true
+        },
+        {
+          "value": "Eule",
+          "correct": false
+        }
       ]
     },
     {
@@ -39,7 +83,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "hippopotamus", "correct": true }, { "value": "penguin", "correct": false }, { "value": "owl", "correct": false }
+        {
+          "value": "turtle",
+          "correct": false
+        },
+        {
+          "value": "whale",
+          "correct": false
+        },
+        {
+          "value": "hippopotamus",
+          "correct": true
+        }
       ]
     },
     {
@@ -47,7 +102,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "Pinguin", "correct": false }, { "value": "Eichhörnchen", "correct": false }, { "value": "Nilpferd", "correct": true }
+        {
+          "value": "Nilpferd",
+          "correct": true
+        },
+        {
+          "value": "Schildkröte",
+          "correct": false
+        },
+        {
+          "value": "Eichhörnchen",
+          "correct": false
+        }
       ]
     },
     {
@@ -55,7 +121,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "hedgehog", "correct": false }, { "value": "turtle", "correct": false }, { "value": "squirrel", "correct": true }
+        {
+          "value": "penguin",
+          "correct": false
+        },
+        {
+          "value": "turtle",
+          "correct": false
+        },
+        {
+          "value": "squirrel",
+          "correct": true
+        }
       ]
     },
     {
@@ -63,7 +140,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "Eichhörnchen", "correct": true }, { "value": "Krake", "correct": false }, { "value": "Wal", "correct": false }
+        {
+          "value": "Eichhörnchen",
+          "correct": true
+        },
+        {
+          "value": "Nilpferd",
+          "correct": false
+        },
+        {
+          "value": "Krake",
+          "correct": false
+        }
       ]
     },
     {
@@ -71,7 +159,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "penguin", "correct": false }, { "value": "hedgehog", "correct": true }, { "value": "hippopotamus", "correct": false }
+        {
+          "value": "turtle",
+          "correct": false
+        },
+        {
+          "value": "rhinoceros",
+          "correct": false
+        },
+        {
+          "value": "hedgehog",
+          "correct": true
+        }
       ]
     },
     {
@@ -79,7 +178,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "Schildkröte", "correct": false }, { "value": "Eule", "correct": false }, { "value": "Igel", "correct": true }
+        {
+          "value": "Eichhörnchen",
+          "correct": false
+        },
+        {
+          "value": "Igel",
+          "correct": true
+        },
+        {
+          "value": "Krake",
+          "correct": false
+        }
       ]
     },
     {
@@ -87,7 +197,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "rhinoceros", "correct": false }, { "value": "whale", "correct": false }, { "value": "turtle", "correct": true }
+        {
+          "value": "turtle",
+          "correct": true
+        },
+        {
+          "value": "squirrel",
+          "correct": false
+        },
+        {
+          "value": "hippopotamus",
+          "correct": false
+        }
       ]
     },
     {
@@ -95,7 +216,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "Krake", "correct": false }, { "value": "Schildkröte", "correct": true }, { "value": "Igel", "correct": false }
+        {
+          "value": "Igel",
+          "correct": false
+        },
+        {
+          "value": "Schildkröte",
+          "correct": true
+        },
+        {
+          "value": "Nilpferd",
+          "correct": false
+        }
       ]
     },
     {
@@ -103,7 +235,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "octopus", "correct": true }, { "value": "bat", "correct": false }, { "value": "squirrel", "correct": false }
+        {
+          "value": "owl",
+          "correct": false
+        },
+        {
+          "value": "bat",
+          "correct": false
+        },
+        {
+          "value": "octopus",
+          "correct": true
+        }
       ]
     },
     {
@@ -111,7 +254,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "Schildkröte", "correct": false }, { "value": "Krake", "correct": true }, { "value": "Eichhörnchen", "correct": false }
+        {
+          "value": "Fledermaus",
+          "correct": false
+        },
+        {
+          "value": "Schildkröte",
+          "correct": false
+        },
+        {
+          "value": "Krake",
+          "correct": true
+        }
       ]
     },
     {
@@ -119,7 +273,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "rhinoceros", "correct": false }, { "value": "turtle", "correct": false }, { "value": "penguin", "correct": true }
+        {
+          "value": "bat",
+          "correct": false
+        },
+        {
+          "value": "penguin",
+          "correct": true
+        },
+        {
+          "value": "owl",
+          "correct": false
+        }
       ]
     },
     {
@@ -127,7 +292,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "Pinguin", "correct": true }, { "value": "Krake", "correct": false }, { "value": "Nashorn", "correct": false }
+        {
+          "value": "Eichhörnchen",
+          "correct": false
+        },
+        {
+          "value": "Igel",
+          "correct": false
+        },
+        {
+          "value": "Pinguin",
+          "correct": true
+        }
       ]
     },
     {
@@ -135,7 +311,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "rhinoceros", "correct": false }, { "value": "penguin", "correct": false }, { "value": "owl", "correct": true }
+        {
+          "value": "penguin",
+          "correct": false
+        },
+        {
+          "value": "owl",
+          "correct": true
+        },
+        {
+          "value": "octopus",
+          "correct": false
+        }
       ]
     },
     {
@@ -143,7 +330,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "Wal", "correct": false }, { "value": "Eule", "correct": true }, { "value": "Pinguin", "correct": false }
+        {
+          "value": "Eule",
+          "correct": true
+        },
+        {
+          "value": "Pinguin",
+          "correct": false
+        },
+        {
+          "value": "Nilpferd",
+          "correct": false
+        }
       ]
     },
     {
@@ -151,7 +349,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "owl", "correct": false }, { "value": "bat", "correct": true }, { "value": "octopus", "correct": false }
+        {
+          "value": "turtle",
+          "correct": false
+        },
+        {
+          "value": "rhinoceros",
+          "correct": false
+        },
+        {
+          "value": "bat",
+          "correct": true
+        }
       ]
     },
     {
@@ -159,7 +368,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "Fledermaus", "correct": true }, { "value": "Nashorn", "correct": false }, { "value": "Eichhörnchen", "correct": false }
+        {
+          "value": "Pinguin",
+          "correct": false
+        },
+        {
+          "value": "Fledermaus",
+          "correct": true
+        },
+        {
+          "value": "Nilpferd",
+          "correct": false
+        }
       ]
     }
   ],

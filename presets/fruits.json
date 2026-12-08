@@ -1,0 +1,185 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "lessons/data/de/Früchte",
+    "en": "lessons/data/en/Fruits",
+    "es": "lessons/data/es/Frutas",
+    "fr": "lessons/data/fr/Fruits",
+    "it": "lessons/data/it/Frutta",
+    "pl": "lessons/data/pl/Owoce",
+    "pt": "lessons/data/pt/Frutas",
+    "uk": "lessons/data/uk/Фрукти"
+  },
+  "titles": {
+    "de": "Früchte",
+    "en": "Fruits",
+    "es": "Frutas",
+    "fr": "Fruits",
+    "it": "Frutta",
+    "pl": "Owoce",
+    "pt": "Frutas",
+    "uk": "Фрукти"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pink_lady_and_cross_section.jpg/1920px-Pink_lady_and_cross_section.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Pink lady and cross section",
+      "author": "fir0002",
+      "license": "CC BY-NC 3.0",
+      "translations": {
+        "de": "Apfel",
+        "en": "apple",
+        "es": "manzana",
+        "fr": "pomme",
+        "it": "mela",
+        "pl": "jabłko",
+        "pt": "maçã",
+        "uk": "яблуко"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Cavendish_bananas_DS.jpg/1280px-Cavendish_bananas_DS.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Cavendish bananas",
+      "author": "flickr",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Banane",
+        "en": "banana",
+        "es": "plátano",
+        "fr": "banane",
+        "it": "banana",
+        "pl": "banan",
+        "pt": "banana",
+        "uk": "банан"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Perpendicular_orange.png/500px-Perpendicular_orange.png?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "photo_description": "Perpendicular orange",
+      "author": "Ekko",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Orange",
+        "en": "orange",
+        "es": "naranja",
+        "fr": "orange",
+        "it": "arancia",
+        "pl": "pomarańcza",
+        "pt": "laranja",
+        "uk": "апельсин"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Lemon_-_whole_and_split.jpg/1280px-Lemon_-_whole_and_split.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Lemon - whole and split",
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Zitrone",
+        "en": "lemon",
+        "es": "limón",
+        "fr": "citron",
+        "it": "limone",
+        "pl": "cytryna",
+        "pt": "limão",
+        "uk": "лимон"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Ripatella_4644.jpg/960px-Ripatella_4644.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Ripatella",
+      "author": "Wolfgang Lendl",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Trauben",
+        "en": "grapes",
+        "es": "uvas",
+        "fr": "raisins",
+        "it": "uva",
+        "pl": "winogrona",
+        "pt": "uvas",
+        "uk": "виноград"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Garden_strawberry_%28Fragaria_%C3%97_ananassa%29_single2.jpg/1280px-Garden_strawberry_%28Fragaria_%C3%97_ananassa%29_single2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Garden strawberry (Fragaria × ananassa)",
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Erdbeere",
+        "en": "strawberry",
+        "es": "fresa",
+        "fr": "fraise",
+        "it": "fragola",
+        "pl": "truskawka",
+        "pt": "morango",
+        "uk": "полуниця"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Pineapple_and_cross_section.jpg/960px-Pineapple_and_cross_section.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Pineapple and cross section",
+      "author": "fir0002",
+      "license": "CC BY-NC 3.0",
+      "translations": {
+        "de": "Ananas",
+        "en": "pineapple",
+        "es": "piña",
+        "fr": "ananas",
+        "it": "ananas",
+        "pl": "ananas",
+        "pt": "abacaxi",
+        "uk": "ананас"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Watermelon_cross_BNC.jpg/1280px-Watermelon_cross_BNC.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Watermelon cross BNC",
+      "author": "Prathyush Thomas",
+      "license": "Free Art License",
+      "translations": {
+        "de": "Wassermelone",
+        "en": "watermelon",
+        "es": "sandía",
+        "fr": "pastèque",
+        "it": "anguria",
+        "pl": "arbuz",
+        "pt": "melancia",
+        "uk": "кавун"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Owoce_wisni.jpg/960px-Owoce_wisni.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Owoce wiśni",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Kirsche",
+        "en": "cherry",
+        "es": "cereza",
+        "fr": "cerise",
+        "it": "ciliegia",
+        "pl": "wiśnia",
+        "pt": "cereja",
+        "uk": "вишня"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Pears.jpg/500px-Pears.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Pears",
+      "author": "USDA",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Birne",
+        "en": "pear",
+        "es": "pera",
+        "fr": "poire",
+        "it": "pera",
+        "pl": "gruszka",
+        "pt": "pera",
+        "uk": "груша"
+      }
+    }
+  ]
+}

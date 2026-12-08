@@ -1,0 +1,185 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "lessons/data/de/Kleidung",
+    "en": "lessons/data/en/Clothes",
+    "es": "lessons/data/es/Ropa",
+    "fr": "lessons/data/fr/Vêtements",
+    "it": "lessons/data/it/Abbigliamento",
+    "pl": "lessons/data/pl/Ubrania",
+    "pt": "lessons/data/pt/Roupas",
+    "uk": "lessons/data/uk/Одяг"
+  },
+  "titles": {
+    "de": "Kleidung",
+    "en": "Clothes",
+    "es": "Ropa",
+    "fr": "Vêtements",
+    "it": "Abbigliamento",
+    "pl": "Ubrania",
+    "pt": "Roupas",
+    "uk": "Одяг"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Blue_Business_Shirt.jpg/500px-Blue_Business_Shirt.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "photo_description": "Blue Business Shirt",
+      "author": "ChristianGlaeser",
+      "license": "CC BY-SA 2.0 DE",
+      "translations": {
+        "de": "Hemd",
+        "en": "shirt",
+        "es": "camisa",
+        "fr": "chemise",
+        "it": "camicia",
+        "pl": "koszula",
+        "pt": "camisa",
+        "uk": "сорочка"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Trousers-colourisolated.jpg/960px-Trousers-colourisolated.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Trousers",
+      "author": "Themightyquill & Ed Yourdon",
+      "license": "CC BY-SA 2.0",
+      "translations": {
+        "de": "Hose",
+        "en": "trousers",
+        "es": "pantalones",
+        "fr": "pantalon",
+        "it": "pantaloni",
+        "pl": "spodnie",
+        "pt": "calças",
+        "uk": "штани"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Dress_MET_19.181.1_F2.jpeg/500px-Dress_MET_19.181.1_F2.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Dress MET",
+      "author": "Музей Метрополітену",
+      "license": "CC0 1.0",
+      "translations": {
+        "de": "Kleid",
+        "en": "dress",
+        "es": "vestido",
+        "fr": "robe",
+        "it": "vestito",
+        "pl": "sukienka",
+        "pt": "vestido",
+        "uk": "сукня"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Dr_Martens%2C_black%2C_old.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "Dr. Martens, black, old",
+      "author": "Tarquin~commonswiki",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Schuhe",
+        "en": "shoes",
+        "es": "zapatos",
+        "fr": "chaussures",
+        "it": "scarpe",
+        "pl": "buty",
+        "pt": "sapatos",
+        "uk": "взуття"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Amsterdam_-_Hats_-_0931.jpg/1280px-Amsterdam_-_Hats_-_0931.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Amsterdam — Hats",
+      "author": "Jorge Royan",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Hut",
+        "en": "hat",
+        "es": "sombrero",
+        "fr": "chapeau",
+        "it": "cappello",
+        "pl": "kapelusz",
+        "pt": "chapéu",
+        "uk": "капелюх"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Tan_leather_jacket.jpg/960px-Tan_leather_jacket.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Tan leather jacket",
+      "author": "Dr. Blofeld (Blofeld of SPECTRE)",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Jacke",
+        "en": "jacket",
+        "es": "chaqueta",
+        "fr": "veste",
+        "it": "giacca",
+        "pl": "kurtka",
+        "pt": "casaco",
+        "uk": "куртка"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Socken_farbig.jpeg/500px-Socken_farbig.jpeg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "photo_description": "Socken farbig",
+      "author": "Scott Bauer",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Socken",
+        "en": "socks",
+        "es": "calcetines",
+        "fr": "chaussettes",
+        "it": "calzini",
+        "pl": "skarpetki",
+        "pt": "meias",
+        "uk": "шкарпетки"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Handschuhe_Nadelbindung.JPG/960px-Handschuhe_Nadelbindung.JPG?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Handschuhe Nadelbindung",
+      "author": "own work",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Handschuhe",
+        "en": "gloves",
+        "es": "guantes",
+        "fr": "gants",
+        "it": "guanti",
+        "pl": "rękawiczki",
+        "pt": "luvas",
+        "uk": "рукавички"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Seascarf.jpg/500px-Seascarf.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Seascarf",
+      "author": "Durova",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Schal",
+        "en": "scarf",
+        "es": "bufanda",
+        "fr": "écharpe",
+        "it": "sciarpa",
+        "pl": "szalik",
+        "pt": "cachecol",
+        "uk": "шарф"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Sp%C3%B3dnica_%28ty%C5%82%29._%C5%BBywiec%3B_PME_2887.jpg/960px-Sp%C3%B3dnica_%28ty%C5%82%29._%C5%BBywiec%3B_PME_2887.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Spódnica (tył), Żywiec",
+      "author": "Krystyna Wodecka",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Rock",
+        "en": "skirt",
+        "es": "falda",
+        "fr": "jupe",
+        "it": "gonna",
+        "pl": "spódnica",
+        "pt": "saia",
+        "uk": "спідниця"
+      }
+    }
+  ]
+}

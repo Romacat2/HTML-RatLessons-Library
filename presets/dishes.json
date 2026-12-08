@@ -1,0 +1,185 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "lessons/data/de/Gerichte",
+    "en": "lessons/data/en/Dishes",
+    "es": "lessons/data/es/Platos",
+    "fr": "lessons/data/fr/Plats",
+    "it": "lessons/data/it/Piatti",
+    "pl": "lessons/data/pl/Dania",
+    "pt": "lessons/data/pt/Pratos",
+    "uk": "lessons/data/uk/Страви"
+  },
+  "titles": {
+    "de": "Gerichte",
+    "en": "Dishes",
+    "es": "Platos",
+    "fr": "Plats",
+    "it": "Piatti",
+    "pl": "Dania",
+    "pt": "Pratos",
+    "uk": "Страви"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Eq_it-na_pizza-margherita_sep2005_sml.jpg/960px-Eq_it-na_pizza-margherita_sep2005_sml.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Eq it-na pizza-margherita sep2005 sml",
+      "author": "Valerio Capello",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Pizza",
+        "en": "pizza",
+        "es": "pizza",
+        "fr": "pizza",
+        "it": "pizza",
+        "pl": "pizza",
+        "pt": "pizza",
+        "uk": "піца"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Goroh_014.jpg/960px-Goroh_014.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Goroh 014",
+      "author": "Kagor",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Suppe",
+        "en": "soup",
+        "es": "sopa",
+        "fr": "soupe",
+        "it": "zuppa",
+        "pl": "zupa",
+        "pt": "sopa",
+        "uk": "суп"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Bacon%2C_lettuce%2C_tomato%2C_and_avocado.jpg/960px-Bacon%2C_lettuce%2C_tomato%2C_and_avocado.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Bacon, lettuce, tomato, and avocado",
+      "author": "Jami430",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Sandwich",
+        "en": "sandwich",
+        "es": "sándwich",
+        "fr": "sandwich",
+        "it": "panino",
+        "pl": "kanapka",
+        "pt": "sanduíche",
+        "uk": "бутерброд"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Salad_platter.jpg/1280px-Salad_platter.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Salad platter",
+      "author": "Fir0002",
+      "license": "GFDL",
+      "translations": {
+        "de": "Salat",
+        "en": "salad",
+        "es": "ensalada",
+        "fr": "salade",
+        "it": "insalata",
+        "pl": "sałatka",
+        "pt": "salada",
+        "uk": "салат"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Tallarines_argentinos_con_salsa_de_carne.jpg/960px-Tallarines_argentinos_con_salsa_de_carne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Tallarines argentinos con salsa de carne",
+      "author": "Horacio Cambeiro",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Pasta",
+        "en": "pasta",
+        "es": "pasta",
+        "fr": "pâtes",
+        "it": "pasta",
+        "pl": "makaron",
+        "pt": "massa",
+        "uk": "паста"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Blini_Tanya.jpg/1280px-Blini_Tanya.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Blini Tanya",
+      "author": "Hugo:arg",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Pfannkuchen",
+        "en": "pancakes",
+        "es": "panqueques",
+        "fr": "crêpes",
+        "it": "frittelle",
+        "pl": "naleśniki",
+        "pt": "panquecas",
+        "uk": "млинці"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/FoodOmelete.jpg/960px-FoodOmelete.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "FoodOmelete",
+      "author": "Renee Comet",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Omelett",
+        "en": "omelette",
+        "es": "tortilla francesa",
+        "fr": "omelette",
+        "it": "omelette",
+        "pl": "omlet",
+        "pt": "omelete",
+        "uk": "омлет"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Homemade_sushi_rolls%2C_2009_%282%29.jpg/960px-Homemade_sushi_rolls%2C_2009_%282%29.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Homemade sushi rolls, 2009 (2)",
+      "author": "Stacy",
+      "license": "CC BY 2.0",
+      "translations": {
+        "de": "Sushi",
+        "en": "sushi",
+        "es": "sushi",
+        "fr": "sushi",
+        "it": "sushi",
+        "pl": "sushi",
+        "pt": "sushi",
+        "uk": "суші"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/NYC-Diner-Bacon-Cheeseburger.jpg/960px-NYC-Diner-Bacon-Cheeseburger.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "NYC-Diner-Bacon-Cheeseburger",
+      "author": "Evan-Amos",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Burger",
+        "en": "burger",
+        "es": "hamburguesa",
+        "fr": "burger",
+        "it": "hamburger",
+        "pl": "hamburger",
+        "pt": "hambúrguer",
+        "uk": "гамбургер"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Bratkartoffeln_1024_768.jpg/500px-Bratkartoffeln_1024_768.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "photo_description": "Bratkartoffeln 1024 768",
+      "author": "Eckhard Polesny",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Bratkartoffeln",
+        "en": "fried potatoes",
+        "es": "patatas fritas",
+        "fr": "pommes de terre sautées",
+        "it": "patate fritte",
+        "pl": "smażone ziemniaki",
+        "pt": "batatas fritas",
+        "uk": "смажена картопля"
+      }
+    }
+  ]
+}

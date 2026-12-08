@@ -1,0 +1,185 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "lessons/data/de/Obst und Gemüse",
+    "en": "lessons/data/en/Fruits and vegetables",
+    "es": "lessons/data/es/Frutas y verduras",
+    "fr": "lessons/data/fr/Fruits et légumes",
+    "it": "lessons/data/it/Frutta e verdura",
+    "pl": "lessons/data/pl/Owoce i warzywa",
+    "pt": "lessons/data/pt/Frutas e legumes",
+    "uk": "lessons/data/uk/Фрукти та овочі"
+  },
+  "titles": {
+    "de": "Obst und Gemüse",
+    "en": "Fruits and vegetables",
+    "es": "Frutas y verduras",
+    "fr": "Fruits et légumes",
+    "it": "Frutta e verdura",
+    "pl": "Owoce i warzywa",
+    "pt": "Frutas e legumes",
+    "uk": "Фрукти та овочі"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Broccoli_and_cross_section_edit.jpg/1280px-Broccoli_and_cross_section_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Broccoli and cross section",
+      "author": "Fir0002",
+      "license": "CC BY-NC 3.0",
+      "translations": {
+        "de": "Brokkoli",
+        "en": "broccoli",
+        "es": "brócoli",
+        "fr": "brocoli",
+        "it": "broccoli",
+        "pl": "brokuł",
+        "pt": "brócolis",
+        "uk": "броколі"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Avocado_Hass_-_single_and_halved.jpg/1280px-Avocado_Hass_-_single_and_halved.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Avocado Hass - single and halved",
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Avocado",
+        "en": "avocado",
+        "es": "aguacate",
+        "fr": "avocat",
+        "it": "avocado",
+        "pl": "awokado",
+        "pt": "abacate",
+        "uk": "авокадо"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Globe_artichoke_Cynara_cardunculus_at_Riverside_Moorings%2C_Shoreham%2C_West_Sussex%2C_England.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "photo_description": "Artichoke, Cynara cardunculus",
+      "author": "Acabashi",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Artischocke",
+        "en": "artichoke",
+        "es": "alcachofa",
+        "fr": "artichaut",
+        "it": "carciofo",
+        "pl": "karczoch",
+        "pt": "alcachofra",
+        "uk": "артишок"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Pumpkins.jpg/500px-Pumpkins.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "photo_description": "Pumpkins",
+      "author": "Martin Doege",
+      "license": "GNU Free Documentation License",
+      "translations": {
+        "de": "Kürbis",
+        "en": "pumpkin",
+        "es": "calabaza",
+        "fr": "citrouille",
+        "it": "zucca",
+        "pl": "dynia",
+        "pt": "abóbora",
+        "uk": "гарбуз"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Eleven_long_purple_eggplants.jpg/960px-Eleven_long_purple_eggplants.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Eleven long purple eggplants",
+      "author": "JVRKPRASAD",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Aubergine",
+        "en": "eggplant",
+        "es": "berenjena",
+        "fr": "aubergine",
+        "it": "melanzana",
+        "pl": "bakłażan",
+        "pt": "berinjela",
+        "uk": "баклажан"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Papaya_-_longitudinal_section.jpg/500px-Papaya_-_longitudinal_section.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "photo_description": "Papaya - longitudinal section",
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Papaya",
+        "en": "papaya",
+        "es": "papaya",
+        "fr": "papaye",
+        "it": "papaya",
+        "pl": "papaja",
+        "pt": "mamão",
+        "uk": "папая"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Pomegranate_fruit_-_whole_and_piece_with_arils.jpg/1280px-Pomegranate_fruit_-_whole_and_piece_with_arils.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Pomegranate fruit - whole and piece with arils",
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Granatapfel",
+        "en": "pomegranate",
+        "es": "granada",
+        "fr": "grenade",
+        "it": "melagrana",
+        "pl": "granat",
+        "pt": "romã",
+        "uk": "гранат"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Kiwi_%28Actinidia_chinensis%29_2_Luc_Viatour.jpg/500px-Kiwi_%28Actinidia_chinensis%29_2_Luc_Viatour.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "photo_description": "Kiwi (Actinidia chinensis)",
+      "author": "Luc Viatour",
+      "license": "CC BY-SA 2.5",
+      "translations": {
+        "de": "Kiwi",
+        "en": "kiwi",
+        "es": "kiwi",
+        "fr": "kiwi",
+        "it": "kiwi",
+        "pl": "kiwi",
+        "pt": "kiwi",
+        "uk": "ківі"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/AsparagusPlumosus2.jpg/960px-AsparagusPlumosus2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "AsparagusPlumosus2",
+      "author": "Fanghong",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Spargel",
+        "en": "asparagus",
+        "es": "espárrago",
+        "fr": "asperge",
+        "it": "asparago",
+        "pl": "szparag",
+        "pt": "aspargo",
+        "uk": "спаржа"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Chou-fleur_02.jpg/960px-Chou-fleur_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Chou-fleur",
+      "author": "Coyau",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Blumenkohl",
+        "en": "cauliflower",
+        "es": "coliflor",
+        "fr": "chou-fleur",
+        "it": "cavolfiore",
+        "pl": "kalafior",
+        "pt": "couve-flor",
+        "uk": "цвітна капуста"
+      }
+    }
+  ]
+}

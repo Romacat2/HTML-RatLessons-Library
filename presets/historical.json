@@ -1,0 +1,185 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "lessons/data/de/Geschichte",
+    "en": "lessons/data/en/History",
+    "es": "lessons/data/es/Historia",
+    "fr": "lessons/data/fr/Histoire",
+    "it": "lessons/data/it/Storia",
+    "pl": "lessons/data/pl/Historia",
+    "pt": "lessons/data/pt/História",
+    "uk": "lessons/data/uk/Історія"
+  },
+  "titles": {
+    "de": "Geschichte",
+    "en": "History",
+    "es": "Historia",
+    "fr": "Histoire",
+    "it": "Storia",
+    "pl": "Historia",
+    "pt": "História",
+    "uk": "Історія"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Spear_03.jpg/960px-Spear_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Spear 03",
+      "author": "Gurnoor ghuman",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Speer",
+        "en": "spear",
+        "es": "lanza",
+        "fr": "lance",
+        "it": "lancia",
+        "pl": "włócznia",
+        "pt": "lança",
+        "uk": "спис"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Sword-BHM_213.38-P6141243-white.jpg/960px-Sword-BHM_213.38-P6141243-white.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Sword-BHM 213.38-P6141243-white",
+      "author": "Rama",
+      "license": "CC BY-SA 3.0 FR",
+      "translations": {
+        "de": "Schwert",
+        "en": "sword",
+        "es": "espada",
+        "fr": "épée",
+        "it": "spada",
+        "pl": "miecz",
+        "pt": "espada",
+        "uk": "меч"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Plate_with_Heraldic_Shield_of_a_Rampant_Lion_MET_sf41-100-309s1.jpg/960px-Plate_with_Heraldic_Shield_of_a_Rampant_Lion_MET_sf41-100-309s1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Plate with Heraldic Shield of a Rampant Lion",
+      "author": "Metropolitan Museum of Art",
+      "license": "CC0 1.0",
+      "translations": {
+        "de": "Schild",
+        "en": "shield",
+        "es": "escudo",
+        "fr": "bouclier",
+        "it": "scudo",
+        "pl": "tarcza",
+        "pt": "escudo",
+        "uk": "щит"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Philadelphia_Museum_of_Art_Barbute_noBG.jpg/960px-Philadelphia_Museum_of_Art_Barbute_noBG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Philadelphia Museum of Art Barbute",
+      "author": "Parkerbrown2000",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Helm",
+        "en": "helmet",
+        "es": "casco",
+        "fr": "casque",
+        "it": "elmo",
+        "pl": "hełm",
+        "pt": "capacete",
+        "uk": "шолом"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Yumi-p1000624.jpg/330px-Yumi-p1000624.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Yumi",
+      "author": "Rama",
+      "license": "CC BY-SA 2.0 FR",
+      "translations": {
+        "de": "Bogen",
+        "en": "bow",
+        "es": "arco",
+        "fr": "arc",
+        "it": "arco",
+        "pl": "łuk",
+        "pt": "arco",
+        "uk": "лук"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Saint_Edward%27s_Crown.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "Saint Edward's Crown",
+      "author": "Firebrace",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Krone",
+        "en": "crown",
+        "es": "corona",
+        "fr": "couronne",
+        "it": "corona",
+        "pl": "korona",
+        "pt": "coroa",
+        "uk": "корона"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Galleon-spanish.jpg/960px-Galleon-spanish.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Galleon-spanish",
+      "author": "Thyes",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Segelschiff",
+        "en": "sailing ship",
+        "es": "barco de vela",
+        "fr": "voilier",
+        "it": "nave a vela",
+        "pl": "żaglowiec",
+        "pt": "veleiro",
+        "uk": "вітрильник"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Neuschwanstein_Castle_LOC_print.jpg/1280px-Neuschwanstein_Castle_LOC_print.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Neuschwanstein Castle LOC print",
+      "author": "Unknown",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Burg",
+        "en": "castle",
+        "es": "castillo",
+        "fr": "château",
+        "it": "castello",
+        "pl": "zamek",
+        "pt": "castelo",
+        "uk": "замок"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Brennende_Kerze.JPG/960px-Brennende_Kerze.JPG?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Brennende Kerze",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Kerze",
+        "en": "candle",
+        "es": "vela",
+        "fr": "bougie",
+        "it": "candela",
+        "pl": "świeca",
+        "pt": "vela",
+        "uk": "свічка"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Torah_Hebraica.png/960px-Torah_Hebraica.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Torah Hebraica",
+      "author": "Kadumago",
+      "license": "CC BY 4.0",
+      "translations": {
+        "de": "Schriftrolle",
+        "en": "scroll",
+        "es": "pergamino",
+        "fr": "parchemin",
+        "it": "pergamena",
+        "pl": "zwój",
+        "pt": "pergaminho",
+        "uk": "сувій"
+      }
+    }
+  ]
+}

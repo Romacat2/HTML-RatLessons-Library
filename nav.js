@@ -13,11 +13,18 @@ class AppNav extends HTMLElement {
       uk: "Укр",
       en: "Eng",
       de: "Deu",
+      fr: "Fra",
+      es: "Esp",
+      it: "Ita",
+      pl: "Pol",
+      pt: "Por",
     };
 
     const hasI18n = typeof window.I18N !== "undefined";
     const tr = (key, fallback) => (hasI18n ? window.I18N.t(key) : fallback);
-    const langs = hasI18n ? window.I18N.SUPPORTED_LANGS : ["uk", "en", "de"];
+    const langs = hasI18n
+      ? window.I18N.SUPPORTED_LANGS
+      : ["uk", "en", "de", "fr", "es", "it", "pl", "pt"];
     let currentLang = hasI18n ? window.I18N.getLang() : "uk";
 
     const langOptionsHtml = langs

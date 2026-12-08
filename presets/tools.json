@@ -1,0 +1,185 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "lessons/data/de/Werkzeuge",
+    "en": "lessons/data/en/Tools",
+    "es": "lessons/data/es/Herramientas",
+    "fr": "lessons/data/fr/Outils",
+    "it": "lessons/data/it/Attrezzi",
+    "pl": "lessons/data/pl/Narzędzia",
+    "pt": "lessons/data/pt/Ferramentas",
+    "uk": "lessons/data/uk/Інструменти"
+  },
+  "titles": {
+    "de": "Werkzeuge",
+    "en": "Tools",
+    "es": "Herramientas",
+    "fr": "Outils",
+    "it": "Attrezzi",
+    "pl": "Narzędzia",
+    "pt": "Ferramentas",
+    "uk": "Інструменти"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Claw-hammer.jpg/1920px-Claw-hammer.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Claw-hammer",
+      "author": "Evan-Amos",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Hammer",
+        "en": "hammer",
+        "es": "martillo",
+        "fr": "marteau",
+        "it": "martello",
+        "pl": "młotek",
+        "pt": "martelo",
+        "uk": "молоток"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/CordlessDrill.jpg/960px-CordlessDrill.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "CordlessDrill",
+      "author": "Greg Hume",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Bohrmaschine",
+        "en": "drill",
+        "es": "taladro",
+        "fr": "perceuse",
+        "it": "trapano",
+        "pl": "wiertarka",
+        "pt": "berbequim",
+        "uk": "дриль"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Big_flat_screwdriver.jpg/960px-Big_flat_screwdriver.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "photo_description": "Big flat screwdriver",
+      "author": "Jiří Sedláček",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Schraubendreher",
+        "en": "screwdriver",
+        "es": "destornillador",
+        "fr": "tournevis",
+        "it": "cacciavite",
+        "pl": "śrubokręt",
+        "pt": "chave de fendas",
+        "uk": "викрутка"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Pily_rozplatnice.jpg/1280px-Pily_rozplatnice.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Pily rozplatnice",
+      "author": "Mnemosine",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Säge",
+        "en": "saw",
+        "es": "sierra",
+        "fr": "scie",
+        "it": "sega",
+        "pl": "piła",
+        "pt": "serra",
+        "uk": "пилка"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Cl%C3%A9_plate.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "Clé plate",
+      "author": "GMairet",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Schraubenschlüssel",
+        "en": "wrench",
+        "es": "llave inglesa",
+        "fr": "clé",
+        "it": "chiave inglese",
+        "pl": "klucz",
+        "pt": "chave de porcas",
+        "uk": "гайковий ключ"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/PINZE_UNIV_VARIE.jpg/500px-PINZE_UNIV_VARIE.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "photo_description": "PINZE UNIV VARIE",
+      "author": "Ricce",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Zange",
+        "en": "pliers",
+        "es": "alicates",
+        "fr": "pinces",
+        "it": "pinze",
+        "pl": "kombinerki",
+        "pt": "alicate",
+        "uk": "пасатижі"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Senkschraube.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "Senkschraube",
+      "author": "С. Ветцель",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Schraube",
+        "en": "screw",
+        "es": "tornillo",
+        "fr": "vis",
+        "it": "vite",
+        "pl": "śruba",
+        "pt": "parafuso",
+        "uk": "гвинт"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Clou_127.jpg/1280px-Clou_127.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Clou 127",
+      "author": "Christophe.Finot",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Nagel",
+        "en": "nail",
+        "es": "clavo",
+        "fr": "clou",
+        "it": "chiodo",
+        "pl": "gwóźdź",
+        "pt": "prego",
+        "uk": "цвях"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Tape_measure_colored.jpeg/1280px-Tape_measure_colored.jpeg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Tape measure colored",
+      "author": "Simon A. Eugster",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Maßband",
+        "en": "tape measure",
+        "es": "cinta métrica",
+        "fr": "mètre ruban",
+        "it": "metro a nastro",
+        "pl": "miarka",
+        "pt": "fita métrica",
+        "uk": "рулетка"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Berlin_-_Kaiser-Wilhelm-Nationaldenkmal_-_Gew%C3%B6lbe_6.jpg/960px-Berlin_-_Kaiser-Wilhelm-Nationaldenkmal_-_Gew%C3%B6lbe_6.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Berlin - Kaiser-Wilhelm-Nationaldenkmal - Gewölbe 6",
+      "author": "Andreas Steinhoff",
+      "license": "license not specified",
+      "translations": {
+        "de": "Leiter",
+        "en": "ladder",
+        "es": "escalera",
+        "fr": "échelle",
+        "it": "scala",
+        "pl": "drabina",
+        "pt": "escada",
+        "uk": "драбина"
+      }
+    }
+  ]
+}

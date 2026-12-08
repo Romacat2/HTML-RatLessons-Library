@@ -1,0 +1,387 @@
+{
+  "id": "lesson_4285786284521_4d8223",
+  "title": "Jedzenie 🇵🇱",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Wiener_Wuerstchen_%28fcm%29.jpg/960px-Wiener_Wuerstchen_%28fcm%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "jajko",
+          "correct": false
+        },
+        {
+          "value": "chleb",
+          "correct": false
+        },
+        {
+          "value": "kiełbasa",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "kiełbasa",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "яйце",
+          "correct": false
+        },
+        {
+          "value": "цукор",
+          "correct": false
+        },
+        {
+          "value": "ковбаса",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Glass_of_Milk_%2833657535532%29.jpg/960px-Glass_of_Milk_%2833657535532%29.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "mleko",
+          "correct": true
+        },
+        {
+          "value": "masło",
+          "correct": false
+        },
+        {
+          "value": "chleb",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "mleko",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "сіль",
+          "correct": false
+        },
+        {
+          "value": "цукор",
+          "correct": false
+        },
+        {
+          "value": "молоко",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Assorted_bread.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ser",
+          "correct": false
+        },
+        {
+          "value": "miód",
+          "correct": false
+        },
+        {
+          "value": "chleb",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "chleb",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "хліб",
+          "correct": true
+        },
+        {
+          "value": "борошно",
+          "correct": false
+        },
+        {
+          "value": "масло",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Emmentaler.jpg/500px-Emmentaler.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "cukier",
+          "correct": false
+        },
+        {
+          "value": "mąka",
+          "correct": false
+        },
+        {
+          "value": "ser",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "ser",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "сир",
+          "correct": true
+        },
+        {
+          "value": "борошно",
+          "correct": false
+        },
+        {
+          "value": "мед",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Maslo_002.jpg/500px-Maslo_002.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "masło",
+          "correct": true
+        },
+        {
+          "value": "cukier",
+          "correct": false
+        },
+        {
+          "value": "mleko",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "masło",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "сіль",
+          "correct": false
+        },
+        {
+          "value": "борошно",
+          "correct": false
+        },
+        {
+          "value": "масло",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Eggs-5486.JPG/500px-Eggs-5486.JPG?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "cukier",
+          "correct": false
+        },
+        {
+          "value": "ser",
+          "correct": false
+        },
+        {
+          "value": "jajko",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "jajko",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "цукор",
+          "correct": false
+        },
+        {
+          "value": "яйце",
+          "correct": true
+        },
+        {
+          "value": "масло",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/MielCristalizada.jpg/500px-MielCristalizada.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "miód",
+          "correct": true
+        },
+        {
+          "value": "chleb",
+          "correct": false
+        },
+        {
+          "value": "cukier",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "miód",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "борошно",
+          "correct": false
+        },
+        {
+          "value": "масло",
+          "correct": false
+        },
+        {
+          "value": "мед",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sugar-01.jpg/960px-Sugar-01.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ser",
+          "correct": false
+        },
+        {
+          "value": "cukier",
+          "correct": true
+        },
+        {
+          "value": "masło",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "cukier",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "цукор",
+          "correct": true
+        },
+        {
+          "value": "хліб",
+          "correct": false
+        },
+        {
+          "value": "борошно",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Salt_-_grinding_1.jpg/960px-Salt_-_grinding_1.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sól",
+          "correct": true
+        },
+        {
+          "value": "mleko",
+          "correct": false
+        },
+        {
+          "value": "chleb",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sól",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "цукор",
+          "correct": false
+        },
+        {
+          "value": "сіль",
+          "correct": true
+        },
+        {
+          "value": "борошно",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/All-Purpose_Flour_%284107895947%29.jpg/1280px-All-Purpose_Flour_%284107895947%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "kiełbasa",
+          "correct": false
+        },
+        {
+          "value": "chleb",
+          "correct": false
+        },
+        {
+          "value": "mąka",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "mąka",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "масло",
+          "correct": false
+        },
+        {
+          "value": "борошно",
+          "correct": true
+        },
+        {
+          "value": "хліб",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "lessons"
+}

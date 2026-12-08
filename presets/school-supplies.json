@@ -1,0 +1,185 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "lessons/data/de/Schulsachen",
+    "en": "lessons/data/en/School supplies",
+    "es": "lessons/data/es/Material escolar",
+    "fr": "lessons/data/fr/Fournitures scolaires",
+    "it": "lessons/data/it/Materiale scolastico",
+    "pl": "lessons/data/pl/Przybory szkolne",
+    "pt": "lessons/data/pt/Material escolar",
+    "uk": "lessons/data/uk/Шкільне приладдя"
+  },
+  "titles": {
+    "de": "Schulsachen",
+    "en": "School supplies",
+    "es": "Material escolar",
+    "fr": "Fournitures scolaires",
+    "it": "Materiale scolastico",
+    "pl": "Przybory szkolne",
+    "pt": "Material escolar",
+    "uk": "Шкільне приладдя"
+  },
+  "words": [
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Pencils_hb.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "Pencils HB",
+      "author": "Dmgerman",
+      "license": "CC BY 3.0",
+      "translations": {
+        "de": "Bleistift",
+        "en": "pencil",
+        "es": "lápiz",
+        "fr": "crayon",
+        "it": "matita",
+        "pl": "ołówek",
+        "pt": "lápis",
+        "uk": "олівець"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/03-BICcristal2008-03-26.jpg/1280px-03-BICcristal2008-03-26.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "BIC Cristal pen",
+      "author": "Trounce",
+      "license": "CC BY 3.0",
+      "translations": {
+        "de": "Kugelschreiber",
+        "en": "pen",
+        "es": "bolígrafo",
+        "fr": "stylo",
+        "it": "penna",
+        "pl": "długopis",
+        "pt": "caneta",
+        "uk": "ручка"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/en/1/1d/Exercisebook.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "Exercisebook",
+      "author": "SergeantBolt",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Schulheft",
+        "en": "notebook",
+        "es": "cuaderno",
+        "fr": "cahier",
+        "it": "quaderno",
+        "pl": "zeszyt",
+        "pt": "caderno",
+        "uk": "зошит"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Americanstudbookvolume2open.jpg/1280px-Americanstudbookvolume2open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "American studbook",
+      "author": "Ealdgyth",
+      "license": "CC BY 3.0",
+      "translations": {
+        "de": "Buch",
+        "en": "book",
+        "es": "libro",
+        "fr": "livre",
+        "it": "libro",
+        "pl": "książka",
+        "pt": "livro",
+        "uk": "книга"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/School_bag_backpack.jpg/960px-School_bag_backpack.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "School bag",
+      "author": "Gamingforfun365",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Rucksack",
+        "en": "backpack",
+        "es": "mochila",
+        "fr": "sac à dos",
+        "it": "zaino",
+        "pl": "plecak",
+        "pt": "mochila",
+        "uk": "рюкзак"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Pelikan_Radiergummi.jpg/500px-Pelikan_Radiergummi.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "photo_description": "Pelikan Radiergummi",
+      "author": "Stefan-Xp",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Radiergummi",
+        "en": "eraser",
+        "es": "goma de borrar",
+        "fr": "gomme",
+        "it": "gomma",
+        "pl": "gumka",
+        "pt": "borracha",
+        "uk": "гумка"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Measurement_unit.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+      "photo_description": "Measurement unit",
+      "author": "Gowolves109",
+      "license": "CC0",
+      "translations": {
+        "de": "Lineal",
+        "en": "ruler",
+        "es": "regla",
+        "fr": "règle",
+        "it": "righello",
+        "pl": "linijka",
+        "pt": "régua",
+        "uk": "лінійка"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Scissors_collection.jpg/960px-Scissors_collection.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "photo_description": "Scissors collection",
+      "author": "Becky Stern",
+      "license": "CC BY-SA 2.0",
+      "translations": {
+        "de": "Schere",
+        "en": "scissors",
+        "es": "tijeras",
+        "fr": "ciseaux",
+        "it": "forbici",
+        "pl": "nożyczki",
+        "pt": "tesoura",
+        "uk": "ножиці"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Colouring_pencils.jpg/1280px-Colouring_pencils.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Colouring pencils",
+      "author": "MichaelMaggs",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Buntstifte",
+        "en": "crayons",
+        "es": "lápices de colores",
+        "fr": "crayons de couleur",
+        "it": "matite colorate",
+        "pl": "kredki",
+        "pt": "lápis de cor",
+        "uk": "кольорові олівці"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Skolni_penal.jpg/960px-Skolni_penal.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Skolni penal",
+      "author": "Honza Groh",
+      "license": "CC BY 3.0",
+      "translations": {
+        "de": "Federmäppchen",
+        "en": "pencil case",
+        "es": "estuche",
+        "fr": "trousse",
+        "it": "astuccio",
+        "pl": "piórnik",
+        "pt": "estojo",
+        "uk": "пенал"
+      }
+    }
+  ]
+}

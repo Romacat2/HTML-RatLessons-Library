@@ -1,0 +1,185 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "lessons/data/de/Essen",
+    "en": "lessons/data/en/Food",
+    "es": "lessons/data/es/Comida",
+    "fr": "lessons/data/fr/Nourriture",
+    "it": "lessons/data/it/Cibo",
+    "pl": "lessons/data/pl/Jedzenie",
+    "pt": "lessons/data/pt/Comida",
+    "uk": "lessons/data/uk/Їжа"
+  },
+  "titles": {
+    "de": "Essen",
+    "en": "Food",
+    "es": "Comida",
+    "fr": "Nourriture",
+    "it": "Cibo",
+    "pl": "Jedzenie",
+    "pt": "Comida",
+    "uk": "Їжа"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Wiener_Wuerstchen_%28fcm%29.jpg/960px-Wiener_Wuerstchen_%28fcm%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Wiener Würstchen",
+      "author": "Frank C. Müller",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Wurst",
+        "en": "sausage",
+        "es": "salchicha",
+        "fr": "saucisse",
+        "it": "salsiccia",
+        "pl": "kiełbasa",
+        "pt": "salsicha",
+        "uk": "ковбаса"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Glass_of_Milk_%2833657535532%29.jpg/960px-Glass_of_Milk_%2833657535532%29.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "photo_description": "Glass of Milk",
+      "author": "NIAID",
+      "license": "CC BY 2.0",
+      "translations": {
+        "de": "Milch",
+        "en": "milk",
+        "es": "leche",
+        "fr": "lait",
+        "it": "latte",
+        "pl": "mleko",
+        "pt": "leite",
+        "uk": "молоко"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Assorted_bread.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "Assorted bread",
+      "author": "Klaus Höpfner",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Brot",
+        "en": "bread",
+        "es": "pan",
+        "fr": "pain",
+        "it": "pane",
+        "pl": "chleb",
+        "pt": "pão",
+        "uk": "хліб"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Emmentaler.jpg/500px-Emmentaler.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "photo_description": "Emmentaler",
+      "author": "Zerohund~commonswiki",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Käse",
+        "en": "cheese",
+        "es": "queso",
+        "fr": "fromage",
+        "it": "formaggio",
+        "pl": "ser",
+        "pt": "queijo",
+        "uk": "сир"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Maslo_002.jpg/500px-Maslo_002.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "photo_description": "Máslo",
+      "author": "Kagor",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Butter",
+        "en": "butter",
+        "es": "mantequilla",
+        "fr": "beurre",
+        "it": "burro",
+        "pl": "masło",
+        "pt": "manteiga",
+        "uk": "масло"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Eggs-5486.JPG/500px-Eggs-5486.JPG?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "photo_description": "Eggs",
+      "author": "Simm",
+      "license": "CC BY-SA 2.5",
+      "translations": {
+        "de": "Ei",
+        "en": "egg",
+        "es": "huevo",
+        "fr": "œuf",
+        "it": "uovo",
+        "pl": "jajko",
+        "pt": "ovo",
+        "uk": "яйце"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/MielCristalizada.jpg/500px-MielCristalizada.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "photo_description": "Miel cristalizada",
+      "author": "Ruffiana",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Honig",
+        "en": "honey",
+        "es": "miel",
+        "fr": "miel",
+        "it": "miele",
+        "pl": "miód",
+        "pt": "mel",
+        "uk": "мед"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sugar-01.jpg/960px-Sugar-01.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Sugar",
+      "author": "Ayelie",
+      "license": "CC BY-SA 2.0",
+      "translations": {
+        "de": "Zucker",
+        "en": "sugar",
+        "es": "azúcar",
+        "fr": "sucre",
+        "it": "zucchero",
+        "pl": "cukier",
+        "pt": "açúcar",
+        "uk": "цукор"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Salt_-_grinding_1.jpg/960px-Salt_-_grinding_1.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "photo_description": "Salt - grinding",
+      "author": "Kagor",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Salz",
+        "en": "salt",
+        "es": "sal",
+        "fr": "sel",
+        "it": "sale",
+        "pl": "sól",
+        "pt": "sal",
+        "uk": "сіль"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/All-Purpose_Flour_%284107895947%29.jpg/1280px-All-Purpose_Flour_%284107895947%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "All-Purpose Flour",
+      "author": "Veganbaking.net",
+      "license": "CC BY-SA 2.0",
+      "translations": {
+        "de": "Mehl",
+        "en": "flour",
+        "es": "harina",
+        "fr": "farine",
+        "it": "farina",
+        "pl": "mąka",
+        "pt": "farinha",
+        "uk": "борошно"
+      }
+    }
+  ]
+}

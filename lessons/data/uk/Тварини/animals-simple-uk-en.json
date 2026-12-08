@@ -1,15 +1,24 @@
 {
-  "id": "lesson_1793464938852_90e92",
-  "title": "Animals (simple)",
+  "id": "lesson_8568196075317_166f1a",
+  "title": "Animals (simple) 🇬🇧",
   "exercises": [
     {
       "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Felis_silvestris_silvestris.jpg/960px-Felis_silvestris_silvestris.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "cet", "correct": false },
-        { "value": "cat", "correct": true },
-        { "value": "duck", "correct": false }
+        {
+          "value": "horse",
+          "correct": false
+        },
+        {
+          "value": "cat",
+          "correct": true
+        },
+        {
+          "value": "cow",
+          "correct": false
+        }
       ]
     },
     {
@@ -17,9 +26,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "собака", "correct": false },
-        { "value": "кіт", "correct": true },
-        { "value": "вівця", "correct": false }
+        {
+          "value": "свиня",
+          "correct": false
+        },
+        {
+          "value": "корова",
+          "correct": false
+        },
+        {
+          "value": "кіт",
+          "correct": true
+        }
       ]
     },
     {
@@ -27,9 +45,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "sheep", "correct": false },
-        { "value": "rabbit", "correct": false },
-        { "value": "dog", "correct": true }
+        {
+          "value": "horse",
+          "correct": false
+        },
+        {
+          "value": "duck",
+          "correct": false
+        },
+        {
+          "value": "dog",
+          "correct": true
+        }
       ]
     },
     {
@@ -37,9 +64,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "коза", "correct": false },
-        { "value": "собака", "correct": true },
-        { "value": "вівця", "correct": false }
+        {
+          "value": "собака",
+          "correct": true
+        },
+        {
+          "value": "корова",
+          "correct": false
+        },
+        {
+          "value": "коза",
+          "correct": false
+        }
       ]
     },
     {
@@ -47,9 +83,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "peg", "correct": false },
-        { "value": "chicken", "correct": false },
-        { "value": "pig", "correct": true }
+        {
+          "value": "goat",
+          "correct": false
+        },
+        {
+          "value": "pig",
+          "correct": true
+        },
+        {
+          "value": "horse",
+          "correct": false
+        }
       ]
     },
     {
@@ -57,9 +102,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "свиня", "correct": true },
-        { "value": "вівця", "correct": false },
-        { "value": "коза", "correct": false }
+        {
+          "value": "качка",
+          "correct": false
+        },
+        {
+          "value": "курка",
+          "correct": false
+        },
+        {
+          "value": "свиня",
+          "correct": true
+        }
       ]
     },
     {
@@ -67,9 +121,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "duck", "correct": false },
-        { "value": "goat", "correct": false },
-        { "value": "horse", "correct": true }
+        {
+          "value": "goat",
+          "correct": false
+        },
+        {
+          "value": "rabbit",
+          "correct": false
+        },
+        {
+          "value": "horse",
+          "correct": true
+        }
       ]
     },
     {
@@ -77,9 +140,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "корова", "correct": false },
-        { "value": "кінь", "correct": true },
-        { "value": "кролик", "correct": false }
+        {
+          "value": "кінь",
+          "correct": true
+        },
+        {
+          "value": "вівця",
+          "correct": false
+        },
+        {
+          "value": "коза",
+          "correct": false
+        }
       ]
     },
     {
@@ -87,9 +159,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "cow", "correct": true },
-        { "value": "caw", "correct": false },
-        { "value": "goat", "correct": false }
+        {
+          "value": "duck",
+          "correct": false
+        },
+        {
+          "value": "cow",
+          "correct": true
+        },
+        {
+          "value": "dog",
+          "correct": false
+        }
       ]
     },
     {
@@ -97,9 +178,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "кролик", "correct": false },
-        { "value": "кіт", "correct": false },
-        { "value": "корова", "correct": true }
+        {
+          "value": "вівця",
+          "correct": false
+        },
+        {
+          "value": "корова",
+          "correct": true
+        },
+        {
+          "value": "качка",
+          "correct": false
+        }
       ]
     },
     {
@@ -107,9 +197,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "dog", "correct": false },
-        { "value": "cow", "correct": false },
-        { "value": "sheep", "correct": true }
+        {
+          "value": "pig",
+          "correct": false
+        },
+        {
+          "value": "sheep",
+          "correct": true
+        },
+        {
+          "value": "duck",
+          "correct": false
+        }
       ]
     },
     {
@@ -117,9 +216,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "коза", "correct": false },
-        { "value": "качка", "correct": false },
-        { "value": "вівця", "correct": true }
+        {
+          "value": "вівця",
+          "correct": true
+        },
+        {
+          "value": "кінь",
+          "correct": false
+        },
+        {
+          "value": "корова",
+          "correct": false
+        }
       ]
     },
     {
@@ -127,9 +235,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "horse", "correct": false },
-        { "value": "goat", "correct": true },
-        { "value": "gaot", "correct": false }
+        {
+          "value": "goat",
+          "correct": true
+        },
+        {
+          "value": "chicken",
+          "correct": false
+        },
+        {
+          "value": "horse",
+          "correct": false
+        }
       ]
     },
     {
@@ -137,9 +254,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "вівця", "correct": false },
-        { "value": "коза", "correct": true },
-        { "value": "кролик", "correct": false }
+        {
+          "value": "собака",
+          "correct": false
+        },
+        {
+          "value": "корова",
+          "correct": false
+        },
+        {
+          "value": "коза",
+          "correct": true
+        }
       ]
     },
     {
@@ -147,9 +273,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "cat", "correct": false },
-        { "value": "cow", "correct": false },
-        { "value": "chicken", "correct": true }
+        {
+          "value": "cat",
+          "correct": false
+        },
+        {
+          "value": "chicken",
+          "correct": true
+        },
+        {
+          "value": "dog",
+          "correct": false
+        }
       ]
     },
     {
@@ -157,9 +292,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "курка", "correct": true },
-        { "value": "кінь", "correct": false },
-        { "value": "кролик", "correct": false }
+        {
+          "value": "кінь",
+          "correct": false
+        },
+        {
+          "value": "вівця",
+          "correct": false
+        },
+        {
+          "value": "курка",
+          "correct": true
+        }
       ]
     },
     {
@@ -167,9 +311,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "dack", "correct": false },
-        { "value": "duck", "correct": true },
-        { "value": "pig", "correct": false }
+        {
+          "value": "duck",
+          "correct": true
+        },
+        {
+          "value": "horse",
+          "correct": false
+        },
+        {
+          "value": "sheep",
+          "correct": false
+        }
       ]
     },
     {
@@ -177,9 +330,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "кінь", "correct": false },
-        { "value": "качка", "correct": true },
-        { "value": "вівця", "correct": false }
+        {
+          "value": "качка",
+          "correct": true
+        },
+        {
+          "value": "кіт",
+          "correct": false
+        },
+        {
+          "value": "курка",
+          "correct": false
+        }
       ]
     },
     {
@@ -187,9 +349,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "pig", "correct": false },
-        { "value": "rabbit", "correct": true },
-        { "value": "horse", "correct": false }
+        {
+          "value": "chicken",
+          "correct": false
+        },
+        {
+          "value": "rabbit",
+          "correct": true
+        },
+        {
+          "value": "cow",
+          "correct": false
+        }
       ]
     },
     {
@@ -197,9 +368,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "курка", "correct": false },
-        { "value": "кролик", "correct": true },
-        { "value": "корова", "correct": false }
+        {
+          "value": "свиня",
+          "correct": false
+        },
+        {
+          "value": "корова",
+          "correct": false
+        },
+        {
+          "value": "кролик",
+          "correct": true
+        }
       ]
     }
   ],

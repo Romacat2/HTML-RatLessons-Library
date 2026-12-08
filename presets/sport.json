@@ -1,0 +1,185 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "lessons/data/de/Sport",
+    "en": "lessons/data/en/Sport",
+    "es": "lessons/data/es/Deportes",
+    "fr": "lessons/data/fr/Sport",
+    "it": "lessons/data/it/Sport",
+    "pl": "lessons/data/pl/Sport",
+    "pt": "lessons/data/pt/Desporto",
+    "uk": "lessons/data/uk/Спорт"
+  },
+  "titles": {
+    "de": "Sport",
+    "en": "Sport",
+    "es": "Deportes",
+    "fr": "Sport",
+    "it": "Sport",
+    "pl": "Sport",
+    "pt": "Desporto",
+    "uk": "Спорт"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Baseball_%28crop%29.jpg/960px-Baseball_%28crop%29.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Baseball (crop)",
+      "author": "Tage Olsin",
+      "license": "CC BY-SA 2.0",
+      "translations": {
+        "de": "Ball",
+        "en": "ball",
+        "es": "pelota",
+        "fr": "ballon",
+        "it": "palla",
+        "pl": "piłka",
+        "pt": "bola",
+        "uk": "м'яч"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Babolatpuredriveplus.jpg/960px-Babolatpuredriveplus.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Babolatpuredriveplus",
+      "author": "Bearingbreaker92~commonswiki",
+      "license": "Attribution",
+      "translations": {
+        "de": "Schläger",
+        "en": "racket",
+        "es": "raqueta",
+        "fr": "raquette",
+        "it": "racchetta",
+        "pl": "rakieta",
+        "pt": "raquete",
+        "uk": "ракетка"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Figure-skates-1.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "Figure-skates-1",
+      "author": "Dr.frog",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Schlittschuhe",
+        "en": "skates",
+        "es": "patines",
+        "fr": "patins",
+        "it": "pattini",
+        "pl": "łyżwy",
+        "pt": "patins",
+        "uk": "ковзани"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Left_side_of_Flying_Pigeon.jpg/1280px-Left_side_of_Flying_Pigeon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Left side of Flying Pigeon",
+      "author": "齐健",
+      "license": "CC BY 2.0",
+      "translations": {
+        "de": "Fahrrad",
+        "en": "bicycle",
+        "es": "bicicleta",
+        "fr": "vélo",
+        "it": "bicicletta",
+        "pl": "rower",
+        "pt": "bicicleta",
+        "uk": "велосипед"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Bicyclehelmet_da_060713.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "Bicyclehelmet da 060713",
+      "author": "Ultramandk",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Helm",
+        "en": "helmet",
+        "es": "casco",
+        "fr": "casque",
+        "it": "casco",
+        "pl": "kask",
+        "pt": "capacete",
+        "uk": "шолом"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Soccer_goal.jpg/1920px-Soccer_goal.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "photo_description": "Soccer goal",
+      "author": "Tiia Monto",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Tor",
+        "en": "goal",
+        "es": "portería",
+        "fr": "but",
+        "it": "porta",
+        "pl": "bramka",
+        "pt": "baliza",
+        "uk": "ворота"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/%D0%91%D0%B0%D1%81%D0%B5%D0%B9%D0%BD.JPG/960px-%D0%91%D0%B0%D1%81%D0%B5%D0%B9%D0%BD.JPG?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Басейн",
+      "author": "В.С.Білецький",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Schwimmbecken",
+        "en": "swimming pool",
+        "es": "piscina",
+        "fr": "piscine",
+        "it": "piscina",
+        "pl": "basen",
+        "pt": "piscina",
+        "uk": "басейн"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Cross-country_equipment--Skate_and_Classic.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "Cross-country equipment--Skate and Classic",
+      "author": "HopsonRoad",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Ski",
+        "en": "ski",
+        "es": "esquí",
+        "fr": "ski",
+        "it": "sci",
+        "pl": "narta",
+        "pt": "esqui",
+        "uk": "лижі"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Sports_Model_John_Quinlan_Autographed_Muay_Thai_Boxing_Gloves.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "Sports Model John Quinlan Autographed Muay Thai Boxing Gloves",
+      "author": "Julieb2768",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Boxhandschuhe",
+        "en": "boxing gloves",
+        "es": "guantes de boxeo",
+        "fr": "gants de boxe",
+        "it": "guantoni da boxe",
+        "pl": "rękawice bokserskie",
+        "pt": "luvas de boxe",
+        "uk": "боксерські рукавички"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Pea_Whistle.jpg/960px-Pea_Whistle.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Pea Whistle",
+      "author": "Zephyris",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Pfeife",
+        "en": "whistle",
+        "es": "silbato",
+        "fr": "sifflet",
+        "it": "fischietto",
+        "pl": "gwizdek",
+        "pt": "apito",
+        "uk": "свисток"
+      }
+    }
+  ]
+}

@@ -22,6 +22,11 @@
  *
  * Використання на сторінці:
  *   <script src="../locales/uk.js"></script>
+ *   <script src="../locales/fr.js"></script>
+ *   <script src="../locales/es.js"></script>
+ *   <script src="../locales/it.js"></script>
+ *   <script src="../locales/pl.js"></script>
+ *   <script src="../locales/pt.js"></script>
  *   <script src="../locales/en.js"></script>
  *   <script src="../locales/de.js"></script>
  *   <script src="../i18n.js"></script>
@@ -48,7 +53,7 @@
 (function (global) {
   "use strict";
 
-  const SUPPORTED_LANGS = ["uk", "en", "de"];
+  const SUPPORTED_LANGS = ["uk", "en", "de", "fr", "es", "it", "pl", "pt"];
   const FALLBACK_LANG = "en";
   const STORAGE_KEY = "appLang";
 
@@ -58,6 +63,11 @@
     uk: "I18N_DICT_UK",
     en: "I18N_DICT_EN",
     de: "I18N_DICT_DE",
+    fr: "I18N_DICT_FR",
+    es: "I18N_DICT_ES",
+    it: "I18N_DICT_IT",
+    pl: "I18N_DICT_PL",
+    pt: "I18N_DICT_PT",
   };
 
   let translations = {};
@@ -200,6 +210,11 @@
    *
    * Приклад підключення:
    *   <script src="locales/uk.js"></script>
+<script src="locales/fr.js"></script>
+<script src="locales/es.js"></script>
+<script src="locales/it.js"></script>
+<script src="locales/pl.js"></script>
+<script src="locales/pt.js"></script>
    *   <script src="locales/en.js"></script>
    *   <script src="locales/de.js"></script>
    *   <script src="i18n.js"></script>

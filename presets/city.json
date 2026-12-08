@@ -1,0 +1,185 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "lessons/data/de/Stadt",
+    "en": "lessons/data/en/City",
+    "es": "lessons/data/es/Ciudad",
+    "fr": "lessons/data/fr/Ville",
+    "it": "lessons/data/it/Città",
+    "pl": "lessons/data/pl/Miasto",
+    "pt": "lessons/data/pt/Cidade",
+    "uk": "lessons/data/uk/Місто"
+  },
+  "titles": {
+    "de": "Stadt",
+    "en": "City",
+    "es": "Ciudad",
+    "fr": "Ville",
+    "it": "Città",
+    "pl": "Miasto",
+    "pt": "Cidade",
+    "uk": "Місто"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Brooklyn_Bridge_Postdlf.jpg/960px-Brooklyn_Bridge_Postdlf.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Brooklyn Bridge Postdlf",
+      "author": "Postdlf",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Brücke",
+        "en": "bridge",
+        "es": "puente",
+        "fr": "pont",
+        "it": "ponte",
+        "pl": "most",
+        "pt": "ponte",
+        "uk": "міст"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Broadway_38th_Street_at_dus.jpg/500px-Broadway_38th_Street_at_dus.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Broadway 38th Street at dusk",
+      "author": "Leifern",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Straße",
+        "en": "street",
+        "es": "calle",
+        "fr": "rue",
+        "it": "strada",
+        "pl": "ulica",
+        "pt": "rua",
+        "uk": "вулиця"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Modern_British_LED_Traffic_Light.jpg/960px-Modern_British_LED_Traffic_Light.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Modern British LED Traffic Light",
+      "author": "Unisouth",
+      "license": "CC BY 3.0",
+      "translations": {
+        "de": "Ampel",
+        "en": "traffic light",
+        "es": "semáforo",
+        "fr": "feu de circulation",
+        "it": "semaforo",
+        "pl": "sygnalizacja świetlna",
+        "pt": "semáforo",
+        "uk": "світлофор"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/%D0%9B%D0%B0%D0%B2%D0%BE%D1%87%D0%BA%D0%B0_%D0%BD%D0%B0_%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B5.jpg/500px-%D0%9B%D0%B0%D0%B2%D0%BE%D1%87%D0%BA%D0%B0_%D0%BD%D0%B0_%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B5.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "photo_description": "Лавочка на остановке",
+      "author": "Ростислав Александрович Луценко",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Bank",
+        "en": "bench",
+        "es": "banco",
+        "fr": "banc",
+        "it": "panchina",
+        "pl": "ławka",
+        "pt": "banco",
+        "uk": "лавка"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Hatanp%C3%A4%C3%A4_Arboretum_2020.jpg/1280px-Hatanp%C3%A4%C3%A4_Arboretum_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Hatanpää Arboretum 2020",
+      "author": "Tiia Monto",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Park",
+        "en": "park",
+        "es": "parque",
+        "fr": "parc",
+        "it": "parco",
+        "pl": "park",
+        "pt": "parque",
+        "uk": "парк"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD._%D0%A5%D0%B0%D1%80%D0%BA%D1%96%D0%B2..JPG/960px-%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD._%D0%A5%D0%B0%D1%80%D0%BA%D1%96%D0%B2..JPG?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Фонтан. Харків.",
+      "author": "В.С.Білецький",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Brunnen",
+        "en": "fountain",
+        "es": "fuente",
+        "fr": "fontaine",
+        "it": "fontana",
+        "pl": "fontanna",
+        "pt": "fonte",
+        "uk": "фонтан"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/%D7%AA%D7%9C_%D7%90%D7%91%D7%99%D7%91_%D7%94%D7%A7%D7%98%D7%A0%D7%94_-_%D7%A9%D7%93%D7%A8%D7%95%D7%AA_%D7%A8%D7%95%D7%98%D7%A9%D7%99%D7%9C%D7%93_%282%29.JPG/500px-%D7%AA%D7%9C_%D7%90%D7%91%D7%99%D7%91_%D7%94%D7%A7%D7%98%D7%A0%D7%94_-_%D7%A9%D7%93%D7%A8%D7%95%D7%AA_%D7%A8%D7%95%D7%98%D7%A9%D7%99%D7%9C%D7%93_%282%29.JPG?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "photo_description": "Tel Aviv Hakatana - Rothschild Boulevard (2)",
+      "author": "Chenspec",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Zebrastreifen",
+        "en": "crosswalk",
+        "es": "paso de peatones",
+        "fr": "passage piéton",
+        "it": "attraversamento pedonale",
+        "pl": "przejście dla pieszych",
+        "pt": "passadeira",
+        "uk": "пішохідний перехід"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gehweg.jpg/960px-Gehweg.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Gehweg",
+      "author": "Bob Ionescu",
+      "license": "Attribution",
+      "translations": {
+        "de": "Gehweg",
+        "en": "sidewalk",
+        "es": "acera",
+        "fr": "trottoir",
+        "it": "marciapiede",
+        "pl": "chodnik",
+        "pt": "calçada",
+        "uk": "тротуар"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Piazza_della_Signoria.jpg/960px-Piazza_della_Signoria.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Piazza della Signoria",
+      "author": "Samuli Lintula",
+      "license": "CC BY 2.5",
+      "translations": {
+        "de": "Platz",
+        "en": "square",
+        "es": "plaza",
+        "fr": "place",
+        "it": "piazza",
+        "pl": "plac",
+        "pt": "praça",
+        "uk": "площа"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/People_waiting_at_bus_stop.jpg/960px-People_waiting_at_bus_stop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "People waiting at bus stop",
+      "author": "Frank Hank",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Bushaltestelle",
+        "en": "bus stop",
+        "es": "parada de autobús",
+        "fr": "arrêt de bus",
+        "it": "fermata dell'autobus",
+        "pl": "przystanek autobusowy",
+        "pt": "paragem de autocarro",
+        "uk": "автобусна зупинка"
+      }
+    }
+  ]
+}

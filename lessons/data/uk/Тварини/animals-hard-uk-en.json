@@ -1,13 +1,24 @@
 {
-  "id": "lesson_1796299629229_2",
-  "title": "Animals (hard)",
+  "id": "lesson_4889197458088_5afbfb",
+  "title": "Animals (hard) 🇬🇧",
   "exercises": [
     {
       "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg/1280px-Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "penguin", "correct": false }, { "value": "whale", "correct": true }, { "value": "turtle", "correct": false }
+        {
+          "value": "turtle",
+          "correct": false
+        },
+        {
+          "value": "bat",
+          "correct": false
+        },
+        {
+          "value": "whale",
+          "correct": true
+        }
       ]
     },
     {
@@ -15,7 +26,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "сова", "correct": false }, { "value": "кит", "correct": true }, { "value": "пінгвін", "correct": false }
+        {
+          "value": "черепаха",
+          "correct": false
+        },
+        {
+          "value": "бегемот",
+          "correct": false
+        },
+        {
+          "value": "кит",
+          "correct": true
+        }
       ]
     },
     {
@@ -23,7 +45,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "owl", "correct": false }, { "value": "rhinoceros", "correct": true }, { "value": "penguin", "correct": false }
+        {
+          "value": "rhinoceros",
+          "correct": true
+        },
+        {
+          "value": "penguin",
+          "correct": false
+        },
+        {
+          "value": "hedgehog",
+          "correct": false
+        }
       ]
     },
     {
@@ -31,7 +64,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "носоріг", "correct": true }, { "value": "кит", "correct": false }, { "value": "бегемот", "correct": false }
+        {
+          "value": "кажан",
+          "correct": false
+        },
+        {
+          "value": "носоріг",
+          "correct": true
+        },
+        {
+          "value": "восьминіг",
+          "correct": false
+        }
       ]
     },
     {
@@ -39,7 +83,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "owl", "correct": false }, { "value": "hippopotamus", "correct": true }, { "value": "whale", "correct": false }
+        {
+          "value": "turtle",
+          "correct": false
+        },
+        {
+          "value": "rhinoceros",
+          "correct": false
+        },
+        {
+          "value": "hippopotamus",
+          "correct": true
+        }
       ]
     },
     {
@@ -47,7 +102,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "носоріг", "correct": false }, { "value": "їжак", "correct": false }, { "value": "бегемот", "correct": true }
+        {
+          "value": "бегемот",
+          "correct": true
+        },
+        {
+          "value": "носоріг",
+          "correct": false
+        },
+        {
+          "value": "пінгвін",
+          "correct": false
+        }
       ]
     },
     {
@@ -55,7 +121,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "squirrel", "correct": true }, { "value": "octopus", "correct": false }, { "value": "rhinoceros", "correct": false }
+        {
+          "value": "whale",
+          "correct": false
+        },
+        {
+          "value": "squirrel",
+          "correct": true
+        },
+        {
+          "value": "bat",
+          "correct": false
+        }
       ]
     },
     {
@@ -63,7 +140,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "бегемот", "correct": false }, { "value": "білка", "correct": true }, { "value": "восьминіг", "correct": false }
+        {
+          "value": "кажан",
+          "correct": false
+        },
+        {
+          "value": "восьминіг",
+          "correct": false
+        },
+        {
+          "value": "білка",
+          "correct": true
+        }
       ]
     },
     {
@@ -71,7 +159,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "hedgehog", "correct": true }, { "value": "octopus", "correct": false }, { "value": "turtle", "correct": false }
+        {
+          "value": "hedgehog",
+          "correct": true
+        },
+        {
+          "value": "turtle",
+          "correct": false
+        },
+        {
+          "value": "hippopotamus",
+          "correct": false
+        }
       ]
     },
     {
@@ -79,7 +178,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "їжак", "correct": true }, { "value": "носоріг", "correct": false }, { "value": "бегемот", "correct": false }
+        {
+          "value": "кит",
+          "correct": false
+        },
+        {
+          "value": "їжак",
+          "correct": true
+        },
+        {
+          "value": "восьминіг",
+          "correct": false
+        }
       ]
     },
     {
@@ -87,7 +197,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "hippopotamus", "correct": false }, { "value": "turtle", "correct": true }, { "value": "penguin", "correct": false }
+        {
+          "value": "rhinoceros",
+          "correct": false
+        },
+        {
+          "value": "turtle",
+          "correct": true
+        },
+        {
+          "value": "owl",
+          "correct": false
+        }
       ]
     },
     {
@@ -95,7 +216,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "бегемот", "correct": false }, { "value": "кит", "correct": false }, { "value": "черепаха", "correct": true }
+        {
+          "value": "їжак",
+          "correct": false
+        },
+        {
+          "value": "бегемот",
+          "correct": false
+        },
+        {
+          "value": "черепаха",
+          "correct": true
+        }
       ]
     },
     {
@@ -103,7 +235,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "bat", "correct": false }, { "value": "octopus", "correct": true }, { "value": "squirrel", "correct": false }
+        {
+          "value": "bat",
+          "correct": false
+        },
+        {
+          "value": "rhinoceros",
+          "correct": false
+        },
+        {
+          "value": "octopus",
+          "correct": true
+        }
       ]
     },
     {
@@ -111,7 +254,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "бегемот", "correct": false }, { "value": "восьминіг", "correct": true }, { "value": "кит", "correct": false }
+        {
+          "value": "восьминіг",
+          "correct": true
+        },
+        {
+          "value": "носоріг",
+          "correct": false
+        },
+        {
+          "value": "кажан",
+          "correct": false
+        }
       ]
     },
     {
@@ -119,7 +273,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "owl", "correct": false }, { "value": "octopus", "correct": false }, { "value": "penguin", "correct": true }
+        {
+          "value": "octopus",
+          "correct": false
+        },
+        {
+          "value": "whale",
+          "correct": false
+        },
+        {
+          "value": "penguin",
+          "correct": true
+        }
       ]
     },
     {
@@ -127,7 +292,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "пінгвін", "correct": true }, { "value": "білка", "correct": false }, { "value": "кажан", "correct": false }
+        {
+          "value": "пінгвін",
+          "correct": true
+        },
+        {
+          "value": "кит",
+          "correct": false
+        },
+        {
+          "value": "восьминіг",
+          "correct": false
+        }
       ]
     },
     {
@@ -135,7 +311,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "bat", "correct": false }, { "value": "owl", "correct": true }, { "value": "rhinoceros", "correct": false }
+        {
+          "value": "octopus",
+          "correct": false
+        },
+        {
+          "value": "turtle",
+          "correct": false
+        },
+        {
+          "value": "owl",
+          "correct": true
+        }
       ]
     },
     {
@@ -143,7 +330,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "сова", "correct": true }, { "value": "восьминіг", "correct": false }, { "value": "пінгвін", "correct": false }
+        {
+          "value": "сова",
+          "correct": true
+        },
+        {
+          "value": "кит",
+          "correct": false
+        },
+        {
+          "value": "восьминіг",
+          "correct": false
+        }
       ]
     },
     {
@@ -151,7 +349,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "hedgehog", "correct": false }, { "value": "bat", "correct": true }, { "value": "whale", "correct": false }
+        {
+          "value": "hippopotamus",
+          "correct": false
+        },
+        {
+          "value": "penguin",
+          "correct": false
+        },
+        {
+          "value": "bat",
+          "correct": true
+        }
       ]
     },
     {
@@ -159,7 +368,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "їжак", "correct": false }, { "value": "кажан", "correct": true }, { "value": "кит", "correct": false }
+        {
+          "value": "білка",
+          "correct": false
+        },
+        {
+          "value": "бегемот",
+          "correct": false
+        },
+        {
+          "value": "кажан",
+          "correct": true
+        }
       ]
     }
   ],

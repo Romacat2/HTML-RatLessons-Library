@@ -1,0 +1,185 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "lessons/data/de/Tiere",
+    "en": "lessons/data/en/Animals",
+    "es": "lessons/data/es/Animales",
+    "fr": "lessons/data/fr/Animaux",
+    "it": "lessons/data/it/Animali",
+    "pl": "lessons/data/pl/Zwierzęta",
+    "pt": "lessons/data/pt/Animais",
+    "uk": "lessons/data/uk/Тварини"
+  },
+  "titles": {
+    "de": "Tiere (schwer)",
+    "en": "Animals (hard)",
+    "es": "Animales (difícil)",
+    "fr": "Animaux (difficile)",
+    "it": "Animali (difficile)",
+    "pl": "Zwierzęta (trudne)",
+    "pt": "Animais (difícil)",
+    "uk": "Тварини (складний рівень)"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg/1280px-Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Anim1754 — Flickr — NOAA Photo Library",
+      "author": "NOAA Photo Library",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Wal",
+        "en": "whale",
+        "es": "ballena",
+        "fr": "baleine",
+        "it": "balena",
+        "pl": "wieloryb",
+        "pt": "baleia",
+        "uk": "кит"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/081_White_rhinoceros_%28male%29_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg/1280px-081_White_rhinoceros_%28male%29_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "White rhinoceros (male), Kalahari Desert",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Nashorn",
+        "en": "rhinoceros",
+        "es": "rinoceronte",
+        "fr": "rhinocéros",
+        "it": "rinoceronte",
+        "pl": "nosorożec",
+        "pt": "rinoceronte",
+        "uk": "носоріг"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Portrait_Hippopotamus_in_the_water.jpg/1280px-Portrait_Hippopotamus_in_the_water.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Portrait Hippopotamus in the water",
+      "author": "Muhammad Mahdi Karim",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Nilpferd",
+        "en": "hippopotamus",
+        "es": "hipopótamo",
+        "fr": "hippopotame",
+        "it": "ippopotamo",
+        "pl": "hipopotam",
+        "pt": "hipopótamo",
+        "uk": "бегемот"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Eichh%C3%B6rnchen_D%C3%BCsseldorf_Hofgarten_edit.jpg/1280px-Eichh%C3%B6rnchen_D%C3%BCsseldorf_Hofgarten_edit.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Eichhörnchen, Düsseldorf Hofgarten",
+      "author": "Ray eye",
+      "license": "CC BY-SA 2.0 DE",
+      "translations": {
+        "de": "Eichhörnchen",
+        "en": "squirrel",
+        "es": "ardilla",
+        "fr": "écureuil",
+        "it": "scoiattolo",
+        "pl": "wiewiórka",
+        "pt": "esquilo",
+        "uk": "білка"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2008_Hedgehog_1020932.jpg/960px-2008_Hedgehog_1020932.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Hedgehog",
+      "author": "Nevit Dilmen",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Igel",
+        "en": "hedgehog",
+        "es": "erizo",
+        "fr": "hérisson",
+        "it": "riccio",
+        "pl": "jeż",
+        "pt": "ouriço-cacheiro",
+        "uk": "їжак"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Florida_Box_Turtle_Digon3.jpg/1280px-Florida_Box_Turtle_Digon3.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Florida Box Turtle",
+      "author": "Jonathan Zander",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Schildkröte",
+        "en": "turtle",
+        "es": "tortuga",
+        "fr": "tortue",
+        "it": "tartaruga",
+        "pl": "żółw",
+        "pt": "tartaruga",
+        "uk": "черепаха"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Octopus_Vulgaris.jpg/960px-Octopus_Vulgaris.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Octopus vulgaris",
+      "author": "Theasereje",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Krake",
+        "en": "octopus",
+        "es": "pulpo",
+        "fr": "pieuvre",
+        "it": "polpo",
+        "pl": "ośmiornica",
+        "pt": "polvo",
+        "uk": "восьминіг"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Manchot_01.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "Manchot",
+      "author": "NOAA",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Pinguin",
+        "en": "penguin",
+        "es": "pingüino",
+        "fr": "manchot",
+        "it": "pinguino",
+        "pl": "pingwin",
+        "pt": "pinguim",
+        "uk": "пінгвін"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Uhu-muc.jpg/960px-Uhu-muc.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Uhu-muc",
+      "author": "Softeis",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Eule",
+        "en": "owl",
+        "es": "búho",
+        "fr": "hibou",
+        "it": "gufo",
+        "pl": "sowa",
+        "pt": "coruja",
+        "uk": "сова"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Nyctalus_noctula.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "Nyctalus noctula",
+      "author": "Mnolf",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Fledermaus",
+        "en": "bat",
+        "es": "murciélago",
+        "fr": "chauve-souris",
+        "it": "pipistrello",
+        "pl": "nietoperz",
+        "pt": "morcego",
+        "uk": "кажан"
+      }
+    }
+  ]
+}

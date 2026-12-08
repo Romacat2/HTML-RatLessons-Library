@@ -1,13 +1,24 @@
 {
-  "id": "lesson_1796299033114_4",
-  "title": "Animals (medium)",
+  "id": "lesson_7045926844759_5b9571",
+  "title": "Animals (medium) 🇬🇧",
   "exercises": [
     {
       "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Tursiops_truncatus_01.jpg/1280px-Tursiops_truncatus_01.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "wolf", "correct": false }, { "value": "zebra", "correct": false }, { "value": "dolphin", "correct": true }
+        {
+          "value": "fox",
+          "correct": false
+        },
+        {
+          "value": "bear",
+          "correct": false
+        },
+        {
+          "value": "dolphin",
+          "correct": true
+        }
       ]
     },
     {
@@ -15,7 +26,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "Delfin", "correct": true }, { "value": "Hirsch", "correct": false }, { "value": "Wolf", "correct": false }
+        {
+          "value": "Delfin",
+          "correct": true
+        },
+        {
+          "value": "Elefant",
+          "correct": false
+        },
+        {
+          "value": "Wolf",
+          "correct": false
+        }
       ]
     },
     {
@@ -23,7 +45,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "elephant", "correct": true }, { "value": "fox", "correct": false }, { "value": "tiger", "correct": false }
+        {
+          "value": "elephant",
+          "correct": true
+        },
+        {
+          "value": "deer",
+          "correct": false
+        },
+        {
+          "value": "lion",
+          "correct": false
+        }
       ]
     },
     {
@@ -31,7 +64,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "Fuchs", "correct": false }, { "value": "Elefant", "correct": true }, { "value": "Giraffe", "correct": false }
+        {
+          "value": "Hirsch",
+          "correct": false
+        },
+        {
+          "value": "Giraffe",
+          "correct": false
+        },
+        {
+          "value": "Elefant",
+          "correct": true
+        }
       ]
     },
     {
@@ -39,7 +83,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "deer", "correct": false }, { "value": "lion", "correct": true }, { "value": "dolphin", "correct": false }
+        {
+          "value": "elephant",
+          "correct": false
+        },
+        {
+          "value": "bear",
+          "correct": false
+        },
+        {
+          "value": "lion",
+          "correct": true
+        }
       ]
     },
     {
@@ -47,7 +102,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "Löwe", "correct": true }, { "value": "Zebra", "correct": false }, { "value": "Wolf", "correct": false }
+        {
+          "value": "Löwe",
+          "correct": true
+        },
+        {
+          "value": "Delfin",
+          "correct": false
+        },
+        {
+          "value": "Fuchs",
+          "correct": false
+        }
       ]
     },
     {
@@ -55,7 +121,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "tiger", "correct": true }, { "value": "dolphin", "correct": false }, { "value": "fox", "correct": false }
+        {
+          "value": "tiger",
+          "correct": true
+        },
+        {
+          "value": "deer",
+          "correct": false
+        },
+        {
+          "value": "lion",
+          "correct": false
+        }
       ]
     },
     {
@@ -63,7 +140,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "Tiger", "correct": true }, { "value": "Zebra", "correct": false }, { "value": "Löwe", "correct": false }
+        {
+          "value": "Giraffe",
+          "correct": false
+        },
+        {
+          "value": "Hirsch",
+          "correct": false
+        },
+        {
+          "value": "Tiger",
+          "correct": true
+        }
       ]
     },
     {
@@ -71,7 +159,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "bear", "correct": true }, { "value": "tiger", "correct": false }, { "value": "lion", "correct": false }
+        {
+          "value": "fox",
+          "correct": false
+        },
+        {
+          "value": "giraffe",
+          "correct": false
+        },
+        {
+          "value": "bear",
+          "correct": true
+        }
       ]
     },
     {
@@ -79,7 +178,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "Bär", "correct": true }, { "value": "Giraffe", "correct": false }, { "value": "Fuchs", "correct": false }
+        {
+          "value": "Delfin",
+          "correct": false
+        },
+        {
+          "value": "Fuchs",
+          "correct": false
+        },
+        {
+          "value": "Bär",
+          "correct": true
+        }
       ]
     },
     {
@@ -87,7 +197,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "wolf", "correct": true }, { "value": "fox", "correct": false }, { "value": "bear", "correct": false }
+        {
+          "value": "lion",
+          "correct": false
+        },
+        {
+          "value": "wolf",
+          "correct": true
+        },
+        {
+          "value": "giraffe",
+          "correct": false
+        }
       ]
     },
     {
@@ -95,7 +216,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "Delfin", "correct": false }, { "value": "Tiger", "correct": false }, { "value": "Wolf", "correct": true }
+        {
+          "value": "Wolf",
+          "correct": true
+        },
+        {
+          "value": "Bär",
+          "correct": false
+        },
+        {
+          "value": "Elefant",
+          "correct": false
+        }
       ]
     },
     {
@@ -103,7 +235,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "fox", "correct": true }, { "value": "tiger", "correct": false }, { "value": "giraffe", "correct": false }
+        {
+          "value": "tiger",
+          "correct": false
+        },
+        {
+          "value": "giraffe",
+          "correct": false
+        },
+        {
+          "value": "fox",
+          "correct": true
+        }
       ]
     },
     {
@@ -111,7 +254,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "Hirsch", "correct": false }, { "value": "Delfin", "correct": false }, { "value": "Fuchs", "correct": true }
+        {
+          "value": "Hirsch",
+          "correct": false
+        },
+        {
+          "value": "Wolf",
+          "correct": false
+        },
+        {
+          "value": "Fuchs",
+          "correct": true
+        }
       ]
     },
     {
@@ -119,7 +273,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "dolphin", "correct": false }, { "value": "elephant", "correct": false }, { "value": "deer", "correct": true }
+        {
+          "value": "deer",
+          "correct": true
+        },
+        {
+          "value": "dolphin",
+          "correct": false
+        },
+        {
+          "value": "wolf",
+          "correct": false
+        }
       ]
     },
     {
@@ -127,7 +292,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "Löwe", "correct": false }, { "value": "Wolf", "correct": false }, { "value": "Hirsch", "correct": true }
+        {
+          "value": "Fuchs",
+          "correct": false
+        },
+        {
+          "value": "Hirsch",
+          "correct": true
+        },
+        {
+          "value": "Bär",
+          "correct": false
+        }
       ]
     },
     {
@@ -135,7 +311,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "giraffe", "correct": true }, { "value": "fox", "correct": false }, { "value": "bear", "correct": false }
+        {
+          "value": "lion",
+          "correct": false
+        },
+        {
+          "value": "giraffe",
+          "correct": true
+        },
+        {
+          "value": "fox",
+          "correct": false
+        }
       ]
     },
     {
@@ -143,7 +330,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "Zebra", "correct": false }, { "value": "Giraffe", "correct": true }, { "value": "Bär", "correct": false }
+        {
+          "value": "Giraffe",
+          "correct": true
+        },
+        {
+          "value": "Löwe",
+          "correct": false
+        },
+        {
+          "value": "Wolf",
+          "correct": false
+        }
       ]
     },
     {
@@ -151,7 +349,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "zebra", "correct": true }, { "value": "elephant", "correct": false }, { "value": "wolf", "correct": false }
+        {
+          "value": "fox",
+          "correct": false
+        },
+        {
+          "value": "tiger",
+          "correct": false
+        },
+        {
+          "value": "zebra",
+          "correct": true
+        }
       ]
     },
     {
@@ -159,7 +368,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "Delfin", "correct": false }, { "value": "Löwe", "correct": false }, { "value": "Zebra", "correct": true }
+        {
+          "value": "Elefant",
+          "correct": false
+        },
+        {
+          "value": "Zebra",
+          "correct": true
+        },
+        {
+          "value": "Tiger",
+          "correct": false
+        }
       ]
     }
   ],

@@ -1,0 +1,185 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "lessons/data/de/Antike Bauwerke",
+    "en": "lessons/data/en/Ancient Buildings",
+    "es": "lessons/data/es/Edificios antiguos",
+    "fr": "lessons/data/fr/Bâtiments anciens",
+    "it": "lessons/data/it/Edifici antichi",
+    "pl": "lessons/data/pl/Starożytne budowle",
+    "pt": "lessons/data/pt/Edifícios antigos",
+    "uk": "lessons/data/uk/Стародавні споруди"
+  },
+  "titles": {
+    "de": "Antike Bauwerke",
+    "en": "Ancient Buildings",
+    "es": "Edificios antiguos",
+    "fr": "Bâtiments anciens",
+    "it": "Edifici antichi",
+    "pl": "Starożytne budowle",
+    "pt": "Edifícios antigos",
+    "uk": "Стародавні споруди"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/1280px-Colosseo_2020.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Colosseum in Rome",
+      "author": "FeaturedPics",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Arena",
+        "en": "arena",
+        "es": "arena",
+        "fr": "arène",
+        "it": "arena",
+        "pl": "arena",
+        "pt": "arena",
+        "uk": "арена"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/All_Gizah_Pyramids.jpg/1280px-All_Gizah_Pyramids.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Pyramids of Giza",
+      "author": "Ricardo Liberato",
+      "license": "CC BY-SA 2.0",
+      "translations": {
+        "de": "Pyramiden",
+        "en": "pyramids",
+        "es": "pirámides",
+        "fr": "pyramides",
+        "it": "piramidi",
+        "pl": "piramidy",
+        "pt": "pirâmides",
+        "uk": "піраміди"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/%CE%9D%CE%B1%CF%8C%CF%82_%CF%84%CE%BF%CF%85_%CE%97%CF%86%CE%B1%CE%AF%CF%83%CF%84%CE%BF%CF%85.jpg/500px-%CE%9D%CE%B1%CF%8C%CF%82_%CF%84%CE%BF%CF%85_%CE%97%CF%86%CE%B1%CE%AF%CF%83%CF%84%CE%BF%CF%85.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "photo_description": "Temple of Hephaestus in Athens",
+      "author": "Dionysisa303",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Tempel",
+        "en": "temple",
+        "es": "templo",
+        "fr": "temple",
+        "it": "tempio",
+        "pl": "świątynia",
+        "pt": "templo",
+        "uk": "храм"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Schloss_Neuschwanstein_2013.jpg/960px-Schloss_Neuschwanstein_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Neuschwanstein Castle",
+      "author": "Thomas Wolf",
+      "license": "CC BY-SA 3.0 DE",
+      "translations": {
+        "de": "Schloss",
+        "en": "castle",
+        "es": "castillo",
+        "fr": "château",
+        "it": "castello",
+        "pl": "zamek",
+        "pt": "castelo",
+        "uk": "замок"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Fortaleza_Ozama_RD_11_2017_6495.jpg/960px-Fortaleza_Ozama_RD_11_2017_6495.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Ozama Fortress in Santo Domingo",
+      "author": "Mariordo (Mario Roberto Durán Ortiz)",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Festung",
+        "en": "fortress",
+        "es": "fortaleza",
+        "fr": "forteresse",
+        "it": "fortezza",
+        "pl": "forteca",
+        "pt": "fortaleza",
+        "uk": "фортеця"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Pont_du_Gard_BLS.jpg/1920px-Pont_du_Gard_BLS.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Pont du Gard Roman aqueduct",
+      "author": "Benh LIEU SONG",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Aquädukt",
+        "en": "aqueduct",
+        "es": "acueducto",
+        "fr": "aqueduc",
+        "it": "acquedotto",
+        "pl": "akwedukt",
+        "pt": "aqueduto",
+        "uk": "акведук"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Heliopolis200501.JPG/500px-Heliopolis200501.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Ancient Egyptian obelisk",
+      "author": "Neithsabes",
+      "license": "CC0",
+      "translations": {
+        "de": "Obelisk",
+        "en": "obelisk",
+        "es": "obelisco",
+        "fr": "obélisque",
+        "it": "obelisco",
+        "pl": "obelisk",
+        "pt": "obelisco",
+        "uk": "обеліск"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Arc_de_Triomphe%2C_Paris_21_October_2010.jpg/960px-Arc_de_Triomphe%2C_Paris_21_October_2010.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Arc de Triomphe in Paris",
+      "author": "Jiuguang Wang",
+      "license": "CC BY-SA 2.0",
+      "translations": {
+        "de": "Bogen",
+        "en": "arch",
+        "es": "arco",
+        "fr": "arc",
+        "it": "arco",
+        "pl": "łuk",
+        "pt": "arco",
+        "uk": "арка"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Kiev_Pirogiv_windmills_060927.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "Windmills in Pyrohiv, Kyiv",
+      "author": "Kabinet",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Windmühlen",
+        "en": "windmills",
+        "es": "molinos de viento",
+        "fr": "moulins à vent",
+        "it": "mulini a vento",
+        "pl": "wiatraki",
+        "pt": "moinhos de vento",
+        "uk": "млини"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Trinity_Church_in_Zhovkva.jpg/500px-Trinity_Church_in_Zhovkva.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "photo_description": "Trinity Church in Zhovkva, Ukraine",
+      "author": "Jurij Skoblenko",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Kirche",
+        "en": "church",
+        "es": "iglesia",
+        "fr": "église",
+        "it": "chiesa",
+        "pl": "kościół",
+        "pt": "igreja",
+        "uk": "церква"
+      }
+    }
+  ]
+}

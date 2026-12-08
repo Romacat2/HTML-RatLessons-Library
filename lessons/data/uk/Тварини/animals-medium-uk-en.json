@@ -1,13 +1,24 @@
 {
-  "id": "lesson_1796299033114_2",
-  "title": "Animals (medium)",
+  "id": "lesson_4112320044408_9b359f",
+  "title": "Animals (medium) 🇬🇧",
   "exercises": [
     {
       "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Tursiops_truncatus_01.jpg/1280px-Tursiops_truncatus_01.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "giraffe", "correct": false }, { "value": "bear", "correct": false }, { "value": "dolphin", "correct": true }
+        {
+          "value": "deer",
+          "correct": false
+        },
+        {
+          "value": "dolphin",
+          "correct": true
+        },
+        {
+          "value": "bear",
+          "correct": false
+        }
       ]
     },
     {
@@ -15,7 +26,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "ведмідь", "correct": false }, { "value": "зебра", "correct": false }, { "value": "дельфін", "correct": true }
+        {
+          "value": "дельфін",
+          "correct": true
+        },
+        {
+          "value": "олень",
+          "correct": false
+        },
+        {
+          "value": "слон",
+          "correct": false
+        }
       ]
     },
     {
@@ -23,7 +45,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "elephant", "correct": true }, { "value": "fox", "correct": false }, { "value": "tiger", "correct": false }
+        {
+          "value": "elephant",
+          "correct": true
+        },
+        {
+          "value": "lion",
+          "correct": false
+        },
+        {
+          "value": "giraffe",
+          "correct": false
+        }
       ]
     },
     {
@@ -31,7 +64,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "олень", "correct": false }, { "value": "слон", "correct": true }, { "value": "жирафа", "correct": false }
+        {
+          "value": "лисиця",
+          "correct": false
+        },
+        {
+          "value": "лев",
+          "correct": false
+        },
+        {
+          "value": "слон",
+          "correct": true
+        }
       ]
     },
     {
@@ -39,7 +83,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "lion", "correct": true }, { "value": "dolphin", "correct": false }, { "value": "deer", "correct": false }
+        {
+          "value": "tiger",
+          "correct": false
+        },
+        {
+          "value": "lion",
+          "correct": true
+        },
+        {
+          "value": "giraffe",
+          "correct": false
+        }
       ]
     },
     {
@@ -47,7 +102,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "ведмідь", "correct": false }, { "value": "лев", "correct": true }, { "value": "тигр", "correct": false }
+        {
+          "value": "лев",
+          "correct": true
+        },
+        {
+          "value": "дельфін",
+          "correct": false
+        },
+        {
+          "value": "олень",
+          "correct": false
+        }
       ]
     },
     {
@@ -55,7 +121,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "tiger", "correct": true }, { "value": "giraffe", "correct": false }, { "value": "wolf", "correct": false }
+        {
+          "value": "tiger",
+          "correct": true
+        },
+        {
+          "value": "fox",
+          "correct": false
+        },
+        {
+          "value": "bear",
+          "correct": false
+        }
       ]
     },
     {
@@ -63,7 +140,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "олень", "correct": false }, { "value": "тигр", "correct": true }, { "value": "вовк", "correct": false }
+        {
+          "value": "тигр",
+          "correct": true
+        },
+        {
+          "value": "олень",
+          "correct": false
+        },
+        {
+          "value": "лисиця",
+          "correct": false
+        }
       ]
     },
     {
@@ -71,7 +159,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "tiger", "correct": false }, { "value": "fox", "correct": false }, { "value": "bear", "correct": true }
+        {
+          "value": "lion",
+          "correct": false
+        },
+        {
+          "value": "bear",
+          "correct": true
+        },
+        {
+          "value": "wolf",
+          "correct": false
+        }
       ]
     },
     {
@@ -79,7 +178,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "лев", "correct": false }, { "value": "тигр", "correct": false }, { "value": "ведмідь", "correct": true }
+        {
+          "value": "ведмідь",
+          "correct": true
+        },
+        {
+          "value": "лев",
+          "correct": false
+        },
+        {
+          "value": "жирафа",
+          "correct": false
+        }
       ]
     },
     {
@@ -87,7 +197,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "giraffe", "correct": false }, { "value": "tiger", "correct": false }, { "value": "wolf", "correct": true }
+        {
+          "value": "fox",
+          "correct": false
+        },
+        {
+          "value": "wolf",
+          "correct": true
+        },
+        {
+          "value": "elephant",
+          "correct": false
+        }
       ]
     },
     {
@@ -95,7 +216,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "дельфін", "correct": false }, { "value": "вовк", "correct": true }, { "value": "зебра", "correct": false }
+        {
+          "value": "слон",
+          "correct": false
+        },
+        {
+          "value": "лисиця",
+          "correct": false
+        },
+        {
+          "value": "вовк",
+          "correct": true
+        }
       ]
     },
     {
@@ -103,7 +235,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "wolf", "correct": false }, { "value": "fox", "correct": true }, { "value": "lion", "correct": false }
+        {
+          "value": "giraffe",
+          "correct": false
+        },
+        {
+          "value": "fox",
+          "correct": true
+        },
+        {
+          "value": "dolphin",
+          "correct": false
+        }
       ]
     },
     {
@@ -111,7 +254,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "тигр", "correct": false }, { "value": "лев", "correct": false }, { "value": "лисиця", "correct": true }
+        {
+          "value": "лисиця",
+          "correct": true
+        },
+        {
+          "value": "олень",
+          "correct": false
+        },
+        {
+          "value": "жирафа",
+          "correct": false
+        }
       ]
     },
     {
@@ -119,7 +273,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "deer", "correct": true }, { "value": "zebra", "correct": false }, { "value": "elephant", "correct": false }
+        {
+          "value": "lion",
+          "correct": false
+        },
+        {
+          "value": "deer",
+          "correct": true
+        },
+        {
+          "value": "elephant",
+          "correct": false
+        }
       ]
     },
     {
@@ -127,7 +292,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "лев", "correct": false }, { "value": "олень", "correct": true }, { "value": "слон", "correct": false }
+        {
+          "value": "жирафа",
+          "correct": false
+        },
+        {
+          "value": "олень",
+          "correct": true
+        },
+        {
+          "value": "вовк",
+          "correct": false
+        }
       ]
     },
     {
@@ -135,7 +311,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "zebra", "correct": false }, { "value": "giraffe", "correct": true }, { "value": "dolphin", "correct": false }
+        {
+          "value": "deer",
+          "correct": false
+        },
+        {
+          "value": "giraffe",
+          "correct": true
+        },
+        {
+          "value": "tiger",
+          "correct": false
+        }
       ]
     },
     {
@@ -143,7 +330,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "вовк", "correct": false }, { "value": "слон", "correct": false }, { "value": "жирафа", "correct": true }
+        {
+          "value": "жирафа",
+          "correct": true
+        },
+        {
+          "value": "ведмідь",
+          "correct": false
+        },
+        {
+          "value": "дельфін",
+          "correct": false
+        }
       ]
     },
     {
@@ -151,7 +349,18 @@
       "audio": false,
       "lang": null,
       "options": [
-        { "value": "dolphin", "correct": false }, { "value": "zebra", "correct": true }, { "value": "lion", "correct": false }
+        {
+          "value": "zebra",
+          "correct": true
+        },
+        {
+          "value": "deer",
+          "correct": false
+        },
+        {
+          "value": "dolphin",
+          "correct": false
+        }
       ]
     },
     {
@@ -159,7 +368,18 @@
       "audio": true,
       "lang": "en-us",
       "options": [
-        { "value": "слон", "correct": false }, { "value": "зебра", "correct": true }, { "value": "лисиця", "correct": false }
+        {
+          "value": "лисиця",
+          "correct": false
+        },
+        {
+          "value": "жирафа",
+          "correct": false
+        },
+        {
+          "value": "зебра",
+          "correct": true
+        }
       ]
     }
   ],

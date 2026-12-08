@@ -1,0 +1,185 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "lessons/data/de/Insekten",
+    "en": "lessons/data/en/Insects",
+    "es": "lessons/data/es/Insectos",
+    "fr": "lessons/data/fr/Insectes",
+    "it": "lessons/data/it/Insetti",
+    "pl": "lessons/data/pl/Owady",
+    "pt": "lessons/data/pt/Insetos",
+    "uk": "lessons/data/uk/Комахи"
+  },
+  "titles": {
+    "de": "Insekten",
+    "en": "Insects",
+    "es": "Insectos",
+    "fr": "Insectes",
+    "it": "Insetti",
+    "pl": "Owady",
+    "pt": "Insetos",
+    "uk": "Комахи"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/European_honey_bee_extracts_nectar.jpg/960px-European_honey_bee_extracts_nectar.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "European honey bee extracts nectar",
+      "author": "Severnjc",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Biene",
+        "en": "bee",
+        "es": "abeja",
+        "fr": "abeille",
+        "it": "ape",
+        "pl": "pszczoła",
+        "pt": "abelha",
+        "uk": "бджола"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Apatura_ilia_1.jpg/960px-Apatura_ilia_1.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Apatura ilia 1",
+      "author": "Heiko Blaeser",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Schmetterling",
+        "en": "butterfly",
+        "es": "mariposa",
+        "fr": "papillon",
+        "it": "farfalla",
+        "pl": "motyl",
+        "pt": "borboleta",
+        "uk": "метелик"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Formica_rufa2_mrowka_rudnica.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "Formica rufa2 mrowka rudnica",
+      "author": "M. Betley",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Ameise",
+        "en": "ant",
+        "es": "hormiga",
+        "fr": "fourmi",
+        "it": "formica",
+        "pl": "mrówka",
+        "pt": "formiga",
+        "uk": "мурашка"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Araneus_diadematus_%28Clerck%2C_1757%29.JPG/1280px-Araneus_diadematus_%28Clerck%2C_1757%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Araneus diadematus (Clerck, 1757)",
+      "author": "Michael Gäbler",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Spinne",
+        "en": "spider",
+        "es": "araña",
+        "fr": "araignée",
+        "it": "ragno",
+        "pl": "pająk",
+        "pt": "aranha",
+        "uk": "павук"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Ladybird.jpg/960px-Ladybird.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Ladybird",
+      "author": "Jon Sullivan",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Marienkäfer",
+        "en": "ladybug",
+        "es": "mariquita",
+        "fr": "coccinelle",
+        "it": "coccinella",
+        "pl": "biedronka",
+        "pt": "joaninha",
+        "uk": "сонечко"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Common_house_fly%2C_Musca_domestica.jpg/500px-Common_house_fly%2C_Musca_domestica.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "photo_description": "Common house fly, Musca domestica",
+      "author": "USDAgov",
+      "license": "CC BY 2.0",
+      "translations": {
+        "de": "Fliege",
+        "en": "fly",
+        "es": "mosca",
+        "fr": "mouche",
+        "it": "mosca",
+        "pl": "mucha",
+        "pt": "mosca",
+        "uk": "муха"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Mosquito_on_marigold_flower.JPG/1280px-Mosquito_on_marigold_flower.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Mosquito on marigold flower",
+      "author": "Abhishek727",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Mücke",
+        "en": "mosquito",
+        "es": "mosquito",
+        "fr": "moustique",
+        "it": "zanzara",
+        "pl": "komar",
+        "pt": "mosquito",
+        "uk": "комар"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Lucanus_barbarossa_hembra.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "Lucanus barbarossa hembra",
+      "author": "Naturalista",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Käfer",
+        "en": "beetle",
+        "es": "escarabajo",
+        "fr": "scarabée",
+        "it": "coleottero",
+        "pl": "chrząszcz",
+        "pt": "besouro",
+        "uk": "жук"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/On_the_wing_%28cropped%29.jpg/1920px-On_the_wing_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "On the wing (cropped)",
+      "author": "Paul Balfe",
+      "license": "CC BY 2.0",
+      "translations": {
+        "de": "Libelle",
+        "en": "dragonfly",
+        "es": "libélula",
+        "fr": "libellule",
+        "it": "libellula",
+        "pl": "ważka",
+        "pt": "libélula",
+        "uk": "бабка"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Brown_cricket0185.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "Brown cricket0185",
+      "author": "Onyxastra",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Heuschrecke",
+        "en": "grasshopper",
+        "es": "saltamontes",
+        "fr": "sauterelle",
+        "it": "cavalletta",
+        "pl": "konik polny",
+        "pt": "gafanhoto",
+        "uk": "коник-стрибунець"
+      }
+    }
+  ]
+}

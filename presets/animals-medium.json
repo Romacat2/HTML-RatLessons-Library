@@ -1,0 +1,185 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "lessons/data/de/Tiere",
+    "en": "lessons/data/en/Animals",
+    "es": "lessons/data/es/Animales",
+    "fr": "lessons/data/fr/Animaux",
+    "it": "lessons/data/it/Animali",
+    "pl": "lessons/data/pl/Zwierzęta",
+    "pt": "lessons/data/pt/Animais",
+    "uk": "lessons/data/uk/Тварини"
+  },
+  "titles": {
+    "de": "Tiere (mittel)",
+    "en": "Animals (medium)",
+    "es": "Animales (nivel intermedio)",
+    "fr": "Animaux (niveau intermédiaire)",
+    "it": "Animali (livello intermedio)",
+    "pl": "Zwierzęta (średni poziom)",
+    "pt": "Animais (nível intermédio)",
+    "uk": "Тварини (середній рівень)"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Tursiops_truncatus_01.jpg/1280px-Tursiops_truncatus_01.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Tursiops truncatus",
+      "author": "NASA",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Delfin",
+        "en": "dolphin",
+        "es": "delfín",
+        "fr": "dauphin",
+        "it": "delfino",
+        "pl": "delfin",
+        "pt": "golfinho",
+        "uk": "дельфін"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/African_Bush_Elephant.jpg/500px-African_Bush_Elephant.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "African Bush Elephant",
+      "author": "Muhammad Mahdi Karim",
+      "license": "GNU Free Documentation License",
+      "translations": {
+        "de": "Elefant",
+        "en": "elephant",
+        "es": "elefante",
+        "fr": "éléphant",
+        "it": "elefante",
+        "pl": "słoń",
+        "pt": "elefante",
+        "uk": "слон"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg/1280px-020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "The lion king Snyggve in the Serengeti",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Löwe",
+        "en": "lion",
+        "es": "león",
+        "fr": "lion",
+        "it": "leone",
+        "pl": "lew",
+        "pt": "leão",
+        "uk": "лев"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Bengal_tiger_%28Panthera_tigris_tigris%29_female_3_crop.jpg/1280px-Bengal_tiger_%28Panthera_tigris_tigris%29_female_3_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Bengal tiger",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Tiger",
+        "en": "tiger",
+        "es": "tigre",
+        "fr": "tigre",
+        "it": "tigre",
+        "pl": "tygrys",
+        "pt": "tigre",
+        "uk": "тигр"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2010-kodiak-bear-1.jpg/1280px-2010-kodiak-bear-1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Kodiak bear",
+      "author": "Yathin S Krishnappa",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Bär",
+        "en": "bear",
+        "es": "oso",
+        "fr": "ours",
+        "it": "orso",
+        "pl": "niedźwiedź",
+        "pt": "urso",
+        "uk": "ведмідь"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Eurasian_Wolf_in_Skansen_Zoo_1.jpg/1280px-Eurasian_Wolf_in_Skansen_Zoo_1.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Eurasian Wolf in Skansen Zoo",
+      "author": "Esquilo",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Wolf",
+        "en": "wolf",
+        "es": "lobo",
+        "fr": "loup",
+        "it": "lupo",
+        "pl": "wilk",
+        "pt": "lobo",
+        "uk": "вовк"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%284%C3%973%29.jpg/960px-Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%284%C3%973%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Portrait of a red fox",
+      "author": "ClaudiaTen",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Fuchs",
+        "en": "fox",
+        "es": "zorro",
+        "fr": "renard",
+        "it": "volpe",
+        "pl": "lis",
+        "pt": "raposa",
+        "uk": "лисиця"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Cervus_elaphus_LC0367.jpg/960px-Cervus_elaphus_LC0367.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Cervus elaphus",
+      "author": "Jörg Hempel",
+      "license": "CC BY-SA 3.0 DE",
+      "translations": {
+        "de": "Hirsch",
+        "en": "deer",
+        "es": "ciervo",
+        "fr": "cerf",
+        "it": "cervo",
+        "pl": "jeleń",
+        "pt": "veado",
+        "uk": "олень"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Giraffe_Mikumi_National_Park.jpg/960px-Giraffe_Mikumi_National_Park.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Giraffe, Mikumi National Park",
+      "author": "Muhammad Mahdi Karim",
+      "license": "GNU Free Documentation License",
+      "translations": {
+        "de": "Giraffe",
+        "en": "giraffe",
+        "es": "jirafa",
+        "fr": "girafe",
+        "it": "giraffa",
+        "pl": "żyrafa",
+        "pt": "girafa",
+        "uk": "жирафа"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Plains_Zebra_Equus_quagga_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "Plains Zebra Equus quagga",
+      "author": "Muhammad Mahdi Karim",
+      "license": "GNU Free Documentation License",
+      "translations": {
+        "de": "Zebra",
+        "en": "zebra",
+        "es": "cebra",
+        "fr": "zèbre",
+        "it": "zebra",
+        "pl": "zebra",
+        "pt": "zebra",
+        "uk": "зебра"
+      }
+    }
+  ]
+}

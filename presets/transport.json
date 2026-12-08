@@ -1,0 +1,185 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "lessons/data/de/Verkehrsmittel",
+    "en": "lessons/data/en/Transport",
+    "es": "lessons/data/es/Transporte",
+    "fr": "lessons/data/fr/Transports",
+    "it": "lessons/data/it/Trasporti",
+    "pl": "lessons/data/pl/Transport",
+    "pt": "lessons/data/pt/Transportes",
+    "uk": "lessons/data/uk/Транспорт"
+  },
+  "titles": {
+    "de": "Verkehrsmittel",
+    "en": "Transport",
+    "es": "Transporte",
+    "fr": "Transports",
+    "it": "Trasporti",
+    "pl": "Transport",
+    "pt": "Transportes",
+    "uk": "Транспорт"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/White_Toyota_Corolla_sedan_in_San_Jose_California_dllu.jpg/1280px-White_Toyota_Corolla_sedan_in_San_Jose_California_dllu.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "White Toyota Corolla sedan",
+      "author": "Daniel Lu",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Auto",
+        "en": "car",
+        "es": "coche",
+        "fr": "voiture",
+        "it": "automobile",
+        "pl": "samochód",
+        "pt": "carro",
+        "uk": "автомобіль"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/%28SGP-Singapore%29_SBS_Transit_SG3042Y_298_2024-12-23.jpg/1280px-%28SGP-Singapore%29_SBS_Transit_SG3042Y_298_2024-12-23.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "SBS Transit SG3042Y",
+      "author": "S5A-0043",
+      "license": "CC BY 4.0",
+      "translations": {
+        "de": "Bus",
+        "en": "bus",
+        "es": "autobús",
+        "fr": "bus",
+        "it": "autobus",
+        "pl": "autobus",
+        "pt": "autocarro",
+        "uk": "автобус"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/New_Zealand_DX_class_locomotive._%2824769239234%29.jpg/1280px-New_Zealand_DX_class_locomotive._%2824769239234%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "New Zealand DX class locomotive",
+      "author": "Bernard Spragg. NZ",
+      "license": "CC0 1.0",
+      "translations": {
+        "de": "Zug",
+        "en": "train",
+        "es": "tren",
+        "fr": "train",
+        "it": "treno",
+        "pl": "pociąg",
+        "pt": "comboio",
+        "uk": "потяг"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/United_Airlines_Boeing_777-200_Meulemans.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "United Airlines Boeing 777-200",
+      "author": "Jules Meulemans",
+      "license": "GNU Free Documentation License",
+      "translations": {
+        "de": "Flugzeug",
+        "en": "airplane",
+        "es": "avión",
+        "fr": "avion",
+        "it": "aereo",
+        "pl": "samolot",
+        "pt": "avião",
+        "uk": "літак"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/M%C3%A6rsk_Triple_E.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "Mærsk Triple E",
+      "author": "Igor Mak",
+      "license": "CC0 1.0",
+      "translations": {
+        "de": "Schiff",
+        "en": "ship",
+        "es": "barco",
+        "fr": "navire",
+        "it": "nave",
+        "pl": "statek",
+        "pt": "navio",
+        "uk": "корабель"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Left_side_of_Flying_Pigeon.jpg/1280px-Left_side_of_Flying_Pigeon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Flying Pigeon",
+      "author": "齐健",
+      "license": "CC BY 2.0",
+      "translations": {
+        "de": "Fahrrad",
+        "en": "bicycle",
+        "es": "bicicleta",
+        "fr": "vélo",
+        "it": "bicicletta",
+        "pl": "rower",
+        "pt": "bicicleta",
+        "uk": "велосипед"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Istockphoto-114285168-612x612.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photo_description": "Motorcycle",
+      "author": "Devanand.j",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Motorrad",
+        "en": "motorcycle",
+        "es": "motocicleta",
+        "fr": "moto",
+        "it": "motocicletta",
+        "pl": "motocykl",
+        "pt": "motociclo",
+        "uk": "мотоцикл"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/2000_Peterbilt_379.jpg/960px-2000_Peterbilt_379.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "2000 Peterbilt 379",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Lastwagen",
+        "en": "truck",
+        "es": "camión",
+        "fr": "camion",
+        "it": "camion",
+        "pl": "ciężarówka",
+        "pt": "camião",
+        "uk": "вантажівка"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/LAPD_Bell_206_Jetranger.jpg/960px-LAPD_Bell_206_Jetranger.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "photo_description": "LAPD Bell 206 Jetranger",
+      "author": "Mfield, Matthew Field",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Hubschrauber",
+        "en": "helicopter",
+        "es": "helicóptero",
+        "fr": "hélicoptère",
+        "it": "elicottero",
+        "pl": "helikopter",
+        "pt": "helicóptero",
+        "uk": "гелікоптер"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Tramway_Caen_1008_et_1022.jpg/1280px-Tramway_Caen_1008_et_1022.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo_description": "Tramway Caen 1008 et 1022",
+      "author": "Bmazerolles",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Straßenbahn",
+        "en": "tram",
+        "es": "tranvía",
+        "fr": "tramway",
+        "it": "tram",
+        "pl": "tramwaj",
+        "pt": "elétrico",
+        "uk": "трамвай"
+      }
+    }
+  ]
+}
