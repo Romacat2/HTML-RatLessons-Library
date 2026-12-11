@@ -1,5 +1,5 @@
 {
-  "id": "lesson_9670076920263_b25499",
+  "id": "lesson_1909569700116_b73131",
   "title": "Città 🇮🇹",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
+          "value": "marciapiede",
+          "correct": false
+        },
+        {
+          "value": "semaforo",
+          "correct": false
+        },
+        {
           "value": "ponte",
           "correct": true
-        },
-        {
-          "value": "parco",
-          "correct": false
-        },
-        {
-          "value": "attraversamento pedonale",
-          "correct": false
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "вулиця",
+          "value": "пішохідний перехід",
+          "correct": false
+        },
+        {
+          "value": "лавка",
           "correct": false
         },
         {
           "value": "міст",
           "correct": true
-        },
-        {
-          "value": "лавка",
-          "correct": false
         }
       ]
     },
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
+          "value": "ponte",
+          "correct": false
+        },
+        {
           "value": "strada",
           "correct": true
         },
         {
           "value": "fontana",
-          "correct": false
-        },
-        {
-          "value": "marciapiede",
           "correct": false
         }
       ]
@@ -65,16 +65,16 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "парк",
+          "correct": false
+        },
+        {
+          "value": "міст",
+          "correct": false
+        },
+        {
           "value": "вулиця",
           "correct": true
-        },
-        {
-          "value": "площа",
-          "correct": false
-        },
-        {
-          "value": "лавка",
-          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "parco",
+          "value": "fermata dell'autobus",
+          "correct": false
+        },
+        {
+          "value": "attraversamento pedonale",
           "correct": false
         },
         {
           "value": "semaforo",
           "correct": true
-        },
-        {
-          "value": "piazza",
-          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "світлофор",
-          "correct": true
-        },
-        {
-          "value": "парк",
+          "value": "тротуар",
           "correct": false
         },
         {
           "value": "пішохідний перехід",
           "correct": false
+        },
+        {
+          "value": "світлофор",
+          "correct": true
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "panchina",
-          "correct": true
-        },
-        {
-          "value": "piazza",
+          "value": "marciapiede",
           "correct": false
         },
         {
           "value": "fermata dell'autobus",
           "correct": false
+        },
+        {
+          "value": "panchina",
+          "correct": true
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "тротуар",
+          "correct": false
+        },
+        {
+          "value": "вулиця",
+          "correct": false
+        },
+        {
           "value": "лавка",
           "correct": true
-        },
-        {
-          "value": "площа",
-          "correct": false
-        },
-        {
-          "value": "пішохідний перехід",
-          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "attraversamento pedonale",
-          "correct": false
-        },
-        {
-          "value": "piazza",
-          "correct": false
-        },
-        {
           "value": "parco",
           "correct": true
+        },
+        {
+          "value": "fontana",
+          "correct": false
+        },
+        {
+          "value": "semaforo",
+          "correct": false
         }
       ]
     },
@@ -179,15 +179,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "вулиця",
-          "correct": false
-        },
-        {
           "value": "парк",
           "correct": true
         },
         {
-          "value": "фонтан",
+          "value": "вулиця",
+          "correct": false
+        },
+        {
+          "value": "пішохідний перехід",
           "correct": false
         }
       ]
@@ -198,11 +198,11 @@
       "lang": null,
       "options": [
         {
-          "value": "attraversamento pedonale",
+          "value": "panchina",
           "correct": false
         },
         {
-          "value": "piazza",
+          "value": "ponte",
           "correct": false
         },
         {
@@ -217,16 +217,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "лавка",
-          "correct": false
-        },
-        {
-          "value": "площа",
+          "value": "парк",
           "correct": false
         },
         {
           "value": "фонтан",
           "correct": true
+        },
+        {
+          "value": "автобусна зупинка",
+          "correct": false
         }
       ]
     },
@@ -240,11 +240,11 @@
           "correct": true
         },
         {
-          "value": "piazza",
+          "value": "strada",
           "correct": false
         },
         {
-          "value": "semaforo",
+          "value": "parco",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "світлофор",
+          "value": "міст",
+          "correct": false
+        },
+        {
+          "value": "тротуар",
           "correct": false
         },
         {
           "value": "пішохідний перехід",
           "correct": true
-        },
-        {
-          "value": "парк",
-          "correct": false
         }
       ]
     },
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "panchina",
-          "correct": false
-        },
-        {
           "value": "marciapiede",
           "correct": true
         },
         {
-          "value": "fontana",
+          "value": "fermata dell'autobus",
+          "correct": false
+        },
+        {
+          "value": "parco",
           "correct": false
         }
       ]
@@ -297,11 +297,11 @@
           "correct": true
         },
         {
-          "value": "міст",
+          "value": "площа",
           "correct": false
         },
         {
-          "value": "лавка",
+          "value": "пішохідний перехід",
           "correct": false
         }
       ]
@@ -312,7 +312,7 @@
       "lang": null,
       "options": [
         {
-          "value": "marciapiede",
+          "value": "fermata dell'autobus",
           "correct": false
         },
         {
@@ -320,7 +320,7 @@
           "correct": true
         },
         {
-          "value": "panchina",
+          "value": "ponte",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "площа",
+          "correct": true
+        },
+        {
           "value": "парк",
           "correct": false
         },
         {
-          "value": "лавка",
+          "value": "автобусна зупинка",
           "correct": false
-        },
-        {
-          "value": "площа",
-          "correct": true
         }
       ]
     },
@@ -354,11 +354,11 @@
           "correct": true
         },
         {
-          "value": "attraversamento pedonale",
+          "value": "piazza",
           "correct": false
         },
         {
-          "value": "parco",
+          "value": "panchina",
           "correct": false
         }
       ]
@@ -377,7 +377,7 @@
           "correct": true
         },
         {
-          "value": "світлофор",
+          "value": "лавка",
           "correct": false
         }
       ]

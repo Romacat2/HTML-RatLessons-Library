@@ -1,5 +1,5 @@
 {
-  "id": "lesson_8138961409649_a92e65",
+  "id": "lesson_9690656103150_c1d019",
   "title": "Bathroom 🇬🇧",
   "exercises": [
     {
@@ -12,12 +12,12 @@
           "correct": false
         },
         {
-          "value": "toilet paper",
-          "correct": true
-        },
-        {
           "value": "soap",
           "correct": false
+        },
+        {
+          "value": "toilet paper",
+          "correct": true
         }
       ]
     },
@@ -27,15 +27,15 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Waschbecken",
-          "correct": false
-        },
-        {
           "value": "Toilettenpapier",
           "correct": true
         },
         {
-          "value": "Shampoo",
+          "value": "Seife",
+          "correct": false
+        },
+        {
+          "value": "Zahnbürste",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "shower",
-          "correct": false
-        },
-        {
-          "value": "shampoo",
+          "value": "sink",
           "correct": false
         },
         {
           "value": "towel",
           "correct": true
+        },
+        {
+          "value": "toilet paper",
+          "correct": false
         }
       ]
     },
@@ -65,15 +65,15 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Kamm",
-          "correct": false
-        },
-        {
           "value": "Handtuch",
           "correct": true
         },
         {
-          "value": "Toilette",
+          "value": "Badewanne",
+          "correct": false
+        },
+        {
+          "value": "Waschbecken",
           "correct": false
         }
       ]
@@ -84,7 +84,7 @@
       "lang": null,
       "options": [
         {
-          "value": "toilet paper",
+          "value": "sink",
           "correct": false
         },
         {
@@ -92,7 +92,7 @@
           "correct": true
         },
         {
-          "value": "shampoo",
+          "value": "bathtub",
           "correct": false
         }
       ]
@@ -103,16 +103,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Toilette",
+          "value": "Shampoo",
+          "correct": false
+        },
+        {
+          "value": "Waschbecken",
           "correct": false
         },
         {
           "value": "Seife",
           "correct": true
-        },
-        {
-          "value": "Kamm",
-          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "toilet paper",
-          "correct": false
+          "value": "toothbrush",
+          "correct": true
         },
         {
           "value": "toilet",
           "correct": false
         },
         {
-          "value": "toothbrush",
-          "correct": true
+          "value": "toilet paper",
+          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Handtuch",
-          "correct": false
-        },
-        {
-          "value": "Seife",
-          "correct": false
-        },
-        {
           "value": "Zahnbürste",
           "correct": true
+        },
+        {
+          "value": "Toilettenpapier",
+          "correct": false
+        },
+        {
+          "value": "Handtuch",
+          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "shower",
-          "correct": false
-        },
-        {
-          "value": "toilet",
+          "value": "soap",
           "correct": false
         },
         {
           "value": "sink",
           "correct": true
+        },
+        {
+          "value": "bathtub",
+          "correct": false
         }
       ]
     },
@@ -179,7 +179,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Kamm",
+          "value": "Seife",
           "correct": false
         },
         {
@@ -187,7 +187,7 @@
           "correct": true
         },
         {
-          "value": "Dusche",
+          "value": "Toilettenpapier",
           "correct": false
         }
       ]
@@ -202,11 +202,11 @@
           "correct": true
         },
         {
-          "value": "shower",
+          "value": "soap",
           "correct": false
         },
         {
-          "value": "toilet paper",
+          "value": "shampoo",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Kamm",
-          "correct": false
-        },
-        {
-          "value": "Waschbecken",
-          "correct": false
-        },
-        {
           "value": "Badewanne",
           "correct": true
+        },
+        {
+          "value": "Shampoo",
+          "correct": false
+        },
+        {
+          "value": "Dusche",
+          "correct": false
         }
       ]
     },
@@ -236,11 +236,11 @@
       "lang": null,
       "options": [
         {
-          "value": "toilet",
+          "value": "toilet paper",
           "correct": false
         },
         {
-          "value": "shampoo",
+          "value": "soap",
           "correct": false
         },
         {
@@ -255,7 +255,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Waschbecken",
+          "value": "Seife",
           "correct": false
         },
         {
@@ -263,7 +263,7 @@
           "correct": true
         },
         {
-          "value": "Handtuch",
+          "value": "Toilette",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "towel",
-          "correct": false
-        },
-        {
-          "value": "shower",
+          "value": "bathtub",
           "correct": false
         },
         {
           "value": "toilet",
           "correct": true
+        },
+        {
+          "value": "shampoo",
+          "correct": false
         }
       ]
     },
@@ -293,7 +293,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Handtuch",
+          "value": "Shampoo",
           "correct": false
         },
         {
@@ -301,7 +301,7 @@
           "correct": true
         },
         {
-          "value": "Waschbecken",
+          "value": "Toilettenpapier",
           "correct": false
         }
       ]
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
+          "value": "shower",
+          "correct": false
+        },
+        {
+          "value": "comb",
+          "correct": false
+        },
+        {
           "value": "shampoo",
           "correct": true
-        },
-        {
-          "value": "towel",
-          "correct": false
-        },
-        {
-          "value": "toothbrush",
-          "correct": false
         }
       ]
     },
@@ -331,12 +331,12 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Shampoo",
-          "correct": true
-        },
-        {
           "value": "Badewanne",
           "correct": false
+        },
+        {
+          "value": "Shampoo",
+          "correct": true
         },
         {
           "value": "Toilettenpapier",
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "shower",
+          "value": "toothbrush",
+          "correct": false
+        },
+        {
+          "value": "shampoo",
           "correct": false
         },
         {
           "value": "comb",
           "correct": true
-        },
-        {
-          "value": "sink",
-          "correct": false
         }
       ]
     },
@@ -369,7 +369,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Shampoo",
+          "value": "Zahnbürste",
           "correct": false
         },
         {
@@ -377,7 +377,7 @@
           "correct": true
         },
         {
-          "value": "Zahnbürste",
+          "value": "Seife",
           "correct": false
         }
       ]

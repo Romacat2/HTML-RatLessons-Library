@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4372251157301_64a61e",
+  "id": "lesson_4359597681245_008969",
   "title": "Verkehrsmittel 🇩🇪",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Hubschrauber",
+          "correct": false
+        },
+        {
+          "value": "Schiff",
+          "correct": false
+        },
+        {
           "value": "Auto",
           "correct": true
-        },
-        {
-          "value": "Fahrrad",
-          "correct": false
-        },
-        {
-          "value": "Zug",
-          "correct": false
         }
       ]
     },
@@ -27,7 +27,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "корабель",
+          "value": "літак",
           "correct": false
         },
         {
@@ -35,7 +35,7 @@
           "correct": true
         },
         {
-          "value": "вантажівка",
+          "value": "автобус",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Straßenbahn",
-          "correct": false
-        },
-        {
-          "value": "Lastwagen",
-          "correct": false
-        },
-        {
           "value": "Bus",
           "correct": true
+        },
+        {
+          "value": "Fahrrad",
+          "correct": false
+        },
+        {
+          "value": "Motorrad",
+          "correct": false
         }
       ]
     },
@@ -65,15 +65,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "гелікоптер",
-          "correct": false
-        },
-        {
           "value": "автобус",
           "correct": true
         },
         {
           "value": "літак",
+          "correct": false
+        },
+        {
+          "value": "автомобіль",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Lastwagen",
+          "value": "Auto",
+          "correct": false
+        },
+        {
+          "value": "Fahrrad",
           "correct": false
         },
         {
           "value": "Zug",
           "correct": true
-        },
-        {
-          "value": "Auto",
-          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "корабель",
-          "correct": false
-        },
-        {
-          "value": "автомобіль",
+          "value": "мотоцикл",
           "correct": false
         },
         {
           "value": "потяг",
           "correct": true
+        },
+        {
+          "value": "трамвай",
+          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Motorrad",
+          "value": "Flugzeug",
+          "correct": true
+        },
+        {
+          "value": "Schiff",
           "correct": false
         },
         {
           "value": "Fahrrad",
           "correct": false
-        },
-        {
-          "value": "Flugzeug",
-          "correct": true
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "гелікоптер",
+          "correct": false
+        },
+        {
+          "value": "потяг",
+          "correct": false
+        },
+        {
           "value": "літак",
           "correct": true
-        },
-        {
-          "value": "трамвай",
-          "correct": false
-        },
-        {
-          "value": "автомобіль",
-          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Bus",
+          "value": "Schiff",
+          "correct": true
+        },
+        {
+          "value": "Hubschrauber",
           "correct": false
         },
         {
           "value": "Lastwagen",
           "correct": false
-        },
-        {
-          "value": "Schiff",
-          "correct": true
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "потяг",
-          "correct": false
-        },
-        {
-          "value": "літак",
+          "value": "автобус",
           "correct": false
         },
         {
           "value": "корабель",
           "correct": true
+        },
+        {
+          "value": "літак",
+          "correct": false
         }
       ]
     },
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Motorrad",
-          "correct": false
-        },
-        {
           "value": "Fahrrad",
           "correct": true
         },
         {
-          "value": "Lastwagen",
+          "value": "Auto",
+          "correct": false
+        },
+        {
+          "value": "Flugzeug",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "автобус",
+          "correct": false
+        },
+        {
+          "value": "мотоцикл",
+          "correct": false
+        },
+        {
           "value": "велосипед",
           "correct": true
-        },
-        {
-          "value": "гелікоптер",
-          "correct": false
-        },
-        {
-          "value": "корабель",
-          "correct": false
         }
       ]
     },
@@ -236,11 +236,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Lastwagen",
+          "value": "Fahrrad",
           "correct": false
         },
         {
-          "value": "Fahrrad",
+          "value": "Flugzeug",
           "correct": false
         },
         {
@@ -259,12 +259,12 @@
           "correct": false
         },
         {
-          "value": "корабель",
-          "correct": false
-        },
-        {
           "value": "мотоцикл",
           "correct": true
+        },
+        {
+          "value": "вантажівка",
+          "correct": false
         }
       ]
     },
@@ -278,11 +278,11 @@
           "correct": true
         },
         {
-          "value": "Auto",
+          "value": "Zug",
           "correct": false
         },
         {
-          "value": "Schiff",
+          "value": "Bus",
           "correct": false
         }
       ]
@@ -293,7 +293,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "трамвай",
+          "value": "потяг",
           "correct": false
         },
         {
@@ -312,7 +312,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Fahrrad",
+          "value": "Auto",
           "correct": false
         },
         {
@@ -320,7 +320,7 @@
           "correct": true
         },
         {
-          "value": "Lastwagen",
+          "value": "Schiff",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "велосипед",
+          "correct": false
+        },
+        {
+          "value": "автобус",
+          "correct": false
+        },
+        {
           "value": "гелікоптер",
           "correct": true
-        },
-        {
-          "value": "потяг",
-          "correct": false
-        },
-        {
-          "value": "літак",
-          "correct": false
         }
       ]
     },
@@ -350,15 +350,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Lastwagen",
-          "correct": false
-        },
-        {
           "value": "Straßenbahn",
           "correct": true
         },
         {
           "value": "Hubschrauber",
+          "correct": false
+        },
+        {
+          "value": "Lastwagen",
           "correct": false
         }
       ]
@@ -369,16 +369,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "вантажівка",
+          "correct": false
+        },
+        {
+          "value": "мотоцикл",
+          "correct": false
+        },
+        {
           "value": "трамвай",
           "correct": true
-        },
-        {
-          "value": "автомобіль",
-          "correct": false
-        },
-        {
-          "value": "потяг",
-          "correct": false
         }
       ]
     }

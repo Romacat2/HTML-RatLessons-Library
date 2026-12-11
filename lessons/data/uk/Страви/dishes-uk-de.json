@@ -1,5 +1,5 @@
 {
-  "id": "lesson_3851030603713_9c94c7",
+  "id": "lesson_8884719530357_f0e2ed",
   "title": "Gerichte 🇩🇪",
   "exercises": [
     {
@@ -8,11 +8,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Sushi",
+          "value": "Suppe",
           "correct": false
         },
         {
-          "value": "Omelett",
+          "value": "Salat",
           "correct": false
         },
         {
@@ -27,16 +27,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "суп",
+          "value": "піца",
+          "correct": true
+        },
+        {
+          "value": "смажена картопля",
           "correct": false
         },
         {
           "value": "паста",
           "correct": false
-        },
-        {
-          "value": "піца",
-          "correct": true
         }
       ]
     },
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Omelett",
+          "correct": false
+        },
+        {
           "value": "Suppe",
           "correct": true
         },
         {
-          "value": "Sandwich",
-          "correct": false
-        },
-        {
-          "value": "Bratkartoffeln",
+          "value": "Pizza",
           "correct": false
         }
       ]
@@ -65,16 +65,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "смажена картопля",
-          "correct": false
-        },
-        {
-          "value": "суші",
+          "value": "гамбургер",
           "correct": false
         },
         {
           "value": "суп",
           "correct": true
+        },
+        {
+          "value": "салат",
+          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Sandwich",
-          "correct": true
-        },
-        {
-          "value": "Pfannkuchen",
+          "value": "Burger",
           "correct": false
         },
         {
           "value": "Sushi",
           "correct": false
+        },
+        {
+          "value": "Sandwich",
+          "correct": true
         }
       ]
     },
@@ -103,15 +103,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "суп",
+          "correct": false
+        },
+        {
           "value": "бутерброд",
           "correct": true
         },
         {
-          "value": "суші",
-          "correct": false
-        },
-        {
-          "value": "гамбургер",
+          "value": "смажена картопля",
           "correct": false
         }
       ]
@@ -126,11 +126,11 @@
           "correct": true
         },
         {
-          "value": "Bratkartoffeln",
+          "value": "Suppe",
           "correct": false
         },
         {
-          "value": "Omelett",
+          "value": "Pasta",
           "correct": false
         }
       ]
@@ -141,16 +141,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "салат",
-          "correct": true
-        },
-        {
           "value": "бутерброд",
           "correct": false
         },
         {
-          "value": "паста",
+          "value": "гамбургер",
           "correct": false
+        },
+        {
+          "value": "салат",
+          "correct": true
         }
       ]
     },
@@ -168,7 +168,7 @@
           "correct": false
         },
         {
-          "value": "Suppe",
+          "value": "Sandwich",
           "correct": false
         }
       ]
@@ -179,11 +179,11 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "омлет",
+          "value": "бутерброд",
           "correct": false
         },
         {
-          "value": "смажена картопля",
+          "value": "салат",
           "correct": false
         },
         {
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Sandwich",
+          "correct": false
+        },
+        {
           "value": "Pfannkuchen",
           "correct": true
         },
         {
-          "value": "Bratkartoffeln",
-          "correct": false
-        },
-        {
-          "value": "Salat",
+          "value": "Pasta",
           "correct": false
         }
       ]
@@ -217,15 +217,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "піца",
+          "correct": false
+        },
+        {
           "value": "млинці",
           "correct": true
         },
         {
-          "value": "бутерброд",
-          "correct": false
-        },
-        {
-          "value": "суп",
+          "value": "суші",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Sandwich",
+          "value": "Sushi",
+          "correct": false
+        },
+        {
+          "value": "Burger",
           "correct": false
         },
         {
           "value": "Omelett",
           "correct": true
-        },
-        {
-          "value": "Pasta",
-          "correct": false
         }
       ]
     },
@@ -259,11 +259,11 @@
           "correct": true
         },
         {
-          "value": "млинці",
+          "value": "гамбургер",
           "correct": false
         },
         {
-          "value": "салат",
+          "value": "смажена картопля",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Suppe",
+          "correct": false
+        },
+        {
+          "value": "Sandwich",
+          "correct": false
+        },
+        {
           "value": "Sushi",
           "correct": true
-        },
-        {
-          "value": "Pfannkuchen",
-          "correct": false
-        },
-        {
-          "value": "Pasta",
-          "correct": false
         }
       ]
     },
@@ -293,15 +293,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "омлет",
+          "correct": false
+        },
+        {
           "value": "суші",
           "correct": true
         },
         {
-          "value": "смажена картопля",
-          "correct": false
-        },
-        {
-          "value": "омлет",
+          "value": "паста",
           "correct": false
         }
       ]
@@ -316,12 +316,12 @@
           "correct": false
         },
         {
-          "value": "Burger",
-          "correct": true
+          "value": "Salat",
+          "correct": false
         },
         {
-          "value": "Sandwich",
-          "correct": false
+          "value": "Burger",
+          "correct": true
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "паста",
-          "correct": false
-        },
-        {
-          "value": "омлет",
+          "value": "салат",
           "correct": false
         },
         {
           "value": "гамбургер",
           "correct": true
+        },
+        {
+          "value": "суп",
+          "correct": false
         }
       ]
     },
@@ -350,11 +350,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Sandwich",
+          "value": "Pasta",
           "correct": false
         },
         {
-          "value": "Burger",
+          "value": "Suppe",
           "correct": false
         },
         {
@@ -369,16 +369,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "салат",
+          "value": "гамбургер",
+          "correct": false
+        },
+        {
+          "value": "суші",
           "correct": false
         },
         {
           "value": "смажена картопля",
           "correct": true
-        },
-        {
-          "value": "гамбургер",
-          "correct": false
         }
       ]
     }

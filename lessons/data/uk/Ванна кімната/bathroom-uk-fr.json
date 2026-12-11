@@ -1,5 +1,5 @@
 {
-  "id": "lesson_1561649093681_6844ae",
+  "id": "lesson_4852718673676_e39af8",
   "title": "Salle de bain 🇫🇷",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "savon",
-          "correct": false
-        },
-        {
-          "value": "lavabo",
-          "correct": false
-        },
-        {
           "value": "papier toilette",
           "correct": true
+        },
+        {
+          "value": "serviette",
+          "correct": false
+        },
+        {
+          "value": "brosse à dents",
+          "correct": false
         }
       ]
     },
@@ -27,15 +27,15 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "рушник",
+          "correct": false
+        },
+        {
           "value": "туалетний папір",
           "correct": true
         },
         {
-          "value": "ванна",
-          "correct": false
-        },
-        {
-          "value": "рушник",
+          "value": "зубна щітка",
           "correct": false
         }
       ]
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
+          "value": "papier toilette",
+          "correct": false
+        },
+        {
           "value": "serviette",
           "correct": true
         },
         {
           "value": "toilettes",
-          "correct": false
-        },
-        {
-          "value": "lavabo",
           "correct": false
         }
       ]
@@ -65,15 +65,15 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "туалетний папір",
+          "correct": false
+        },
+        {
           "value": "рушник",
           "correct": true
         },
         {
-          "value": "шампунь",
-          "correct": false
-        },
-        {
-          "value": "мило",
+          "value": "раковина",
           "correct": false
         }
       ]
@@ -84,12 +84,12 @@
       "lang": null,
       "options": [
         {
-          "value": "savon",
-          "correct": true
+          "value": "papier toilette",
+          "correct": false
         },
         {
-          "value": "lavabo",
-          "correct": false
+          "value": "savon",
+          "correct": true
         },
         {
           "value": "brosse à dents",
@@ -103,16 +103,16 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "раковина",
+          "correct": false
+        },
+        {
+          "value": "туалетний папір",
+          "correct": false
+        },
+        {
           "value": "мило",
           "correct": true
-        },
-        {
-          "value": "зубна щітка",
-          "correct": false
-        },
-        {
-          "value": "душ",
-          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "shampoing",
-          "correct": false
-        },
-        {
-          "value": "savon",
+          "value": "papier toilette",
           "correct": false
         },
         {
           "value": "brosse à dents",
           "correct": true
+        },
+        {
+          "value": "douche",
+          "correct": false
         }
       ]
     },
@@ -141,15 +141,15 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "ванна",
-          "correct": false
-        },
-        {
           "value": "зубна щітка",
           "correct": true
         },
         {
-          "value": "шампунь",
+          "value": "раковина",
+          "correct": false
+        },
+        {
+          "value": "мило",
           "correct": false
         }
       ]
@@ -160,7 +160,7 @@
       "lang": null,
       "options": [
         {
-          "value": "savon",
+          "value": "toilettes",
           "correct": false
         },
         {
@@ -168,7 +168,7 @@
           "correct": true
         },
         {
-          "value": "toilettes",
+          "value": "savon",
           "correct": false
         }
       ]
@@ -183,11 +183,11 @@
           "correct": true
         },
         {
-          "value": "унітаз",
+          "value": "рушник",
           "correct": false
         },
         {
-          "value": "душ",
+          "value": "унітаз",
           "correct": false
         }
       ]
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
-          "value": "peigne",
-          "correct": false
-        },
-        {
           "value": "baignoire",
           "correct": true
         },
         {
           "value": "papier toilette",
+          "correct": false
+        },
+        {
+          "value": "savon",
           "correct": false
         }
       ]
@@ -217,12 +217,12 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "гребінець",
-          "correct": false
-        },
-        {
           "value": "ванна",
           "correct": true
+        },
+        {
+          "value": "гребінець",
+          "correct": false
         },
         {
           "value": "мило",
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
-          "value": "toilettes",
-          "correct": false
-        },
-        {
           "value": "douche",
           "correct": true
         },
         {
-          "value": "savon",
+          "value": "peigne",
+          "correct": false
+        },
+        {
+          "value": "baignoire",
           "correct": false
         }
       ]
@@ -255,11 +255,11 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "рушник",
+          "value": "шампунь",
           "correct": false
         },
         {
-          "value": "ванна",
+          "value": "туалетний папір",
           "correct": false
         },
         {
@@ -274,7 +274,7 @@
       "lang": null,
       "options": [
         {
-          "value": "savon",
+          "value": "papier toilette",
           "correct": false
         },
         {
@@ -282,7 +282,7 @@
           "correct": true
         },
         {
-          "value": "douche",
+          "value": "shampoing",
           "correct": false
         }
       ]
@@ -293,7 +293,7 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "раковина",
+          "value": "душ",
           "correct": false
         },
         {
@@ -301,7 +301,7 @@
           "correct": true
         },
         {
-          "value": "шампунь",
+          "value": "туалетний папір",
           "correct": false
         }
       ]
@@ -312,11 +312,11 @@
       "lang": null,
       "options": [
         {
-          "value": "toilettes",
+          "value": "papier toilette",
           "correct": false
         },
         {
-          "value": "papier toilette",
+          "value": "peigne",
           "correct": false
         },
         {
@@ -331,16 +331,16 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "зубна щітка",
+          "correct": false
+        },
+        {
+          "value": "унітаз",
+          "correct": false
+        },
+        {
           "value": "шампунь",
           "correct": true
-        },
-        {
-          "value": "рушник",
-          "correct": false
-        },
-        {
-          "value": "раковина",
-          "correct": false
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "serviette",
-          "correct": false
-        },
-        {
-          "value": "brosse à dents",
+          "value": "toilettes",
           "correct": false
         },
         {
           "value": "peigne",
           "correct": true
+        },
+        {
+          "value": "savon",
+          "correct": false
         }
       ]
     },
@@ -369,11 +369,11 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "рушник",
+          "value": "зубна щітка",
           "correct": false
         },
         {
-          "value": "душ",
+          "value": "раковина",
           "correct": false
         },
         {

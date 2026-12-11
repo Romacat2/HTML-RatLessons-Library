@@ -1,5 +1,5 @@
 {
-  "id": "lesson_1891144267783_b56b05",
+  "id": "lesson_8996272992939_bf87c8",
   "title": "Plantes 🇫🇷",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
+          "value": "fleur",
+          "correct": false
+        },
+        {
           "value": "arbre",
           "correct": true
         },
         {
-          "value": "racine",
-          "correct": false
-        },
-        {
-          "value": "champignon",
+          "value": "herbe",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "leaf",
+          "correct": false
+        },
+        {
+          "value": "root",
+          "correct": false
+        },
+        {
           "value": "tree",
           "correct": true
-        },
-        {
-          "value": "grass",
-          "correct": false
-        },
-        {
-          "value": "forest",
-          "correct": false
         }
       ]
     },
@@ -50,11 +50,11 @@
           "correct": true
         },
         {
-          "value": "arbre",
+          "value": "feuille",
           "correct": false
         },
         {
-          "value": "forêt",
+          "value": "racine",
           "correct": false
         }
       ]
@@ -65,16 +65,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "grass",
+          "value": "bush",
+          "correct": false
+        },
+        {
+          "value": "leaf",
           "correct": false
         },
         {
           "value": "flower",
           "correct": true
-        },
-        {
-          "value": "leaf",
-          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
+          "value": "forêt",
+          "correct": false
+        },
+        {
+          "value": "buisson",
+          "correct": false
+        },
+        {
           "value": "herbe",
           "correct": true
-        },
-        {
-          "value": "branche",
-          "correct": false
-        },
-        {
-          "value": "fleur",
-          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "flower",
+          "correct": false
+        },
+        {
+          "value": "mushroom",
+          "correct": false
+        },
+        {
           "value": "grass",
           "correct": true
-        },
-        {
-          "value": "leaf",
-          "correct": false
-        },
-        {
-          "value": "root",
-          "correct": false
         }
       ]
     },
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
+          "value": "graine",
+          "correct": false
+        },
+        {
           "value": "feuille",
           "correct": true
         },
         {
-          "value": "forêt",
-          "correct": false
-        },
-        {
-          "value": "herbe",
+          "value": "arbre",
           "correct": false
         }
       ]
@@ -141,15 +141,15 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "forest",
-          "correct": false
-        },
-        {
           "value": "leaf",
           "correct": true
         },
         {
-          "value": "seed",
+          "value": "tree",
+          "correct": false
+        },
+        {
+          "value": "bush",
           "correct": false
         }
       ]
@@ -160,11 +160,11 @@
       "lang": null,
       "options": [
         {
-          "value": "herbe",
+          "value": "forêt",
           "correct": false
         },
         {
-          "value": "forêt",
+          "value": "feuille",
           "correct": false
         },
         {
@@ -179,7 +179,7 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "branch",
+          "value": "grass",
           "correct": false
         },
         {
@@ -187,7 +187,7 @@
           "correct": true
         },
         {
-          "value": "flower",
+          "value": "leaf",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "champignon",
-          "correct": false
-        },
-        {
-          "value": "feuille",
+          "value": "branche",
           "correct": false
         },
         {
           "value": "buisson",
           "correct": true
+        },
+        {
+          "value": "graine",
+          "correct": false
         }
       ]
     },
@@ -217,15 +217,15 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "seed",
-          "correct": false
-        },
-        {
           "value": "bush",
           "correct": true
         },
         {
           "value": "branch",
+          "correct": false
+        },
+        {
+          "value": "seed",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "branche",
-          "correct": false
-        },
-        {
-          "value": "herbe",
+          "value": "buisson",
           "correct": false
         },
         {
           "value": "racine",
           "correct": true
+        },
+        {
+          "value": "arbre",
+          "correct": false
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "leaf",
+          "value": "branch",
+          "correct": false
+        },
+        {
+          "value": "grass",
           "correct": false
         },
         {
           "value": "root",
           "correct": true
-        },
-        {
-          "value": "seed",
-          "correct": false
         }
       ]
     },
@@ -274,7 +274,7 @@
       "lang": null,
       "options": [
         {
-          "value": "forêt",
+          "value": "fleur",
           "correct": false
         },
         {
@@ -282,7 +282,7 @@
           "correct": true
         },
         {
-          "value": "fleur",
+          "value": "branche",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "grass",
-          "correct": false
-        },
-        {
-          "value": "leaf",
+          "value": "tree",
           "correct": false
         },
         {
           "value": "seed",
           "correct": true
+        },
+        {
+          "value": "branch",
+          "correct": false
         }
       ]
     },
@@ -316,12 +316,12 @@
           "correct": false
         },
         {
-          "value": "feuille",
-          "correct": false
-        },
-        {
           "value": "branche",
           "correct": true
+        },
+        {
+          "value": "arbre",
+          "correct": false
         }
       ]
     },
@@ -331,15 +331,15 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "flower",
-          "correct": false
-        },
-        {
           "value": "branch",
           "correct": true
         },
         {
-          "value": "seed",
+          "value": "root",
+          "correct": false
+        },
+        {
+          "value": "tree",
           "correct": false
         }
       ]
@@ -354,12 +354,12 @@
           "correct": false
         },
         {
-          "value": "forêt",
-          "correct": true
+          "value": "graine",
+          "correct": false
         },
         {
-          "value": "feuille",
-          "correct": false
+          "value": "forêt",
+          "correct": true
         }
       ]
     },
@@ -369,15 +369,15 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "tree",
+          "correct": false
+        },
+        {
           "value": "forest",
           "correct": true
         },
         {
-          "value": "seed",
-          "correct": false
-        },
-        {
-          "value": "flower",
+          "value": "mushroom",
           "correct": false
         }
       ]

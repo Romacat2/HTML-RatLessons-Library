@@ -1,5 +1,5 @@
 {
-  "id": "lesson_3258021622021_16561f",
+  "id": "lesson_2660463730996_367387",
   "title": "Früchte 🇩🇪",
   "exercises": [
     {
@@ -12,11 +12,11 @@
           "correct": true
         },
         {
-          "value": "Ananas",
+          "value": "Zitrone",
           "correct": false
         },
         {
-          "value": "Banane",
+          "value": "Birne",
           "correct": false
         }
       ]
@@ -27,15 +27,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "банан",
+          "correct": false
+        },
+        {
           "value": "яблуко",
           "correct": true
         },
         {
-          "value": "вишня",
-          "correct": false
-        },
-        {
-          "value": "ананас",
+          "value": "груша",
           "correct": false
         }
       ]
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Apfel",
-          "correct": false
-        },
-        {
           "value": "Banane",
           "correct": true
         },
         {
-          "value": "Ananas",
+          "value": "Erdbeere",
+          "correct": false
+        },
+        {
+          "value": "Trauben",
           "correct": false
         }
       ]
@@ -65,15 +65,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "лимон",
+          "correct": false
+        },
+        {
           "value": "банан",
           "correct": true
         },
         {
-          "value": "апельсин",
-          "correct": false
-        },
-        {
-          "value": "полуниця",
+          "value": "вишня",
           "correct": false
         }
       ]
@@ -88,11 +88,11 @@
           "correct": true
         },
         {
-          "value": "Trauben",
+          "value": "Wassermelone",
           "correct": false
         },
         {
-          "value": "Erdbeere",
+          "value": "Kirsche",
           "correct": false
         }
       ]
@@ -103,16 +103,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "вишня",
-          "correct": false
-        },
-        {
           "value": "лимон",
           "correct": false
         },
         {
           "value": "апельсин",
           "correct": true
+        },
+        {
+          "value": "полуниця",
+          "correct": false
         }
       ]
     },
@@ -122,7 +122,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Erdbeere",
+          "value": "Orange",
           "correct": false
         },
         {
@@ -130,7 +130,7 @@
           "correct": true
         },
         {
-          "value": "Birne",
+          "value": "Ananas",
           "correct": false
         }
       ]
@@ -141,7 +141,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "груша",
+          "value": "яблуко",
           "correct": false
         },
         {
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Apfel",
-          "correct": false
-        },
-        {
-          "value": "Banane",
-          "correct": false
-        },
-        {
           "value": "Trauben",
           "correct": true
+        },
+        {
+          "value": "Erdbeere",
+          "correct": false
+        },
+        {
+          "value": "Orange",
+          "correct": false
         }
       ]
     },
@@ -179,15 +179,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "банан",
+          "correct": false
+        },
+        {
           "value": "виноград",
           "correct": true
         },
         {
           "value": "лимон",
-          "correct": false
-        },
-        {
-          "value": "полуниця",
           "correct": false
         }
       ]
@@ -206,7 +206,7 @@
           "correct": false
         },
         {
-          "value": "Banane",
+          "value": "Trauben",
           "correct": false
         }
       ]
@@ -217,15 +217,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "лимон",
+          "correct": false
+        },
+        {
           "value": "полуниця",
           "correct": true
         },
         {
-          "value": "вишня",
-          "correct": false
-        },
-        {
-          "value": "виноград",
+          "value": "банан",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Apfel",
-          "correct": false
-        },
-        {
-          "value": "Wassermelone",
+          "value": "Erdbeere",
           "correct": false
         },
         {
           "value": "Ananas",
           "correct": true
+        },
+        {
+          "value": "Wassermelone",
+          "correct": false
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "лимон",
+          "value": "вишня",
+          "correct": false
+        },
+        {
+          "value": "полуниця",
           "correct": false
         },
         {
           "value": "ананас",
           "correct": true
-        },
-        {
-          "value": "груша",
-          "correct": false
         }
       ]
     },
@@ -278,11 +278,11 @@
           "correct": true
         },
         {
-          "value": "Banane",
+          "value": "Birne",
           "correct": false
         },
         {
-          "value": "Erdbeere",
+          "value": "Zitrone",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "ананас",
+          "correct": false
+        },
+        {
+          "value": "банан",
+          "correct": false
+        },
+        {
           "value": "кавун",
           "correct": true
-        },
-        {
-          "value": "яблуко",
-          "correct": false
-        },
-        {
-          "value": "апельсин",
-          "correct": false
         }
       ]
     },
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Wassermelone",
+          "correct": false
+        },
+        {
           "value": "Kirsche",
           "correct": true
         },
         {
-          "value": "Ananas",
-          "correct": false
-        },
-        {
-          "value": "Trauben",
+          "value": "Erdbeere",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "банан",
+          "value": "вишня",
+          "correct": true
+        },
+        {
+          "value": "груша",
           "correct": false
         },
         {
           "value": "виноград",
           "correct": false
-        },
-        {
-          "value": "вишня",
-          "correct": true
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Wassermelone",
-          "correct": false
-        },
-        {
-          "value": "Banane",
-          "correct": false
-        },
-        {
           "value": "Birne",
           "correct": true
+        },
+        {
+          "value": "Zitrone",
+          "correct": false
+        },
+        {
+          "value": "Kirsche",
+          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "виноград",
+          "correct": false
+        },
+        {
+          "value": "лимон",
+          "correct": false
+        },
+        {
           "value": "груша",
           "correct": true
-        },
-        {
-          "value": "банан",
-          "correct": false
-        },
-        {
-          "value": "яблуко",
-          "correct": false
         }
       ]
     }

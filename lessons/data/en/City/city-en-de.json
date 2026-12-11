@@ -1,5 +1,5 @@
 {
-  "id": "lesson_2385478859190_48b5e2",
+  "id": "lesson_8116357341970_e3f47d",
   "title": "Stadt 🇩🇪",
   "exercises": [
     {
@@ -8,7 +8,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Ampel",
+          "value": "Park",
           "correct": false
         },
         {
@@ -31,11 +31,11 @@
           "correct": true
         },
         {
-          "value": "fountain",
+          "value": "traffic light",
           "correct": false
         },
         {
-          "value": "bus stop",
+          "value": "crosswalk",
           "correct": false
         }
       ]
@@ -46,11 +46,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Bushaltestelle",
+          "value": "Brücke",
           "correct": false
         },
         {
-          "value": "Ampel",
+          "value": "Brunnen",
           "correct": false
         },
         {
@@ -65,7 +65,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "fountain",
+          "value": "bus stop",
           "correct": false
         },
         {
@@ -73,7 +73,7 @@
           "correct": true
         },
         {
-          "value": "square",
+          "value": "crosswalk",
           "correct": false
         }
       ]
@@ -88,11 +88,11 @@
           "correct": true
         },
         {
-          "value": "Bank",
+          "value": "Platz",
           "correct": false
         },
         {
-          "value": "Brücke",
+          "value": "Straße",
           "correct": false
         }
       ]
@@ -103,7 +103,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "street",
+          "value": "bridge",
           "correct": false
         },
         {
@@ -111,7 +111,7 @@
           "correct": true
         },
         {
-          "value": "square",
+          "value": "street",
           "correct": false
         }
       ]
@@ -122,7 +122,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Ampel",
+          "value": "Zebrastreifen",
           "correct": false
         },
         {
@@ -130,7 +130,7 @@
           "correct": true
         },
         {
-          "value": "Park",
+          "value": "Platz",
           "correct": false
         }
       ]
@@ -145,11 +145,11 @@
           "correct": true
         },
         {
-          "value": "sidewalk",
+          "value": "park",
           "correct": false
         },
         {
-          "value": "bridge",
+          "value": "fountain",
           "correct": false
         }
       ]
@@ -164,12 +164,12 @@
           "correct": false
         },
         {
-          "value": "Park",
-          "correct": true
-        },
-        {
           "value": "Zebrastreifen",
           "correct": false
+        },
+        {
+          "value": "Park",
+          "correct": true
         }
       ]
     },
@@ -179,15 +179,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "square",
+          "correct": false
+        },
+        {
           "value": "park",
           "correct": true
         },
         {
-          "value": "bridge",
-          "correct": false
-        },
-        {
-          "value": "crosswalk",
+          "value": "traffic light",
           "correct": false
         }
       ]
@@ -202,11 +202,11 @@
           "correct": true
         },
         {
-          "value": "Ampel",
+          "value": "Gehweg",
           "correct": false
         },
         {
-          "value": "Bushaltestelle",
+          "value": "Bank",
           "correct": false
         }
       ]
@@ -221,12 +221,12 @@
           "correct": false
         },
         {
-          "value": "sidewalk",
-          "correct": false
-        },
-        {
           "value": "fountain",
           "correct": true
+        },
+        {
+          "value": "traffic light",
+          "correct": false
         }
       ]
     },
@@ -236,11 +236,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Bushaltestelle",
+          "value": "Ampel",
           "correct": false
         },
         {
-          "value": "Brücke",
+          "value": "Brunnen",
           "correct": false
         },
         {
@@ -255,11 +255,11 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "sidewalk",
+          "value": "park",
           "correct": false
         },
         {
-          "value": "square",
+          "value": "street",
           "correct": false
         },
         {
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Gehweg",
-          "correct": true
-        },
-        {
           "value": "Park",
           "correct": false
         },
         {
-          "value": "Straße",
+          "value": "Gehweg",
+          "correct": true
+        },
+        {
+          "value": "Zebrastreifen",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "crosswalk",
+          "value": "bench",
+          "correct": false
+        },
+        {
+          "value": "street",
           "correct": false
         },
         {
           "value": "sidewalk",
           "correct": true
-        },
-        {
-          "value": "bench",
-          "correct": false
         }
       ]
     },
@@ -316,12 +316,12 @@
           "correct": false
         },
         {
-          "value": "Zebrastreifen",
-          "correct": false
-        },
-        {
           "value": "Platz",
           "correct": true
+        },
+        {
+          "value": "Brücke",
+          "correct": false
         }
       ]
     },
@@ -331,15 +331,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "street",
-          "correct": false
-        },
-        {
           "value": "square",
           "correct": true
         },
         {
-          "value": "bus stop",
+          "value": "bridge",
+          "correct": false
+        },
+        {
+          "value": "park",
           "correct": false
         }
       ]
@@ -350,12 +350,12 @@
       "lang": null,
       "options": [
         {
-          "value": "Platz",
-          "correct": false
-        },
-        {
           "value": "Bushaltestelle",
           "correct": true
+        },
+        {
+          "value": "Park",
+          "correct": false
         },
         {
           "value": "Bank",
@@ -369,15 +369,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "sidewalk",
+          "correct": false
+        },
+        {
           "value": "bus stop",
           "correct": true
         },
         {
-          "value": "square",
-          "correct": false
-        },
-        {
-          "value": "bridge",
+          "value": "street",
           "correct": false
         }
       ]

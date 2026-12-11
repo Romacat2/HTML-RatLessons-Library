@@ -1,5 +1,5 @@
 {
-  "id": "lesson_6798374872363_8b1fa2",
+  "id": "lesson_1798963242676_5b1a6c",
   "title": "Cibo 🇮🇹",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
+          "value": "farina",
+          "correct": false
+        },
+        {
+          "value": "burro",
+          "correct": false
+        },
+        {
           "value": "salsiccia",
           "correct": true
-        },
-        {
-          "value": "uovo",
-          "correct": false
-        },
-        {
-          "value": "latte",
-          "correct": false
         }
       ]
     },
@@ -27,15 +27,15 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "яйце",
+          "correct": false
+        },
+        {
           "value": "ковбаса",
           "correct": true
         },
         {
           "value": "цукор",
-          "correct": false
-        },
-        {
-          "value": "сир",
           "correct": false
         }
       ]
@@ -46,7 +46,7 @@
       "lang": null,
       "options": [
         {
-          "value": "farina",
+          "value": "salsiccia",
           "correct": false
         },
         {
@@ -54,7 +54,7 @@
           "correct": true
         },
         {
-          "value": "pane",
+          "value": "burro",
           "correct": false
         }
       ]
@@ -65,7 +65,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "мед",
+          "value": "масло",
           "correct": false
         },
         {
@@ -73,7 +73,7 @@
           "correct": true
         },
         {
-          "value": "яйце",
+          "value": "ковбаса",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "zucchero",
-          "correct": false
-        },
-        {
-          "value": "farina",
-          "correct": false
-        },
-        {
           "value": "pane",
           "correct": true
+        },
+        {
+          "value": "salsiccia",
+          "correct": false
+        },
+        {
+          "value": "latte",
+          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "ковбаса",
+          "value": "мед",
+          "correct": false
+        },
+        {
+          "value": "борошно",
           "correct": false
         },
         {
           "value": "хліб",
           "correct": true
-        },
-        {
-          "value": "цукор",
-          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
+          "value": "pane",
+          "correct": false
+        },
+        {
+          "value": "miele",
+          "correct": false
+        },
+        {
           "value": "formaggio",
           "correct": true
-        },
-        {
-          "value": "burro",
-          "correct": false
-        },
-        {
-          "value": "salsiccia",
-          "correct": false
         }
       ]
     },
@@ -141,15 +141,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "мед",
-          "correct": false
-        },
-        {
           "value": "сир",
           "correct": true
         },
         {
-          "value": "масло",
+          "value": "сіль",
+          "correct": false
+        },
+        {
+          "value": "яйце",
           "correct": false
         }
       ]
@@ -160,11 +160,11 @@
       "lang": null,
       "options": [
         {
-          "value": "miele",
+          "value": "formaggio",
           "correct": false
         },
         {
-          "value": "farina",
+          "value": "uovo",
           "correct": false
         },
         {
@@ -179,16 +179,16 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "мед",
+          "correct": false
+        },
+        {
+          "value": "молоко",
+          "correct": false
+        },
+        {
           "value": "масло",
           "correct": true
-        },
-        {
-          "value": "сіль",
-          "correct": false
-        },
-        {
-          "value": "яйце",
-          "correct": false
         }
       ]
     },
@@ -202,11 +202,11 @@
           "correct": true
         },
         {
-          "value": "zucchero",
+          "value": "formaggio",
           "correct": false
         },
         {
-          "value": "formaggio",
+          "value": "burro",
           "correct": false
         }
       ]
@@ -217,11 +217,11 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "цукор",
+          "value": "молоко",
           "correct": false
         },
         {
-          "value": "масло",
+          "value": "ковбаса",
           "correct": false
         },
         {
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
+          "value": "latte",
+          "correct": false
+        },
+        {
+          "value": "sale",
+          "correct": false
+        },
+        {
           "value": "miele",
           "correct": true
-        },
-        {
-          "value": "uovo",
-          "correct": false
-        },
-        {
-          "value": "salsiccia",
-          "correct": false
         }
       ]
     },
@@ -255,7 +255,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "ковбаса",
+          "value": "масло",
           "correct": false
         },
         {
@@ -263,7 +263,7 @@
           "correct": true
         },
         {
-          "value": "молоко",
+          "value": "цукор",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "formaggio",
-          "correct": false
-        },
-        {
-          "value": "miele",
-          "correct": false
-        },
-        {
           "value": "zucchero",
           "correct": true
+        },
+        {
+          "value": "uovo",
+          "correct": false
+        },
+        {
+          "value": "burro",
+          "correct": false
         }
       ]
     },
@@ -293,16 +293,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "борошно",
+          "value": "ковбаса",
+          "correct": false
+        },
+        {
+          "value": "сир",
           "correct": false
         },
         {
           "value": "цукор",
           "correct": true
-        },
-        {
-          "value": "яйце",
-          "correct": false
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
+          "value": "uovo",
+          "correct": false
+        },
+        {
+          "value": "salsiccia",
+          "correct": false
+        },
+        {
           "value": "sale",
           "correct": true
-        },
-        {
-          "value": "formaggio",
-          "correct": false
-        },
-        {
-          "value": "pane",
-          "correct": false
         }
       ]
     },
@@ -331,11 +331,11 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "цукор",
+          "value": "сир",
           "correct": false
         },
         {
-          "value": "сир",
+          "value": "ковбаса",
           "correct": false
         },
         {
@@ -354,11 +354,11 @@
           "correct": true
         },
         {
-          "value": "zucchero",
+          "value": "miele",
           "correct": false
         },
         {
-          "value": "salsiccia",
+          "value": "latte",
           "correct": false
         }
       ]
@@ -373,12 +373,12 @@
           "correct": false
         },
         {
-          "value": "борошно",
-          "correct": true
+          "value": "сир",
+          "correct": false
         },
         {
-          "value": "масло",
-          "correct": false
+          "value": "борошно",
+          "correct": true
         }
       ]
     }

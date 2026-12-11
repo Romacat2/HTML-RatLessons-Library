@@ -1,5 +1,5 @@
 {
-  "id": "lesson_7326740508093_a24215",
+  "id": "lesson_9276194076114_a2a015",
   "title": "Zwierzęta (łatwe) 🇵🇱",
   "exercises": [
     {
@@ -12,12 +12,12 @@
           "correct": false
         },
         {
-          "value": "kura",
-          "correct": false
-        },
-        {
           "value": "kot",
           "correct": true
+        },
+        {
+          "value": "pies",
+          "correct": false
         }
       ]
     },
@@ -27,15 +27,15 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "кролик",
+          "correct": false
+        },
+        {
           "value": "кіт",
           "correct": true
         },
         {
-          "value": "вівця",
-          "correct": false
-        },
-        {
-          "value": "коза",
+          "value": "свиня",
           "correct": false
         }
       ]
@@ -46,7 +46,7 @@
       "lang": null,
       "options": [
         {
-          "value": "krowa",
+          "value": "koza",
           "correct": false
         },
         {
@@ -65,16 +65,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "кінь",
+          "value": "вівця",
+          "correct": false
+        },
+        {
+          "value": "свиня",
           "correct": false
         },
         {
           "value": "собака",
           "correct": true
-        },
-        {
-          "value": "курка",
-          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "świnia",
-          "correct": true
-        },
-        {
           "value": "kot",
           "correct": false
         },
         {
-          "value": "kaczka",
+          "value": "pies",
           "correct": false
+        },
+        {
+          "value": "świnia",
+          "correct": true
         }
       ]
     },
@@ -103,15 +103,15 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "курка",
-          "correct": false
-        },
-        {
           "value": "свиня",
           "correct": true
         },
         {
-          "value": "кіт",
+          "value": "кролик",
+          "correct": false
+        },
+        {
+          "value": "собака",
           "correct": false
         }
       ]
@@ -122,11 +122,11 @@
       "lang": null,
       "options": [
         {
-          "value": "koza",
+          "value": "krowa",
           "correct": false
         },
         {
-          "value": "krowa",
+          "value": "pies",
           "correct": false
         },
         {
@@ -141,15 +141,15 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "коза",
+          "correct": false
+        },
+        {
           "value": "кінь",
           "correct": true
         },
         {
-          "value": "кіт",
-          "correct": false
-        },
-        {
-          "value": "коза",
+          "value": "собака",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "kura",
-          "correct": false
-        },
-        {
-          "value": "owca",
-          "correct": false
-        },
-        {
           "value": "krowa",
           "correct": true
+        },
+        {
+          "value": "kot",
+          "correct": false
+        },
+        {
+          "value": "kura",
+          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "корова",
+          "correct": true
+        },
+        {
           "value": "собака",
           "correct": false
         },
         {
-          "value": "коза",
+          "value": "вівця",
           "correct": false
-        },
-        {
-          "value": "корова",
-          "correct": true
         }
       ]
     },
@@ -198,7 +198,7 @@
       "lang": null,
       "options": [
         {
-          "value": "kot",
+          "value": "kaczka",
           "correct": false
         },
         {
@@ -206,7 +206,7 @@
           "correct": true
         },
         {
-          "value": "królik",
+          "value": "koza",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "качка",
+          "value": "коза",
+          "correct": false
+        },
+        {
+          "value": "кіт",
           "correct": false
         },
         {
           "value": "вівця",
           "correct": true
-        },
-        {
-          "value": "кролик",
-          "correct": false
         }
       ]
     },
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
-          "value": "owca",
-          "correct": false
-        },
-        {
           "value": "koza",
           "correct": true
         },
         {
-          "value": "kura",
+          "value": "koń",
+          "correct": false
+        },
+        {
+          "value": "kaczka",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "кролик",
+          "value": "вівця",
+          "correct": false
+        },
+        {
+          "value": "кінь",
           "correct": false
         },
         {
           "value": "коза",
           "correct": true
-        },
-        {
-          "value": "корова",
-          "correct": false
         }
       ]
     },
@@ -274,7 +274,7 @@
       "lang": null,
       "options": [
         {
-          "value": "owca",
+          "value": "świnia",
           "correct": false
         },
         {
@@ -282,7 +282,7 @@
           "correct": true
         },
         {
-          "value": "królik",
+          "value": "kot",
           "correct": false
         }
       ]
@@ -297,11 +297,11 @@
           "correct": true
         },
         {
-          "value": "кіт",
+          "value": "кролик",
           "correct": false
         },
         {
-          "value": "коза",
+          "value": "кіт",
           "correct": false
         }
       ]
@@ -316,7 +316,7 @@
           "correct": true
         },
         {
-          "value": "kura",
+          "value": "koń",
           "correct": false
         },
         {
@@ -331,12 +331,12 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "качка",
-          "correct": true
-        },
-        {
           "value": "вівця",
           "correct": false
+        },
+        {
+          "value": "качка",
+          "correct": true
         },
         {
           "value": "свиня",
@@ -354,11 +354,11 @@
           "correct": true
         },
         {
-          "value": "pies",
+          "value": "świnia",
           "correct": false
         },
         {
-          "value": "koza",
+          "value": "krowa",
           "correct": false
         }
       ]
@@ -373,11 +373,11 @@
           "correct": true
         },
         {
-          "value": "вівця",
+          "value": "курка",
           "correct": false
         },
         {
-          "value": "свиня",
+          "value": "кінь",
           "correct": false
         }
       ]

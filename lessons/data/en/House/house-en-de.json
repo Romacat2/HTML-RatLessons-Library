@@ -1,5 +1,5 @@
 {
-  "id": "lesson_3108629419271_39e5a6",
+  "id": "lesson_3039055953563_4069b9",
   "title": "Haus 🇩🇪",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Boden",
+          "value": "Zaun",
+          "correct": false
+        },
+        {
+          "value": "Dach",
           "correct": false
         },
         {
           "value": "Haus",
           "correct": true
-        },
-        {
-          "value": "Dachziegel",
-          "correct": false
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "stairs",
-          "correct": false
-        },
-        {
-          "value": "fence",
-          "correct": false
-        },
-        {
           "value": "house",
           "correct": true
+        },
+        {
+          "value": "chimney",
+          "correct": false
+        },
+        {
+          "value": "window",
+          "correct": false
         }
       ]
     },
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Zaun",
+          "correct": false
+        },
+        {
           "value": "Haus",
           "correct": false
         },
         {
           "value": "Dach",
           "correct": true
-        },
-        {
-          "value": "Tür",
-          "correct": false
         }
       ]
     },
@@ -65,7 +65,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "floor",
+          "value": "stairs",
           "correct": false
         },
         {
@@ -73,7 +73,7 @@
           "correct": true
         },
         {
-          "value": "chimney",
+          "value": "fence",
           "correct": false
         }
       ]
@@ -92,7 +92,7 @@
           "correct": false
         },
         {
-          "value": "Schornstein",
+          "value": "Zaun",
           "correct": false
         }
       ]
@@ -103,7 +103,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "wall",
+          "value": "house",
           "correct": false
         },
         {
@@ -111,7 +111,7 @@
           "correct": true
         },
         {
-          "value": "fence",
+          "value": "roof",
           "correct": false
         }
       ]
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Treppe",
-          "correct": false
-        },
-        {
           "value": "Tür",
           "correct": true
         },
         {
-          "value": "Zaun",
+          "value": "Fenster",
+          "correct": false
+        },
+        {
+          "value": "Wand",
           "correct": false
         }
       ]
@@ -145,11 +145,11 @@
           "correct": true
         },
         {
-          "value": "wall",
+          "value": "house",
           "correct": false
         },
         {
-          "value": "floor",
+          "value": "chimney",
           "correct": false
         }
       ]
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Dachziegel",
+          "correct": false
+        },
+        {
           "value": "Wand",
           "correct": true
         },
         {
-          "value": "Fenster",
-          "correct": false
-        },
-        {
-          "value": "Zaun",
+          "value": "Boden",
           "correct": false
         }
       ]
@@ -179,11 +179,11 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "stairs",
+          "value": "house",
           "correct": false
         },
         {
-          "value": "chimney",
+          "value": "roof tile",
           "correct": false
         },
         {
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Fenster",
-          "correct": false
-        },
-        {
-          "value": "Wand",
-          "correct": false
-        },
-        {
           "value": "Boden",
           "correct": true
+        },
+        {
+          "value": "Zaun",
+          "correct": false
+        },
+        {
+          "value": "Treppe",
+          "correct": false
         }
       ]
     },
@@ -217,15 +217,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "stairs",
-          "correct": false
-        },
-        {
           "value": "floor",
           "correct": true
         },
         {
-          "value": "fence",
+          "value": "window",
+          "correct": false
+        },
+        {
+          "value": "house",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Treppe",
+          "correct": true
+        },
+        {
           "value": "Schornstein",
           "correct": false
         },
         {
-          "value": "Boden",
+          "value": "Tür",
           "correct": false
-        },
-        {
-          "value": "Treppe",
-          "correct": true
         }
       ]
     },
@@ -255,7 +255,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "floor",
+          "value": "wall",
           "correct": false
         },
         {
@@ -263,7 +263,7 @@
           "correct": true
         },
         {
-          "value": "fence",
+          "value": "door",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Fenster",
+          "correct": false
+        },
+        {
+          "value": "Haus",
+          "correct": false
+        },
+        {
           "value": "Schornstein",
           "correct": true
-        },
-        {
-          "value": "Zaun",
-          "correct": false
-        },
-        {
-          "value": "Dach",
-          "correct": false
         }
       ]
     },
@@ -293,15 +293,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "roof",
-          "correct": false
-        },
-        {
           "value": "chimney",
           "correct": true
         },
         {
-          "value": "stairs",
+          "value": "house",
+          "correct": false
+        },
+        {
+          "value": "door",
           "correct": false
         }
       ]
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Fenster",
-          "correct": false
-        },
-        {
           "value": "Zaun",
           "correct": true
         },
         {
-          "value": "Boden",
+          "value": "Haus",
+          "correct": false
+        },
+        {
+          "value": "Dach",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "fence",
-          "correct": true
-        },
-        {
-          "value": "chimney",
+          "value": "stairs",
           "correct": false
         },
         {
           "value": "window",
           "correct": false
+        },
+        {
+          "value": "fence",
+          "correct": true
         }
       ]
     },
@@ -350,15 +350,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Wand",
+          "correct": false
+        },
+        {
           "value": "Dachziegel",
           "correct": true
         },
         {
-          "value": "Fenster",
-          "correct": false
-        },
-        {
-          "value": "Haus",
+          "value": "Zaun",
           "correct": false
         }
       ]
@@ -369,12 +369,12 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "roof tile",
-          "correct": true
+          "value": "door",
+          "correct": false
         },
         {
-          "value": "stairs",
-          "correct": false
+          "value": "roof tile",
+          "correct": true
         },
         {
           "value": "chimney",

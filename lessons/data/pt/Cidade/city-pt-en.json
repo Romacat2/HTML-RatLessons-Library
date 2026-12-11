@@ -1,5 +1,5 @@
 {
-  "id": "lesson_5123199904269_5aad27",
+  "id": "lesson_3326934520346_b37d15",
   "title": "City 🇬🇧",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
-          "value": "fountain",
-          "correct": false
-        },
-        {
           "value": "bridge",
           "correct": true
         },
         {
-          "value": "sidewalk",
+          "value": "traffic light",
+          "correct": false
+        },
+        {
+          "value": "fountain",
           "correct": false
         }
       ]
@@ -27,11 +27,11 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "semáforo",
+          "value": "parque",
           "correct": false
         },
         {
-          "value": "rua",
+          "value": "praça",
           "correct": false
         },
         {
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
+          "value": "fountain",
+          "correct": false
+        },
+        {
           "value": "street",
           "correct": true
         },
         {
-          "value": "sidewalk",
-          "correct": false
-        },
-        {
-          "value": "park",
+          "value": "bus stop",
           "correct": false
         }
       ]
@@ -65,15 +65,15 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "praça",
-          "correct": false
-        },
-        {
           "value": "rua",
           "correct": true
         },
         {
-          "value": "parque",
+          "value": "paragem de autocarro",
+          "correct": false
+        },
+        {
+          "value": "banco",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
+          "value": "bridge",
+          "correct": false
+        },
+        {
+          "value": "bus stop",
+          "correct": false
+        },
+        {
           "value": "traffic light",
           "correct": true
-        },
-        {
-          "value": "fountain",
-          "correct": false
-        },
-        {
-          "value": "square",
-          "correct": false
         }
       ]
     },
@@ -103,15 +103,15 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "fonte",
+          "correct": false
+        },
+        {
           "value": "semáforo",
           "correct": true
         },
         {
           "value": "rua",
-          "correct": false
-        },
-        {
-          "value": "fonte",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "traffic light",
-          "correct": false
-        },
-        {
-          "value": "square",
+          "value": "sidewalk",
           "correct": false
         },
         {
           "value": "bench",
           "correct": true
+        },
+        {
+          "value": "crosswalk",
+          "correct": false
         }
       ]
     },
@@ -141,11 +141,11 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "praça",
+          "value": "calçada",
           "correct": false
         },
         {
-          "value": "passadeira",
+          "value": "parque",
           "correct": false
         },
         {
@@ -164,11 +164,11 @@
           "correct": true
         },
         {
-          "value": "bridge",
+          "value": "fountain",
           "correct": false
         },
         {
-          "value": "bus stop",
+          "value": "bench",
           "correct": false
         }
       ]
@@ -179,7 +179,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "semáforo",
+          "value": "banco",
           "correct": false
         },
         {
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
-          "value": "traffic light",
-          "correct": false
-        },
-        {
           "value": "fountain",
           "correct": true
         },
         {
-          "value": "street",
+          "value": "traffic light",
+          "correct": false
+        },
+        {
+          "value": "crosswalk",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "praça",
-          "correct": false
-        },
-        {
-          "value": "paragem de autocarro",
+          "value": "ponte",
           "correct": false
         },
         {
           "value": "fonte",
           "correct": true
+        },
+        {
+          "value": "banco",
+          "correct": false
         }
       ]
     },
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "crosswalk",
-          "correct": true
-        },
-        {
           "value": "sidewalk",
           "correct": false
         },
         {
-          "value": "fountain",
+          "value": "bench",
           "correct": false
+        },
+        {
+          "value": "crosswalk",
+          "correct": true
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "calçada",
-          "correct": false
-        },
-        {
-          "value": "banco",
+          "value": "paragem de autocarro",
           "correct": false
         },
         {
           "value": "passadeira",
           "correct": true
+        },
+        {
+          "value": "calçada",
+          "correct": false
         }
       ]
     },
@@ -274,7 +274,7 @@
       "lang": null,
       "options": [
         {
-          "value": "fountain",
+          "value": "bench",
           "correct": false
         },
         {
@@ -282,7 +282,7 @@
           "correct": true
         },
         {
-          "value": "bridge",
+          "value": "crosswalk",
           "correct": false
         }
       ]
@@ -293,45 +293,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "praça",
-          "correct": false
-        },
-        {
           "value": "calçada",
-          "correct": true
-        },
-        {
-          "value": "paragem de autocarro",
-          "correct": false
-        }
-      ]
-    },
-    {
-      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Piazza_della_Signoria.jpg/960px-Piazza_della_Signoria.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "audio": false,
-      "lang": null,
-      "options": [
-        {
-          "value": "bench",
-          "correct": false
-        },
-        {
-          "value": "square",
-          "correct": true
-        },
-        {
-          "value": "bridge",
-          "correct": false
-        }
-      ]
-    },
-    {
-      "question": "square",
-      "audio": true,
-      "lang": "en-us",
-      "options": [
-        {
-          "value": "praça",
           "correct": true
         },
         {
@@ -345,20 +307,58 @@
       ]
     },
     {
-      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/People_waiting_at_bus_stop.jpg/960px-People_waiting_at_bus_stop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Piazza_della_Signoria.jpg/960px-Piazza_della_Signoria.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "audio": false,
       "lang": null,
       "options": [
         {
           "value": "square",
+          "correct": true
+        },
+        {
+          "value": "bus stop",
           "correct": false
         },
+        {
+          "value": "sidewalk",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "square",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "calçada",
+          "correct": false
+        },
+        {
+          "value": "ponte",
+          "correct": false
+        },
+        {
+          "value": "praça",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/People_waiting_at_bus_stop.jpg/960px-People_waiting_at_bus_stop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
         {
           "value": "bus stop",
           "correct": true
         },
         {
-          "value": "park",
+          "value": "traffic light",
+          "correct": false
+        },
+        {
+          "value": "street",
           "correct": false
         }
       ]
@@ -369,15 +369,15 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "banco",
-          "correct": false
-        },
-        {
           "value": "paragem de autocarro",
           "correct": true
         },
         {
-          "value": "parque",
+          "value": "rua",
+          "correct": false
+        },
+        {
+          "value": "passadeira",
           "correct": false
         }
       ]

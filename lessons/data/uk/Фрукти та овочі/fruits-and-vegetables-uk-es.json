@@ -1,5 +1,5 @@
 {
-  "id": "lesson_1553461755917_a3a91a",
+  "id": "lesson_7077757169423_755897",
   "title": "Frutas y verduras 🇪🇸",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "berenjena",
+          "value": "papaya",
+          "correct": false
+        },
+        {
+          "value": "kiwi",
           "correct": false
         },
         {
           "value": "brócoli",
           "correct": true
-        },
-        {
-          "value": "calabaza",
-          "correct": false
         }
       ]
     },
@@ -27,7 +27,7 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "спаржа",
+          "value": "артишок",
           "correct": false
         },
         {
@@ -35,7 +35,7 @@
           "correct": true
         },
         {
-          "value": "папая",
+          "value": "ківі",
           "correct": false
         }
       ]
@@ -46,11 +46,11 @@
       "lang": null,
       "options": [
         {
-          "value": "papaya",
+          "value": "alcachofa",
           "correct": false
         },
         {
-          "value": "kiwi",
+          "value": "calabaza",
           "correct": false
         },
         {
@@ -65,16 +65,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "авокадо",
-          "correct": true
-        },
-        {
           "value": "гарбуз",
           "correct": false
         },
         {
           "value": "баклажан",
           "correct": false
+        },
+        {
+          "value": "авокадо",
+          "correct": true
         }
       ]
     },
@@ -88,11 +88,11 @@
           "correct": true
         },
         {
-          "value": "berenjena",
+          "value": "coliflor",
           "correct": false
         },
         {
-          "value": "kiwi",
+          "value": "aguacate",
           "correct": false
         }
       ]
@@ -103,16 +103,16 @@
       "lang": "es-es",
       "options": [
         {
+          "value": "гранат",
+          "correct": false
+        },
+        {
+          "value": "ківі",
+          "correct": false
+        },
+        {
           "value": "артишок",
           "correct": true
-        },
-        {
-          "value": "авокадо",
-          "correct": false
-        },
-        {
-          "value": "броколі",
-          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "kiwi",
-          "correct": false
-        },
-        {
-          "value": "coliflor",
-          "correct": false
-        },
-        {
           "value": "calabaza",
           "correct": true
+        },
+        {
+          "value": "brócoli",
+          "correct": false
+        },
+        {
+          "value": "granada",
+          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "папая",
+          "value": "гарбуз",
+          "correct": true
+        },
+        {
+          "value": "авокадо",
           "correct": false
         },
         {
           "value": "ківі",
           "correct": false
-        },
-        {
-          "value": "гарбуз",
-          "correct": true
         }
       ]
     },
@@ -160,7 +160,7 @@
       "lang": null,
       "options": [
         {
-          "value": "alcachofa",
+          "value": "kiwi",
           "correct": false
         },
         {
@@ -168,7 +168,7 @@
           "correct": true
         },
         {
-          "value": "espárrago",
+          "value": "papaya",
           "correct": false
         }
       ]
@@ -179,16 +179,16 @@
       "lang": "es-es",
       "options": [
         {
+          "value": "гарбуз",
+          "correct": false
+        },
+        {
+          "value": "гранат",
+          "correct": false
+        },
+        {
           "value": "баклажан",
           "correct": true
-        },
-        {
-          "value": "папая",
-          "correct": false
-        },
-        {
-          "value": "ківі",
-          "correct": false
         }
       ]
     },
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
+          "value": "kiwi",
+          "correct": false
+        },
+        {
           "value": "papaya",
           "correct": true
         },
         {
-          "value": "granada",
-          "correct": false
-        },
-        {
-          "value": "alcachofa",
+          "value": "coliflor",
           "correct": false
         }
       ]
@@ -217,15 +217,15 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "броколі",
-          "correct": false
-        },
-        {
           "value": "папая",
           "correct": true
         },
         {
-          "value": "артишок",
+          "value": "гарбуз",
+          "correct": false
+        },
+        {
+          "value": "ківі",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "kiwi",
-          "correct": false
-        },
-        {
-          "value": "alcachofa",
+          "value": "espárrago",
           "correct": false
         },
         {
           "value": "granada",
           "correct": true
+        },
+        {
+          "value": "papaya",
+          "correct": false
         }
       ]
     },
@@ -259,12 +259,12 @@
           "correct": false
         },
         {
-          "value": "баклажан",
-          "correct": false
-        },
-        {
           "value": "гранат",
           "correct": true
+        },
+        {
+          "value": "папая",
+          "correct": false
         }
       ]
     },
@@ -274,12 +274,12 @@
       "lang": null,
       "options": [
         {
-          "value": "granada",
-          "correct": false
-        },
-        {
           "value": "kiwi",
           "correct": true
+        },
+        {
+          "value": "brócoli",
+          "correct": false
         },
         {
           "value": "espárrago",
@@ -293,15 +293,15 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "авокадо",
-          "correct": false
-        },
-        {
           "value": "ківі",
           "correct": true
         },
         {
-          "value": "баклажан",
+          "value": "авокадо",
+          "correct": false
+        },
+        {
+          "value": "артишок",
           "correct": false
         }
       ]
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
+          "value": "kiwi",
+          "correct": false
+        },
+        {
+          "value": "berenjena",
+          "correct": false
+        },
+        {
           "value": "espárrago",
           "correct": true
-        },
-        {
-          "value": "coliflor",
-          "correct": false
-        },
-        {
-          "value": "aguacate",
-          "correct": false
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "es-es",
       "options": [
         {
+          "value": "авокадо",
+          "correct": false
+        },
+        {
+          "value": "гарбуз",
+          "correct": false
+        },
+        {
           "value": "спаржа",
           "correct": true
-        },
-        {
-          "value": "цвітна капуста",
-          "correct": false
-        },
-        {
-          "value": "броколі",
-          "correct": false
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "papaya",
+          "value": "coliflor",
+          "correct": true
+        },
+        {
+          "value": "espárrago",
           "correct": false
         },
         {
           "value": "brócoli",
           "correct": false
-        },
-        {
-          "value": "coliflor",
-          "correct": true
         }
       ]
     },
@@ -373,11 +373,11 @@
           "correct": true
         },
         {
-          "value": "папая",
+          "value": "спаржа",
           "correct": false
         },
         {
-          "value": "гарбуз",
+          "value": "папая",
           "correct": false
         }
       ]

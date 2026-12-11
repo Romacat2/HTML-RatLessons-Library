@@ -1,5 +1,5 @@
 {
-  "id": "lesson_8087625281399_07313c",
+  "id": "lesson_8841937182750_41e244",
   "title": "Strumenti musicali 🇮🇹",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
+          "value": "tamburo",
+          "correct": false
+        },
+        {
           "value": "chitarra",
           "correct": true
         },
         {
-          "value": "violino",
-          "correct": false
-        },
-        {
-          "value": "fisarmonica",
+          "value": "tromba",
           "correct": false
         }
       ]
@@ -27,15 +27,15 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "harp",
+          "correct": false
+        },
+        {
           "value": "guitar",
           "correct": true
         },
         {
-          "value": "violin",
-          "correct": false
-        },
-        {
-          "value": "accordion",
+          "value": "drum",
           "correct": false
         }
       ]
@@ -46,11 +46,11 @@
       "lang": null,
       "options": [
         {
-          "value": "tromba",
+          "value": "chitarra",
           "correct": false
         },
         {
-          "value": "flauto",
+          "value": "tromba",
           "correct": false
         },
         {
@@ -65,16 +65,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "accordion",
-          "correct": false
+          "value": "piano",
+          "correct": true
         },
         {
           "value": "harp",
           "correct": false
         },
         {
-          "value": "piano",
-          "correct": true
+          "value": "accordion",
+          "correct": false
         }
       ]
     },
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
-          "value": "tamburo",
-          "correct": false
-        },
-        {
           "value": "violino",
           "correct": true
         },
         {
-          "value": "arpa",
+          "value": "violoncello",
+          "correct": false
+        },
+        {
+          "value": "flauto",
           "correct": false
         }
       ]
@@ -107,12 +107,12 @@
           "correct": false
         },
         {
-          "value": "accordion",
-          "correct": false
-        },
-        {
           "value": "violin",
           "correct": true
+        },
+        {
+          "value": "harp",
+          "correct": false
         }
       ]
     },
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
+          "value": "arpa",
+          "correct": false
+        },
+        {
           "value": "tamburo",
           "correct": true
         },
         {
-          "value": "chitarra",
-          "correct": false
-        },
-        {
-          "value": "fisarmonica",
+          "value": "tromba",
           "correct": false
         }
       ]
@@ -145,11 +145,11 @@
           "correct": true
         },
         {
-          "value": "trumpet",
+          "value": "saxophone",
           "correct": false
         },
         {
-          "value": "harp",
+          "value": "cello",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
+          "value": "flauto",
+          "correct": true
+        },
+        {
           "value": "tromba",
           "correct": false
         },
         {
-          "value": "arpa",
+          "value": "chitarra",
           "correct": false
-        },
-        {
-          "value": "flauto",
-          "correct": true
         }
       ]
     },
@@ -183,11 +183,11 @@
           "correct": true
         },
         {
-          "value": "harp",
+          "value": "drum",
           "correct": false
         },
         {
-          "value": "piano",
+          "value": "cello",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "sassofono",
-          "correct": false
-        },
-        {
-          "value": "flauto",
+          "value": "violoncello",
           "correct": false
         },
         {
           "value": "tromba",
           "correct": true
+        },
+        {
+          "value": "pianoforte",
+          "correct": false
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "piano",
+          "value": "saxophone",
+          "correct": false
+        },
+        {
+          "value": "harp",
           "correct": false
         },
         {
           "value": "trumpet",
           "correct": true
-        },
-        {
-          "value": "violin",
-          "correct": false
         }
       ]
     },
@@ -244,7 +244,7 @@
           "correct": false
         },
         {
-          "value": "tromba",
+          "value": "pianoforte",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "guitar",
-          "correct": false
-        },
-        {
-          "value": "cello",
-          "correct": false
-        },
-        {
           "value": "saxophone",
           "correct": true
+        },
+        {
+          "value": "accordion",
+          "correct": false
+        },
+        {
+          "value": "harp",
+          "correct": false
         }
       ]
     },
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "tromba",
+          "value": "violoncello",
+          "correct": false
+        },
+        {
+          "value": "sassofono",
           "correct": false
         },
         {
           "value": "arpa",
           "correct": true
-        },
-        {
-          "value": "pianoforte",
-          "correct": false
         }
       ]
     },
@@ -293,15 +293,15 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "accordion",
+          "correct": false
+        },
+        {
           "value": "harp",
           "correct": true
         },
         {
-          "value": "trumpet",
-          "correct": false
-        },
-        {
-          "value": "violin",
+          "value": "saxophone",
           "correct": false
         }
       ]
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "violino",
-          "correct": false
-        },
-        {
-          "value": "flauto",
+          "value": "chitarra",
           "correct": false
         },
         {
           "value": "fisarmonica",
           "correct": true
+        },
+        {
+          "value": "flauto",
+          "correct": false
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "accordion",
-          "correct": true
-        },
-        {
-          "value": "cello",
+          "value": "saxophone",
           "correct": false
         },
         {
           "value": "violin",
           "correct": false
+        },
+        {
+          "value": "accordion",
+          "correct": true
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "tamburo",
-          "correct": false
-        },
-        {
-          "value": "sassofono",
-          "correct": false
-        },
-        {
           "value": "violoncello",
           "correct": true
+        },
+        {
+          "value": "pianoforte",
+          "correct": false
+        },
+        {
+          "value": "fisarmonica",
+          "correct": false
         }
       ]
     },
@@ -369,15 +369,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "cello",
-          "correct": true
-        },
-        {
           "value": "saxophone",
           "correct": false
         },
         {
-          "value": "guitar",
+          "value": "cello",
+          "correct": true
+        },
+        {
+          "value": "harp",
           "correct": false
         }
       ]

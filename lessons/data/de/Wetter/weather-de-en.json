@@ -1,5 +1,5 @@
 {
-  "id": "lesson_2971911785270_e163f2",
+  "id": "lesson_2017167682356_38f74d",
   "title": "Weather 🇬🇧",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Storm",
-          "correct": false
-        },
-        {
-          "value": "sun",
-          "correct": false
-        },
-        {
           "value": "rain",
           "correct": true
+        },
+        {
+          "value": "Wind",
+          "correct": false
+        },
+        {
+          "value": "Cloud",
+          "correct": false
         }
       ]
     },
@@ -31,12 +31,12 @@
           "correct": false
         },
         {
-          "value": "Regen",
-          "correct": true
+          "value": "Blitz",
+          "correct": false
         },
         {
-          "value": "Sonne",
-          "correct": false
+          "value": "Regen",
+          "correct": true
         }
       ]
     },
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Wind",
+          "correct": false
+        },
+        {
           "value": "Ice",
           "correct": true
         },
         {
-          "value": "Rainbow",
-          "correct": false
-        },
-        {
-          "value": "Storm",
+          "value": "Lightning",
           "correct": false
         }
       ]
@@ -65,16 +65,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Eis",
-          "correct": true
-        },
-        {
-          "value": "Wind",
+          "value": "Regen",
           "correct": false
         },
         {
           "value": "Regenbogen",
           "correct": false
+        },
+        {
+          "value": "Eis",
+          "correct": true
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "sun",
-          "correct": false
-        },
-        {
-          "value": "rain",
+          "value": "Lightning",
           "correct": false
         },
         {
           "value": "Storm",
           "correct": true
+        },
+        {
+          "value": "Wind",
+          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Wind",
-          "correct": false
-        },
-        {
-          "value": "Regen",
-          "correct": false
-        },
-        {
           "value": "Sturm",
           "correct": true
+        },
+        {
+          "value": "Sonne",
+          "correct": false
+        },
+        {
+          "value": "Schnee",
+          "correct": false
         }
       ]
     },
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Lightning",
+          "correct": false
+        },
+        {
           "value": "Fog",
           "correct": true
         },
         {
           "value": "rain",
-          "correct": false
-        },
-        {
-          "value": "Wind",
           "correct": false
         }
       ]
@@ -141,12 +141,12 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Nebel",
-          "correct": true
+          "value": "Blitz",
+          "correct": false
         },
         {
-          "value": "Wind",
-          "correct": false
+          "value": "Nebel",
+          "correct": true
         },
         {
           "value": "Sonne",
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "sun",
-          "correct": false
-        },
-        {
-          "value": "Fog",
+          "value": "Rainbow",
           "correct": false
         },
         {
           "value": "Wind",
           "correct": true
+        },
+        {
+          "value": "Ice",
+          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Regenbogen",
-          "correct": false
-        },
-        {
-          "value": "Nebel",
+          "value": "Eis",
           "correct": false
         },
         {
           "value": "Wind",
           "correct": true
+        },
+        {
+          "value": "Nebel",
+          "correct": false
         }
       ]
     },
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Cloud",
+          "correct": false
+        },
+        {
           "value": "Lightning",
           "correct": true
         },
         {
-          "value": "Rainbow",
-          "correct": false
-        },
-        {
-          "value": "Cloud",
+          "value": "rain",
           "correct": false
         }
       ]
@@ -217,7 +217,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Sturm",
+          "value": "Eis",
           "correct": false
         },
         {
@@ -225,7 +225,7 @@
           "correct": true
         },
         {
-          "value": "Regen",
+          "value": "Nebel",
           "correct": false
         }
       ]
@@ -236,11 +236,11 @@
       "lang": null,
       "options": [
         {
-          "value": "rain",
+          "value": "Fog",
           "correct": false
         },
         {
-          "value": "Storm",
+          "value": "Lightning",
           "correct": false
         },
         {
@@ -255,16 +255,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Nebel",
-          "correct": false
-        },
-        {
           "value": "Sturm",
           "correct": false
         },
         {
           "value": "Regenbogen",
           "correct": true
+        },
+        {
+          "value": "Schnee",
+          "correct": false
         }
       ]
     },
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Fog",
+          "correct": false
+        },
+        {
           "value": "Cloud",
           "correct": true
         },
         {
-          "value": "Ice",
-          "correct": false
-        },
-        {
-          "value": "Storm",
+          "value": "sun",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Regenbogen",
+          "value": "Eis",
+          "correct": false
+        },
+        {
+          "value": "Regen",
           "correct": false
         },
         {
           "value": "Wolke",
           "correct": true
-        },
-        {
-          "value": "Schnee",
-          "correct": false
         }
       ]
     },
@@ -312,11 +312,11 @@
       "lang": null,
       "options": [
         {
-          "value": "sun",
+          "value": "Cloud",
           "correct": false
         },
         {
-          "value": "Lightning",
+          "value": "Storm",
           "correct": false
         },
         {
@@ -331,16 +331,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Regenbogen",
+          "value": "Nebel",
+          "correct": false
+        },
+        {
+          "value": "Wind",
           "correct": false
         },
         {
           "value": "Schnee",
           "correct": true
-        },
-        {
-          "value": "Eis",
-          "correct": false
         }
       ]
     },
@@ -350,11 +350,11 @@
       "lang": null,
       "options": [
         {
-          "value": "rain",
+          "value": "Lightning",
           "correct": false
         },
         {
-          "value": "Lightning",
+          "value": "Cloud",
           "correct": false
         },
         {
@@ -369,16 +369,16 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "Regenbogen",
+          "correct": false
+        },
+        {
+          "value": "Schnee",
+          "correct": false
+        },
+        {
           "value": "Sonne",
           "correct": true
-        },
-        {
-          "value": "Nebel",
-          "correct": false
-        },
-        {
-          "value": "Regen",
-          "correct": false
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "id": "lesson_9133738529825_60688d",
+  "id": "lesson_9900762595281_f45549",
   "title": "Podróże 🇵🇱",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "mapa",
-          "correct": false
-        },
-        {
-          "value": "przejście graniczne",
+          "value": "lotnisko",
           "correct": false
         },
         {
           "value": "walizka",
           "correct": true
+        },
+        {
+          "value": "paszporty",
+          "correct": false
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "паспорти",
-          "correct": false
-        },
-        {
-          "value": "аеропорт",
+          "value": "карта",
           "correct": false
         },
         {
           "value": "валіза",
           "correct": true
+        },
+        {
+          "value": "компас",
+          "correct": false
         }
       ]
     },
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "hotel",
-          "correct": false
-        },
-        {
-          "value": "lotnisko",
+          "value": "przejście graniczne",
           "correct": false
         },
         {
           "value": "paszporty",
           "correct": true
+        },
+        {
+          "value": "mapa",
+          "correct": false
         }
       ]
     },
@@ -65,16 +65,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "готель",
-          "correct": false
-        },
-        {
-          "value": "компас",
-          "correct": false
-        },
-        {
           "value": "паспорти",
           "correct": true
+        },
+        {
+          "value": "рюкзак",
+          "correct": false
+        },
+        {
+          "value": "готель",
+          "correct": false
         }
       ]
     },
@@ -84,11 +84,11 @@
       "lang": null,
       "options": [
         {
-          "value": "hotel",
+          "value": "przejście graniczne",
           "correct": false
         },
         {
-          "value": "walizka",
+          "value": "lotnisko",
           "correct": false
         },
         {
@@ -103,15 +103,15 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "карта",
+          "correct": false
+        },
+        {
           "value": "віза",
           "correct": true
         },
         {
-          "value": "готель",
-          "correct": false
-        },
-        {
-          "value": "пункт пропуску",
+          "value": "паспорти",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
+          "value": "przejście graniczne",
+          "correct": true
+        },
+        {
           "value": "wiza",
           "correct": false
         },
         {
-          "value": "paszporty",
+          "value": "hotel",
           "correct": false
-        },
-        {
-          "value": "przejście graniczne",
-          "correct": true
         }
       ]
     },
@@ -141,7 +141,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "аеропорт",
+          "value": "готель",
           "correct": false
         },
         {
@@ -160,12 +160,12 @@
       "lang": null,
       "options": [
         {
-          "value": "bilet",
-          "correct": true
+          "value": "kompas",
+          "correct": false
         },
         {
-          "value": "mapa",
-          "correct": false
+          "value": "bilet",
+          "correct": true
         },
         {
           "value": "wiza",
@@ -179,7 +179,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "готель",
+          "value": "аеропорт",
           "correct": false
         },
         {
@@ -187,7 +187,7 @@
           "correct": true
         },
         {
-          "value": "пункт пропуску",
+          "value": "карта",
           "correct": false
         }
       ]
@@ -198,7 +198,7 @@
       "lang": null,
       "options": [
         {
-          "value": "hotel",
+          "value": "lotnisko",
           "correct": false
         },
         {
@@ -206,7 +206,7 @@
           "correct": true
         },
         {
-          "value": "paszporty",
+          "value": "bilet",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "паспорти",
-          "correct": false
-        },
-        {
-          "value": "віза",
-          "correct": false
-        },
-        {
           "value": "карта",
           "correct": true
+        },
+        {
+          "value": "квиток",
+          "correct": false
+        },
+        {
+          "value": "рюкзак",
+          "correct": false
         }
       ]
     },
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "bilet",
-          "correct": false
-        },
-        {
-          "value": "lotnisko",
+          "value": "paszporty",
           "correct": false
         },
         {
           "value": "plecak",
           "correct": true
+        },
+        {
+          "value": "przejście graniczne",
+          "correct": false
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "аеропорт",
+          "value": "паспорти",
+          "correct": false
+        },
+        {
+          "value": "квиток",
           "correct": false
         },
         {
           "value": "рюкзак",
           "correct": true
-        },
-        {
-          "value": "віза",
-          "correct": false
         }
       ]
     },
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
+          "value": "przejście graniczne",
+          "correct": false
+        },
+        {
           "value": "hotel",
           "correct": true
         },
         {
           "value": "paszporty",
-          "correct": false
-        },
-        {
-          "value": "przejście graniczne",
           "correct": false
         }
       ]
@@ -293,15 +293,15 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "готель",
-          "correct": true
-        },
-        {
           "value": "паспорти",
           "correct": false
         },
         {
-          "value": "карта",
+          "value": "готель",
+          "correct": true
+        },
+        {
+          "value": "компас",
           "correct": false
         }
       ]
@@ -316,11 +316,11 @@
           "correct": true
         },
         {
-          "value": "walizka",
+          "value": "plecak",
           "correct": false
         },
         {
-          "value": "bilet",
+          "value": "wiza",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "карта",
+          "value": "пункт пропуску",
+          "correct": false
+        },
+        {
+          "value": "готель",
           "correct": false
         },
         {
           "value": "аеропорт",
           "correct": true
-        },
-        {
-          "value": "пункт пропуску",
-          "correct": false
         }
       ]
     },
@@ -350,7 +350,7 @@
       "lang": null,
       "options": [
         {
-          "value": "wiza",
+          "value": "przejście graniczne",
           "correct": false
         },
         {
@@ -358,7 +358,7 @@
           "correct": true
         },
         {
-          "value": "plecak",
+          "value": "hotel",
           "correct": false
         }
       ]
@@ -369,16 +369,16 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "компас",
+          "correct": true
+        },
+        {
           "value": "карта",
           "correct": false
         },
         {
-          "value": "віза",
+          "value": "пункт пропуску",
           "correct": false
-        },
-        {
-          "value": "компас",
-          "correct": true
         }
       ]
     }

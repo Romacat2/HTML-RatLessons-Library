@@ -1,5 +1,5 @@
 {
-  "id": "lesson_2534875521113_aa359b",
+  "id": "lesson_3497245485366_4ff349",
   "title": "Historia 🇵🇱",
   "exercises": [
     {
@@ -8,11 +8,11 @@
       "lang": null,
       "options": [
         {
-          "value": "hełm",
+          "value": "zamek",
           "correct": false
         },
         {
-          "value": "korona",
+          "value": "zwój",
           "correct": false
         },
         {
@@ -27,11 +27,11 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "bow",
+          "value": "helmet",
           "correct": false
         },
         {
-          "value": "candle",
+          "value": "bow",
           "correct": false
         },
         {
@@ -46,7 +46,7 @@
       "lang": null,
       "options": [
         {
-          "value": "korona",
+          "value": "zwój",
           "correct": false
         },
         {
@@ -54,7 +54,7 @@
           "correct": true
         },
         {
-          "value": "świeca",
+          "value": "zamek",
           "correct": false
         }
       ]
@@ -65,15 +65,15 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "bow",
-          "correct": false
-        },
-        {
           "value": "sword",
           "correct": true
         },
         {
           "value": "shield",
+          "correct": false
+        },
+        {
+          "value": "candle",
           "correct": false
         }
       ]
@@ -88,11 +88,11 @@
           "correct": true
         },
         {
-          "value": "żaglowiec",
+          "value": "zwój",
           "correct": false
         },
         {
-          "value": "hełm",
+          "value": "miecz",
           "correct": false
         }
       ]
@@ -103,16 +103,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "helmet",
+          "value": "shield",
+          "correct": true
+        },
+        {
+          "value": "candle",
           "correct": false
         },
         {
           "value": "spear",
           "correct": false
-        },
-        {
-          "value": "shield",
-          "correct": true
         }
       ]
     },
@@ -122,7 +122,7 @@
       "lang": null,
       "options": [
         {
-          "value": "świeca",
+          "value": "tarcza",
           "correct": false
         },
         {
@@ -130,7 +130,7 @@
           "correct": true
         },
         {
-          "value": "zwój",
+          "value": "łuk",
           "correct": false
         }
       ]
@@ -141,11 +141,11 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "crown",
+          "value": "shield",
           "correct": false
         },
         {
-          "value": "scroll",
+          "value": "crown",
           "correct": false
         },
         {
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
+          "value": "zamek",
+          "correct": false
+        },
+        {
           "value": "łuk",
           "correct": true
         },
         {
-          "value": "świeca",
-          "correct": false
-        },
-        {
-          "value": "żaglowiec",
+          "value": "włócznia",
           "correct": false
         }
       ]
@@ -179,16 +179,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "castle",
-          "correct": false
+          "value": "bow",
+          "correct": true
         },
         {
           "value": "shield",
           "correct": false
         },
         {
-          "value": "bow",
-          "correct": true
+          "value": "castle",
+          "correct": false
         }
       ]
     },
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "żaglowiec",
-          "correct": false
-        },
-        {
-          "value": "włócznia",
+          "value": "zwój",
           "correct": false
         },
         {
           "value": "korona",
           "correct": true
+        },
+        {
+          "value": "łuk",
+          "correct": false
         }
       ]
     },
@@ -217,7 +217,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "candle",
+          "value": "sailing ship",
           "correct": false
         },
         {
@@ -225,7 +225,7 @@
           "correct": true
         },
         {
-          "value": "spear",
+          "value": "bow",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
+          "value": "zamek",
+          "correct": false
+        },
+        {
+          "value": "korona",
+          "correct": false
+        },
+        {
           "value": "żaglowiec",
           "correct": true
-        },
-        {
-          "value": "świeca",
-          "correct": false
-        },
-        {
-          "value": "łuk",
-          "correct": false
         }
       ]
     },
@@ -259,11 +259,11 @@
           "correct": true
         },
         {
-          "value": "castle",
+          "value": "shield",
           "correct": false
         },
         {
-          "value": "shield",
+          "value": "sword",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
+          "value": "zwój",
+          "correct": false
+        },
+        {
+          "value": "tarcza",
+          "correct": false
+        },
+        {
           "value": "zamek",
           "correct": true
-        },
-        {
-          "value": "hełm",
-          "correct": false
-        },
-        {
-          "value": "miecz",
-          "correct": false
         }
       ]
     },
@@ -293,7 +293,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "helmet",
+          "value": "shield",
           "correct": false
         },
         {
@@ -301,7 +301,7 @@
           "correct": true
         },
         {
-          "value": "sword",
+          "value": "helmet",
           "correct": false
         }
       ]
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
+          "value": "tarcza",
+          "correct": false
+        },
+        {
           "value": "świeca",
           "correct": true
         },
         {
-          "value": "zamek",
-          "correct": false
-        },
-        {
-          "value": "włócznia",
+          "value": "zwój",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "candle",
+          "correct": true
+        },
+        {
           "value": "castle",
           "correct": false
         },
         {
-          "value": "spear",
+          "value": "sword",
           "correct": false
-        },
-        {
-          "value": "candle",
-          "correct": true
         }
       ]
     },
@@ -350,7 +350,7 @@
       "lang": null,
       "options": [
         {
-          "value": "łuk",
+          "value": "świeca",
           "correct": false
         },
         {
@@ -373,11 +373,11 @@
           "correct": true
         },
         {
-          "value": "sailing ship",
+          "value": "helmet",
           "correct": false
         },
         {
-          "value": "spear",
+          "value": "shield",
           "correct": false
         }
       ]

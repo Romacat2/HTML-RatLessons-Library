@@ -1,5 +1,5 @@
 {
-  "id": "lesson_6558706864777_52a7ea",
+  "id": "lesson_2819976600302_f6f6ba",
   "title": "Viaggi 🇮🇹",
   "exercises": [
     {
@@ -12,11 +12,11 @@
           "correct": true
         },
         {
-          "value": "visto",
+          "value": "passaporti",
           "correct": false
         },
         {
-          "value": "zaino",
+          "value": "hotel",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "компас",
+          "value": "готель",
+          "correct": false
+        },
+        {
+          "value": "аеропорт",
           "correct": false
         },
         {
           "value": "валіза",
           "correct": true
-        },
-        {
-          "value": "карта",
-          "correct": false
         }
       ]
     },
@@ -50,7 +50,7 @@
           "correct": false
         },
         {
-          "value": "posto di frontiera",
+          "value": "visto",
           "correct": false
         },
         {
@@ -65,15 +65,15 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "рюкзак",
+          "correct": false
+        },
+        {
           "value": "паспорти",
           "correct": true
         },
         {
-          "value": "карта",
-          "correct": false
-        },
-        {
-          "value": "пункт пропуску",
+          "value": "віза",
           "correct": false
         }
       ]
@@ -92,7 +92,7 @@
           "correct": false
         },
         {
-          "value": "aeroporto",
+          "value": "posto di frontiera",
           "correct": false
         }
       ]
@@ -103,16 +103,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "валіза",
-          "correct": false
-        },
-        {
-          "value": "компас",
-          "correct": false
-        },
-        {
           "value": "віза",
           "correct": true
+        },
+        {
+          "value": "паспорти",
+          "correct": false
+        },
+        {
+          "value": "аеропорт",
+          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
+          "value": "valigia",
+          "correct": false
+        },
+        {
+          "value": "zaino",
+          "correct": false
+        },
+        {
           "value": "posto di frontiera",
           "correct": true
-        },
-        {
-          "value": "aeroporto",
-          "correct": false
-        },
-        {
-          "value": "visto",
-          "correct": false
         }
       ]
     },
@@ -141,15 +141,15 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "валіза",
+          "correct": false
+        },
+        {
           "value": "пункт пропуску",
           "correct": true
         },
         {
-          "value": "аеропорт",
-          "correct": false
-        },
-        {
-          "value": "валіза",
+          "value": "віза",
           "correct": false
         }
       ]
@@ -160,11 +160,11 @@
       "lang": null,
       "options": [
         {
-          "value": "hotel",
+          "value": "posto di frontiera",
           "correct": false
         },
         {
-          "value": "mappa",
+          "value": "hotel",
           "correct": false
         },
         {
@@ -179,7 +179,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "пункт пропуску",
+          "value": "готель",
           "correct": false
         },
         {
@@ -187,7 +187,7 @@
           "correct": true
         },
         {
-          "value": "аеропорт",
+          "value": "валіза",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "biglietto",
+          "value": "zaino",
+          "correct": false
+        },
+        {
+          "value": "hotel",
           "correct": false
         },
         {
           "value": "mappa",
           "correct": true
-        },
-        {
-          "value": "visto",
-          "correct": false
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "карта",
-          "correct": true
-        },
-        {
-          "value": "готель",
+          "value": "рюкзак",
           "correct": false
         },
         {
           "value": "віза",
           "correct": false
+        },
+        {
+          "value": "карта",
+          "correct": true
         }
       ]
     },
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "zaino",
-          "correct": true
-        },
-        {
-          "value": "aeroporto",
+          "value": "mappa",
           "correct": false
         },
         {
           "value": "hotel",
           "correct": false
+        },
+        {
+          "value": "zaino",
+          "correct": true
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "рюкзак",
-          "correct": true
+          "value": "компас",
+          "correct": false
         },
         {
           "value": "віза",
           "correct": false
         },
         {
-          "value": "квиток",
-          "correct": false
+          "value": "рюкзак",
+          "correct": true
         }
       ]
     },
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "aeroporto",
-          "correct": false
-        },
-        {
-          "value": "mappa",
+          "value": "passaporti",
           "correct": false
         },
         {
           "value": "hotel",
           "correct": true
+        },
+        {
+          "value": "biglietto",
+          "correct": false
         }
       ]
     },
@@ -297,7 +297,7 @@
           "correct": false
         },
         {
-          "value": "квиток",
+          "value": "карта",
           "correct": false
         },
         {
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "bussola",
-          "correct": false
-        },
-        {
           "value": "hotel",
           "correct": false
         },
         {
           "value": "aeroporto",
           "correct": true
+        },
+        {
+          "value": "biglietto",
+          "correct": false
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "віза",
+          "correct": false
+        },
+        {
+          "value": "квиток",
+          "correct": false
+        },
+        {
           "value": "аеропорт",
           "correct": true
-        },
-        {
-          "value": "паспорти",
-          "correct": false
-        },
-        {
-          "value": "компас",
-          "correct": false
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
+          "value": "biglietto",
+          "correct": false
+        },
+        {
+          "value": "zaino",
+          "correct": false
+        },
+        {
           "value": "bussola",
           "correct": true
-        },
-        {
-          "value": "hotel",
-          "correct": false
-        },
-        {
-          "value": "mappa",
-          "correct": false
         }
       ]
     },
@@ -373,11 +373,11 @@
           "correct": true
         },
         {
-          "value": "аеропорт",
+          "value": "квиток",
           "correct": false
         },
         {
-          "value": "паспорти",
+          "value": "пункт пропуску",
           "correct": false
         }
       ]

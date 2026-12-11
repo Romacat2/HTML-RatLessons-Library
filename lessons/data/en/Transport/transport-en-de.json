@@ -1,5 +1,5 @@
 {
-  "id": "lesson_1277627133359_3ec830",
+  "id": "lesson_4502551448420_0fd758",
   "title": "Verkehrsmittel 🇩🇪",
   "exercises": [
     {
@@ -8,7 +8,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Fahrrad",
+          "value": "Bus",
           "correct": false
         },
         {
@@ -16,7 +16,7 @@
           "correct": true
         },
         {
-          "value": "Straßenbahn",
+          "value": "Motorrad",
           "correct": false
         }
       ]
@@ -31,11 +31,11 @@
           "correct": true
         },
         {
-          "value": "motorcycle",
+          "value": "airplane",
           "correct": false
         },
         {
-          "value": "bicycle",
+          "value": "motorcycle",
           "correct": false
         }
       ]
@@ -46,7 +46,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Lastwagen",
+          "value": "Zug",
           "correct": false
         },
         {
@@ -54,7 +54,7 @@
           "correct": true
         },
         {
-          "value": "Auto",
+          "value": "Motorrad",
           "correct": false
         }
       ]
@@ -65,15 +65,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "ship",
-          "correct": false
-        },
-        {
           "value": "bus",
           "correct": true
         },
         {
           "value": "airplane",
+          "correct": false
+        },
+        {
+          "value": "helicopter",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Auto",
+          "correct": false
+        },
+        {
+          "value": "Lastwagen",
+          "correct": false
+        },
+        {
           "value": "Zug",
           "correct": true
-        },
-        {
-          "value": "Straßenbahn",
-          "correct": false
-        },
-        {
-          "value": "Motorrad",
-          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "bus",
-          "correct": false
-        },
-        {
-          "value": "airplane",
-          "correct": false
-        },
-        {
           "value": "train",
           "correct": true
+        },
+        {
+          "value": "ship",
+          "correct": false
+        },
+        {
+          "value": "helicopter",
+          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Flugzeug",
+          "correct": true
+        },
+        {
           "value": "Straßenbahn",
           "correct": false
         },
         {
-          "value": "Lastwagen",
+          "value": "Fahrrad",
           "correct": false
-        },
-        {
-          "value": "Flugzeug",
-          "correct": true
         }
       ]
     },
@@ -141,7 +141,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "train",
+          "value": "bicycle",
           "correct": false
         },
         {
@@ -149,7 +149,7 @@
           "correct": true
         },
         {
-          "value": "tram",
+          "value": "car",
           "correct": false
         }
       ]
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Flugzeug",
-          "correct": false
-        },
-        {
           "value": "Schiff",
           "correct": true
         },
         {
-          "value": "Lastwagen",
+          "value": "Straßenbahn",
+          "correct": false
+        },
+        {
+          "value": "Hubschrauber",
           "correct": false
         }
       ]
@@ -179,7 +179,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "truck",
+          "value": "motorcycle",
           "correct": false
         },
         {
@@ -187,7 +187,7 @@
           "correct": true
         },
         {
-          "value": "bus",
+          "value": "bicycle",
           "correct": false
         }
       ]
@@ -202,11 +202,11 @@
           "correct": true
         },
         {
-          "value": "Zug",
+          "value": "Bus",
           "correct": false
         },
         {
-          "value": "Bus",
+          "value": "Lastwagen",
           "correct": false
         }
       ]
@@ -221,11 +221,11 @@
           "correct": true
         },
         {
-          "value": "train",
+          "value": "bus",
           "correct": false
         },
         {
-          "value": "ship",
+          "value": "tram",
           "correct": false
         }
       ]
@@ -240,12 +240,12 @@
           "correct": false
         },
         {
-          "value": "Fahrrad",
-          "correct": false
-        },
-        {
           "value": "Motorrad",
           "correct": true
+        },
+        {
+          "value": "Lastwagen",
+          "correct": false
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "motorcycle",
+          "correct": true
+        },
+        {
           "value": "helicopter",
           "correct": false
         },
         {
-          "value": "tram",
+          "value": "bicycle",
           "correct": false
-        },
-        {
-          "value": "motorcycle",
-          "correct": true
         }
       ]
     },
@@ -274,11 +274,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Flugzeug",
+          "value": "Motorrad",
           "correct": false
         },
         {
-          "value": "Zug",
+          "value": "Bus",
           "correct": false
         },
         {
@@ -293,16 +293,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "bus",
+          "correct": false
+        },
+        {
+          "value": "bicycle",
+          "correct": false
+        },
+        {
           "value": "truck",
           "correct": true
-        },
-        {
-          "value": "tram",
-          "correct": false
-        },
-        {
-          "value": "motorcycle",
-          "correct": false
         }
       ]
     },
@@ -312,7 +312,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Schiff",
+          "value": "Zug",
           "correct": false
         },
         {
@@ -320,7 +320,7 @@
           "correct": true
         },
         {
-          "value": "Zug",
+          "value": "Auto",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "airplane",
-          "correct": false
+          "value": "helicopter",
+          "correct": true
         },
         {
           "value": "bicycle",
           "correct": false
         },
         {
-          "value": "helicopter",
-          "correct": true
+          "value": "truck",
+          "correct": false
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Straßenbahn",
-          "correct": true
+          "value": "Fahrrad",
+          "correct": false
         },
         {
           "value": "Bus",
           "correct": false
         },
         {
-          "value": "Fahrrad",
-          "correct": false
+          "value": "Straßenbahn",
+          "correct": true
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "car",
-          "correct": false
-        },
-        {
-          "value": "helicopter",
-          "correct": false
-        },
-        {
           "value": "tram",
           "correct": true
+        },
+        {
+          "value": "bus",
+          "correct": false
+        },
+        {
+          "value": "motorcycle",
+          "correct": false
         }
       ]
     }

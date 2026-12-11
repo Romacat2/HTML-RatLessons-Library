@@ -1,5 +1,5 @@
 {
-  "id": "lesson_7973073210335_35a329",
+  "id": "lesson_3557055048246_b6a9cc",
   "title": "Pogoda 🇵🇱",
   "exercises": [
     {
@@ -12,7 +12,7 @@
           "correct": true
         },
         {
-          "value": "Burza",
+          "value": "słońce",
           "correct": false
         },
         {
@@ -27,12 +27,12 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "Туман",
-          "correct": false
-        },
-        {
           "value": "дощ",
           "correct": true
+        },
+        {
+          "value": "Туман",
+          "correct": false
         },
         {
           "value": "Сніг",
@@ -46,7 +46,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Chmura",
+          "value": "Tęcza",
           "correct": false
         },
         {
@@ -54,7 +54,7 @@
           "correct": true
         },
         {
-          "value": "deszcz",
+          "value": "Śnieg",
           "correct": false
         }
       ]
@@ -65,16 +65,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "сонце",
+          "value": "Шторм",
+          "correct": false
+        },
+        {
+          "value": "Туман",
           "correct": false
         },
         {
           "value": "Лід",
           "correct": true
-        },
-        {
-          "value": "Блискавка",
-          "correct": false
         }
       ]
     },
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Chmura",
+          "correct": false
+        },
+        {
           "value": "Burza",
           "correct": true
         },
         {
-          "value": "Błyskawica",
-          "correct": false
-        },
-        {
-          "value": "Tęcza",
+          "value": "Śnieg",
           "correct": false
         }
       ]
@@ -103,7 +103,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "Лід",
+          "value": "Веселка",
           "correct": false
         },
         {
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Chmura",
-          "correct": false
-        },
-        {
           "value": "Mgła",
           "correct": true
         },
         {
-          "value": "słońce",
+          "value": "Tęcza",
+          "correct": false
+        },
+        {
+          "value": "Wiatr",
           "correct": false
         }
       ]
@@ -141,16 +141,16 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "Веселка",
+          "correct": false
+        },
+        {
+          "value": "дощ",
+          "correct": false
+        },
+        {
           "value": "Туман",
           "correct": true
-        },
-        {
-          "value": "Блискавка",
-          "correct": false
-        },
-        {
-          "value": "сонце",
-          "correct": false
         }
       ]
     },
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
-          "value": "deszcz",
-          "correct": false
-        },
-        {
           "value": "Wiatr",
           "correct": true
         },
         {
           "value": "Tęcza",
+          "correct": false
+        },
+        {
+          "value": "deszcz",
           "correct": false
         }
       ]
@@ -183,11 +183,11 @@
           "correct": true
         },
         {
-          "value": "Хмара",
+          "value": "Лід",
           "correct": false
         },
         {
-          "value": "Блискавка",
+          "value": "сонце",
           "correct": false
         }
       ]
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Chmura",
+          "correct": false
+        },
+        {
           "value": "Błyskawica",
           "correct": true
         },
         {
-          "value": "słońce",
-          "correct": false
-        },
-        {
-          "value": "Tęcza",
+          "value": "deszcz",
           "correct": false
         }
       ]
@@ -217,15 +217,15 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "Шторм",
+          "correct": false
+        },
+        {
           "value": "Блискавка",
           "correct": true
         },
         {
-          "value": "Веселка",
-          "correct": false
-        },
-        {
-          "value": "дощ",
+          "value": "Сніг",
           "correct": false
         }
       ]
@@ -236,12 +236,12 @@
       "lang": null,
       "options": [
         {
-          "value": "słońce",
-          "correct": false
-        },
-        {
           "value": "Tęcza",
           "correct": true
+        },
+        {
+          "value": "Mgła",
+          "correct": false
         },
         {
           "value": "Wiatr",
@@ -255,15 +255,15 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "Вітер",
-          "correct": false
-        },
-        {
           "value": "Веселка",
           "correct": true
         },
         {
-          "value": "Туман",
+          "value": "Лід",
+          "correct": false
+        },
+        {
+          "value": "Блискавка",
           "correct": false
         }
       ]
@@ -274,7 +274,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Burza",
+          "value": "deszcz",
           "correct": false
         },
         {
@@ -282,7 +282,7 @@
           "correct": true
         },
         {
-          "value": "Błyskawica",
+          "value": "Burza",
           "correct": false
         }
       ]
@@ -297,11 +297,11 @@
           "correct": true
         },
         {
-          "value": "Блискавка",
+          "value": "Туман",
           "correct": false
         },
         {
-          "value": "сонце",
+          "value": "Веселка",
           "correct": false
         }
       ]
@@ -312,7 +312,7 @@
       "lang": null,
       "options": [
         {
-          "value": "słońce",
+          "value": "Tęcza",
           "correct": false
         },
         {
@@ -320,7 +320,7 @@
           "correct": true
         },
         {
-          "value": "Chmura",
+          "value": "Wiatr",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "Вітер",
+          "value": "Шторм",
+          "correct": false
+        },
+        {
+          "value": "сонце",
           "correct": false
         },
         {
           "value": "Сніг",
           "correct": true
-        },
-        {
-          "value": "Хмара",
-          "correct": false
         }
       ]
     },
@@ -350,15 +350,15 @@
       "lang": null,
       "options": [
         {
+          "value": "deszcz",
+          "correct": false
+        },
+        {
           "value": "słońce",
           "correct": true
         },
         {
-          "value": "Śnieg",
-          "correct": false
-        },
-        {
-          "value": "Błyskawica",
+          "value": "Lód",
           "correct": false
         }
       ]
@@ -377,7 +377,7 @@
           "correct": true
         },
         {
-          "value": "Лід",
+          "value": "Туман",
           "correct": false
         }
       ]

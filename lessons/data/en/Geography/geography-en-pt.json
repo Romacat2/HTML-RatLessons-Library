@@ -1,5 +1,5 @@
 {
-  "id": "lesson_7322149348167_46bf8c",
+  "id": "lesson_4760644566007_6e3c30",
   "title": "Geografia 🇵🇹",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
-          "value": "lago",
-          "correct": false
-        },
-        {
           "value": "montanha",
           "correct": true
         },
         {
-          "value": "rio",
+          "value": "mar",
+          "correct": false
+        },
+        {
+          "value": "deserto",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "volcano",
+          "value": "sea",
+          "correct": false
+        },
+        {
+          "value": "island",
           "correct": false
         },
         {
           "value": "mountain",
           "correct": true
-        },
-        {
-          "value": "island",
-          "correct": false
         }
       ]
     },
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "ilha",
+          "value": "lago",
+          "correct": false
+        },
+        {
+          "value": "vulcão",
           "correct": false
         },
         {
           "value": "rio",
           "correct": true
-        },
-        {
-          "value": "cascata",
-          "correct": false
         }
       ]
     },
@@ -65,7 +65,7 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "mountain",
+          "value": "island",
           "correct": false
         },
         {
@@ -73,7 +73,7 @@
           "correct": true
         },
         {
-          "value": "valley",
+          "value": "lake",
           "correct": false
         }
       ]
@@ -84,12 +84,12 @@
       "lang": null,
       "options": [
         {
-          "value": "lago",
-          "correct": true
+          "value": "cascata",
+          "correct": false
         },
         {
-          "value": "ilha",
-          "correct": false
+          "value": "lago",
+          "correct": true
         },
         {
           "value": "deserto",
@@ -103,15 +103,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "island",
+          "correct": false
+        },
+        {
           "value": "lake",
           "correct": true
         },
         {
-          "value": "mountain",
-          "correct": false
-        },
-        {
-          "value": "sea",
+          "value": "volcano",
           "correct": false
         }
       ]
@@ -126,11 +126,11 @@
           "correct": true
         },
         {
-          "value": "cascata",
+          "value": "lago",
           "correct": false
         },
         {
-          "value": "vale",
+          "value": "vulcão",
           "correct": false
         }
       ]
@@ -145,7 +145,7 @@
           "correct": true
         },
         {
-          "value": "desert",
+          "value": "volcano",
           "correct": false
         },
         {
@@ -160,7 +160,7 @@
       "lang": null,
       "options": [
         {
-          "value": "costa",
+          "value": "deserto",
           "correct": false
         },
         {
@@ -179,16 +179,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "island",
-          "correct": true
-        },
-        {
-          "value": "valley",
-          "correct": false
-        },
-        {
           "value": "coast",
           "correct": false
+        },
+        {
+          "value": "sea",
+          "correct": false
+        },
+        {
+          "value": "island",
+          "correct": true
         }
       ]
     },
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "vulcão",
-          "correct": false
-        },
-        {
-          "value": "mar",
+          "value": "vale",
           "correct": false
         },
         {
           "value": "deserto",
           "correct": true
+        },
+        {
+          "value": "costa",
+          "correct": false
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "desert",
-          "correct": true
-        },
-        {
-          "value": "river",
+          "value": "waterfall",
           "correct": false
         },
         {
           "value": "sea",
           "correct": false
+        },
+        {
+          "value": "desert",
+          "correct": true
         }
       ]
     },
@@ -236,12 +236,12 @@
       "lang": null,
       "options": [
         {
-          "value": "costa",
-          "correct": false
-        },
-        {
           "value": "vale",
           "correct": true
+        },
+        {
+          "value": "deserto",
+          "correct": false
         },
         {
           "value": "lago",
@@ -255,15 +255,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "river",
-          "correct": false
-        },
-        {
           "value": "valley",
           "correct": true
         },
         {
           "value": "mountain",
+          "correct": false
+        },
+        {
+          "value": "waterfall",
           "correct": false
         }
       ]
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "deserto",
-          "correct": false
-        },
-        {
           "value": "vulcão",
           "correct": true
         },
         {
-          "value": "rio",
+          "value": "deserto",
+          "correct": false
+        },
+        {
+          "value": "ilha",
           "correct": false
         }
       ]
@@ -293,11 +293,11 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "waterfall",
+          "value": "valley",
           "correct": false
         },
         {
-          "value": "river",
+          "value": "coast",
           "correct": false
         },
         {
@@ -312,7 +312,7 @@
       "lang": null,
       "options": [
         {
-          "value": "costa",
+          "value": "vulcão",
           "correct": false
         },
         {
@@ -320,7 +320,7 @@
           "correct": true
         },
         {
-          "value": "vale",
+          "value": "lago",
           "correct": false
         }
       ]
@@ -339,7 +339,7 @@
           "correct": false
         },
         {
-          "value": "river",
+          "value": "lake",
           "correct": false
         }
       ]
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "vulcão",
-          "correct": false
-        },
-        {
-          "value": "vale",
-          "correct": false
-        },
-        {
           "value": "costa",
           "correct": true
+        },
+        {
+          "value": "montanha",
+          "correct": false
+        },
+        {
+          "value": "rio",
+          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "coast",
-          "correct": true
-        },
-        {
-          "value": "river",
+          "value": "waterfall",
           "correct": false
         },
         {
           "value": "island",
           "correct": false
+        },
+        {
+          "value": "coast",
+          "correct": true
         }
       ]
     }

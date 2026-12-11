@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4574609000971_423c42",
+  "id": "lesson_9707375579812_bc1481",
   "title": "Möbel 🇩🇪",
   "exercises": [
     {
@@ -8,12 +8,12 @@
       "lang": null,
       "options": [
         {
-          "value": "Teppich",
-          "correct": false
-        },
-        {
           "value": "Tisch",
           "correct": true
+        },
+        {
+          "value": "Vase",
+          "correct": false
         },
         {
           "value": "Sofa",
@@ -27,16 +27,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "диван",
+          "correct": false
+        },
+        {
+          "value": "штора",
+          "correct": false
+        },
+        {
           "value": "стіл",
           "correct": true
-        },
-        {
-          "value": "ліжко",
-          "correct": false
-        },
-        {
-          "value": "стілець",
-          "correct": false
         }
       ]
     },
@@ -46,7 +46,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Vase",
+          "value": "Vorhang",
           "correct": false
         },
         {
@@ -54,7 +54,7 @@
           "correct": true
         },
         {
-          "value": "Bett",
+          "value": "Kissen",
           "correct": false
         }
       ]
@@ -65,16 +65,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "стілець",
+          "correct": true
+        },
+        {
           "value": "стіл",
           "correct": false
         },
         {
-          "value": "шафа",
+          "value": "ваза",
           "correct": false
-        },
-        {
-          "value": "стілець",
-          "correct": true
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Bett",
-          "correct": true
-        },
-        {
           "value": "Stuhl",
           "correct": false
         },
         {
           "value": "Teppich",
           "correct": false
+        },
+        {
+          "value": "Bett",
+          "correct": true
         }
       ]
     },
@@ -103,7 +103,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "ваза",
+          "value": "штора",
           "correct": false
         },
         {
@@ -111,7 +111,7 @@
           "correct": true
         },
         {
-          "value": "лампа",
+          "value": "шафа",
           "correct": false
         }
       ]
@@ -130,7 +130,7 @@
           "correct": false
         },
         {
-          "value": "Vorhang",
+          "value": "Kissen",
           "correct": false
         }
       ]
@@ -145,11 +145,11 @@
           "correct": true
         },
         {
-          "value": "шафа",
+          "value": "ліжко",
           "correct": false
         },
         {
-          "value": "подушка",
+          "value": "ваза",
           "correct": false
         }
       ]
@@ -160,7 +160,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Vorhang",
+          "value": "Teppich",
           "correct": false
         },
         {
@@ -168,7 +168,7 @@
           "correct": true
         },
         {
-          "value": "Vase",
+          "value": "Kissen",
           "correct": false
         }
       ]
@@ -179,16 +179,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "ваза",
-          "correct": false
-        },
-        {
-          "value": "диван",
+          "value": "ліжко",
           "correct": false
         },
         {
           "value": "шафа",
           "correct": true
+        },
+        {
+          "value": "стіл",
+          "correct": false
         }
       ]
     },
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Kissen",
+          "correct": false
+        },
+        {
           "value": "Lampe",
           "correct": true
         },
         {
-          "value": "Kleiderschrank",
-          "correct": false
-        },
-        {
-          "value": "Teppich",
+          "value": "Tisch",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "лампа",
-          "correct": true
-        },
-        {
-          "value": "стіл",
+          "value": "килим",
           "correct": false
         },
         {
           "value": "ваза",
           "correct": false
+        },
+        {
+          "value": "лампа",
+          "correct": true
         }
       ]
     },
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Kissen",
-          "correct": true
-        },
-        {
-          "value": "Vase",
-          "correct": false
-        },
-        {
           "value": "Sofa",
           "correct": false
+        },
+        {
+          "value": "Bett",
+          "correct": false
+        },
+        {
+          "value": "Kissen",
+          "correct": true
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "стіл",
+          "value": "шафа",
+          "correct": false
+        },
+        {
+          "value": "килим",
           "correct": false
         },
         {
           "value": "подушка",
           "correct": true
-        },
-        {
-          "value": "стілець",
-          "correct": false
         }
       ]
     },
@@ -274,7 +274,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Teppich",
+          "value": "Tisch",
           "correct": false
         },
         {
@@ -282,7 +282,7 @@
           "correct": true
         },
         {
-          "value": "Stuhl",
+          "value": "Vase",
           "correct": false
         }
       ]
@@ -293,11 +293,11 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "диван",
+          "value": "стілець",
           "correct": false
         },
         {
-          "value": "стілець",
+          "value": "диван",
           "correct": false
         },
         {
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Kissen",
-          "correct": false
-        },
-        {
           "value": "Teppich",
           "correct": true
         },
         {
           "value": "Tisch",
+          "correct": false
+        },
+        {
+          "value": "Kissen",
           "correct": false
         }
       ]
@@ -335,11 +335,11 @@
           "correct": true
         },
         {
-          "value": "диван",
+          "value": "ваза",
           "correct": false
         },
         {
-          "value": "стілець",
+          "value": "шафа",
           "correct": false
         }
       ]
@@ -354,11 +354,11 @@
           "correct": true
         },
         {
-          "value": "Vorhang",
+          "value": "Kissen",
           "correct": false
         },
         {
-          "value": "Kissen",
+          "value": "Tisch",
           "correct": false
         }
       ]
@@ -369,16 +369,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "стілець",
+          "correct": false
+        },
+        {
+          "value": "шафа",
+          "correct": false
+        },
+        {
           "value": "ваза",
           "correct": true
-        },
-        {
-          "value": "стіл",
-          "correct": false
-        },
-        {
-          "value": "подушка",
-          "correct": false
         }
       ]
     }

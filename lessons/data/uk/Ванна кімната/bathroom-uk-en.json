@@ -1,5 +1,5 @@
 {
-  "id": "lesson_2322570823056_f86e3d",
+  "id": "lesson_1261075268732_ddd2bf",
   "title": "Bathroom 🇬🇧",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
-          "value": "soap",
-          "correct": false
-        },
-        {
           "value": "toilet paper",
           "correct": true
         },
         {
-          "value": "sink",
+          "value": "shampoo",
+          "correct": false
+        },
+        {
+          "value": "comb",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "шампунь",
-          "correct": false
-        },
-        {
-          "value": "душ",
+          "value": "гребінець",
           "correct": false
         },
         {
           "value": "туалетний папір",
           "correct": true
+        },
+        {
+          "value": "зубна щітка",
+          "correct": false
         }
       ]
     },
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "toilet",
-          "correct": false
-        },
-        {
-          "value": "bathtub",
+          "value": "comb",
           "correct": false
         },
         {
           "value": "towel",
           "correct": true
+        },
+        {
+          "value": "toothbrush",
+          "correct": false
         }
       ]
     },
@@ -65,7 +65,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "шампунь",
+          "value": "зубна щітка",
           "correct": false
         },
         {
@@ -73,7 +73,7 @@
           "correct": true
         },
         {
-          "value": "мило",
+          "value": "душ",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "toilet",
-          "correct": false
-        },
-        {
-          "value": "toothbrush",
-          "correct": false
-        },
-        {
           "value": "soap",
           "correct": true
+        },
+        {
+          "value": "shampoo",
+          "correct": false
+        },
+        {
+          "value": "comb",
+          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "ванна",
+          "value": "гребінець",
+          "correct": false
+        },
+        {
+          "value": "туалетний папір",
           "correct": false
         },
         {
           "value": "мило",
           "correct": true
-        },
-        {
-          "value": "зубна щітка",
-          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "sink",
-          "correct": false
-        },
-        {
-          "value": "comb",
-          "correct": false
-        },
-        {
           "value": "toothbrush",
           "correct": true
+        },
+        {
+          "value": "shampoo",
+          "correct": false
+        },
+        {
+          "value": "towel",
+          "correct": false
         }
       ]
     },
@@ -145,11 +145,11 @@
           "correct": true
         },
         {
-          "value": "шампунь",
+          "value": "рушник",
           "correct": false
         },
         {
-          "value": "унітаз",
+          "value": "душ",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "shampoo",
-          "correct": false
-        },
-        {
-          "value": "shower",
-          "correct": false
-        },
-        {
           "value": "sink",
           "correct": true
+        },
+        {
+          "value": "bathtub",
+          "correct": false
+        },
+        {
+          "value": "soap",
+          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "шампунь",
+          "value": "туалетний папір",
+          "correct": false
+        },
+        {
+          "value": "унітаз",
           "correct": false
         },
         {
           "value": "раковина",
           "correct": true
-        },
-        {
-          "value": "ванна",
-          "correct": false
         }
       ]
     },
@@ -198,21 +198,97 @@
       "lang": null,
       "options": [
         {
+          "value": "bathtub",
+          "correct": true
+        },
+        {
           "value": "towel",
           "correct": false
         },
         {
           "value": "sink",
           "correct": false
-        },
-        {
-          "value": "bathtub",
-          "correct": true
         }
       ]
     },
     {
       "question": "bathtub",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "мило",
+          "correct": false
+        },
+        {
+          "value": "ванна",
+          "correct": true
+        },
+        {
+          "value": "шампунь",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Showerhead.JPG/960px-Showerhead.JPG?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "toilet paper",
+          "correct": false
+        },
+        {
+          "value": "shower",
+          "correct": true
+        },
+        {
+          "value": "toothbrush",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "shower",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "туалетний папір",
+          "correct": false
+        },
+        {
+          "value": "шампунь",
+          "correct": false
+        },
+        {
+          "value": "душ",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/5/5d/%D0%A3%D0%BD%D0%B8%D1%82%D0%B0%D0%B7.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "toilet",
+          "correct": true
+        },
+        {
+          "value": "sink",
+          "correct": false
+        },
+        {
+          "value": "comb",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "toilet",
       "audio": true,
       "lang": "en-us",
       "options": [
@@ -225,84 +301,8 @@
           "correct": false
         },
         {
-          "value": "ванна",
-          "correct": true
-        }
-      ]
-    },
-    {
-      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Showerhead.JPG/960px-Showerhead.JPG?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "audio": false,
-      "lang": null,
-      "options": [
-        {
-          "value": "soap",
-          "correct": false
-        },
-        {
-          "value": "toothbrush",
-          "correct": false
-        },
-        {
-          "value": "shower",
-          "correct": true
-        }
-      ]
-    },
-    {
-      "question": "shower",
-      "audio": true,
-      "lang": "en-us",
-      "options": [
-        {
-          "value": "рушник",
-          "correct": false
-        },
-        {
-          "value": "душ",
-          "correct": true
-        },
-        {
-          "value": "мило",
-          "correct": false
-        }
-      ]
-    },
-    {
-      "question": "https://upload.wikimedia.org/wikipedia/commons/5/5d/%D0%A3%D0%BD%D0%B8%D1%82%D0%B0%D0%B7.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
-      "audio": false,
-      "lang": null,
-      "options": [
-        {
-          "value": "soap",
-          "correct": false
-        },
-        {
-          "value": "towel",
-          "correct": false
-        },
-        {
-          "value": "toilet",
-          "correct": true
-        }
-      ]
-    },
-    {
-      "question": "toilet",
-      "audio": true,
-      "lang": "en-us",
-      "options": [
-        {
-          "value": "гребінець",
-          "correct": false
-        },
-        {
           "value": "унітаз",
           "correct": true
-        },
-        {
-          "value": "туалетний папір",
-          "correct": false
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
+          "value": "comb",
+          "correct": false
+        },
+        {
+          "value": "sink",
+          "correct": false
+        },
+        {
           "value": "shampoo",
           "correct": true
-        },
-        {
-          "value": "toilet",
-          "correct": false
-        },
-        {
-          "value": "towel",
-          "correct": false
         }
       ]
     },
@@ -335,11 +335,11 @@
           "correct": true
         },
         {
-          "value": "душ",
+          "value": "унітаз",
           "correct": false
         },
         {
-          "value": "мило",
+          "value": "рушник",
           "correct": false
         }
       ]
@@ -350,15 +350,15 @@
       "lang": null,
       "options": [
         {
-          "value": "bathtub",
-          "correct": false
-        },
-        {
           "value": "comb",
           "correct": true
         },
         {
-          "value": "soap",
+          "value": "towel",
+          "correct": false
+        },
+        {
+          "value": "sink",
           "correct": false
         }
       ]
@@ -369,16 +369,16 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "шампунь",
+          "correct": false
+        },
+        {
+          "value": "душ",
+          "correct": false
+        },
+        {
           "value": "гребінець",
           "correct": true
-        },
-        {
-          "value": "мило",
-          "correct": false
-        },
-        {
-          "value": "ванна",
-          "correct": false
         }
       ]
     }

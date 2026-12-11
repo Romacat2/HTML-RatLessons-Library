@@ -1,5 +1,5 @@
 {
-  "id": "lesson_8025419809177_dac23a",
+  "id": "lesson_8852359991627_10a775",
   "title": "Materiale scolastico 🇮🇹",
   "exercises": [
     {
@@ -8,11 +8,11 @@
       "lang": null,
       "options": [
         {
-          "value": "penna",
+          "value": "zaino",
           "correct": false
         },
         {
-          "value": "quaderno",
+          "value": "righello",
           "correct": false
         },
         {
@@ -27,15 +27,15 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "scissors",
+          "correct": false
+        },
+        {
           "value": "pencil",
           "correct": true
         },
         {
-          "value": "pen",
-          "correct": false
-        },
-        {
-          "value": "ruler",
+          "value": "pencil case",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
+          "value": "righello",
+          "correct": false
+        },
+        {
           "value": "astuccio",
           "correct": false
         },
         {
           "value": "penna",
           "correct": true
-        },
-        {
-          "value": "gomma",
-          "correct": false
         }
       ]
     },
@@ -65,16 +65,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "pencil case",
-          "correct": false
-        },
-        {
-          "value": "backpack",
+          "value": "eraser",
           "correct": false
         },
         {
           "value": "pen",
           "correct": true
+        },
+        {
+          "value": "pencil",
+          "correct": false
         }
       ]
     },
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
-          "value": "astuccio",
-          "correct": false
-        },
-        {
           "value": "quaderno",
           "correct": true
         },
         {
-          "value": "penna",
+          "value": "matita",
+          "correct": false
+        },
+        {
+          "value": "forbici",
           "correct": false
         }
       ]
@@ -103,15 +103,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "scissors",
-          "correct": false
-        },
-        {
           "value": "notebook",
           "correct": true
         },
         {
-          "value": "pencil case",
+          "value": "eraser",
+          "correct": false
+        },
+        {
+          "value": "book",
           "correct": false
         }
       ]
@@ -126,7 +126,7 @@
           "correct": false
         },
         {
-          "value": "matita",
+          "value": "matite colorate",
           "correct": false
         },
         {
@@ -141,16 +141,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "crayons",
+          "value": "pencil",
+          "correct": false
+        },
+        {
+          "value": "notebook",
           "correct": false
         },
         {
           "value": "book",
           "correct": true
-        },
-        {
-          "value": "notebook",
-          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "libro",
-          "correct": false
-        },
-        {
-          "value": "penna",
+          "value": "righello",
           "correct": false
         },
         {
           "value": "zaino",
           "correct": true
+        },
+        {
+          "value": "gomma",
+          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "crayons",
-          "correct": false
-        },
-        {
-          "value": "pencil case",
+          "value": "pen",
           "correct": false
         },
         {
           "value": "backpack",
           "correct": true
+        },
+        {
+          "value": "crayons",
+          "correct": false
         }
       ]
     },
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "matita",
+          "value": "zaino",
+          "correct": false
+        },
+        {
+          "value": "forbici",
           "correct": false
         },
         {
           "value": "gomma",
           "correct": true
-        },
-        {
-          "value": "libro",
-          "correct": false
         }
       ]
     },
@@ -217,7 +217,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "backpack",
+          "value": "crayons",
           "correct": false
         },
         {
@@ -225,7 +225,7 @@
           "correct": true
         },
         {
-          "value": "book",
+          "value": "scissors",
           "correct": false
         }
       ]
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
-          "value": "zaino",
-          "correct": false
-        },
-        {
           "value": "righello",
           "correct": true
         },
         {
           "value": "libro",
+          "correct": false
+        },
+        {
+          "value": "astuccio",
           "correct": false
         }
       ]
@@ -255,7 +255,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "scissors",
+          "value": "pencil case",
           "correct": false
         },
         {
@@ -263,7 +263,7 @@
           "correct": true
         },
         {
-          "value": "pen",
+          "value": "eraser",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "penna",
+          "value": "righello",
+          "correct": false
+        },
+        {
+          "value": "matite colorate",
           "correct": false
         },
         {
           "value": "forbici",
           "correct": true
-        },
-        {
-          "value": "matite colorate",
-          "correct": false
         }
       ]
     },
@@ -293,16 +293,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "notebook",
-          "correct": false
+          "value": "scissors",
+          "correct": true
         },
         {
           "value": "eraser",
           "correct": false
         },
         {
-          "value": "scissors",
-          "correct": true
+          "value": "pencil",
+          "correct": false
         }
       ]
     },
@@ -320,7 +320,7 @@
           "correct": false
         },
         {
-          "value": "zaino",
+          "value": "gomma",
           "correct": false
         }
       ]
@@ -335,11 +335,11 @@
           "correct": true
         },
         {
-          "value": "ruler",
+          "value": "scissors",
           "correct": false
         },
         {
-          "value": "eraser",
+          "value": "ruler",
           "correct": false
         }
       ]
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "forbici",
+          "value": "libro",
+          "correct": false
+        },
+        {
+          "value": "penna",
           "correct": false
         },
         {
           "value": "astuccio",
           "correct": true
-        },
-        {
-          "value": "zaino",
-          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "crayons",
-          "correct": false
-        },
-        {
-          "value": "scissors",
+          "value": "ruler",
           "correct": false
         },
         {
           "value": "pencil case",
           "correct": true
+        },
+        {
+          "value": "book",
+          "correct": false
         }
       ]
     }

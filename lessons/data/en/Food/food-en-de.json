@@ -1,5 +1,5 @@
 {
-  "id": "lesson_8776227939445_df56f8",
+  "id": "lesson_7403178776773_12c406",
   "title": "Essen 🇩🇪",
   "exercises": [
     {
@@ -8,7 +8,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Ei",
+          "value": "Salz",
           "correct": false
         },
         {
@@ -16,7 +16,7 @@
           "correct": true
         },
         {
-          "value": "Käse",
+          "value": "Ei",
           "correct": false
         }
       ]
@@ -35,7 +35,7 @@
           "correct": false
         },
         {
-          "value": "egg",
+          "value": "milk",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Honig",
-          "correct": false
-        },
-        {
-          "value": "Mehl",
-          "correct": false
-        },
-        {
           "value": "Milch",
           "correct": true
+        },
+        {
+          "value": "Wurst",
+          "correct": false
+        },
+        {
+          "value": "Honig",
+          "correct": false
         }
       ]
     },
@@ -65,7 +65,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "sausage",
+          "value": "salt",
           "correct": false
         },
         {
@@ -73,7 +73,7 @@
           "correct": true
         },
         {
-          "value": "egg",
+          "value": "bread",
           "correct": false
         }
       ]
@@ -84,7 +84,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Milch",
+          "value": "Ei",
           "correct": false
         },
         {
@@ -92,7 +92,7 @@
           "correct": true
         },
         {
-          "value": "Zucker",
+          "value": "Honig",
           "correct": false
         }
       ]
@@ -103,15 +103,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "egg",
-          "correct": false
-        },
-        {
           "value": "bread",
           "correct": true
         },
         {
-          "value": "honey",
+          "value": "flour",
+          "correct": false
+        },
+        {
+          "value": "sausage",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Ei",
+          "correct": false
+        },
+        {
+          "value": "Wurst",
+          "correct": false
+        },
+        {
           "value": "Käse",
           "correct": true
-        },
-        {
-          "value": "Mehl",
-          "correct": false
-        },
-        {
-          "value": "Honig",
-          "correct": false
         }
       ]
     },
@@ -141,11 +141,11 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "milk",
+          "value": "flour",
           "correct": false
         },
         {
-          "value": "flour",
+          "value": "bread",
           "correct": false
         },
         {
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Milch",
+          "value": "Käse",
+          "correct": false
+        },
+        {
+          "value": "Honig",
           "correct": false
         },
         {
           "value": "Butter",
           "correct": true
-        },
-        {
-          "value": "Wurst",
-          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "salt",
+          "value": "sugar",
+          "correct": false
+        },
+        {
+          "value": "sausage",
           "correct": false
         },
         {
           "value": "butter",
           "correct": true
-        },
-        {
-          "value": "sausage",
-          "correct": false
         }
       ]
     },
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Honig",
-          "correct": false
-        },
-        {
-          "value": "Salz",
+          "value": "Butter",
           "correct": false
         },
         {
           "value": "Ei",
           "correct": true
+        },
+        {
+          "value": "Mehl",
+          "correct": false
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "honey",
-          "correct": false
-        },
-        {
-          "value": "butter",
-          "correct": false
-        },
-        {
           "value": "egg",
           "correct": true
+        },
+        {
+          "value": "salt",
+          "correct": false
+        },
+        {
+          "value": "honey",
+          "correct": false
         }
       ]
     },
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Ei",
+          "correct": false
+        },
+        {
+          "value": "Mehl",
+          "correct": false
+        },
+        {
           "value": "Honig",
           "correct": true
-        },
-        {
-          "value": "Brot",
-          "correct": false
-        },
-        {
-          "value": "Butter",
-          "correct": false
         }
       ]
     },
@@ -259,12 +259,12 @@
           "correct": false
         },
         {
-          "value": "milk",
-          "correct": false
-        },
-        {
           "value": "honey",
           "correct": true
+        },
+        {
+          "value": "salt",
+          "correct": false
         }
       ]
     },
@@ -278,12 +278,12 @@
           "correct": false
         },
         {
-          "value": "Butter",
-          "correct": false
-        },
-        {
           "value": "Zucker",
           "correct": true
+        },
+        {
+          "value": "Salz",
+          "correct": false
         }
       ]
     },
@@ -293,12 +293,12 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "sugar",
-          "correct": true
+          "value": "sausage",
+          "correct": false
         },
         {
-          "value": "flour",
-          "correct": false
+          "value": "sugar",
+          "correct": true
         },
         {
           "value": "bread",
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Salz",
+          "correct": true
+        },
+        {
           "value": "Butter",
           "correct": false
         },
         {
-          "value": "Honig",
+          "value": "Zucker",
           "correct": false
-        },
-        {
-          "value": "Salz",
-          "correct": true
         }
       ]
     },
@@ -354,11 +354,11 @@
           "correct": true
         },
         {
-          "value": "Milch",
+          "value": "Salz",
           "correct": false
         },
         {
-          "value": "Brot",
+          "value": "Ei",
           "correct": false
         }
       ]
@@ -369,16 +369,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "sugar",
-          "correct": false
+          "value": "flour",
+          "correct": true
         },
         {
           "value": "milk",
           "correct": false
         },
         {
-          "value": "flour",
-          "correct": true
+          "value": "honey",
+          "correct": false
         }
       ]
     }

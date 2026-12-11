@@ -1,5 +1,5 @@
 {
-  "id": "lesson_6420699609374_2303a0",
+  "id": "lesson_2719468992296_db3f9d",
   "title": "Dania 🇵🇱",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "kanapka",
-          "correct": false
+          "value": "pizza",
+          "correct": true
         },
         {
           "value": "omlet",
           "correct": false
         },
         {
-          "value": "pizza",
-          "correct": true
+          "value": "sałatka",
+          "correct": false
         }
       ]
     },
@@ -27,15 +27,15 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "суп",
-          "correct": false
-        },
-        {
           "value": "піца",
           "correct": true
         },
         {
-          "value": "смажена картопля",
+          "value": "салат",
+          "correct": false
+        },
+        {
+          "value": "бутерброд",
           "correct": false
         }
       ]
@@ -50,11 +50,11 @@
           "correct": true
         },
         {
-          "value": "naleśniki",
+          "value": "sushi",
           "correct": false
         },
         {
-          "value": "omlet",
+          "value": "hamburger",
           "correct": false
         }
       ]
@@ -65,12 +65,12 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "смажена картопля",
-          "correct": false
-        },
-        {
           "value": "суп",
           "correct": true
+        },
+        {
+          "value": "паста",
+          "correct": false
         },
         {
           "value": "піца",
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
+          "value": "kanapka",
+          "correct": true
+        },
+        {
           "value": "naleśniki",
           "correct": false
         },
         {
           "value": "zupa",
           "correct": false
-        },
-        {
-          "value": "kanapka",
-          "correct": true
         }
       ]
     },
@@ -107,7 +107,7 @@
           "correct": false
         },
         {
-          "value": "піца",
+          "value": "млинці",
           "correct": false
         },
         {
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
+          "value": "kanapka",
+          "correct": false
+        },
+        {
+          "value": "hamburger",
+          "correct": false
+        },
+        {
           "value": "sałatka",
           "correct": true
-        },
-        {
-          "value": "pizza",
-          "correct": false
-        },
-        {
-          "value": "zupa",
-          "correct": false
         }
       ]
     },
@@ -141,15 +141,15 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "гамбургер",
+          "correct": false
+        },
+        {
           "value": "салат",
           "correct": true
         },
         {
-          "value": "млинці",
-          "correct": false
-        },
-        {
-          "value": "піца",
+          "value": "бутерброд",
           "correct": false
         }
       ]
@@ -160,11 +160,11 @@
       "lang": null,
       "options": [
         {
-          "value": "sałatka",
+          "value": "sushi",
           "correct": false
         },
         {
-          "value": "sushi",
+          "value": "smażone ziemniaki",
           "correct": false
         },
         {
@@ -179,16 +179,16 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "салат",
+          "correct": false
+        },
+        {
+          "value": "суші",
+          "correct": false
+        },
+        {
           "value": "паста",
           "correct": true
-        },
-        {
-          "value": "гамбургер",
-          "correct": false
-        },
-        {
-          "value": "піца",
-          "correct": false
         }
       ]
     },
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
+          "value": "kanapka",
+          "correct": false
+        },
+        {
           "value": "sałatka",
           "correct": false
         },
         {
           "value": "naleśniki",
           "correct": true
-        },
-        {
-          "value": "hamburger",
-          "correct": false
         }
       ]
     },
@@ -217,15 +217,15 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "паста",
+          "correct": false
+        },
+        {
           "value": "млинці",
           "correct": true
         },
         {
-          "value": "гамбургер",
-          "correct": false
-        },
-        {
-          "value": "салат",
+          "value": "омлет",
           "correct": false
         }
       ]
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
-          "value": "omlet",
-          "correct": true
-        },
-        {
           "value": "smażone ziemniaki",
           "correct": false
         },
         {
-          "value": "sałatka",
+          "value": "omlet",
+          "correct": true
+        },
+        {
+          "value": "makaron",
           "correct": false
         }
       ]
@@ -255,7 +255,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "піца",
+          "value": "паста",
           "correct": false
         },
         {
@@ -263,7 +263,7 @@
           "correct": true
         },
         {
-          "value": "суп",
+          "value": "суші",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "smażone ziemniaki",
-          "correct": false
-        },
-        {
-          "value": "sałatka",
+          "value": "pizza",
           "correct": false
         },
         {
           "value": "sushi",
           "correct": true
+        },
+        {
+          "value": "smażone ziemniaki",
+          "correct": false
         }
       ]
     },
@@ -293,15 +293,15 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "піца",
-          "correct": false
-        },
-        {
           "value": "суші",
           "correct": true
         },
         {
-          "value": "суп",
+          "value": "піца",
+          "correct": false
+        },
+        {
+          "value": "млинці",
           "correct": false
         }
       ]
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
+          "value": "omlet",
+          "correct": false
+        },
+        {
+          "value": "makaron",
+          "correct": false
+        },
+        {
           "value": "hamburger",
           "correct": true
-        },
-        {
-          "value": "kanapka",
-          "correct": false
-        },
-        {
-          "value": "sushi",
-          "correct": false
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "омлет",
+          "value": "салат",
+          "correct": false
+        },
+        {
+          "value": "суп",
           "correct": false
         },
         {
           "value": "гамбургер",
           "correct": true
-        },
-        {
-          "value": "паста",
-          "correct": false
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "omlet",
-          "correct": false
-        },
-        {
-          "value": "zupa",
-          "correct": false
-        },
-        {
           "value": "smażone ziemniaki",
           "correct": true
+        },
+        {
+          "value": "hamburger",
+          "correct": false
+        },
+        {
+          "value": "sałatka",
+          "correct": false
         }
       ]
     },
@@ -369,7 +369,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "паста",
+          "value": "бутерброд",
           "correct": false
         },
         {
@@ -377,7 +377,7 @@
           "correct": true
         },
         {
-          "value": "гамбургер",
+          "value": "суші",
           "correct": false
         }
       ]

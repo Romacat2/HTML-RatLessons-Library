@@ -1,5 +1,5 @@
 {
-  "id": "lesson_2354927134051_43d83c",
+  "id": "lesson_9497045903213_891c07",
   "title": "Desporto 🇵🇹",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "esqui",
+          "value": "bola",
+          "correct": true
+        },
+        {
+          "value": "capacete",
           "correct": false
         },
         {
           "value": "baliza",
           "correct": false
-        },
-        {
-          "value": "bola",
-          "correct": true
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "helmet",
-          "correct": false
-        },
-        {
-          "value": "racket",
+          "value": "whistle",
           "correct": false
         },
         {
           "value": "ball",
           "correct": true
+        },
+        {
+          "value": "goal",
+          "correct": false
         }
       ]
     },
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
-          "value": "bola",
-          "correct": false
-        },
-        {
           "value": "raquete",
           "correct": true
         },
         {
-          "value": "esqui",
+          "value": "capacete",
+          "correct": false
+        },
+        {
+          "value": "patins",
           "correct": false
         }
       ]
@@ -65,15 +65,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "whistle",
+          "correct": false
+        },
+        {
           "value": "racket",
           "correct": true
         },
         {
           "value": "ball",
-          "correct": false
-        },
-        {
-          "value": "swimming pool",
           "correct": false
         }
       ]
@@ -88,11 +88,11 @@
           "correct": true
         },
         {
-          "value": "bicicleta",
+          "value": "bola",
           "correct": false
         },
         {
-          "value": "raquete",
+          "value": "bicicleta",
           "correct": false
         }
       ]
@@ -103,15 +103,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "ball",
+          "correct": false
+        },
+        {
           "value": "skates",
           "correct": true
         },
         {
-          "value": "bicycle",
-          "correct": false
-        },
-        {
-          "value": "racket",
+          "value": "boxing gloves",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "bicicleta",
-          "correct": true
-        },
-        {
-          "value": "bola",
+          "value": "patins",
           "correct": false
         },
         {
           "value": "luvas de boxe",
           "correct": false
+        },
+        {
+          "value": "bicicleta",
+          "correct": true
         }
       ]
     },
@@ -145,11 +145,11 @@
           "correct": true
         },
         {
-          "value": "ball",
+          "value": "swimming pool",
           "correct": false
         },
         {
-          "value": "swimming pool",
+          "value": "ski",
           "correct": false
         }
       ]
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
-          "value": "baliza",
-          "correct": false
-        },
-        {
           "value": "capacete",
           "correct": true
         },
         {
-          "value": "luvas de boxe",
+          "value": "raquete",
+          "correct": false
+        },
+        {
+          "value": "apito",
           "correct": false
         }
       ]
@@ -183,11 +183,11 @@
           "correct": true
         },
         {
-          "value": "boxing gloves",
+          "value": "ball",
           "correct": false
         },
         {
-          "value": "ball",
+          "value": "skates",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "luvas de boxe",
-          "correct": false
-        },
-        {
-          "value": "patins",
+          "value": "raquete",
           "correct": false
         },
         {
           "value": "baliza",
           "correct": true
+        },
+        {
+          "value": "bicicleta",
+          "correct": false
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "bicycle",
+          "correct": false
+        },
+        {
+          "value": "whistle",
+          "correct": false
+        },
+        {
           "value": "goal",
           "correct": true
-        },
-        {
-          "value": "boxing gloves",
-          "correct": false
-        },
-        {
-          "value": "skates",
-          "correct": false
         }
       ]
     },
@@ -240,7 +240,7 @@
           "correct": true
         },
         {
-          "value": "luvas de boxe",
+          "value": "baliza",
           "correct": false
         },
         {
@@ -259,7 +259,7 @@
           "correct": false
         },
         {
-          "value": "boxing gloves",
+          "value": "skates",
           "correct": false
         },
         {
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "apito",
-          "correct": false
-        },
-        {
-          "value": "capacete",
+          "value": "patins",
           "correct": false
         },
         {
           "value": "esqui",
           "correct": true
+        },
+        {
+          "value": "baliza",
+          "correct": false
         }
       ]
     },
@@ -297,7 +297,7 @@
           "correct": true
         },
         {
-          "value": "goal",
+          "value": "swimming pool",
           "correct": false
         },
         {
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "capacete",
-          "correct": false
-        },
-        {
-          "value": "bola",
-          "correct": false
-        },
-        {
           "value": "luvas de boxe",
           "correct": true
+        },
+        {
+          "value": "baliza",
+          "correct": false
+        },
+        {
+          "value": "esqui",
+          "correct": false
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "racket",
-          "correct": false
+          "value": "boxing gloves",
+          "correct": true
         },
         {
           "value": "whistle",
           "correct": false
         },
         {
-          "value": "boxing gloves",
-          "correct": true
+          "value": "ball",
+          "correct": false
         }
       ]
     },
@@ -350,15 +350,15 @@
       "lang": null,
       "options": [
         {
+          "value": "raquete",
+          "correct": false
+        },
+        {
           "value": "apito",
           "correct": true
         },
         {
           "value": "piscina",
-          "correct": false
-        },
-        {
-          "value": "bola",
           "correct": false
         }
       ]
@@ -369,16 +369,16 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "swimming pool",
+          "correct": false
+        },
+        {
+          "value": "goal",
+          "correct": false
+        },
+        {
           "value": "whistle",
           "correct": true
-        },
-        {
-          "value": "racket",
-          "correct": false
-        },
-        {
-          "value": "ski",
-          "correct": false
         }
       ]
     }

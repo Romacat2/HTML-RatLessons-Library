@@ -1,5 +1,5 @@
 {
-  "id": "lesson_3089223430618_9cd2cb",
+  "id": "lesson_4973763266017_84fdc6",
   "title": "Animais (difícil) 🇵🇹",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
+          "value": "pinguim",
+          "correct": false
+        },
+        {
           "value": "baleia",
           "correct": true
         },
         {
-          "value": "tartaruga",
-          "correct": false
-        },
-        {
-          "value": "rinoceronte",
+          "value": "polvo",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "whale",
-          "correct": true
-        },
-        {
           "value": "penguin",
           "correct": false
         },
         {
           "value": "turtle",
           "correct": false
+        },
+        {
+          "value": "whale",
+          "correct": true
         }
       ]
     },
@@ -46,11 +46,11 @@
       "lang": null,
       "options": [
         {
-          "value": "polvo",
+          "value": "coruja",
           "correct": false
         },
         {
-          "value": "pinguim",
+          "value": "tartaruga",
           "correct": false
         },
         {
@@ -65,15 +65,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "squirrel",
+          "correct": false
+        },
+        {
           "value": "rhinoceros",
           "correct": true
         },
         {
           "value": "hippopotamus",
-          "correct": false
-        },
-        {
-          "value": "whale",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "morcego",
-          "correct": false
-        },
-        {
-          "value": "esquilo",
+          "value": "ouriço-cacheiro",
           "correct": false
         },
         {
           "value": "hipopótamo",
           "correct": true
+        },
+        {
+          "value": "morcego",
+          "correct": false
         }
       ]
     },
@@ -103,15 +103,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "hedgehog",
-          "correct": false
-        },
-        {
           "value": "hippopotamus",
           "correct": true
         },
         {
           "value": "owl",
+          "correct": false
+        },
+        {
+          "value": "turtle",
           "correct": false
         }
       ]
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
+          "value": "baleia",
+          "correct": false
+        },
+        {
           "value": "esquilo",
           "correct": true
         },
         {
-          "value": "polvo",
-          "correct": false
-        },
-        {
-          "value": "tartaruga",
+          "value": "hipopótamo",
           "correct": false
         }
       ]
@@ -141,16 +141,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "owl",
-          "correct": false
-        },
-        {
-          "value": "turtle",
+          "value": "octopus",
           "correct": false
         },
         {
           "value": "squirrel",
           "correct": true
+        },
+        {
+          "value": "penguin",
+          "correct": false
         }
       ]
     },
@@ -160,11 +160,11 @@
       "lang": null,
       "options": [
         {
-          "value": "esquilo",
+          "value": "morcego",
           "correct": false
         },
         {
-          "value": "rinoceronte",
+          "value": "polvo",
           "correct": false
         },
         {
@@ -179,11 +179,11 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "hippopotamus",
+          "value": "turtle",
           "correct": false
         },
         {
-          "value": "bat",
+          "value": "whale",
           "correct": false
         },
         {
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
+          "value": "coruja",
+          "correct": false
+        },
+        {
+          "value": "morcego",
+          "correct": false
+        },
+        {
           "value": "tartaruga",
           "correct": true
-        },
-        {
-          "value": "pinguim",
-          "correct": false
-        },
-        {
-          "value": "rinoceronte",
-          "correct": false
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "bat",
+          "correct": false
+        },
+        {
+          "value": "octopus",
+          "correct": false
+        },
+        {
           "value": "turtle",
           "correct": true
-        },
-        {
-          "value": "hedgehog",
-          "correct": false
-        },
-        {
-          "value": "rhinoceros",
-          "correct": false
         }
       ]
     },
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
-          "value": "esquilo",
-          "correct": false
-        },
-        {
           "value": "polvo",
           "correct": true
         },
         {
-          "value": "hipopótamo",
+          "value": "coruja",
+          "correct": false
+        },
+        {
+          "value": "pinguim",
           "correct": false
         }
       ]
@@ -255,7 +255,7 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "whale",
+          "value": "hippopotamus",
           "correct": false
         },
         {
@@ -263,7 +263,7 @@
           "correct": true
         },
         {
-          "value": "bat",
+          "value": "penguin",
           "correct": false
         }
       ]
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
+          "value": "esquilo",
+          "correct": false
+        },
+        {
           "value": "pinguim",
           "correct": true
         },
         {
-          "value": "baleia",
-          "correct": false
-        },
-        {
-          "value": "esquilo",
+          "value": "morcego",
           "correct": false
         }
       ]
@@ -293,11 +293,11 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "rhinoceros",
+          "value": "bat",
           "correct": false
         },
         {
-          "value": "octopus",
+          "value": "squirrel",
           "correct": false
         },
         {
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
+          "value": "rinoceronte",
+          "correct": false
+        },
+        {
           "value": "coruja",
           "correct": true
         },
         {
-          "value": "polvo",
-          "correct": false
-        },
-        {
-          "value": "tartaruga",
+          "value": "baleia",
           "correct": false
         }
       ]
@@ -331,7 +331,7 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "penguin",
+          "value": "whale",
           "correct": false
         },
         {
@@ -350,12 +350,12 @@
       "lang": null,
       "options": [
         {
-          "value": "pinguim",
-          "correct": false
-        },
-        {
           "value": "morcego",
           "correct": true
+        },
+        {
+          "value": "pinguim",
+          "correct": false
         },
         {
           "value": "hipopótamo",
@@ -369,16 +369,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "whale",
+          "value": "hippopotamus",
+          "correct": false
+        },
+        {
+          "value": "squirrel",
           "correct": false
         },
         {
           "value": "bat",
           "correct": true
-        },
-        {
-          "value": "penguin",
-          "correct": false
         }
       ]
     }

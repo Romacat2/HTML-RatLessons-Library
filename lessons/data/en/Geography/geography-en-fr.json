@@ -1,5 +1,5 @@
 {
-  "id": "lesson_1528529311383_908e65",
+  "id": "lesson_2021641930680_663948",
   "title": "Géographie 🇫🇷",
   "exercises": [
     {
@@ -12,11 +12,11 @@
           "correct": true
         },
         {
-          "value": "vallée",
+          "value": "désert",
           "correct": false
         },
         {
-          "value": "désert",
+          "value": "vallée",
           "correct": false
         }
       ]
@@ -35,7 +35,7 @@
           "correct": true
         },
         {
-          "value": "island",
+          "value": "volcano",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "rivière",
-          "correct": true
-        },
-        {
-          "value": "cascade",
+          "value": "montagne",
           "correct": false
         },
         {
           "value": "lac",
           "correct": false
+        },
+        {
+          "value": "rivière",
+          "correct": true
         }
       ]
     },
@@ -69,11 +69,11 @@
           "correct": true
         },
         {
-          "value": "lake",
+          "value": "waterfall",
           "correct": false
         },
         {
-          "value": "desert",
+          "value": "lake",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "montagne",
-          "correct": false
-        },
-        {
-          "value": "cascade",
-          "correct": false
-        },
-        {
           "value": "lac",
           "correct": true
+        },
+        {
+          "value": "désert",
+          "correct": false
+        },
+        {
+          "value": "rivière",
+          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "volcano",
+          "correct": false
+        },
+        {
+          "value": "river",
+          "correct": false
+        },
+        {
           "value": "lake",
           "correct": true
-        },
-        {
-          "value": "valley",
-          "correct": false
-        },
-        {
-          "value": "waterfall",
-          "correct": false
         }
       ]
     },
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
-          "value": "rivière",
-          "correct": false
-        },
-        {
           "value": "mer",
           "correct": true
         },
         {
-          "value": "île",
+          "value": "vallée",
+          "correct": false
+        },
+        {
+          "value": "rivière",
           "correct": false
         }
       ]
@@ -141,15 +141,15 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "river",
+          "correct": false
+        },
+        {
           "value": "sea",
           "correct": true
         },
         {
-          "value": "desert",
-          "correct": false
-        },
-        {
-          "value": "waterfall",
+          "value": "valley",
           "correct": false
         }
       ]
@@ -160,11 +160,11 @@
       "lang": null,
       "options": [
         {
-          "value": "montagne",
+          "value": "volcan",
           "correct": false
         },
         {
-          "value": "cascade",
+          "value": "mer",
           "correct": false
         },
         {
@@ -179,16 +179,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "river",
+          "value": "waterfall",
+          "correct": false
+        },
+        {
+          "value": "coast",
           "correct": false
         },
         {
           "value": "island",
           "correct": true
-        },
-        {
-          "value": "sea",
-          "correct": false
         }
       ]
     },
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "désert",
-          "correct": true
-        },
-        {
           "value": "côte",
           "correct": false
         },
         {
-          "value": "île",
+          "value": "lac",
           "correct": false
+        },
+        {
+          "value": "désert",
+          "correct": true
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "sea",
-          "correct": false
-        },
-        {
-          "value": "island",
+          "value": "valley",
           "correct": false
         },
         {
           "value": "desert",
           "correct": true
+        },
+        {
+          "value": "river",
+          "correct": false
         }
       ]
     },
@@ -240,11 +240,11 @@
           "correct": true
         },
         {
-          "value": "côte",
+          "value": "volcan",
           "correct": false
         },
         {
-          "value": "mer",
+          "value": "désert",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "desert",
-          "correct": false
+          "value": "valley",
+          "correct": true
         },
         {
           "value": "island",
           "correct": false
         },
         {
-          "value": "valley",
-          "correct": true
+          "value": "lake",
+          "correct": false
         }
       ]
     },
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "désert",
-          "correct": false
-        },
-        {
-          "value": "cascade",
-          "correct": false
-        },
-        {
           "value": "volcan",
           "correct": true
+        },
+        {
+          "value": "montagne",
+          "correct": false
+        },
+        {
+          "value": "côte",
+          "correct": false
         }
       ]
     },
@@ -293,16 +293,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "waterfall",
-          "correct": false
-        },
-        {
           "value": "river",
           "correct": false
         },
         {
           "value": "volcano",
           "correct": true
+        },
+        {
+          "value": "sea",
+          "correct": false
         }
       ]
     },
@@ -312,12 +312,12 @@
       "lang": null,
       "options": [
         {
-          "value": "cascade",
-          "correct": true
+          "value": "montagne",
+          "correct": false
         },
         {
-          "value": "île",
-          "correct": false
+          "value": "cascade",
+          "correct": true
         },
         {
           "value": "vallée",
@@ -331,16 +331,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "river",
+          "value": "sea",
+          "correct": false
+        },
+        {
+          "value": "valley",
           "correct": false
         },
         {
           "value": "waterfall",
           "correct": true
-        },
-        {
-          "value": "desert",
-          "correct": false
         }
       ]
     },
@@ -350,7 +350,7 @@
       "lang": null,
       "options": [
         {
-          "value": "désert",
+          "value": "mer",
           "correct": false
         },
         {
@@ -358,7 +358,7 @@
           "correct": true
         },
         {
-          "value": "volcan",
+          "value": "île",
           "correct": false
         }
       ]
@@ -369,15 +369,15 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "coast",
-          "correct": true
-        },
-        {
           "value": "volcano",
           "correct": false
         },
         {
-          "value": "island",
+          "value": "coast",
+          "correct": true
+        },
+        {
+          "value": "waterfall",
           "correct": false
         }
       ]

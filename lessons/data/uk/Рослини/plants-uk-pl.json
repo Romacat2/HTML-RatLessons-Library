@@ -1,5 +1,5 @@
 {
-  "id": "lesson_6895656400791_91f25b",
+  "id": "lesson_4980133754128_2d81df",
   "title": "Rośliny 🇵🇱",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
+          "value": "drzewo",
+          "correct": true
+        },
+        {
           "value": "trawa",
           "correct": false
         },
         {
-          "value": "nasiono",
+          "value": "korzeń",
           "correct": false
-        },
-        {
-          "value": "drzewo",
-          "correct": true
         }
       ]
     },
@@ -31,7 +31,7 @@
           "correct": false
         },
         {
-          "value": "гілка",
+          "value": "гриб",
           "correct": false
         },
         {
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
+          "value": "kwiat",
+          "correct": true
+        },
+        {
           "value": "trawa",
           "correct": false
         },
         {
-          "value": "drzewo",
+          "value": "gałąź",
           "correct": false
-        },
-        {
-          "value": "kwiat",
-          "correct": true
         }
       ]
     },
@@ -65,16 +65,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "корінь",
+          "value": "насіння",
+          "correct": false
+        },
+        {
+          "value": "дерево",
           "correct": false
         },
         {
           "value": "квітка",
           "correct": true
-        },
-        {
-          "value": "гілка",
-          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
+          "value": "kwiat",
+          "correct": false
+        },
+        {
+          "value": "las",
+          "correct": false
+        },
+        {
           "value": "trawa",
           "correct": true
-        },
-        {
-          "value": "drzewo",
-          "correct": false
-        },
-        {
-          "value": "grzyb",
-          "correct": false
         }
       ]
     },
@@ -103,11 +103,11 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "кущ",
+          "value": "гілка",
           "correct": false
         },
         {
-          "value": "гілка",
+          "value": "квітка",
           "correct": false
         },
         {
@@ -122,12 +122,12 @@
       "lang": null,
       "options": [
         {
-          "value": "krzew",
-          "correct": false
-        },
-        {
           "value": "liść",
           "correct": true
+        },
+        {
+          "value": "las",
+          "correct": false
         },
         {
           "value": "drzewo",
@@ -141,11 +141,11 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "ліс",
+          "value": "гриб",
           "correct": false
         },
         {
-          "value": "дерево",
+          "value": "трава",
           "correct": false
         },
         {
@@ -164,11 +164,11 @@
           "correct": true
         },
         {
-          "value": "trawa",
+          "value": "las",
           "correct": false
         },
         {
-          "value": "gałąź",
+          "value": "kwiat",
           "correct": false
         }
       ]
@@ -179,15 +179,15 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "дерево",
+          "correct": false
+        },
+        {
           "value": "гриб",
           "correct": true
         },
         {
           "value": "кущ",
-          "correct": false
-        },
-        {
-          "value": "дерево",
           "correct": false
         }
       ]
@@ -198,11 +198,11 @@
       "lang": null,
       "options": [
         {
-          "value": "las",
+          "value": "trawa",
           "correct": false
         },
         {
-          "value": "kwiat",
+          "value": "las",
           "correct": false
         },
         {
@@ -217,16 +217,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "трава",
-          "correct": false
-        },
-        {
-          "value": "гриб",
+          "value": "гілка",
           "correct": false
         },
         {
           "value": "кущ",
           "correct": true
+        },
+        {
+          "value": "листок",
+          "correct": false
         }
       ]
     },
@@ -236,7 +236,7 @@
       "lang": null,
       "options": [
         {
-          "value": "liść",
+          "value": "las",
           "correct": false
         },
         {
@@ -244,7 +244,7 @@
           "correct": true
         },
         {
-          "value": "grzyb",
+          "value": "kwiat",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "гілка",
+          "value": "листок",
+          "correct": false
+        },
+        {
+          "value": "ліс",
           "correct": false
         },
         {
           "value": "корінь",
           "correct": true
-        },
-        {
-          "value": "ліс",
-          "correct": false
         }
       ]
     },
@@ -274,11 +274,11 @@
       "lang": null,
       "options": [
         {
-          "value": "krzew",
+          "value": "gałąź",
           "correct": false
         },
         {
-          "value": "gałąź",
+          "value": "korzeń",
           "correct": false
         },
         {
@@ -293,16 +293,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "трава",
-          "correct": false
-        },
-        {
-          "value": "гілка",
-          "correct": false
-        },
-        {
           "value": "насіння",
           "correct": true
+        },
+        {
+          "value": "ліс",
+          "correct": false
+        },
+        {
+          "value": "гриб",
+          "correct": false
         }
       ]
     },
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
-          "value": "trawa",
-          "correct": false
-        },
-        {
           "value": "gałąź",
           "correct": true
         },
         {
-          "value": "kwiat",
+          "value": "trawa",
+          "correct": false
+        },
+        {
+          "value": "las",
           "correct": false
         }
       ]
@@ -331,7 +331,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "кущ",
+          "value": "гриб",
           "correct": false
         },
         {
@@ -339,7 +339,7 @@
           "correct": true
         },
         {
-          "value": "ліс",
+          "value": "листок",
           "correct": false
         }
       ]
@@ -350,11 +350,11 @@
       "lang": null,
       "options": [
         {
-          "value": "gałąź",
+          "value": "kwiat",
           "correct": false
         },
         {
-          "value": "korzeń",
+          "value": "trawa",
           "correct": false
         },
         {
@@ -369,15 +369,15 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "ліс",
-          "correct": true
-        },
-        {
           "value": "корінь",
           "correct": false
         },
         {
-          "value": "кущ",
+          "value": "ліс",
+          "correct": true
+        },
+        {
+          "value": "гриб",
           "correct": false
         }
       ]

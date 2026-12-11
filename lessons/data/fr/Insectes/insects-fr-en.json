@@ -1,5 +1,5 @@
 {
-  "id": "lesson_8566651889317_61ae33",
+  "id": "lesson_6455658798714_952fb9",
   "title": "Insects 🇬🇧",
   "exercises": [
     {
@@ -8,12 +8,12 @@
       "lang": null,
       "options": [
         {
-          "value": "butterfly",
-          "correct": false
-        },
-        {
           "value": "bee",
           "correct": true
+        },
+        {
+          "value": "fly",
+          "correct": false
         },
         {
           "value": "dragonfly",
@@ -27,16 +27,16 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "moustique",
+          "correct": false
+        },
+        {
+          "value": "coccinelle",
+          "correct": false
+        },
+        {
           "value": "abeille",
           "correct": true
-        },
-        {
-          "value": "papillon",
-          "correct": false
-        },
-        {
-          "value": "libellule",
-          "correct": false
         }
       ]
     },
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
-          "value": "ladybug",
-          "correct": false
-        },
-        {
           "value": "butterfly",
           "correct": true
         },
         {
           "value": "grasshopper",
+          "correct": false
+        },
+        {
+          "value": "beetle",
           "correct": false
         }
       ]
@@ -65,11 +65,11 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "mouche",
+          "value": "libellule",
           "correct": false
         },
         {
-          "value": "araignée",
+          "value": "fourmi",
           "correct": false
         },
         {
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "ant",
-          "correct": true
-        },
-        {
           "value": "bee",
           "correct": false
         },
         {
-          "value": "fly",
+          "value": "mosquito",
           "correct": false
+        },
+        {
+          "value": "ant",
+          "correct": true
         }
       ]
     },
@@ -103,15 +103,15 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "araignée",
-          "correct": false
-        },
-        {
           "value": "fourmi",
           "correct": true
         },
         {
-          "value": "libellule",
+          "value": "coccinelle",
+          "correct": false
+        },
+        {
+          "value": "araignée",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "ladybug",
-          "correct": false
-        },
-        {
-          "value": "butterfly",
+          "value": "grasshopper",
           "correct": false
         },
         {
           "value": "spider",
           "correct": true
+        },
+        {
+          "value": "mosquito",
+          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "sauterelle",
-          "correct": false
-        },
-        {
-          "value": "fourmi",
+          "value": "mouche",
           "correct": false
         },
         {
           "value": "araignée",
           "correct": true
+        },
+        {
+          "value": "scarabée",
+          "correct": false
         }
       ]
     },
@@ -160,11 +160,11 @@
       "lang": null,
       "options": [
         {
-          "value": "beetle",
+          "value": "ant",
           "correct": false
         },
         {
-          "value": "ant",
+          "value": "beetle",
           "correct": false
         },
         {
@@ -179,16 +179,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "papillon",
+          "value": "fourmi",
+          "correct": false
+        },
+        {
+          "value": "araignée",
           "correct": false
         },
         {
           "value": "coccinelle",
           "correct": true
-        },
-        {
-          "value": "abeille",
-          "correct": false
         }
       ]
     },
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "grasshopper",
-          "correct": false
-        },
-        {
-          "value": "dragonfly",
-          "correct": false
-        },
-        {
           "value": "fly",
           "correct": true
+        },
+        {
+          "value": "spider",
+          "correct": false
+        },
+        {
+          "value": "mosquito",
+          "correct": false
         }
       ]
     },
@@ -217,12 +217,12 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "mouche",
-          "correct": true
+          "value": "papillon",
+          "correct": false
         },
         {
-          "value": "moustique",
-          "correct": false
+          "value": "mouche",
+          "correct": true
         },
         {
           "value": "abeille",
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "spider",
-          "correct": false
-        },
-        {
-          "value": "ant",
-          "correct": false
-        },
-        {
           "value": "mosquito",
           "correct": true
+        },
+        {
+          "value": "bee",
+          "correct": false
+        },
+        {
+          "value": "fly",
+          "correct": false
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "fourmi",
+          "value": "abeille",
+          "correct": false
+        },
+        {
+          "value": "libellule",
           "correct": false
         },
         {
           "value": "moustique",
           "correct": true
-        },
-        {
-          "value": "libellule",
-          "correct": false
         }
       ]
     },
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
+          "value": "mosquito",
+          "correct": false
+        },
+        {
           "value": "ant",
           "correct": false
         },
         {
           "value": "beetle",
           "correct": true
-        },
-        {
-          "value": "grasshopper",
-          "correct": false
         }
       ]
     },
@@ -301,7 +301,7 @@
           "correct": true
         },
         {
-          "value": "araignée",
+          "value": "sauterelle",
           "correct": false
         }
       ]
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "grasshopper",
+          "value": "mosquito",
+          "correct": false
+        },
+        {
+          "value": "butterfly",
           "correct": false
         },
         {
           "value": "dragonfly",
           "correct": true
-        },
-        {
-          "value": "fly",
-          "correct": false
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "ladybug",
+          "value": "mosquito",
+          "correct": false
+        },
+        {
+          "value": "bee",
           "correct": false
         },
         {
           "value": "grasshopper",
           "correct": true
-        },
-        {
-          "value": "bee",
-          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "fourmi",
+          "value": "libellule",
+          "correct": false
+        },
+        {
+          "value": "araignée",
           "correct": false
         },
         {
           "value": "sauterelle",
           "correct": true
-        },
-        {
-          "value": "papillon",
-          "correct": false
         }
       ]
     }

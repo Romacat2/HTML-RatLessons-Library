@@ -1,5 +1,5 @@
 {
-  "id": "lesson_9415239453211_ade995",
+  "id": "lesson_4410797681945_527e5c",
   "title": "Pflanzen 🇩🇪",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Baum",
-          "correct": true
-        },
-        {
-          "value": "Strauch",
+          "value": "Wald",
           "correct": false
         },
         {
           "value": "Pilz",
           "correct": false
+        },
+        {
+          "value": "Baum",
+          "correct": true
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "mushroom",
-          "correct": false
-        },
-        {
-          "value": "flower",
+          "value": "leaf",
           "correct": false
         },
         {
           "value": "tree",
           "correct": true
+        },
+        {
+          "value": "flower",
+          "correct": false
         }
       ]
     },
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Pilz",
-          "correct": false
+          "value": "Blume",
+          "correct": true
         },
         {
           "value": "Ast",
           "correct": false
         },
         {
-          "value": "Blume",
-          "correct": true
+          "value": "Blatt",
+          "correct": false
         }
       ]
     },
@@ -65,15 +65,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "tree",
+          "correct": false
+        },
+        {
           "value": "flower",
           "correct": true
         },
         {
-          "value": "bush",
-          "correct": false
-        },
-        {
-          "value": "leaf",
+          "value": "mushroom",
           "correct": false
         }
       ]
@@ -88,11 +88,11 @@
           "correct": true
         },
         {
-          "value": "Wurzel",
+          "value": "Baum",
           "correct": false
         },
         {
-          "value": "Ast",
+          "value": "Wald",
           "correct": false
         }
       ]
@@ -103,16 +103,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "grass",
-          "correct": true
+          "value": "leaf",
+          "correct": false
         },
         {
           "value": "seed",
           "correct": false
         },
         {
-          "value": "root",
-          "correct": false
+          "value": "grass",
+          "correct": true
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Wurzel",
+          "value": "Blatt",
+          "correct": true
+        },
+        {
+          "value": "Blume",
           "correct": false
         },
         {
           "value": "Gras",
           "correct": false
-        },
-        {
-          "value": "Blatt",
-          "correct": true
         }
       ]
     },
@@ -145,7 +145,7 @@
           "correct": true
         },
         {
-          "value": "bush",
+          "value": "branch",
           "correct": false
         },
         {
@@ -164,7 +164,7 @@
           "correct": false
         },
         {
-          "value": "Blatt",
+          "value": "Blume",
           "correct": false
         },
         {
@@ -183,11 +183,11 @@
           "correct": true
         },
         {
-          "value": "flower",
+          "value": "root",
           "correct": false
         },
         {
-          "value": "grass",
+          "value": "leaf",
           "correct": false
         }
       ]
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Wurzel",
-          "correct": false
-        },
-        {
           "value": "Strauch",
           "correct": true
         },
         {
-          "value": "Samen",
+          "value": "Pilz",
+          "correct": false
+        },
+        {
+          "value": "Wald",
           "correct": false
         }
       ]
@@ -217,12 +217,12 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "forest",
-          "correct": false
-        },
-        {
           "value": "bush",
           "correct": true
+        },
+        {
+          "value": "forest",
+          "correct": false
         },
         {
           "value": "leaf",
@@ -240,11 +240,11 @@
           "correct": true
         },
         {
-          "value": "Blatt",
+          "value": "Baum",
           "correct": false
         },
         {
-          "value": "Samen",
+          "value": "Wald",
           "correct": false
         }
       ]
@@ -255,15 +255,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "grass",
+          "correct": false
+        },
+        {
           "value": "root",
           "correct": true
         },
         {
-          "value": "bush",
-          "correct": false
-        },
-        {
-          "value": "seed",
+          "value": "flower",
           "correct": false
         }
       ]
@@ -278,11 +278,11 @@
           "correct": true
         },
         {
-          "value": "Strauch",
+          "value": "Baum",
           "correct": false
         },
         {
-          "value": "Gras",
+          "value": "Wald",
           "correct": false
         }
       ]
@@ -293,15 +293,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "grass",
-          "correct": false
-        },
-        {
           "value": "seed",
           "correct": true
         },
         {
           "value": "flower",
+          "correct": false
+        },
+        {
+          "value": "forest",
           "correct": false
         }
       ]
@@ -316,11 +316,11 @@
           "correct": true
         },
         {
-          "value": "Pilz",
+          "value": "Blatt",
           "correct": false
         },
         {
-          "value": "Baum",
+          "value": "Pilz",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "mushroom",
-          "correct": false
-        },
-        {
-          "value": "tree",
-          "correct": false
-        },
-        {
           "value": "branch",
           "correct": true
+        },
+        {
+          "value": "flower",
+          "correct": false
+        },
+        {
+          "value": "mushroom",
+          "correct": false
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Blume",
+          "value": "Wald",
+          "correct": true
+        },
+        {
+          "value": "Baum",
           "correct": false
         },
         {
           "value": "Blatt",
           "correct": false
-        },
-        {
-          "value": "Wald",
-          "correct": true
         }
       ]
     },
@@ -369,15 +369,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "leaf",
+          "correct": false
+        },
+        {
           "value": "forest",
           "correct": true
         },
         {
-          "value": "mushroom",
-          "correct": false
-        },
-        {
-          "value": "root",
+          "value": "grass",
           "correct": false
         }
       ]

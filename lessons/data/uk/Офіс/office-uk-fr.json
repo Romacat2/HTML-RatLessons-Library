@@ -1,5 +1,5 @@
 {
-  "id": "lesson_9456442649894_590781",
+  "id": "lesson_2498445897848_65912a",
   "title": "Bureau 🇫🇷",
   "exercises": [
     {
@@ -12,11 +12,11 @@
           "correct": true
         },
         {
-          "value": "chaise de bureau",
+          "value": "ordinateur",
           "correct": false
         },
         {
-          "value": "trombones",
+          "value": "souris",
           "correct": false
         }
       ]
@@ -27,15 +27,15 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "принтер",
+          "correct": false
+        },
+        {
           "value": "маркерна дошка",
           "correct": true
         },
         {
-          "value": "скріпки",
-          "correct": false
-        },
-        {
-          "value": "блокноти",
+          "value": "степлер",
           "correct": false
         }
       ]
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
+          "value": "carnets",
+          "correct": false
+        },
+        {
           "value": "chaise de bureau",
           "correct": true
         },
         {
-          "value": "trombones",
-          "correct": false
-        },
-        {
-          "value": "carnets",
+          "value": "imprimante",
           "correct": false
         }
       ]
@@ -65,16 +65,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "папка",
-          "correct": false
+          "value": "офісне крісло",
+          "correct": true
         },
         {
           "value": "скріпки",
           "correct": false
         },
         {
-          "value": "офісне крісло",
-          "correct": true
+          "value": "степлер",
+          "correct": false
         }
       ]
     },
@@ -88,11 +88,11 @@
           "correct": true
         },
         {
-          "value": "classeur",
+          "value": "tableau blanc",
           "correct": false
         },
         {
-          "value": "trombones",
+          "value": "souris",
           "correct": false
         }
       ]
@@ -103,16 +103,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "комп'ютерна миша",
-          "correct": false
-        },
-        {
           "value": "степлер",
           "correct": false
         },
         {
           "value": "комп'ютер",
           "correct": true
+        },
+        {
+          "value": "офісне крісло",
+          "correct": false
         }
       ]
     },
@@ -122,7 +122,83 @@
       "lang": null,
       "options": [
         {
+          "value": "chaise de bureau",
+          "correct": false
+        },
+        {
           "value": "clavier",
+          "correct": true
+        },
+        {
+          "value": "tableau blanc",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "clavier",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "скріпки",
+          "correct": false
+        },
+        {
+          "value": "клавіатура",
+          "correct": true
+        },
+        {
+          "value": "принтер",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/ComputerMouseCloseup3.jpg/960px-ComputerMouseCloseup3.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "imprimante",
+          "correct": false
+        },
+        {
+          "value": "carnets",
+          "correct": false
+        },
+        {
+          "value": "souris",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "souris",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "комп'ютерна миша",
+          "correct": true
+        },
+        {
+          "value": "блокноти",
+          "correct": false
+        },
+        {
+          "value": "степлер",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Canon_PIXUS_560i_expand.jpg/960px-Canon_PIXUS_560i_expand.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "imprimante",
           "correct": true
         },
         {
@@ -136,96 +212,20 @@
       ]
     },
     {
-      "question": "clavier",
-      "audio": true,
-      "lang": "fr-fr",
-      "options": [
-        {
-          "value": "офісне крісло",
-          "correct": false
-        },
-        {
-          "value": "клавіатура",
-          "correct": true
-        },
-        {
-          "value": "маркерна дошка",
-          "correct": false
-        }
-      ]
-    },
-    {
-      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/ComputerMouseCloseup3.jpg/960px-ComputerMouseCloseup3.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
-      "audio": false,
-      "lang": null,
-      "options": [
-        {
-          "value": "agrafeuse",
-          "correct": false
-        },
-        {
-          "value": "souris",
-          "correct": true
-        },
-        {
-          "value": "trombones",
-          "correct": false
-        }
-      ]
-    },
-    {
-      "question": "souris",
-      "audio": true,
-      "lang": "fr-fr",
-      "options": [
-        {
-          "value": "принтер",
-          "correct": false
-        },
-        {
-          "value": "степлер",
-          "correct": false
-        },
-        {
-          "value": "комп'ютерна миша",
-          "correct": true
-        }
-      ]
-    },
-    {
-      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Canon_PIXUS_560i_expand.jpg/960px-Canon_PIXUS_560i_expand.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "audio": false,
-      "lang": null,
-      "options": [
-        {
-          "value": "souris",
-          "correct": false
-        },
-        {
-          "value": "clavier",
-          "correct": false
-        },
-        {
-          "value": "imprimante",
-          "correct": true
-        }
-      ]
-    },
-    {
       "question": "imprimante",
       "audio": true,
       "lang": "fr-fr",
       "options": [
         {
-          "value": "блокноти",
-          "correct": false
-        },
-        {
           "value": "принтер",
           "correct": true
         },
         {
-          "value": "маркерна дошка",
+          "value": "клавіатура",
+          "correct": false
+        },
+        {
+          "value": "степлер",
           "correct": false
         }
       ]
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
-          "value": "trombones",
-          "correct": false
-        },
-        {
           "value": "agrafeuse",
           "correct": true
         },
         {
-          "value": "ordinateur",
+          "value": "imprimante",
+          "correct": false
+        },
+        {
+          "value": "carnets",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "клавіатура",
-          "correct": false
-        },
-        {
-          "value": "офісне крісло",
-          "correct": false
-        },
-        {
           "value": "степлер",
           "correct": true
+        },
+        {
+          "value": "маркерна дошка",
+          "correct": false
+        },
+        {
+          "value": "комп'ютерна миша",
+          "correct": false
         }
       ]
     },
@@ -274,11 +274,11 @@
       "lang": null,
       "options": [
         {
-          "value": "tableau blanc",
+          "value": "carnets",
           "correct": false
         },
         {
-          "value": "souris",
+          "value": "agrafeuse",
           "correct": false
         },
         {
@@ -293,16 +293,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "клавіатура",
-          "correct": false
-        },
-        {
-          "value": "маркерна дошка",
+          "value": "комп'ютерна миша",
           "correct": false
         },
         {
           "value": "скріпки",
           "correct": true
+        },
+        {
+          "value": "принтер",
+          "correct": false
         }
       ]
     },
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
-          "value": "classeur",
-          "correct": false
-        },
-        {
           "value": "carnets",
           "correct": true
         },
         {
-          "value": "tableau blanc",
+          "value": "chaise de bureau",
+          "correct": false
+        },
+        {
+          "value": "souris",
           "correct": false
         }
       ]
@@ -339,7 +339,7 @@
           "correct": true
         },
         {
-          "value": "клавіатура",
+          "value": "папка",
           "correct": false
         }
       ]
@@ -350,15 +350,15 @@
       "lang": null,
       "options": [
         {
-          "value": "trombones",
-          "correct": false
-        },
-        {
           "value": "classeur",
           "correct": true
         },
         {
-          "value": "tableau blanc",
+          "value": "carnets",
+          "correct": false
+        },
+        {
+          "value": "ordinateur",
           "correct": false
         }
       ]
@@ -369,16 +369,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "блокноти",
+          "value": "степлер",
+          "correct": false
+        },
+        {
+          "value": "комп'ютерна миша",
           "correct": false
         },
         {
           "value": "папка",
           "correct": true
-        },
-        {
-          "value": "офісне крісло",
-          "correct": false
         }
       ]
     }

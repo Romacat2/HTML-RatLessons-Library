@@ -1,5 +1,5 @@
 {
-  "id": "lesson_5454659079378_42038a",
+  "id": "lesson_3921275284722_08a28a",
   "title": "Meteo 🇮🇹",
   "exercises": [
     {
@@ -12,11 +12,11 @@
           "correct": true
         },
         {
-          "value": "Arcobaleno",
+          "value": "Neve",
           "correct": false
         },
         {
-          "value": "Vento",
+          "value": "sole",
           "correct": false
         }
       ]
@@ -27,7 +27,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "Fog",
+          "value": "Rainbow",
           "correct": false
         },
         {
@@ -35,7 +35,7 @@
           "correct": true
         },
         {
-          "value": "Storm",
+          "value": "Lightning",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Neve",
+          "value": "pioggia",
+          "correct": false
+        },
+        {
+          "value": "Nuvola",
           "correct": false
         },
         {
           "value": "Ghiaccio",
           "correct": true
-        },
-        {
-          "value": "sole",
-          "correct": false
         }
       ]
     },
@@ -65,16 +65,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "Wind",
-          "correct": false
-        },
-        {
-          "value": "Cloud",
+          "value": "Snow",
           "correct": false
         },
         {
           "value": "Ice",
           "correct": true
+        },
+        {
+          "value": "sun",
+          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Ghiaccio",
+          "value": "Neve",
+          "correct": false
+        },
+        {
+          "value": "Vento",
           "correct": false
         },
         {
           "value": "Tempesta",
           "correct": true
-        },
-        {
-          "value": "pioggia",
-          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "Wind",
-          "correct": false
-        },
-        {
-          "value": "Rainbow",
+          "value": "Ice",
           "correct": false
         },
         {
           "value": "Storm",
           "correct": true
+        },
+        {
+          "value": "sun",
+          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Nebbia",
-          "correct": true
+          "value": "Neve",
+          "correct": false
         },
         {
           "value": "Tempesta",
           "correct": false
         },
         {
-          "value": "Fulmine",
-          "correct": false
+          "value": "Nebbia",
+          "correct": true
         }
       ]
     },
@@ -141,7 +141,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "Storm",
+          "value": "Rainbow",
           "correct": false
         },
         {
@@ -160,7 +160,7 @@
       "lang": null,
       "options": [
         {
-          "value": "pioggia",
+          "value": "Tempesta",
           "correct": false
         },
         {
@@ -168,7 +168,7 @@
           "correct": true
         },
         {
-          "value": "Fulmine",
+          "value": "sole",
           "correct": false
         }
       ]
@@ -179,16 +179,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "Fog",
-          "correct": false
-        },
-        {
-          "value": "sun",
-          "correct": false
-        },
-        {
           "value": "Wind",
           "correct": true
+        },
+        {
+          "value": "Lightning",
+          "correct": false
+        },
+        {
+          "value": "Storm",
+          "correct": false
         }
       ]
     },
@@ -202,7 +202,7 @@
           "correct": true
         },
         {
-          "value": "Vento",
+          "value": "Neve",
           "correct": false
         },
         {
@@ -217,7 +217,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "sun",
+          "value": "Ice",
           "correct": false
         },
         {
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
+          "value": "sole",
+          "correct": false
+        },
+        {
           "value": "Arcobaleno",
           "correct": true
         },
         {
           "value": "Vento",
-          "correct": false
-        },
-        {
-          "value": "Tempesta",
           "correct": false
         }
       ]
@@ -255,12 +255,12 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "Lightning",
-          "correct": false
-        },
-        {
           "value": "Rainbow",
           "correct": true
+        },
+        {
+          "value": "Cloud",
+          "correct": false
         },
         {
           "value": "sun",
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "pioggia",
-          "correct": false
-        },
-        {
           "value": "Nuvola",
           "correct": true
         },
         {
-          "value": "sole",
+          "value": "Tempesta",
+          "correct": false
+        },
+        {
+          "value": "Fulmine",
           "correct": false
         }
       ]
@@ -297,12 +297,12 @@
           "correct": false
         },
         {
-          "value": "Cloud",
-          "correct": true
-        },
-        {
           "value": "Snow",
           "correct": false
+        },
+        {
+          "value": "Cloud",
+          "correct": true
         }
       ]
     },
@@ -312,7 +312,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Vento",
+          "value": "Arcobaleno",
           "correct": false
         },
         {
@@ -320,7 +320,7 @@
           "correct": true
         },
         {
-          "value": "Nebbia",
+          "value": "Ghiaccio",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "Snow",
-          "correct": true
-        },
-        {
-          "value": "Cloud",
-          "correct": false
-        },
-        {
           "value": "Ice",
           "correct": false
+        },
+        {
+          "value": "rain",
+          "correct": false
+        },
+        {
+          "value": "Snow",
+          "correct": true
         }
       ]
     },
@@ -350,11 +350,11 @@
       "lang": null,
       "options": [
         {
-          "value": "pioggia",
+          "value": "Ghiaccio",
           "correct": false
         },
         {
-          "value": "Nebbia",
+          "value": "Tempesta",
           "correct": false
         },
         {
@@ -369,16 +369,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "Fog",
-          "correct": false
-        },
-        {
-          "value": "rain",
-          "correct": false
-        },
-        {
           "value": "sun",
           "correct": true
+        },
+        {
+          "value": "Lightning",
+          "correct": false
+        },
+        {
+          "value": "Wind",
+          "correct": false
         }
       ]
     }

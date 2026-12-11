@@ -1,5 +1,5 @@
 {
-  "id": "lesson_7264544968634_a7b719",
+  "id": "lesson_2542376953827_c87fa4",
   "title": "Weltraum 🇩🇪",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Mond",
+          "correct": false
+        },
+        {
+          "value": "Satellit",
+          "correct": false
+        },
+        {
           "value": "Rakete",
           "correct": true
-        },
-        {
-          "value": "Sonne",
-          "correct": false
-        },
-        {
-          "value": "Komet",
-          "correct": false
         }
       ]
     },
@@ -27,15 +27,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "астронавт",
+          "correct": false
+        },
+        {
           "value": "ракета",
           "correct": true
         },
         {
           "value": "комета",
-          "correct": false
-        },
-        {
-          "value": "планета",
           "correct": false
         }
       ]
@@ -50,11 +50,11 @@
           "correct": true
         },
         {
-          "value": "Astronaut",
+          "value": "Sonne",
           "correct": false
         },
         {
-          "value": "Galaxie",
+          "value": "Mond",
           "correct": false
         }
       ]
@@ -65,16 +65,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "галактика",
+          "value": "телескоп",
+          "correct": false
+        },
+        {
+          "value": "сонце",
           "correct": false
         },
         {
           "value": "планета",
           "correct": true
-        },
-        {
-          "value": "комета",
-          "correct": false
         }
       ]
     },
@@ -84,11 +84,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Teleskop",
+          "value": "Komet",
           "correct": false
         },
         {
-          "value": "Sonne",
+          "value": "Mond",
           "correct": false
         },
         {
@@ -103,7 +103,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "галактика",
+          "value": "астронавт",
           "correct": false
         },
         {
@@ -111,7 +111,7 @@
           "correct": true
         },
         {
-          "value": "телескоп",
+          "value": "супутник",
           "correct": false
         }
       ]
@@ -122,11 +122,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Sonne",
+          "value": "Galaxie",
           "correct": false
         },
         {
-          "value": "Teleskop",
+          "value": "Satellit",
           "correct": false
         },
         {
@@ -149,7 +149,7 @@
           "correct": true
         },
         {
-          "value": "планета",
+          "value": "ракета",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Planet",
-          "correct": false
-        },
-        {
-          "value": "Sterne",
+          "value": "Galaxie",
           "correct": false
         },
         {
           "value": "Sonne",
           "correct": true
+        },
+        {
+          "value": "Teleskop",
+          "correct": false
         }
       ]
     },
@@ -179,7 +179,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "місяць",
+          "value": "галактика",
           "correct": false
         },
         {
@@ -187,7 +187,7 @@
           "correct": true
         },
         {
-          "value": "супутник",
+          "value": "зірки",
           "correct": false
         }
       ]
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Rakete",
-          "correct": false
-        },
-        {
           "value": "Astronaut",
           "correct": true
         },
         {
-          "value": "Sterne",
+          "value": "Sonne",
+          "correct": false
+        },
+        {
+          "value": "Teleskop",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "сонце",
-          "correct": false
-        },
-        {
           "value": "планета",
           "correct": false
         },
         {
           "value": "астронавт",
           "correct": true
+        },
+        {
+          "value": "комета",
+          "correct": false
         }
       ]
     },
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Galaxie",
+          "correct": false
+        },
+        {
           "value": "Astronaut",
           "correct": false
         },
         {
           "value": "Satellit",
           "correct": true
-        },
-        {
-          "value": "Teleskop",
-          "correct": false
         }
       ]
     },
@@ -255,11 +255,11 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "зірки",
+          "value": "сонце",
           "correct": false
         },
         {
-          "value": "ракета",
+          "value": "телескоп",
           "correct": false
         },
         {
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Rakete",
+          "correct": false
+        },
+        {
+          "value": "Satellit",
+          "correct": false
+        },
+        {
           "value": "Komet",
           "correct": true
-        },
-        {
-          "value": "Galaxie",
-          "correct": false
-        },
-        {
-          "value": "Teleskop",
-          "correct": false
         }
       ]
     },
@@ -293,15 +293,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "сонце",
-          "correct": false
-        },
-        {
           "value": "комета",
           "correct": true
         },
         {
-          "value": "місяць",
+          "value": "сонце",
+          "correct": false
+        },
+        {
+          "value": "планета",
           "correct": false
         }
       ]
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Mond",
+          "correct": false
+        },
+        {
           "value": "Teleskop",
           "correct": true
         },
         {
-          "value": "Sterne",
-          "correct": false
-        },
-        {
-          "value": "Mond",
+          "value": "Galaxie",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "телескоп",
-          "correct": true
-        },
-        {
           "value": "галактика",
           "correct": false
         },
         {
-          "value": "астронавт",
+          "value": "супутник",
           "correct": false
+        },
+        {
+          "value": "телескоп",
+          "correct": true
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Satellit",
-          "correct": false
-        },
-        {
-          "value": "Rakete",
-          "correct": false
-        },
-        {
           "value": "Galaxie",
           "correct": true
+        },
+        {
+          "value": "Astronaut",
+          "correct": false
+        },
+        {
+          "value": "Teleskop",
+          "correct": false
         }
       ]
     },
@@ -369,7 +369,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "планета",
+          "value": "астронавт",
           "correct": false
         },
         {
@@ -377,7 +377,7 @@
           "correct": true
         },
         {
-          "value": "ракета",
+          "value": "комета",
           "correct": false
         }
       ]

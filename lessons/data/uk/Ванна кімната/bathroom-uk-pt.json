@@ -1,5 +1,5 @@
 {
-  "id": "lesson_5267434712693_30b7b4",
+  "id": "lesson_9401406842939_1da309",
   "title": "Casa de banho 🇵🇹",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "escova de dentes",
-          "correct": false
-        },
-        {
-          "value": "sabão",
-          "correct": false
-        },
-        {
           "value": "papel higiénico",
           "correct": true
+        },
+        {
+          "value": "sanita",
+          "correct": false
+        },
+        {
+          "value": "pente",
+          "correct": false
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "шампунь",
+          "correct": false
+        },
+        {
+          "value": "гребінець",
+          "correct": false
+        },
+        {
           "value": "туалетний папір",
           "correct": true
-        },
-        {
-          "value": "мило",
-          "correct": false
-        },
-        {
-          "value": "унітаз",
-          "correct": false
         }
       ]
     },
@@ -54,7 +54,7 @@
           "correct": false
         },
         {
-          "value": "banheira",
+          "value": "chuveiro",
           "correct": false
         }
       ]
@@ -65,15 +65,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "унітаз",
+          "correct": false
+        },
+        {
           "value": "рушник",
           "correct": true
         },
         {
-          "value": "гребінець",
-          "correct": false
-        },
-        {
-          "value": "унітаз",
+          "value": "мило",
           "correct": false
         }
       ]
@@ -84,11 +84,11 @@
       "lang": null,
       "options": [
         {
-          "value": "chuveiro",
+          "value": "banheira",
           "correct": false
         },
         {
-          "value": "pente",
+          "value": "toalha",
           "correct": false
         },
         {
@@ -103,15 +103,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "шампунь",
+          "correct": false
+        },
+        {
           "value": "мило",
           "correct": true
         },
         {
           "value": "ванна",
-          "correct": false
-        },
-        {
-          "value": "рушник",
           "correct": false
         }
       ]
@@ -122,11 +122,11 @@
       "lang": null,
       "options": [
         {
-          "value": "champô",
+          "value": "lavatório",
           "correct": false
         },
         {
-          "value": "pente",
+          "value": "sabão",
           "correct": false
         },
         {
@@ -141,16 +141,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "зубна щітка",
-          "correct": true
-        },
-        {
-          "value": "раковина",
-          "correct": false
-        },
-        {
           "value": "унітаз",
           "correct": false
+        },
+        {
+          "value": "туалетний папір",
+          "correct": false
+        },
+        {
+          "value": "зубна щітка",
+          "correct": true
         }
       ]
     },
@@ -160,7 +160,7 @@
       "lang": null,
       "options": [
         {
-          "value": "chuveiro",
+          "value": "sabão",
           "correct": false
         },
         {
@@ -168,7 +168,7 @@
           "correct": true
         },
         {
-          "value": "sanita",
+          "value": "champô",
           "correct": false
         }
       ]
@@ -187,7 +187,7 @@
           "correct": false
         },
         {
-          "value": "рушник",
+          "value": "душ",
           "correct": false
         }
       ]
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
-          "value": "pente",
-          "correct": false
-        },
-        {
           "value": "banheira",
           "correct": true
         },
         {
-          "value": "lavatório",
+          "value": "escova de dentes",
+          "correct": false
+        },
+        {
+          "value": "papel higiénico",
           "correct": false
         }
       ]
@@ -225,7 +225,7 @@
           "correct": false
         },
         {
-          "value": "туалетний папір",
+          "value": "гребінець",
           "correct": false
         }
       ]
@@ -240,11 +240,11 @@
           "correct": true
         },
         {
-          "value": "lavatório",
+          "value": "toalha",
           "correct": false
         },
         {
-          "value": "papel higiénico",
+          "value": "escova de dentes",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "душ",
-          "correct": true
-        },
-        {
           "value": "ванна",
           "correct": false
         },
         {
-          "value": "унітаз",
+          "value": "мило",
           "correct": false
+        },
+        {
+          "value": "душ",
+          "correct": true
         }
       ]
     },
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
+          "value": "papel higiénico",
+          "correct": false
+        },
+        {
           "value": "sanita",
           "correct": true
         },
         {
-          "value": "toalha",
-          "correct": false
-        },
-        {
-          "value": "lavatório",
+          "value": "chuveiro",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "туалетний папір",
-          "correct": false
-        },
-        {
-          "value": "ванна",
+          "value": "гребінець",
           "correct": false
         },
         {
           "value": "унітаз",
           "correct": true
+        },
+        {
+          "value": "раковина",
+          "correct": false
         }
       ]
     },
@@ -312,12 +312,12 @@
       "lang": null,
       "options": [
         {
-          "value": "sabão",
-          "correct": false
-        },
-        {
           "value": "champô",
           "correct": true
+        },
+        {
+          "value": "pente",
+          "correct": false
         },
         {
           "value": "papel higiénico",
@@ -331,7 +331,7 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "зубна щітка",
+          "value": "рушник",
           "correct": false
         },
         {
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
+          "value": "sanita",
+          "correct": false
+        },
+        {
+          "value": "sabão",
+          "correct": false
+        },
+        {
           "value": "pente",
           "correct": true
-        },
-        {
-          "value": "papel higiénico",
-          "correct": false
-        },
-        {
-          "value": "escova de dentes",
-          "correct": false
         }
       ]
     },
@@ -369,15 +369,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "душ",
-          "correct": false
-        },
-        {
           "value": "гребінець",
           "correct": true
         },
         {
-          "value": "зубна щітка",
+          "value": "унітаз",
+          "correct": false
+        },
+        {
+          "value": "ванна",
           "correct": false
         }
       ]

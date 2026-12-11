@@ -1,0 +1,387 @@
+{
+  "id": "lesson_1046890520824_4449f9",
+  "title": "Cibo 🇮🇹",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Wiener_Wuerstchen_%28fcm%29.jpg/960px-Wiener_Wuerstchen_%28fcm%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "uovo",
+          "correct": false
+        },
+        {
+          "value": "salsiccia",
+          "correct": true
+        },
+        {
+          "value": "farina",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "salsiccia",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "kiełbasa",
+          "correct": true
+        },
+        {
+          "value": "mleko",
+          "correct": false
+        },
+        {
+          "value": "chleb",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Glass_of_Milk_%2833657535532%29.jpg/960px-Glass_of_Milk_%2833657535532%29.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "farina",
+          "correct": false
+        },
+        {
+          "value": "latte",
+          "correct": true
+        },
+        {
+          "value": "miele",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "latte",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "mleko",
+          "correct": true
+        },
+        {
+          "value": "jajko",
+          "correct": false
+        },
+        {
+          "value": "kiełbasa",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Assorted_bread.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "zucchero",
+          "correct": false
+        },
+        {
+          "value": "uovo",
+          "correct": false
+        },
+        {
+          "value": "pane",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "pane",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "kiełbasa",
+          "correct": false
+        },
+        {
+          "value": "chleb",
+          "correct": true
+        },
+        {
+          "value": "sól",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Emmentaler.jpg/500px-Emmentaler.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "formaggio",
+          "correct": true
+        },
+        {
+          "value": "miele",
+          "correct": false
+        },
+        {
+          "value": "pane",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "formaggio",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "ser",
+          "correct": true
+        },
+        {
+          "value": "kiełbasa",
+          "correct": false
+        },
+        {
+          "value": "miód",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Maslo_002.jpg/500px-Maslo_002.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "burro",
+          "correct": true
+        },
+        {
+          "value": "salsiccia",
+          "correct": false
+        },
+        {
+          "value": "farina",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "burro",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "mleko",
+          "correct": false
+        },
+        {
+          "value": "sól",
+          "correct": false
+        },
+        {
+          "value": "masło",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Eggs-5486.JPG/500px-Eggs-5486.JPG?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "formaggio",
+          "correct": false
+        },
+        {
+          "value": "salsiccia",
+          "correct": false
+        },
+        {
+          "value": "uovo",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "uovo",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "jajko",
+          "correct": true
+        },
+        {
+          "value": "cukier",
+          "correct": false
+        },
+        {
+          "value": "kiełbasa",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/MielCristalizada.jpg/500px-MielCristalizada.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "formaggio",
+          "correct": false
+        },
+        {
+          "value": "salsiccia",
+          "correct": false
+        },
+        {
+          "value": "miele",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "miele",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "cukier",
+          "correct": false
+        },
+        {
+          "value": "miód",
+          "correct": true
+        },
+        {
+          "value": "masło",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sugar-01.jpg/960px-Sugar-01.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sale",
+          "correct": false
+        },
+        {
+          "value": "zucchero",
+          "correct": true
+        },
+        {
+          "value": "farina",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "zucchero",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "cukier",
+          "correct": true
+        },
+        {
+          "value": "sól",
+          "correct": false
+        },
+        {
+          "value": "ser",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Salt_-_grinding_1.jpg/960px-Salt_-_grinding_1.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "miele",
+          "correct": false
+        },
+        {
+          "value": "salsiccia",
+          "correct": false
+        },
+        {
+          "value": "sale",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "sale",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "miód",
+          "correct": false
+        },
+        {
+          "value": "sól",
+          "correct": true
+        },
+        {
+          "value": "masło",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/All-Purpose_Flour_%284107895947%29.jpg/1280px-All-Purpose_Flour_%284107895947%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "pane",
+          "correct": false
+        },
+        {
+          "value": "farina",
+          "correct": true
+        },
+        {
+          "value": "burro",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "farina",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "jajko",
+          "correct": false
+        },
+        {
+          "value": "mąka",
+          "correct": true
+        },
+        {
+          "value": "sól",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "lessons"
+}

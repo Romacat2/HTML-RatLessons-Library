@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4968397547576_3d704c",
+  "id": "lesson_8565277113295_4d52a7",
   "title": "Attrezzi 🇮🇹",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "metro a nastro",
+          "value": "sega",
+          "correct": false
+        },
+        {
+          "value": "chiodo",
           "correct": false
         },
         {
           "value": "martello",
           "correct": true
-        },
-        {
-          "value": "pinze",
-          "correct": false
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "drill",
+          "value": "pliers",
+          "correct": false
+        },
+        {
+          "value": "ladder",
           "correct": false
         },
         {
           "value": "hammer",
           "correct": true
-        },
-        {
-          "value": "pliers",
-          "correct": false
         }
       ]
     },
@@ -46,11 +46,11 @@
       "lang": null,
       "options": [
         {
-          "value": "metro a nastro",
+          "value": "chiodo",
           "correct": false
         },
         {
-          "value": "scala",
+          "value": "cacciavite",
           "correct": false
         },
         {
@@ -65,15 +65,15 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "screwdriver",
+          "correct": false
+        },
+        {
           "value": "drill",
           "correct": true
         },
         {
-          "value": "saw",
-          "correct": false
-        },
-        {
-          "value": "screwdriver",
+          "value": "screw",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "trapano",
-          "correct": false
-        },
-        {
-          "value": "chiodo",
-          "correct": false
-        },
-        {
           "value": "cacciavite",
           "correct": true
+        },
+        {
+          "value": "chiave inglese",
+          "correct": false
+        },
+        {
+          "value": "vite",
+          "correct": false
         }
       ]
     },
@@ -103,11 +103,11 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "screw",
+          "value": "pliers",
           "correct": false
         },
         {
-          "value": "pliers",
+          "value": "nail",
           "correct": false
         },
         {
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "scala",
+          "value": "martello",
+          "correct": false
+        },
+        {
+          "value": "vite",
           "correct": false
         },
         {
           "value": "sega",
           "correct": true
-        },
-        {
-          "value": "pinze",
-          "correct": false
         }
       ]
     },
@@ -141,11 +141,11 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "nail",
+          "value": "pliers",
           "correct": false
         },
         {
-          "value": "wrench",
+          "value": "screw",
           "correct": false
         },
         {
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
+          "value": "vite",
+          "correct": false
+        },
+        {
           "value": "chiave inglese",
           "correct": true
         },
         {
-          "value": "cacciavite",
-          "correct": false
-        },
-        {
-          "value": "chiodo",
+          "value": "martello",
           "correct": false
         }
       ]
@@ -179,16 +179,16 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "hammer",
+          "correct": false
+        },
+        {
+          "value": "nail",
+          "correct": false
+        },
+        {
           "value": "wrench",
           "correct": true
-        },
-        {
-          "value": "ladder",
-          "correct": false
-        },
-        {
-          "value": "screwdriver",
-          "correct": false
         }
       ]
     },
@@ -198,7 +198,7 @@
       "lang": null,
       "options": [
         {
-          "value": "vite",
+          "value": "chiave inglese",
           "correct": false
         },
         {
@@ -206,7 +206,7 @@
           "correct": true
         },
         {
-          "value": "trapano",
+          "value": "martello",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "nail",
+          "value": "saw",
+          "correct": false
+        },
+        {
+          "value": "drill",
           "correct": false
         },
         {
           "value": "pliers",
           "correct": true
-        },
-        {
-          "value": "tape measure",
-          "correct": false
         }
       ]
     },
@@ -240,11 +240,11 @@
           "correct": true
         },
         {
-          "value": "martello",
+          "value": "scala",
           "correct": false
         },
         {
-          "value": "cacciavite",
+          "value": "pinze",
           "correct": false
         }
       ]
@@ -255,15 +255,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "pliers",
-          "correct": false
-        },
-        {
           "value": "screw",
           "correct": true
         },
         {
-          "value": "saw",
+          "value": "ladder",
+          "correct": false
+        },
+        {
+          "value": "drill",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
+          "value": "scala",
+          "correct": false
+        },
+        {
+          "value": "trapano",
+          "correct": false
+        },
+        {
           "value": "chiodo",
           "correct": true
-        },
-        {
-          "value": "martello",
-          "correct": false
-        },
-        {
-          "value": "metro a nastro",
-          "correct": false
         }
       ]
     },
@@ -297,11 +297,11 @@
           "correct": true
         },
         {
-          "value": "wrench",
+          "value": "pliers",
           "correct": false
         },
         {
-          "value": "saw",
+          "value": "wrench",
           "correct": false
         }
       ]
@@ -316,11 +316,11 @@
           "correct": true
         },
         {
-          "value": "scala",
+          "value": "chiave inglese",
           "correct": false
         },
         {
-          "value": "cacciavite",
+          "value": "trapano",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "ladder",
+          "value": "hammer",
+          "correct": false
+        },
+        {
+          "value": "nail",
           "correct": false
         },
         {
           "value": "tape measure",
           "correct": true
-        },
-        {
-          "value": "pliers",
-          "correct": false
         }
       ]
     },
@@ -350,15 +350,15 @@
       "lang": null,
       "options": [
         {
-          "value": "chiave inglese",
-          "correct": false
-        },
-        {
           "value": "scala",
           "correct": true
         },
         {
-          "value": "pinze",
+          "value": "trapano",
+          "correct": false
+        },
+        {
+          "value": "martello",
           "correct": false
         }
       ]
@@ -369,16 +369,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "pliers",
-          "correct": false
-        },
-        {
-          "value": "hammer",
+          "value": "nail",
           "correct": false
         },
         {
           "value": "ladder",
           "correct": true
+        },
+        {
+          "value": "saw",
+          "correct": false
         }
       ]
     }

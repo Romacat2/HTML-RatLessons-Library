@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4353146554811_c6b2d7",
+  "id": "lesson_2331766355897_a3dfb0",
   "title": "Escritório 🇵🇹",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "rato",
+          "value": "agrafador",
+          "correct": false
+        },
+        {
+          "value": "teclado",
           "correct": false
         },
         {
           "value": "quadro branco",
           "correct": true
-        },
-        {
-          "value": "impressora",
-          "correct": false
         }
       ]
     },
@@ -27,7 +27,7 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "stapler",
+          "value": "mouse",
           "correct": false
         },
         {
@@ -35,7 +35,7 @@
           "correct": true
         },
         {
-          "value": "paperclips",
+          "value": "keyboard",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "clipes",
-          "correct": false
-        },
-        {
-          "value": "impressora",
+          "value": "teclado",
           "correct": false
         },
         {
           "value": "cadeira de escritório",
           "correct": true
+        },
+        {
+          "value": "impressora",
+          "correct": false
         }
       ]
     },
@@ -65,16 +65,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "notebooks",
-          "correct": false
-        },
-        {
-          "value": "computer",
+          "value": "keyboard",
           "correct": false
         },
         {
           "value": "office chair",
           "correct": true
+        },
+        {
+          "value": "whiteboard",
+          "correct": false
         }
       ]
     },
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
-          "value": "cadeira de escritório",
-          "correct": false
-        },
-        {
           "value": "computador",
           "correct": true
         },
         {
-          "value": "quadro branco",
+          "value": "cadeira de escritório",
+          "correct": false
+        },
+        {
+          "value": "agrafador",
           "correct": false
         }
       ]
@@ -103,15 +103,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "stapler",
+          "correct": false
+        },
+        {
           "value": "computer",
           "correct": true
         },
         {
-          "value": "paperclips",
-          "correct": false
-        },
-        {
-          "value": "folder",
+          "value": "printer",
           "correct": false
         }
       ]
@@ -122,7 +122,7 @@
       "lang": null,
       "options": [
         {
-          "value": "dossier",
+          "value": "cadernos",
           "correct": false
         },
         {
@@ -130,7 +130,7 @@
           "correct": true
         },
         {
-          "value": "clipes",
+          "value": "cadeira de escritório",
           "correct": false
         }
       ]
@@ -141,16 +141,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "stapler",
-          "correct": false
-        },
-        {
-          "value": "paperclips",
+          "value": "folder",
           "correct": false
         },
         {
           "value": "keyboard",
           "correct": true
+        },
+        {
+          "value": "printer",
+          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
+          "value": "cadernos",
+          "correct": false
+        },
+        {
+          "value": "computador",
+          "correct": false
+        },
+        {
           "value": "rato",
           "correct": true
-        },
-        {
-          "value": "dossier",
-          "correct": false
-        },
-        {
-          "value": "cadeira de escritório",
-          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "folder",
-          "correct": false
-        },
-        {
-          "value": "office chair",
-          "correct": false
-        },
-        {
           "value": "mouse",
           "correct": true
+        },
+        {
+          "value": "whiteboard",
+          "correct": false
+        },
+        {
+          "value": "printer",
+          "correct": false
         }
       ]
     },
@@ -198,7 +198,7 @@
       "lang": null,
       "options": [
         {
-          "value": "cadernos",
+          "value": "teclado",
           "correct": false
         },
         {
@@ -217,15 +217,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "notebooks",
+          "correct": false
+        },
+        {
           "value": "printer",
           "correct": true
         },
         {
-          "value": "keyboard",
-          "correct": false
-        },
-        {
-          "value": "paperclips",
+          "value": "mouse",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "rato",
-          "correct": false
-        },
-        {
-          "value": "dossier",
-          "correct": false
-        },
-        {
           "value": "agrafador",
           "correct": true
+        },
+        {
+          "value": "computador",
+          "correct": false
+        },
+        {
+          "value": "cadernos",
+          "correct": false
         }
       ]
     },
@@ -255,11 +255,11 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "printer",
+          "value": "mouse",
           "correct": false
         },
         {
-          "value": "whiteboard",
+          "value": "paperclips",
           "correct": false
         },
         {
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "quadro branco",
-          "correct": false
+          "value": "clipes",
+          "correct": true
         },
         {
           "value": "dossier",
           "correct": false
         },
         {
-          "value": "clipes",
-          "correct": true
+          "value": "agrafador",
+          "correct": false
         }
       ]
     },
@@ -293,16 +293,16 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "mouse",
+          "correct": false
+        },
+        {
+          "value": "stapler",
+          "correct": false
+        },
+        {
           "value": "paperclips",
           "correct": true
-        },
-        {
-          "value": "folder",
-          "correct": false
-        },
-        {
-          "value": "office chair",
-          "correct": false
         }
       ]
     },
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
+          "value": "dossier",
+          "correct": false
+        },
+        {
           "value": "cadernos",
           "correct": true
         },
         {
-          "value": "cadeira de escritório",
-          "correct": false
-        },
-        {
-          "value": "impressora",
+          "value": "clipes",
           "correct": false
         }
       ]
@@ -331,11 +331,11 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "mouse",
+          "value": "computer",
           "correct": false
         },
         {
-          "value": "computer",
+          "value": "paperclips",
           "correct": false
         },
         {
@@ -350,15 +350,15 @@
       "lang": null,
       "options": [
         {
-          "value": "rato",
-          "correct": false
-        },
-        {
           "value": "dossier",
           "correct": true
         },
         {
-          "value": "cadernos",
+          "value": "cadeira de escritório",
+          "correct": false
+        },
+        {
+          "value": "clipes",
           "correct": false
         }
       ]
@@ -369,15 +369,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "computer",
+          "correct": false
+        },
+        {
           "value": "folder",
           "correct": true
         },
         {
-          "value": "printer",
-          "correct": false
-        },
-        {
-          "value": "stapler",
+          "value": "paperclips",
           "correct": false
         }
       ]

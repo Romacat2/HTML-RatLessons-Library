@@ -1,5 +1,5 @@
 {
-  "id": "lesson_3357474324159_f8fbd7",
+  "id": "lesson_3902060735943_eb71e7",
   "title": "Plantas 🇵🇹",
   "exercises": [
     {
@@ -12,11 +12,11 @@
           "correct": true
         },
         {
-          "value": "arbusto",
+          "value": "semente",
           "correct": false
         },
         {
-          "value": "folha",
+          "value": "flor",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "branch",
+          "correct": false
+        },
+        {
           "value": "flower",
           "correct": false
         },
         {
           "value": "tree",
           "correct": true
-        },
-        {
-          "value": "leaf",
-          "correct": false
         }
       ]
     },
@@ -50,11 +50,11 @@
           "correct": true
         },
         {
-          "value": "cogumelo",
+          "value": "arbusto",
           "correct": false
         },
         {
-          "value": "arbusto",
+          "value": "raiz",
           "correct": false
         }
       ]
@@ -65,7 +65,7 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "seed",
+          "value": "leaf",
           "correct": false
         },
         {
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
-          "value": "folha",
-          "correct": false
-        },
-        {
           "value": "erva",
           "correct": true
         },
         {
           "value": "cogumelo",
+          "correct": false
+        },
+        {
+          "value": "floresta",
           "correct": false
         }
       ]
@@ -103,16 +103,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "branch",
-          "correct": false
-        },
-        {
           "value": "flower",
           "correct": false
         },
         {
           "value": "grass",
           "correct": true
+        },
+        {
+          "value": "branch",
+          "correct": false
         }
       ]
     },
@@ -141,15 +141,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "forest",
+          "correct": false
+        },
+        {
           "value": "leaf",
           "correct": true
         },
         {
-          "value": "root",
-          "correct": false
-        },
-        {
-          "value": "forest",
+          "value": "bush",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "folha",
-          "correct": false
-        },
-        {
-          "value": "ramo",
+          "value": "erva",
           "correct": false
         },
         {
           "value": "cogumelo",
           "correct": true
+        },
+        {
+          "value": "floresta",
+          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "forest",
-          "correct": false
-        },
-        {
-          "value": "bush",
-          "correct": false
-        },
-        {
           "value": "mushroom",
           "correct": true
+        },
+        {
+          "value": "root",
+          "correct": false
+        },
+        {
+          "value": "flower",
+          "correct": false
         }
       ]
     },
@@ -202,12 +202,12 @@
           "correct": false
         },
         {
-          "value": "ramo",
-          "correct": false
-        },
-        {
           "value": "arbusto",
           "correct": true
+        },
+        {
+          "value": "folha",
+          "correct": false
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "bush",
-          "correct": true
-        },
-        {
           "value": "root",
           "correct": false
         },
         {
           "value": "leaf",
           "correct": false
+        },
+        {
+          "value": "bush",
+          "correct": true
         }
       ]
     },
@@ -240,12 +240,12 @@
           "correct": false
         },
         {
-          "value": "raiz",
-          "correct": true
+          "value": "ramo",
+          "correct": false
         },
         {
-          "value": "flor",
-          "correct": false
+          "value": "raiz",
+          "correct": true
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "root",
-          "correct": true
+          "value": "bush",
+          "correct": false
         },
         {
           "value": "leaf",
           "correct": false
         },
         {
-          "value": "grass",
-          "correct": false
+          "value": "root",
+          "correct": true
         }
       ]
     },
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
+          "value": "erva",
+          "correct": false
+        },
+        {
           "value": "semente",
           "correct": true
         },
         {
           "value": "folha",
-          "correct": false
-        },
-        {
-          "value": "árvore",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "tree",
+          "correct": false
+        },
+        {
+          "value": "root",
+          "correct": false
+        },
+        {
           "value": "seed",
           "correct": true
-        },
-        {
-          "value": "mushroom",
-          "correct": false
-        },
-        {
-          "value": "flower",
-          "correct": false
         }
       ]
     },
@@ -312,12 +312,12 @@
       "lang": null,
       "options": [
         {
-          "value": "raiz",
-          "correct": false
-        },
-        {
           "value": "ramo",
           "correct": true
+        },
+        {
+          "value": "arbusto",
+          "correct": false
         },
         {
           "value": "folha",
@@ -331,16 +331,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "root",
+          "value": "bush",
+          "correct": false
+        },
+        {
+          "value": "leaf",
           "correct": false
         },
         {
           "value": "branch",
           "correct": true
-        },
-        {
-          "value": "grass",
-          "correct": false
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "arbusto",
-          "correct": false
-        },
-        {
           "value": "erva",
           "correct": false
         },
         {
           "value": "floresta",
           "correct": true
+        },
+        {
+          "value": "arbusto",
+          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "mushroom",
-          "correct": false
-        },
-        {
-          "value": "grass",
-          "correct": false
-        },
-        {
           "value": "forest",
           "correct": true
+        },
+        {
+          "value": "branch",
+          "correct": false
+        },
+        {
+          "value": "leaf",
+          "correct": false
         }
       ]
     }

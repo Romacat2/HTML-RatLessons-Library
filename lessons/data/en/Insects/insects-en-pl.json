@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4354074744291_efcc1e",
+  "id": "lesson_1203838084993_131537",
   "title": "Owady 🇵🇱",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
-          "value": "mrówka",
-          "correct": false
-        },
-        {
           "value": "pszczoła",
           "correct": true
         },
         {
-          "value": "konik polny",
+          "value": "pająk",
+          "correct": false
+        },
+        {
+          "value": "komar",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "spider",
-          "correct": false
-        },
-        {
-          "value": "grasshopper",
-          "correct": false
-        },
-        {
           "value": "bee",
           "correct": true
+        },
+        {
+          "value": "fly",
+          "correct": false
+        },
+        {
+          "value": "ladybug",
+          "correct": false
         }
       ]
     },
@@ -50,12 +50,12 @@
           "correct": false
         },
         {
-          "value": "ważka",
-          "correct": false
-        },
-        {
           "value": "motyl",
           "correct": true
+        },
+        {
+          "value": "biedronka",
+          "correct": false
         }
       ]
     },
@@ -65,15 +65,15 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "grasshopper",
-          "correct": false
-        },
-        {
           "value": "butterfly",
           "correct": true
         },
         {
-          "value": "mosquito",
+          "value": "beetle",
+          "correct": false
+        },
+        {
+          "value": "bee",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "biedronka",
-          "correct": false
-        },
-        {
           "value": "konik polny",
           "correct": false
         },
         {
           "value": "mrówka",
           "correct": true
+        },
+        {
+          "value": "motyl",
+          "correct": false
         }
       ]
     },
@@ -103,11 +103,11 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "fly",
+          "value": "bee",
           "correct": false
         },
         {
-          "value": "bee",
+          "value": "spider",
           "correct": false
         },
         {
@@ -126,11 +126,11 @@
           "correct": true
         },
         {
-          "value": "biedronka",
+          "value": "mucha",
           "correct": false
         },
         {
-          "value": "pszczoła",
+          "value": "ważka",
           "correct": false
         }
       ]
@@ -141,16 +141,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "beetle",
-          "correct": false
-        },
-        {
-          "value": "grasshopper",
-          "correct": false
-        },
-        {
           "value": "spider",
           "correct": true
+        },
+        {
+          "value": "ladybug",
+          "correct": false
+        },
+        {
+          "value": "beetle",
+          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "mucha",
+          "value": "pająk",
+          "correct": false
+        },
+        {
+          "value": "ważka",
           "correct": false
         },
         {
           "value": "biedronka",
           "correct": true
-        },
-        {
-          "value": "komar",
-          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "fly",
+          "correct": false
+        },
+        {
+          "value": "ant",
+          "correct": false
+        },
+        {
           "value": "ladybug",
           "correct": true
-        },
-        {
-          "value": "grasshopper",
-          "correct": false
-        },
-        {
-          "value": "spider",
-          "correct": false
         }
       ]
     },
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "komar",
+          "value": "chrząszcz",
+          "correct": false
+        },
+        {
+          "value": "konik polny",
           "correct": false
         },
         {
           "value": "mucha",
           "correct": true
-        },
-        {
-          "value": "pszczoła",
-          "correct": false
         }
       ]
     },
@@ -217,7 +217,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "beetle",
+          "value": "grasshopper",
           "correct": false
         },
         {
@@ -225,7 +225,7 @@
           "correct": true
         },
         {
-          "value": "ant",
+          "value": "bee",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "komar",
-          "correct": true
-        },
-        {
-          "value": "biedronka",
+          "value": "mucha",
           "correct": false
         },
         {
           "value": "chrząszcz",
           "correct": false
+        },
+        {
+          "value": "komar",
+          "correct": true
         }
       ]
     },
@@ -255,15 +255,15 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "ant",
+          "correct": false
+        },
+        {
           "value": "mosquito",
           "correct": true
         },
         {
-          "value": "beetle",
-          "correct": false
-        },
-        {
-          "value": "grasshopper",
+          "value": "butterfly",
           "correct": false
         }
       ]
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "motyl",
-          "correct": false
-        },
-        {
           "value": "chrząszcz",
           "correct": true
         },
         {
-          "value": "ważka",
+          "value": "konik polny",
+          "correct": false
+        },
+        {
+          "value": "pszczoła",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "ladybug",
+          "value": "ant",
+          "correct": false
+        },
+        {
+          "value": "butterfly",
           "correct": false
         },
         {
           "value": "beetle",
           "correct": true
-        },
-        {
-          "value": "dragonfly",
-          "correct": false
         }
       ]
     },
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
+          "value": "mrówka",
+          "correct": false
+        },
+        {
           "value": "ważka",
           "correct": true
         },
         {
-          "value": "pająk",
-          "correct": false
-        },
-        {
-          "value": "konik polny",
+          "value": "chrząszcz",
           "correct": false
         }
       ]
@@ -331,11 +331,11 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "fly",
+          "value": "spider",
           "correct": false
         },
         {
-          "value": "bee",
+          "value": "beetle",
           "correct": false
         },
         {
@@ -354,11 +354,11 @@
           "correct": true
         },
         {
-          "value": "biedronka",
+          "value": "komar",
           "correct": false
         },
         {
-          "value": "pająk",
+          "value": "motyl",
           "correct": false
         }
       ]
@@ -369,16 +369,16 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "ant",
+          "correct": false
+        },
+        {
+          "value": "spider",
+          "correct": false
+        },
+        {
           "value": "grasshopper",
           "correct": true
-        },
-        {
-          "value": "dragonfly",
-          "correct": false
-        },
-        {
-          "value": "mosquito",
-          "correct": false
         }
       ]
     }

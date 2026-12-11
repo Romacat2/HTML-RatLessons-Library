@@ -1,5 +1,5 @@
 {
-  "id": "lesson_9505696696903_b228bc",
+  "id": "lesson_7713496652322_fd9fed",
   "title": "Miasto 🇵🇱",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "park",
+          "value": "plac",
+          "correct": false
+        },
+        {
+          "value": "fontanna",
           "correct": false
         },
         {
           "value": "most",
           "correct": true
-        },
-        {
-          "value": "ulica",
-          "correct": false
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "park",
-          "correct": false
-        },
-        {
-          "value": "traffic light",
+          "value": "street",
           "correct": false
         },
         {
           "value": "bridge",
           "correct": true
+        },
+        {
+          "value": "bench",
+          "correct": false
         }
       ]
     },
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "ulica",
-          "correct": true
-        },
-        {
           "value": "przystanek autobusowy",
           "correct": false
         },
         {
-          "value": "most",
+          "value": "ławka",
           "correct": false
+        },
+        {
+          "value": "ulica",
+          "correct": true
         }
       ]
     },
@@ -65,7 +65,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "bus stop",
+          "value": "fountain",
           "correct": false
         },
         {
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
-          "value": "most",
-          "correct": false
-        },
-        {
           "value": "sygnalizacja świetlna",
           "correct": true
         },
         {
           "value": "ławka",
+          "correct": false
+        },
+        {
+          "value": "przystanek autobusowy",
           "correct": false
         }
       ]
@@ -103,7 +103,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "fountain",
+          "value": "bench",
           "correct": false
         },
         {
@@ -111,7 +111,7 @@
           "correct": true
         },
         {
-          "value": "park",
+          "value": "bridge",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "most",
-          "correct": false
-        },
-        {
-          "value": "sygnalizacja świetlna",
+          "value": "ulica",
           "correct": false
         },
         {
           "value": "ławka",
           "correct": true
+        },
+        {
+          "value": "przejście dla pieszych",
+          "correct": false
         }
       ]
     },
@@ -141,7 +141,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "square",
+          "value": "street",
           "correct": false
         },
         {
@@ -149,7 +149,7 @@
           "correct": true
         },
         {
-          "value": "fountain",
+          "value": "park",
           "correct": false
         }
       ]
@@ -164,12 +164,12 @@
           "correct": false
         },
         {
-          "value": "park",
-          "correct": true
+          "value": "ławka",
+          "correct": false
         },
         {
-          "value": "przejście dla pieszych",
-          "correct": false
+          "value": "park",
+          "correct": true
         }
       ]
     },
@@ -179,15 +179,15 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "bench",
+          "correct": false
+        },
+        {
           "value": "park",
           "correct": true
         },
         {
-          "value": "traffic light",
-          "correct": false
-        },
-        {
-          "value": "sidewalk",
+          "value": "bus stop",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
+          "value": "plac",
+          "correct": false
+        },
+        {
+          "value": "sygnalizacja świetlna",
+          "correct": false
+        },
+        {
           "value": "fontanna",
           "correct": true
-        },
-        {
-          "value": "park",
-          "correct": false
-        },
-        {
-          "value": "przystanek autobusowy",
-          "correct": false
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "park",
+          "value": "square",
+          "correct": false
+        },
+        {
+          "value": "sidewalk",
           "correct": false
         },
         {
           "value": "fountain",
           "correct": true
-        },
-        {
-          "value": "street",
-          "correct": false
         }
       ]
     },
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
-          "value": "ulica",
-          "correct": false
-        },
-        {
           "value": "przejście dla pieszych",
           "correct": true
         },
         {
-          "value": "plac",
+          "value": "park",
+          "correct": false
+        },
+        {
+          "value": "fontanna",
           "correct": false
         }
       ]
@@ -255,15 +255,15 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "bus stop",
+          "correct": false
+        },
+        {
           "value": "crosswalk",
           "correct": true
         },
         {
-          "value": "square",
-          "correct": false
-        },
-        {
-          "value": "fountain",
+          "value": "bridge",
           "correct": false
         }
       ]
@@ -278,12 +278,12 @@
           "correct": false
         },
         {
-          "value": "chodnik",
-          "correct": true
+          "value": "plac",
+          "correct": false
         },
         {
-          "value": "ulica",
-          "correct": false
+          "value": "chodnik",
+          "correct": true
         }
       ]
     },
@@ -293,7 +293,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "bus stop",
+          "value": "fountain",
           "correct": false
         },
         {
@@ -301,7 +301,7 @@
           "correct": true
         },
         {
-          "value": "park",
+          "value": "crosswalk",
           "correct": false
         }
       ]
@@ -316,11 +316,11 @@
           "correct": true
         },
         {
-          "value": "ławka",
+          "value": "fontanna",
           "correct": false
         },
         {
-          "value": "chodnik",
+          "value": "ławka",
           "correct": false
         }
       ]
@@ -335,12 +335,12 @@
           "correct": false
         },
         {
-          "value": "park",
-          "correct": false
-        },
-        {
           "value": "square",
           "correct": true
+        },
+        {
+          "value": "sidewalk",
+          "correct": false
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
+          "value": "most",
+          "correct": false
+        },
+        {
+          "value": "chodnik",
+          "correct": false
+        },
+        {
           "value": "przystanek autobusowy",
           "correct": true
-        },
-        {
-          "value": "sygnalizacja świetlna",
-          "correct": false
-        },
-        {
-          "value": "fontanna",
-          "correct": false
         }
       ]
     },
@@ -373,11 +373,11 @@
           "correct": true
         },
         {
-          "value": "bridge",
+          "value": "sidewalk",
           "correct": false
         },
         {
-          "value": "sidewalk",
+          "value": "bridge",
           "correct": false
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4786418310585_ee6a37",
+  "id": "lesson_3858177665818_d64844",
   "title": "Reisen 🇩🇪",
   "exercises": [
     {
@@ -8,12 +8,12 @@
       "lang": null,
       "options": [
         {
-          "value": "Koffer",
-          "correct": true
+          "value": "Kompass",
+          "correct": false
         },
         {
-          "value": "Visum",
-          "correct": false
+          "value": "Koffer",
+          "correct": true
         },
         {
           "value": "Karte",
@@ -27,11 +27,11 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "компас",
+          "value": "квиток",
           "correct": false
         },
         {
-          "value": "рюкзак",
+          "value": "віза",
           "correct": false
         },
         {
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Flughafen",
+          "value": "Kompass",
+          "correct": false
+        },
+        {
+          "value": "Visum",
           "correct": false
         },
         {
           "value": "Reisepässe",
           "correct": true
-        },
-        {
-          "value": "Karte",
-          "correct": false
         }
       ]
     },
@@ -65,16 +65,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "паспорти",
-          "correct": true
-        },
-        {
-          "value": "пункт пропуску",
+          "value": "аеропорт",
           "correct": false
         },
         {
           "value": "віза",
           "correct": false
+        },
+        {
+          "value": "паспорти",
+          "correct": true
         }
       ]
     },
@@ -92,7 +92,7 @@
           "correct": false
         },
         {
-          "value": "Koffer",
+          "value": "Grenzübergang",
           "correct": false
         }
       ]
@@ -103,15 +103,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "пункт пропуску",
-          "correct": false
-        },
-        {
           "value": "віза",
           "correct": true
         },
         {
-          "value": "валіза",
+          "value": "пункт пропуску",
+          "correct": false
+        },
+        {
+          "value": "квиток",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Visum",
-          "correct": false
-        },
-        {
-          "value": "Rucksack",
+          "value": "Flughafen",
           "correct": false
         },
         {
           "value": "Grenzübergang",
           "correct": true
+        },
+        {
+          "value": "Koffer",
+          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "компас",
-          "correct": false
-        },
-        {
-          "value": "квиток",
+          "value": "аеропорт",
           "correct": false
         },
         {
           "value": "пункт пропуску",
           "correct": true
+        },
+        {
+          "value": "квиток",
+          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Visum",
+          "value": "Grenzübergang",
+          "correct": false
+        },
+        {
+          "value": "Rucksack",
           "correct": false
         },
         {
           "value": "Fahrkarte",
           "correct": true
-        },
-        {
-          "value": "Kompass",
-          "correct": false
         }
       ]
     },
@@ -179,15 +179,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "валіза",
+          "correct": false
+        },
+        {
           "value": "квиток",
           "correct": true
         },
         {
-          "value": "карта",
-          "correct": false
-        },
-        {
-          "value": "компас",
+          "value": "рюкзак",
           "correct": false
         }
       ]
@@ -206,7 +206,7 @@
           "correct": false
         },
         {
-          "value": "Grenzübergang",
+          "value": "Flughafen",
           "correct": false
         }
       ]
@@ -217,7 +217,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "пункт пропуску",
+          "value": "квиток",
           "correct": false
         },
         {
@@ -225,7 +225,7 @@
           "correct": true
         },
         {
-          "value": "готель",
+          "value": "паспорти",
           "correct": false
         }
       ]
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Flughafen",
+          "correct": false
+        },
+        {
           "value": "Rucksack",
           "correct": true
         },
         {
-          "value": "Hotel",
-          "correct": false
-        },
-        {
-          "value": "Karte",
+          "value": "Visum",
           "correct": false
         }
       ]
@@ -255,7 +255,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "аеропорт",
+          "value": "пункт пропуску",
           "correct": false
         },
         {
@@ -263,7 +263,7 @@
           "correct": true
         },
         {
-          "value": "валіза",
+          "value": "готель",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Fahrkarte",
-          "correct": false
-        },
-        {
-          "value": "Visum",
-          "correct": false
-        },
-        {
           "value": "Hotel",
           "correct": true
+        },
+        {
+          "value": "Karte",
+          "correct": false
+        },
+        {
+          "value": "Reisepässe",
+          "correct": false
         }
       ]
     },
@@ -293,15 +293,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "аеропорт",
+          "correct": false
+        },
+        {
           "value": "готель",
           "correct": true
         },
         {
-          "value": "віза",
-          "correct": false
-        },
-        {
-          "value": "карта",
+          "value": "квиток",
           "correct": false
         }
       ]
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Grenzübergang",
+          "correct": false
+        },
+        {
           "value": "Flughafen",
           "correct": true
         },
         {
-          "value": "Kompass",
-          "correct": false
-        },
-        {
-          "value": "Visum",
+          "value": "Rucksack",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "рюкзак",
+          "correct": false
+        },
+        {
           "value": "паспорти",
           "correct": false
         },
         {
           "value": "аеропорт",
           "correct": true
-        },
-        {
-          "value": "валіза",
-          "correct": false
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Grenzübergang",
+          "value": "Hotel",
+          "correct": false
+        },
+        {
+          "value": "Koffer",
           "correct": false
         },
         {
           "value": "Kompass",
           "correct": true
-        },
-        {
-          "value": "Rucksack",
-          "correct": false
         }
       ]
     },
@@ -369,15 +369,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "готель",
+          "correct": false
+        },
+        {
           "value": "компас",
           "correct": true
         },
         {
-          "value": "аеропорт",
-          "correct": false
-        },
-        {
-          "value": "квиток",
+          "value": "карта",
           "correct": false
         }
       ]

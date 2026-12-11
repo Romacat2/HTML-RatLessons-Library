@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4138125709235_993b73",
+  "id": "lesson_3755263830149_4b305a",
   "title": "Viajes 🇪🇸",
   "exercises": [
     {
@@ -12,12 +12,12 @@
           "correct": false
         },
         {
-          "value": "puesto fronterizo",
-          "correct": false
-        },
-        {
           "value": "maleta",
           "correct": true
+        },
+        {
+          "value": "brújula",
+          "correct": false
         }
       ]
     },
@@ -27,7 +27,7 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "рюкзак",
+          "value": "віза",
           "correct": false
         },
         {
@@ -35,7 +35,7 @@
           "correct": true
         },
         {
-          "value": "карта",
+          "value": "компас",
           "correct": false
         }
       ]
@@ -46,7 +46,45 @@
       "lang": null,
       "options": [
         {
+          "value": "maleta",
+          "correct": false
+        },
+        {
+          "value": "hotel",
+          "correct": false
+        },
+        {
           "value": "pasaportes",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "pasaportes",
+      "audio": true,
+      "lang": "es-es",
+      "options": [
+        {
+          "value": "пункт пропуску",
+          "correct": false
+        },
+        {
+          "value": "валіза",
+          "correct": false
+        },
+        {
+          "value": "паспорти",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Tourist_Visa_Issued_to_a_Filipino.jpg/960px-Tourist_Visa_Issued_to_a_Filipino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "visado",
           "correct": true
         },
         {
@@ -60,54 +98,16 @@
       ]
     },
     {
-      "question": "pasaportes",
-      "audio": true,
-      "lang": "es-es",
-      "options": [
-        {
-          "value": "компас",
-          "correct": false
-        },
-        {
-          "value": "паспорти",
-          "correct": true
-        },
-        {
-          "value": "карта",
-          "correct": false
-        }
-      ]
-    },
-    {
-      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Tourist_Visa_Issued_to_a_Filipino.jpg/960px-Tourist_Visa_Issued_to_a_Filipino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "audio": false,
-      "lang": null,
-      "options": [
-        {
-          "value": "mapa",
-          "correct": false
-        },
-        {
-          "value": "puesto fronterizo",
-          "correct": false
-        },
-        {
-          "value": "visado",
-          "correct": true
-        }
-      ]
-    },
-    {
       "question": "visado",
       "audio": true,
       "lang": "es-es",
       "options": [
         {
-          "value": "валіза",
+          "value": "карта",
           "correct": false
         },
         {
-          "value": "карта",
+          "value": "компас",
           "correct": false
         },
         {
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
+          "value": "brújula",
+          "correct": false
+        },
+        {
+          "value": "visado",
+          "correct": false
+        },
+        {
           "value": "puesto fronterizo",
           "correct": true
-        },
-        {
-          "value": "maleta",
-          "correct": false
-        },
-        {
-          "value": "billete",
-          "correct": false
         }
       ]
     },
@@ -141,15 +141,15 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "віза",
-          "correct": false
-        },
-        {
           "value": "пункт пропуску",
           "correct": true
         },
         {
-          "value": "квиток",
+          "value": "рюкзак",
+          "correct": false
+        },
+        {
+          "value": "готель",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "pasaportes",
-          "correct": false
-        },
-        {
-          "value": "puesto fronterizo",
+          "value": "mapa",
           "correct": false
         },
         {
           "value": "billete",
           "correct": true
+        },
+        {
+          "value": "visado",
+          "correct": false
         }
       ]
     },
@@ -179,7 +179,7 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "карта",
+          "value": "готель",
           "correct": false
         },
         {
@@ -187,7 +187,7 @@
           "correct": true
         },
         {
-          "value": "рюкзак",
+          "value": "віза",
           "correct": false
         }
       ]
@@ -198,11 +198,11 @@
       "lang": null,
       "options": [
         {
-          "value": "billete",
+          "value": "mochila",
           "correct": false
         },
         {
-          "value": "visado",
+          "value": "hotel",
           "correct": false
         },
         {
@@ -221,12 +221,12 @@
           "correct": false
         },
         {
-          "value": "карта",
-          "correct": true
+          "value": "готель",
+          "correct": false
         },
         {
-          "value": "валіза",
-          "correct": false
+          "value": "карта",
+          "correct": true
         }
       ]
     },
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "maleta",
+          "value": "brújula",
+          "correct": false
+        },
+        {
+          "value": "hotel",
           "correct": false
         },
         {
           "value": "mochila",
           "correct": true
-        },
-        {
-          "value": "billete",
-          "correct": false
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "аеропорт",
-          "correct": false
-        },
-        {
-          "value": "готель",
-          "correct": false
-        },
-        {
           "value": "рюкзак",
           "correct": true
+        },
+        {
+          "value": "віза",
+          "correct": false
+        },
+        {
+          "value": "пункт пропуску",
+          "correct": false
         }
       ]
     },
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "brújula",
+          "value": "hotel",
+          "correct": true
+        },
+        {
+          "value": "pasaportes",
           "correct": false
         },
         {
           "value": "mochila",
           "correct": false
-        },
-        {
-          "value": "hotel",
-          "correct": true
         }
       ]
     },
@@ -297,12 +297,12 @@
           "correct": false
         },
         {
-          "value": "готель",
-          "correct": true
+          "value": "паспорти",
+          "correct": false
         },
         {
-          "value": "рюкзак",
-          "correct": false
+          "value": "готель",
+          "correct": true
         }
       ]
     },
@@ -312,11 +312,11 @@
       "lang": null,
       "options": [
         {
-          "value": "billete",
+          "value": "maleta",
           "correct": false
         },
         {
-          "value": "brújula",
+          "value": "hotel",
           "correct": false
         },
         {
@@ -331,11 +331,11 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "компас",
+          "value": "паспорти",
           "correct": false
         },
         {
-          "value": "квиток",
+          "value": "віза",
           "correct": false
         },
         {
@@ -350,15 +350,15 @@
       "lang": null,
       "options": [
         {
+          "value": "mapa",
+          "correct": false
+        },
+        {
           "value": "brújula",
           "correct": true
         },
         {
-          "value": "visado",
-          "correct": false
-        },
-        {
-          "value": "billete",
+          "value": "aeropuerto",
           "correct": false
         }
       ]
@@ -369,11 +369,11 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "пункт пропуску",
+          "value": "віза",
           "correct": false
         },
         {
-          "value": "паспорти",
+          "value": "пункт пропуску",
           "correct": false
         },
         {

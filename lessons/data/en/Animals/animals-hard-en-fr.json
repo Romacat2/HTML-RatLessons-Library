@@ -1,5 +1,5 @@
 {
-  "id": "lesson_3998287368462_cfa2f5",
+  "id": "lesson_4517176374327_9fa924",
   "title": "Animaux (difficile) 🇫🇷",
   "exercises": [
     {
@@ -8,11 +8,11 @@
       "lang": null,
       "options": [
         {
-          "value": "écureuil",
+          "value": "hérisson",
           "correct": false
         },
         {
-          "value": "hippopotame",
+          "value": "pieuvre",
           "correct": false
         },
         {
@@ -27,11 +27,11 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "penguin",
+          "value": "owl",
           "correct": false
         },
         {
-          "value": "owl",
+          "value": "octopus",
           "correct": false
         },
         {
@@ -50,11 +50,11 @@
           "correct": true
         },
         {
-          "value": "manchot",
+          "value": "hibou",
           "correct": false
         },
         {
-          "value": "hibou",
+          "value": "pieuvre",
           "correct": false
         }
       ]
@@ -69,11 +69,11 @@
           "correct": true
         },
         {
-          "value": "whale",
+          "value": "turtle",
           "correct": false
         },
         {
-          "value": "hedgehog",
+          "value": "hippopotamus",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "hérisson",
-          "correct": false
-        },
-        {
-          "value": "chauve-souris",
+          "value": "pieuvre",
           "correct": false
         },
         {
           "value": "hippopotame",
           "correct": true
+        },
+        {
+          "value": "manchot",
+          "correct": false
         }
       ]
     },
@@ -103,49 +103,11 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "hedgehog",
-          "correct": false
-        },
-        {
-          "value": "whale",
+          "value": "owl",
           "correct": false
         },
         {
           "value": "hippopotamus",
-          "correct": true
-        }
-      ]
-    },
-    {
-      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Eichh%C3%B6rnchen_D%C3%BCsseldorf_Hofgarten_edit.jpg/1280px-Eichh%C3%B6rnchen_D%C3%BCsseldorf_Hofgarten_edit.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "audio": false,
-      "lang": null,
-      "options": [
-        {
-          "value": "écureuil",
-          "correct": true
-        },
-        {
-          "value": "hippopotame",
-          "correct": false
-        },
-        {
-          "value": "chauve-souris",
-          "correct": false
-        }
-      ]
-    },
-    {
-      "question": "écureuil",
-      "audio": true,
-      "lang": "fr-fr",
-      "options": [
-        {
-          "value": "hedgehog",
-          "correct": false
-        },
-        {
-          "value": "squirrel",
           "correct": true
         },
         {
@@ -155,12 +117,50 @@
       ]
     },
     {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Eichh%C3%B6rnchen_D%C3%BCsseldorf_Hofgarten_edit.jpg/1280px-Eichh%C3%B6rnchen_D%C3%BCsseldorf_Hofgarten_edit.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "rhinocéros",
+          "correct": false
+        },
+        {
+          "value": "baleine",
+          "correct": false
+        },
+        {
+          "value": "écureuil",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "écureuil",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "bat",
+          "correct": false
+        },
+        {
+          "value": "turtle",
+          "correct": false
+        },
+        {
+          "value": "squirrel",
+          "correct": true
+        }
+      ]
+    },
+    {
       "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2008_Hedgehog_1020932.jpg/960px-2008_Hedgehog_1020932.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "audio": false,
       "lang": null,
       "options": [
         {
-          "value": "tortue",
+          "value": "baleine",
           "correct": false
         },
         {
@@ -179,16 +179,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "hedgehog",
-          "correct": true
-        },
-        {
           "value": "squirrel",
           "correct": false
         },
         {
-          "value": "whale",
+          "value": "octopus",
           "correct": false
+        },
+        {
+          "value": "hedgehog",
+          "correct": true
         }
       ]
     },
@@ -198,11 +198,11 @@
       "lang": null,
       "options": [
         {
-          "value": "rhinocéros",
+          "value": "chauve-souris",
           "correct": false
         },
         {
-          "value": "baleine",
+          "value": "hérisson",
           "correct": false
         },
         {
@@ -221,12 +221,12 @@
           "correct": false
         },
         {
-          "value": "hedgehog",
-          "correct": false
-        },
-        {
           "value": "turtle",
           "correct": true
+        },
+        {
+          "value": "octopus",
+          "correct": false
         }
       ]
     },
@@ -240,11 +240,11 @@
           "correct": true
         },
         {
-          "value": "manchot",
+          "value": "baleine",
           "correct": false
         },
         {
-          "value": "hibou",
+          "value": "chauve-souris",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "turtle",
-          "correct": false
-        },
-        {
-          "value": "hippopotamus",
+          "value": "bat",
           "correct": false
         },
         {
           "value": "octopus",
           "correct": true
+        },
+        {
+          "value": "whale",
+          "correct": false
         }
       ]
     },
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "rhinocéros",
+          "value": "écureuil",
+          "correct": false
+        },
+        {
+          "value": "tortue",
           "correct": false
         },
         {
           "value": "manchot",
           "correct": true
-        },
-        {
-          "value": "tortue",
-          "correct": false
         }
       ]
     },
@@ -301,7 +301,7 @@
           "correct": false
         },
         {
-          "value": "rhinoceros",
+          "value": "octopus",
           "correct": false
         }
       ]
@@ -316,11 +316,11 @@
           "correct": true
         },
         {
-          "value": "tortue",
+          "value": "hippopotame",
           "correct": false
         },
         {
-          "value": "rhinocéros",
+          "value": "manchot",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "octopus",
-          "correct": false
-        },
-        {
-          "value": "turtle",
-          "correct": false
-        },
-        {
           "value": "owl",
           "correct": true
+        },
+        {
+          "value": "rhinoceros",
+          "correct": false
+        },
+        {
+          "value": "penguin",
+          "correct": false
         }
       ]
     },
@@ -350,11 +350,11 @@
       "lang": null,
       "options": [
         {
-          "value": "manchot",
+          "value": "pieuvre",
           "correct": false
         },
         {
-          "value": "hérisson",
+          "value": "hibou",
           "correct": false
         },
         {
@@ -373,7 +373,7 @@
           "correct": true
         },
         {
-          "value": "penguin",
+          "value": "hippopotamus",
           "correct": false
         },
         {

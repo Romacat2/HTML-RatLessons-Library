@@ -1,5 +1,5 @@
 {
-  "id": "lesson_6673426673549_511a09",
+  "id": "lesson_1565029826086_d2cef6",
   "title": "Cozinha 🇵🇹",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
+          "value": "garfo",
+          "correct": false
+        },
+        {
           "value": "prato",
           "correct": true
         },
         {
-          "value": "panela",
-          "correct": false
-        },
-        {
-          "value": "chaleira",
+          "value": "frigideira",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "kettle",
+          "correct": false
+        },
+        {
+          "value": "pan",
+          "correct": false
+        },
+        {
           "value": "plate",
           "correct": true
-        },
-        {
-          "value": "cup",
-          "correct": false
-        },
-        {
-          "value": "spoon",
-          "correct": false
         }
       ]
     },
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
+          "value": "chaleira",
+          "correct": false
+        },
+        {
           "value": "garfo",
           "correct": true
         },
         {
-          "value": "colher",
-          "correct": false
-        },
-        {
-          "value": "prato",
+          "value": "chávena",
           "correct": false
         }
       ]
@@ -65,16 +65,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "fork",
-          "correct": true
+          "value": "knife",
+          "correct": false
         },
         {
           "value": "pan",
           "correct": false
         },
         {
-          "value": "plate",
-          "correct": false
+          "value": "fork",
+          "correct": true
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "faca",
-          "correct": true
+          "value": "fogão",
+          "correct": false
         },
         {
           "value": "frigideira",
           "correct": false
         },
         {
-          "value": "colher",
-          "correct": false
+          "value": "faca",
+          "correct": true
         }
       ]
     },
@@ -103,7 +103,7 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "pot",
+          "value": "pan",
           "correct": false
         },
         {
@@ -111,7 +111,7 @@
           "correct": true
         },
         {
-          "value": "fork",
+          "value": "pot",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "chaleira",
+          "value": "garfo",
+          "correct": false
+        },
+        {
+          "value": "faca",
           "correct": false
         },
         {
           "value": "colher",
           "correct": true
-        },
-        {
-          "value": "prato",
-          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "stove",
-          "correct": false
-        },
-        {
           "value": "knife",
           "correct": false
         },
         {
           "value": "spoon",
           "correct": true
+        },
+        {
+          "value": "refrigerator",
+          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "garfo",
-          "correct": false
-        },
-        {
-          "value": "frigideira",
-          "correct": false
-        },
-        {
           "value": "panela",
           "correct": true
+        },
+        {
+          "value": "chávena",
+          "correct": false
+        },
+        {
+          "value": "frigorífico",
+          "correct": false
         }
       ]
     },
@@ -179,15 +179,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "pan",
+          "correct": false
+        },
+        {
           "value": "pot",
           "correct": true
         },
         {
           "value": "knife",
-          "correct": false
-        },
-        {
-          "value": "kettle",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "garfo",
-          "correct": false
-        },
-        {
-          "value": "panela",
+          "value": "prato",
           "correct": false
         },
         {
           "value": "frigideira",
           "correct": true
+        },
+        {
+          "value": "faca",
+          "correct": false
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "pot",
-          "correct": false
-        },
-        {
-          "value": "knife",
-          "correct": false
-        },
-        {
           "value": "pan",
           "correct": true
+        },
+        {
+          "value": "refrigerator",
+          "correct": false
+        },
+        {
+          "value": "pot",
+          "correct": false
         }
       ]
     },
@@ -236,12 +236,12 @@
       "lang": null,
       "options": [
         {
-          "value": "fogão",
-          "correct": true
+          "value": "chaleira",
+          "correct": false
         },
         {
-          "value": "frigorífico",
-          "correct": false
+          "value": "fogão",
+          "correct": true
         },
         {
           "value": "prato",
@@ -255,16 +255,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "knife",
-          "correct": false
-        },
-        {
-          "value": "refrigerator",
+          "value": "cup",
           "correct": false
         },
         {
           "value": "stove",
           "correct": true
+        },
+        {
+          "value": "knife",
+          "correct": false
         }
       ]
     },
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "chaleira",
-          "correct": false
-        },
-        {
           "value": "frigorífico",
           "correct": true
         },
         {
-          "value": "faca",
+          "value": "frigideira",
+          "correct": false
+        },
+        {
+          "value": "prato",
           "correct": false
         }
       ]
@@ -293,11 +293,11 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "pan",
+          "value": "stove",
           "correct": false
         },
         {
-          "value": "pot",
+          "value": "fork",
           "correct": false
         },
         {
@@ -316,7 +316,7 @@
           "correct": true
         },
         {
-          "value": "faca",
+          "value": "prato",
           "correct": false
         },
         {
@@ -331,15 +331,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "refrigerator",
+          "correct": false
+        },
+        {
           "value": "cup",
           "correct": true
         },
         {
-          "value": "pot",
-          "correct": false
-        },
-        {
-          "value": "refrigerator",
+          "value": "fork",
           "correct": false
         }
       ]
@@ -350,7 +350,7 @@
       "lang": null,
       "options": [
         {
-          "value": "chávena",
+          "value": "fogão",
           "correct": false
         },
         {
@@ -358,7 +358,7 @@
           "correct": true
         },
         {
-          "value": "fogão",
+          "value": "faca",
           "correct": false
         }
       ]
@@ -369,15 +369,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "fork",
-          "correct": false
-        },
-        {
           "value": "kettle",
           "correct": true
         },
         {
-          "value": "pan",
+          "value": "spoon",
+          "correct": false
+        },
+        {
+          "value": "cup",
           "correct": false
         }
       ]

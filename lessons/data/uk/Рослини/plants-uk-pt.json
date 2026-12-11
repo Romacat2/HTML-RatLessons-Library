@@ -1,5 +1,5 @@
 {
-  "id": "lesson_9209369209117_ba9314",
+  "id": "lesson_5993536411617_7160ab",
   "title": "Plantas 🇵🇹",
   "exercises": [
     {
@@ -12,11 +12,11 @@
           "correct": true
         },
         {
-          "value": "cogumelo",
+          "value": "floresta",
           "correct": false
         },
         {
-          "value": "erva",
+          "value": "cogumelo",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "корінь",
-          "correct": false
-        },
-        {
-          "value": "кущ",
-          "correct": false
-        },
-        {
           "value": "дерево",
           "correct": true
+        },
+        {
+          "value": "гілка",
+          "correct": false
+        },
+        {
+          "value": "насіння",
+          "correct": false
         }
       ]
     },
@@ -50,45 +50,7 @@
           "correct": false
         },
         {
-          "value": "floresta",
-          "correct": false
-        },
-        {
           "value": "flor",
-          "correct": true
-        }
-      ]
-    },
-    {
-      "question": "flor",
-      "audio": true,
-      "lang": "pt-pt",
-      "options": [
-        {
-          "value": "трава",
-          "correct": false
-        },
-        {
-          "value": "квітка",
-          "correct": true
-        },
-        {
-          "value": "насіння",
-          "correct": false
-        }
-      ]
-    },
-    {
-      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Shatili%2C_Flora%2C_Grass_meadows%2C_Georgia.jpg/960px-Shatili%2C_Flora%2C_Grass_meadows%2C_Georgia.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
-      "audio": false,
-      "lang": null,
-      "options": [
-        {
-          "value": "flor",
-          "correct": false
-        },
-        {
-          "value": "erva",
           "correct": true
         },
         {
@@ -98,12 +60,12 @@
       ]
     },
     {
-      "question": "erva",
+      "question": "flor",
       "audio": true,
       "lang": "pt-pt",
       "options": [
         {
-          "value": "дерево",
+          "value": "ліс",
           "correct": false
         },
         {
@@ -111,8 +73,46 @@
           "correct": false
         },
         {
+          "value": "квітка",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Shatili%2C_Flora%2C_Grass_meadows%2C_Georgia.jpg/960px-Shatili%2C_Flora%2C_Grass_meadows%2C_Georgia.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "folha",
+          "correct": false
+        },
+        {
+          "value": "ramo",
+          "correct": false
+        },
+        {
+          "value": "erva",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "erva",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "гілка",
+          "correct": false
+        },
+        {
           "value": "трава",
           "correct": true
+        },
+        {
+          "value": "насіння",
+          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "erva",
-          "correct": false
-        },
-        {
-          "value": "raiz",
+          "value": "árvore",
           "correct": false
         },
         {
           "value": "folha",
           "correct": true
+        },
+        {
+          "value": "arbusto",
+          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "листок",
-          "correct": true
-        },
-        {
-          "value": "дерево",
+          "value": "квітка",
           "correct": false
         },
         {
           "value": "кущ",
           "correct": false
+        },
+        {
+          "value": "листок",
+          "correct": true
         }
       ]
     },
@@ -160,7 +160,7 @@
       "lang": null,
       "options": [
         {
-          "value": "flor",
+          "value": "ramo",
           "correct": false
         },
         {
@@ -168,7 +168,7 @@
           "correct": true
         },
         {
-          "value": "arbusto",
+          "value": "floresta",
           "correct": false
         }
       ]
@@ -179,7 +179,7 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "корінь",
+          "value": "гілка",
           "correct": false
         },
         {
@@ -198,11 +198,11 @@
       "lang": null,
       "options": [
         {
-          "value": "cogumelo",
+          "value": "erva",
           "correct": false
         },
         {
-          "value": "flor",
+          "value": "semente",
           "correct": false
         },
         {
@@ -217,15 +217,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "трава",
-          "correct": false
-        },
-        {
           "value": "кущ",
           "correct": true
         },
         {
-          "value": "насіння",
+          "value": "трава",
+          "correct": false
+        },
+        {
+          "value": "дерево",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
+          "value": "floresta",
+          "correct": false
+        },
+        {
           "value": "arbusto",
           "correct": false
         },
         {
           "value": "raiz",
           "correct": true
-        },
-        {
-          "value": "semente",
-          "correct": false
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "корінь",
-          "correct": true
-        },
-        {
-          "value": "насіння",
-          "correct": false
-        },
-        {
           "value": "гриб",
           "correct": false
+        },
+        {
+          "value": "гілка",
+          "correct": false
+        },
+        {
+          "value": "корінь",
+          "correct": true
         }
       ]
     },
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "arbusto",
+          "value": "floresta",
+          "correct": false
+        },
+        {
+          "value": "raiz",
           "correct": false
         },
         {
           "value": "semente",
           "correct": true
-        },
-        {
-          "value": "cogumelo",
-          "correct": false
         }
       ]
     },
@@ -293,15 +293,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "гриб",
-          "correct": false
-        },
-        {
           "value": "насіння",
           "correct": true
         },
         {
-          "value": "квітка",
+          "value": "гриб",
+          "correct": false
+        },
+        {
+          "value": "гілка",
           "correct": false
         }
       ]
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "raiz",
-          "correct": false
-        },
-        {
-          "value": "arbusto",
+          "value": "folha",
           "correct": false
         },
         {
           "value": "ramo",
           "correct": true
+        },
+        {
+          "value": "semente",
+          "correct": false
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "насіння",
+          "correct": false
+        },
+        {
+          "value": "трава",
+          "correct": false
+        },
+        {
           "value": "гілка",
           "correct": true
-        },
-        {
-          "value": "дерево",
-          "correct": false
-        },
-        {
-          "value": "корінь",
-          "correct": false
         }
       ]
     },
@@ -350,12 +350,12 @@
       "lang": null,
       "options": [
         {
-          "value": "floresta",
-          "correct": true
+          "value": "árvore",
+          "correct": false
         },
         {
-          "value": "flor",
-          "correct": false
+          "value": "floresta",
+          "correct": true
         },
         {
           "value": "folha",
@@ -373,11 +373,11 @@
           "correct": true
         },
         {
-          "value": "корінь",
+          "value": "листок",
           "correct": false
         },
         {
-          "value": "кущ",
+          "value": "квітка",
           "correct": false
         }
       ]

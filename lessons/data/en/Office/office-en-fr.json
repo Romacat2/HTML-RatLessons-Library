@@ -1,5 +1,5 @@
 {
-  "id": "lesson_7907053095363_14af1f",
+  "id": "lesson_1171992913019_65c127",
   "title": "Bureau 🇫🇷",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
+          "value": "carnets",
+          "correct": false
+        },
+        {
           "value": "tableau blanc",
           "correct": true
         },
         {
-          "value": "classeur",
-          "correct": false
-        },
-        {
-          "value": "clavier",
+          "value": "agrafeuse",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "folder",
-          "correct": false
-        },
-        {
-          "value": "computer",
+          "value": "paperclips",
           "correct": false
         },
         {
           "value": "whiteboard",
           "correct": true
+        },
+        {
+          "value": "folder",
+          "correct": false
         }
       ]
     },
@@ -46,7 +46,7 @@
       "lang": null,
       "options": [
         {
-          "value": "tableau blanc",
+          "value": "souris",
           "correct": false
         },
         {
@@ -54,7 +54,7 @@
           "correct": true
         },
         {
-          "value": "carnets",
+          "value": "tableau blanc",
           "correct": false
         }
       ]
@@ -65,16 +65,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "paperclips",
+          "value": "printer",
+          "correct": false
+        },
+        {
+          "value": "folder",
           "correct": false
         },
         {
           "value": "office chair",
           "correct": true
-        },
-        {
-          "value": "stapler",
-          "correct": false
         }
       ]
     },
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
+          "value": "trombones",
+          "correct": false
+        },
+        {
           "value": "ordinateur",
           "correct": true
         },
         {
-          "value": "agrafeuse",
-          "correct": false
-        },
-        {
-          "value": "clavier",
+          "value": "souris",
           "correct": false
         }
       ]
@@ -103,16 +103,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "keyboard",
-          "correct": false
-        },
-        {
-          "value": "notebooks",
-          "correct": false
-        },
-        {
           "value": "computer",
           "correct": true
+        },
+        {
+          "value": "whiteboard",
+          "correct": false
+        },
+        {
+          "value": "keyboard",
+          "correct": false
         }
       ]
     },
@@ -122,11 +122,11 @@
       "lang": null,
       "options": [
         {
-          "value": "carnets",
+          "value": "classeur",
           "correct": false
         },
         {
-          "value": "ordinateur",
+          "value": "carnets",
           "correct": false
         },
         {
@@ -141,16 +141,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "notebooks",
-          "correct": false
-        },
-        {
-          "value": "mouse",
-          "correct": false
-        },
-        {
           "value": "keyboard",
           "correct": true
+        },
+        {
+          "value": "whiteboard",
+          "correct": false
+        },
+        {
+          "value": "computer",
+          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "agrafeuse",
+          "value": "clavier",
+          "correct": false
+        },
+        {
+          "value": "carnets",
           "correct": false
         },
         {
           "value": "souris",
           "correct": true
-        },
-        {
-          "value": "imprimante",
-          "correct": false
         }
       ]
     },
@@ -179,11 +179,11 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "keyboard",
+          "value": "stapler",
           "correct": false
         },
         {
-          "value": "whiteboard",
+          "value": "folder",
           "correct": false
         },
         {
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
+          "value": "souris",
+          "correct": false
+        },
+        {
           "value": "imprimante",
           "correct": true
         },
         {
-          "value": "chaise de bureau",
-          "correct": false
-        },
-        {
-          "value": "classeur",
+          "value": "carnets",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "folder",
-          "correct": false
-        },
-        {
-          "value": "paperclips",
+          "value": "notebooks",
           "correct": false
         },
         {
           "value": "printer",
           "correct": true
+        },
+        {
+          "value": "folder",
+          "correct": false
         }
       ]
     },
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "carnets",
-          "correct": false
-        },
-        {
-          "value": "clavier",
+          "value": "trombones",
           "correct": false
         },
         {
           "value": "agrafeuse",
           "correct": true
+        },
+        {
+          "value": "chaise de bureau",
+          "correct": false
         }
       ]
     },
@@ -263,7 +263,7 @@
           "correct": true
         },
         {
-          "value": "printer",
+          "value": "keyboard",
           "correct": false
         }
       ]
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "trombones",
-          "correct": true
-        },
-        {
           "value": "carnets",
           "correct": false
         },
         {
-          "value": "classeur",
+          "value": "trombones",
+          "correct": true
+        },
+        {
+          "value": "clavier",
           "correct": false
         }
       ]
@@ -297,12 +297,12 @@
           "correct": false
         },
         {
-          "value": "keyboard",
-          "correct": false
-        },
-        {
           "value": "paperclips",
           "correct": true
+        },
+        {
+          "value": "computer",
+          "correct": false
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "carnets",
-          "correct": true
-        },
-        {
-          "value": "clavier",
-          "correct": false
-        },
-        {
           "value": "trombones",
           "correct": false
+        },
+        {
+          "value": "chaise de bureau",
+          "correct": false
+        },
+        {
+          "value": "carnets",
+          "correct": true
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "paperclips",
-          "correct": false
-        },
-        {
-          "value": "folder",
-          "correct": false
-        },
-        {
           "value": "notebooks",
           "correct": true
+        },
+        {
+          "value": "mouse",
+          "correct": false
+        },
+        {
+          "value": "stapler",
+          "correct": false
         }
       ]
     },
@@ -354,12 +354,12 @@
           "correct": false
         },
         {
-          "value": "classeur",
-          "correct": true
+          "value": "tableau blanc",
+          "correct": false
         },
         {
-          "value": "souris",
-          "correct": false
+          "value": "classeur",
+          "correct": true
         }
       ]
     },
@@ -369,11 +369,11 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "mouse",
+          "value": "computer",
           "correct": false
         },
         {
-          "value": "office chair",
+          "value": "notebooks",
           "correct": false
         },
         {

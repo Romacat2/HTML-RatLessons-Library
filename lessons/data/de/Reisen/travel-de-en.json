@@ -1,5 +1,5 @@
 {
-  "id": "lesson_8349677668337_59e8eb",
+  "id": "lesson_6245090051887_c24595",
   "title": "Travel 🇬🇧",
   "exercises": [
     {
@@ -8,12 +8,12 @@
       "lang": null,
       "options": [
         {
-          "value": "suitcase",
-          "correct": true
+          "value": "border checkpoint",
+          "correct": false
         },
         {
-          "value": "visa",
-          "correct": false
+          "value": "suitcase",
+          "correct": true
         },
         {
           "value": "compass",
@@ -27,11 +27,11 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Hotel",
+          "value": "Reisepässe",
           "correct": false
         },
         {
-          "value": "Kompass",
+          "value": "Karte",
           "correct": false
         },
         {
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "visa",
-          "correct": false
-        },
-        {
-          "value": "airport",
+          "value": "ticket",
           "correct": false
         },
         {
           "value": "passports",
           "correct": true
+        },
+        {
+          "value": "backpack",
+          "correct": false
         }
       ]
     },
@@ -65,7 +65,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Rucksack",
+          "value": "Visum",
           "correct": false
         },
         {
@@ -73,7 +73,7 @@
           "correct": true
         },
         {
-          "value": "Karte",
+          "value": "Fahrkarte",
           "correct": false
         }
       ]
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
-          "value": "map",
-          "correct": false
-        },
-        {
           "value": "visa",
           "correct": true
         },
         {
-          "value": "border checkpoint",
+          "value": "backpack",
+          "correct": false
+        },
+        {
+          "value": "ticket",
           "correct": false
         }
       ]
@@ -103,16 +103,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Karte",
+          "value": "Hotel",
+          "correct": false
+        },
+        {
+          "value": "Reisepässe",
           "correct": false
         },
         {
           "value": "Visum",
           "correct": true
-        },
-        {
-          "value": "Reisepässe",
-          "correct": false
         }
       ]
     },
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
+          "value": "visa",
+          "correct": false
+        },
+        {
           "value": "border checkpoint",
           "correct": true
         },
         {
-          "value": "map",
-          "correct": false
-        },
-        {
-          "value": "suitcase",
+          "value": "hotel",
           "correct": false
         }
       ]
@@ -141,16 +141,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Hotel",
-          "correct": false
-        },
-        {
-          "value": "Fahrkarte",
+          "value": "Kompass",
           "correct": false
         },
         {
           "value": "Grenzübergang",
           "correct": true
+        },
+        {
+          "value": "Visum",
+          "correct": false
         }
       ]
     },
@@ -160,11 +160,11 @@
       "lang": null,
       "options": [
         {
-          "value": "compass",
+          "value": "hotel",
           "correct": false
         },
         {
-          "value": "backpack",
+          "value": "compass",
           "correct": false
         },
         {
@@ -183,11 +183,11 @@
           "correct": true
         },
         {
-          "value": "Flughafen",
+          "value": "Grenzübergang",
           "correct": false
         },
         {
-          "value": "Kompass",
+          "value": "Hotel",
           "correct": false
         }
       ]
@@ -198,11 +198,11 @@
       "lang": null,
       "options": [
         {
-          "value": "border checkpoint",
+          "value": "visa",
           "correct": false
         },
         {
-          "value": "hotel",
+          "value": "passports",
           "correct": false
         },
         {
@@ -217,11 +217,11 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Kompass",
+          "value": "Fahrkarte",
           "correct": false
         },
         {
-          "value": "Visum",
+          "value": "Kompass",
           "correct": false
         },
         {
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
-          "value": "backpack",
-          "correct": true
-        },
-        {
           "value": "border checkpoint",
           "correct": false
         },
         {
-          "value": "ticket",
+          "value": "backpack",
+          "correct": true
+        },
+        {
+          "value": "hotel",
           "correct": false
         }
       ]
@@ -255,15 +255,15 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Flughafen",
-          "correct": false
-        },
-        {
           "value": "Rucksack",
           "correct": true
         },
         {
-          "value": "Visum",
+          "value": "Kompass",
+          "correct": false
+        },
+        {
+          "value": "Hotel",
           "correct": false
         }
       ]
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
+          "value": "airport",
+          "correct": false
+        },
+        {
           "value": "hotel",
           "correct": true
         },
         {
-          "value": "ticket",
-          "correct": false
-        },
-        {
-          "value": "compass",
+          "value": "visa",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "Rucksack",
+          "correct": false
+        },
+        {
+          "value": "Fahrkarte",
+          "correct": false
+        },
+        {
           "value": "Hotel",
           "correct": true
-        },
-        {
-          "value": "Koffer",
-          "correct": false
-        },
-        {
-          "value": "Visum",
-          "correct": false
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "backpack",
+          "value": "visa",
+          "correct": false
+        },
+        {
+          "value": "border checkpoint",
           "correct": false
         },
         {
           "value": "airport",
           "correct": true
-        },
-        {
-          "value": "visa",
-          "correct": false
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Karte",
-          "correct": false
-        },
-        {
-          "value": "Visum",
-          "correct": false
-        },
-        {
           "value": "Flughafen",
           "correct": true
+        },
+        {
+          "value": "Grenzübergang",
+          "correct": false
+        },
+        {
+          "value": "Karte",
+          "correct": false
         }
       ]
     },
@@ -350,15 +350,15 @@
       "lang": null,
       "options": [
         {
-          "value": "suitcase",
-          "correct": false
-        },
-        {
           "value": "compass",
           "correct": true
         },
         {
-          "value": "passports",
+          "value": "ticket",
+          "correct": false
+        },
+        {
+          "value": "visa",
           "correct": false
         }
       ]
@@ -369,16 +369,16 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "Grenzübergang",
+          "correct": false
+        },
+        {
           "value": "Karte",
           "correct": false
         },
         {
           "value": "Kompass",
           "correct": true
-        },
-        {
-          "value": "Fahrkarte",
-          "correct": false
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4364060846752_d19f3f",
+  "id": "lesson_7376858370341_2bd814",
   "title": "Insectos 🇪🇸",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "mosquito",
+          "value": "hormiga",
+          "correct": false
+        },
+        {
+          "value": "mariposa",
           "correct": false
         },
         {
           "value": "abeja",
           "correct": true
-        },
-        {
-          "value": "escarabajo",
-          "correct": false
         }
       ]
     },
@@ -27,7 +27,7 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "бабка",
+          "value": "метелик",
           "correct": false
         },
         {
@@ -35,7 +35,7 @@
           "correct": true
         },
         {
-          "value": "павук",
+          "value": "сонечко",
           "correct": false
         }
       ]
@@ -50,7 +50,7 @@
           "correct": true
         },
         {
-          "value": "mariquita",
+          "value": "hormiga",
           "correct": false
         },
         {
@@ -65,16 +65,16 @@
       "lang": "es-es",
       "options": [
         {
+          "value": "метелик",
+          "correct": true
+        },
+        {
           "value": "бджола",
           "correct": false
         },
         {
-          "value": "муха",
+          "value": "сонечко",
           "correct": false
-        },
-        {
-          "value": "метелик",
-          "correct": true
         }
       ]
     },
@@ -84,7 +84,7 @@
       "lang": null,
       "options": [
         {
-          "value": "mosca",
+          "value": "araña",
           "correct": false
         },
         {
@@ -92,7 +92,7 @@
           "correct": true
         },
         {
-          "value": "mariquita",
+          "value": "escarabajo",
           "correct": false
         }
       ]
@@ -107,11 +107,11 @@
           "correct": true
         },
         {
-          "value": "бабка",
+          "value": "метелик",
           "correct": false
         },
         {
-          "value": "жук",
+          "value": "муха",
           "correct": false
         }
       ]
@@ -126,12 +126,12 @@
           "correct": false
         },
         {
-          "value": "mosquito",
-          "correct": false
-        },
-        {
           "value": "araña",
           "correct": true
+        },
+        {
+          "value": "abeja",
+          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "коник-стрибунець",
+          "value": "бджола",
+          "correct": false
+        },
+        {
+          "value": "комар",
           "correct": false
         },
         {
           "value": "павук",
           "correct": true
-        },
-        {
-          "value": "сонечко",
-          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "hormiga",
+          "value": "mosquito",
+          "correct": false
+        },
+        {
+          "value": "saltamontes",
           "correct": false
         },
         {
           "value": "mariquita",
           "correct": true
-        },
-        {
-          "value": "mosca",
-          "correct": false
         }
       ]
     },
@@ -179,7 +179,7 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "бабка",
+          "value": "павук",
           "correct": false
         },
         {
@@ -187,7 +187,7 @@
           "correct": true
         },
         {
-          "value": "бджола",
+          "value": "комар",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "mariquita",
-          "correct": false
-        },
-        {
-          "value": "escarabajo",
+          "value": "mosquito",
           "correct": false
         },
         {
           "value": "mosca",
           "correct": true
+        },
+        {
+          "value": "araña",
+          "correct": false
         }
       ]
     },
@@ -221,7 +221,7 @@
           "correct": true
         },
         {
-          "value": "жук",
+          "value": "павук",
           "correct": false
         },
         {
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "escarabajo",
+          "value": "libélula",
+          "correct": false
+        },
+        {
+          "value": "araña",
           "correct": false
         },
         {
           "value": "mosquito",
           "correct": true
-        },
-        {
-          "value": "mosca",
-          "correct": false
         }
       ]
     },
@@ -255,15 +255,15 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "коник-стрибунець",
-          "correct": false
-        },
-        {
           "value": "комар",
           "correct": true
         },
         {
-          "value": "мурашка",
+          "value": "жук",
+          "correct": false
+        },
+        {
+          "value": "павук",
           "correct": false
         }
       ]
@@ -278,11 +278,11 @@
           "correct": true
         },
         {
-          "value": "abeja",
+          "value": "mosca",
           "correct": false
         },
         {
-          "value": "saltamontes",
+          "value": "libélula",
           "correct": false
         }
       ]
@@ -297,11 +297,11 @@
           "correct": true
         },
         {
-          "value": "сонечко",
+          "value": "комар",
           "correct": false
         },
         {
-          "value": "мурашка",
+          "value": "метелик",
           "correct": false
         }
       ]
@@ -312,7 +312,7 @@
       "lang": null,
       "options": [
         {
-          "value": "hormiga",
+          "value": "saltamontes",
           "correct": false
         },
         {
@@ -320,7 +320,7 @@
           "correct": true
         },
         {
-          "value": "escarabajo",
+          "value": "mosquito",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "es-es",
       "options": [
         {
+          "value": "мурашка",
+          "correct": false
+        },
+        {
           "value": "метелик",
           "correct": false
         },
         {
           "value": "бабка",
           "correct": true
-        },
-        {
-          "value": "мурашка",
-          "correct": false
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "abeja",
-          "correct": false
-        },
-        {
-          "value": "mariposa",
-          "correct": false
-        },
-        {
           "value": "saltamontes",
           "correct": true
+        },
+        {
+          "value": "hormiga",
+          "correct": false
+        },
+        {
+          "value": "escarabajo",
+          "correct": false
         }
       ]
     },
@@ -373,11 +373,11 @@
           "correct": true
         },
         {
-          "value": "жук",
+          "value": "мурашка",
           "correct": false
         },
         {
-          "value": "мурашка",
+          "value": "бабка",
           "correct": false
         }
       ]

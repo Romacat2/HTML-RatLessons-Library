@@ -1,5 +1,5 @@
 {
-  "id": "lesson_2083815431108_3d5d19",
+  "id": "lesson_8930627335652_1d7bad",
   "title": "Outils 🇫🇷",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "mètre ruban",
+          "value": "clé",
+          "correct": false
+        },
+        {
+          "value": "scie",
           "correct": false
         },
         {
           "value": "marteau",
           "correct": true
-        },
-        {
-          "value": "clé",
-          "correct": false
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "screw",
-          "correct": false
-        },
-        {
-          "value": "saw",
-          "correct": false
-        },
-        {
           "value": "hammer",
           "correct": true
+        },
+        {
+          "value": "wrench",
+          "correct": false
+        },
+        {
+          "value": "ladder",
+          "correct": false
         }
       ]
     },
@@ -46,11 +46,11 @@
       "lang": null,
       "options": [
         {
-          "value": "marteau",
+          "value": "clé",
           "correct": false
         },
         {
-          "value": "clé",
+          "value": "marteau",
           "correct": false
         },
         {
@@ -65,16 +65,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "hammer",
-          "correct": false
-        },
-        {
-          "value": "saw",
-          "correct": false
-        },
-        {
           "value": "drill",
           "correct": true
+        },
+        {
+          "value": "screw",
+          "correct": false
+        },
+        {
+          "value": "tape measure",
+          "correct": false
         }
       ]
     },
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
+          "value": "marteau",
+          "correct": false
+        },
+        {
           "value": "tournevis",
           "correct": true
         },
         {
-          "value": "scie",
-          "correct": false
-        },
-        {
-          "value": "marteau",
+          "value": "vis",
           "correct": false
         }
       ]
@@ -103,16 +103,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "saw",
-          "correct": false
-        },
-        {
-          "value": "ladder",
-          "correct": false
-        },
-        {
           "value": "screwdriver",
           "correct": true
+        },
+        {
+          "value": "drill",
+          "correct": false
+        },
+        {
+          "value": "hammer",
+          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "mètre ruban",
+          "value": "vis",
+          "correct": false
+        },
+        {
+          "value": "clou",
           "correct": false
         },
         {
           "value": "scie",
           "correct": true
-        },
-        {
-          "value": "pinces",
-          "correct": false
         }
       ]
     },
@@ -145,12 +145,12 @@
           "correct": false
         },
         {
-          "value": "tape measure",
-          "correct": false
-        },
-        {
           "value": "saw",
           "correct": true
+        },
+        {
+          "value": "screw",
+          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
+          "value": "perceuse",
+          "correct": false
+        },
+        {
+          "value": "marteau",
+          "correct": false
+        },
+        {
           "value": "clé",
           "correct": true
-        },
-        {
-          "value": "échelle",
-          "correct": false
-        },
-        {
-          "value": "clou",
-          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "saw",
+          "value": "screw",
+          "correct": false
+        },
+        {
+          "value": "drill",
           "correct": false
         },
         {
           "value": "wrench",
           "correct": true
-        },
-        {
-          "value": "drill",
-          "correct": false
         }
       ]
     },
@@ -198,11 +198,11 @@
       "lang": null,
       "options": [
         {
-          "value": "clé",
+          "value": "clou",
           "correct": false
         },
         {
-          "value": "clou",
+          "value": "perceuse",
           "correct": false
         },
         {
@@ -217,16 +217,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "nail",
-          "correct": false
-        },
-        {
-          "value": "tape measure",
-          "correct": false
-        },
-        {
           "value": "pliers",
           "correct": true
+        },
+        {
+          "value": "ladder",
+          "correct": false
+        },
+        {
+          "value": "screw",
+          "correct": false
         }
       ]
     },
@@ -236,11 +236,11 @@
       "lang": null,
       "options": [
         {
-          "value": "scie",
+          "value": "marteau",
           "correct": false
         },
         {
-          "value": "perceuse",
+          "value": "mètre ruban",
           "correct": false
         },
         {
@@ -255,7 +255,7 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "pliers",
+          "value": "saw",
           "correct": false
         },
         {
@@ -263,7 +263,7 @@
           "correct": true
         },
         {
-          "value": "tape measure",
+          "value": "wrench",
           "correct": false
         }
       ]
@@ -274,12 +274,12 @@
       "lang": null,
       "options": [
         {
-          "value": "clou",
-          "correct": true
+          "value": "scie",
+          "correct": false
         },
         {
-          "value": "tournevis",
-          "correct": false
+          "value": "clou",
+          "correct": true
         },
         {
           "value": "pinces",
@@ -293,16 +293,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "tape measure",
+          "value": "saw",
+          "correct": false
+        },
+        {
+          "value": "screw",
           "correct": false
         },
         {
           "value": "nail",
           "correct": true
-        },
-        {
-          "value": "wrench",
-          "correct": false
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "scie",
-          "correct": false
-        },
-        {
-          "value": "vis",
+          "value": "marteau",
           "correct": false
         },
         {
           "value": "mètre ruban",
           "correct": true
+        },
+        {
+          "value": "vis",
+          "correct": false
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "ladder",
-          "correct": false
-        },
-        {
-          "value": "drill",
-          "correct": false
-        },
-        {
           "value": "tape measure",
           "correct": true
+        },
+        {
+          "value": "pliers",
+          "correct": false
+        },
+        {
+          "value": "ladder",
+          "correct": false
         }
       ]
     },
@@ -350,7 +350,7 @@
       "lang": null,
       "options": [
         {
-          "value": "mètre ruban",
+          "value": "pinces",
           "correct": false
         },
         {
@@ -358,7 +358,7 @@
           "correct": true
         },
         {
-          "value": "clou",
+          "value": "scie",
           "correct": false
         }
       ]
@@ -369,11 +369,11 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "nail",
+          "value": "saw",
           "correct": false
         },
         {
-          "value": "drill",
+          "value": "screwdriver",
           "correct": false
         },
         {

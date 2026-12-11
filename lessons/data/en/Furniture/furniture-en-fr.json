@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4681507437750_665744",
+  "id": "lesson_7034865192648_fc3bb8",
   "title": "Meubles 🇫🇷",
   "exercises": [
     {
@@ -8,7 +8,7 @@
       "lang": null,
       "options": [
         {
-          "value": "armoire",
+          "value": "rideau",
           "correct": false
         },
         {
@@ -16,7 +16,7 @@
           "correct": true
         },
         {
-          "value": "lit",
+          "value": "armoire",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "lamp",
+          "value": "curtain",
+          "correct": false
+        },
+        {
+          "value": "chair",
           "correct": false
         },
         {
           "value": "table",
           "correct": true
-        },
-        {
-          "value": "pillow",
-          "correct": false
         }
       ]
     },
@@ -46,11 +46,11 @@
       "lang": null,
       "options": [
         {
-          "value": "rideau",
+          "value": "oreiller",
           "correct": false
         },
         {
-          "value": "armoire",
+          "value": "rideau",
           "correct": false
         },
         {
@@ -65,15 +65,15 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "curtain",
-          "correct": false
-        },
-        {
           "value": "chair",
           "correct": true
         },
         {
           "value": "table",
+          "correct": false
+        },
+        {
+          "value": "pillow",
           "correct": false
         }
       ]
@@ -84,7 +84,7 @@
       "lang": null,
       "options": [
         {
-          "value": "vase",
+          "value": "table",
           "correct": false
         },
         {
@@ -92,7 +92,7 @@
           "correct": true
         },
         {
-          "value": "table",
+          "value": "rideau",
           "correct": false
         }
       ]
@@ -103,7 +103,7 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "pillow",
+          "value": "curtain",
           "correct": false
         },
         {
@@ -111,7 +111,7 @@
           "correct": true
         },
         {
-          "value": "lamp",
+          "value": "vase",
           "correct": false
         }
       ]
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
-          "value": "lampe",
-          "correct": false
-        },
-        {
           "value": "canapé",
           "correct": true
         },
         {
-          "value": "rideau",
+          "value": "table",
+          "correct": false
+        },
+        {
+          "value": "lampe",
           "correct": false
         }
       ]
@@ -141,16 +141,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "vase",
+          "value": "bed",
+          "correct": false
+        },
+        {
+          "value": "carpet",
           "correct": false
         },
         {
           "value": "sofa",
           "correct": true
-        },
-        {
-          "value": "lamp",
-          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "canapé",
-          "correct": false
-        },
-        {
-          "value": "lampe",
+          "value": "tapis",
           "correct": false
         },
         {
           "value": "armoire",
           "correct": true
+        },
+        {
+          "value": "chaise",
+          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "wardrobe",
-          "correct": true
-        },
-        {
           "value": "vase",
           "correct": false
         },
         {
-          "value": "lamp",
+          "value": "carpet",
           "correct": false
+        },
+        {
+          "value": "wardrobe",
+          "correct": true
         }
       ]
     },
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
+          "value": "rideau",
+          "correct": false
+        },
+        {
           "value": "lampe",
           "correct": true
         },
         {
           "value": "oreiller",
-          "correct": false
-        },
-        {
-          "value": "canapé",
           "correct": false
         }
       ]
@@ -217,11 +217,11 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "carpet",
+          "value": "curtain",
           "correct": false
         },
         {
-          "value": "bed",
+          "value": "vase",
           "correct": false
         },
         {
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
-          "value": "armoire",
-          "correct": false
-        },
-        {
           "value": "oreiller",
           "correct": true
         },
         {
-          "value": "vase",
+          "value": "lit",
+          "correct": false
+        },
+        {
+          "value": "armoire",
           "correct": false
         }
       ]
@@ -255,7 +255,7 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "curtain",
+          "value": "sofa",
           "correct": false
         },
         {
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
+          "value": "chaise",
+          "correct": false
+        },
+        {
           "value": "oreiller",
           "correct": false
         },
         {
           "value": "rideau",
           "correct": true
-        },
-        {
-          "value": "armoire",
-          "correct": false
         }
       ]
     },
@@ -293,16 +293,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "lamp",
-          "correct": false
-        },
-        {
-          "value": "bed",
-          "correct": false
-        },
-        {
           "value": "curtain",
           "correct": true
+        },
+        {
+          "value": "pillow",
+          "correct": false
+        },
+        {
+          "value": "chair",
+          "correct": false
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
+          "value": "armoire",
+          "correct": false
+        },
+        {
+          "value": "lampe",
+          "correct": false
+        },
+        {
           "value": "tapis",
           "correct": true
-        },
-        {
-          "value": "chaise",
-          "correct": false
-        },
-        {
-          "value": "table",
-          "correct": false
         }
       ]
     },
@@ -331,15 +331,15 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "sofa",
-          "correct": false
-        },
-        {
           "value": "carpet",
           "correct": true
         },
         {
-          "value": "wardrobe",
+          "value": "pillow",
+          "correct": false
+        },
+        {
+          "value": "bed",
           "correct": false
         }
       ]
@@ -350,15 +350,15 @@
       "lang": null,
       "options": [
         {
-          "value": "rideau",
-          "correct": false
-        },
-        {
           "value": "vase",
           "correct": true
         },
         {
-          "value": "oreiller",
+          "value": "lit",
+          "correct": false
+        },
+        {
+          "value": "armoire",
           "correct": false
         }
       ]
@@ -373,11 +373,11 @@
           "correct": true
         },
         {
-          "value": "wardrobe",
+          "value": "carpet",
           "correct": false
         },
         {
-          "value": "curtain",
+          "value": "chair",
           "correct": false
         }
       ]

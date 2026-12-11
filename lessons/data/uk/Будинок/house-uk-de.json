@@ -1,5 +1,5 @@
 {
-  "id": "lesson_1595413070070_cdb719",
+  "id": "lesson_9414237095108_9d1aa1",
   "title": "Haus 🇩🇪",
   "exercises": [
     {
@@ -8,11 +8,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Schornstein",
+          "value": "Treppe",
           "correct": false
         },
         {
-          "value": "Treppe",
+          "value": "Wand",
           "correct": false
         },
         {
@@ -27,16 +27,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "дах",
+          "value": "вікно",
+          "correct": false
+        },
+        {
+          "value": "паркан",
           "correct": false
         },
         {
           "value": "будинок",
           "correct": true
-        },
-        {
-          "value": "підлога",
-          "correct": false
         }
       ]
     },
@@ -46,7 +46,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Boden",
+          "value": "Schornstein",
           "correct": false
         },
         {
@@ -54,7 +54,7 @@
           "correct": true
         },
         {
-          "value": "Treppe",
+          "value": "Haus",
           "correct": false
         }
       ]
@@ -65,11 +65,11 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "паркан",
+          "value": "димар",
           "correct": false
         },
         {
-          "value": "будинок",
+          "value": "вікно",
           "correct": false
         },
         {
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Treppe",
+          "correct": false
+        },
+        {
           "value": "Fenster",
           "correct": true
         },
         {
-          "value": "Dach",
-          "correct": false
-        },
-        {
-          "value": "Boden",
+          "value": "Haus",
           "correct": false
         }
       ]
@@ -103,15 +103,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "димар",
+          "correct": false
+        },
+        {
           "value": "вікно",
           "correct": true
         },
         {
-          "value": "сходи",
-          "correct": false
-        },
-        {
-          "value": "стіна",
+          "value": "паркан",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Tür",
-          "correct": true
-        },
-        {
           "value": "Dach",
           "correct": false
         },
         {
-          "value": "Fenster",
+          "value": "Haus",
           "correct": false
+        },
+        {
+          "value": "Tür",
+          "correct": true
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "паркан",
+          "correct": false
+        },
+        {
+          "value": "сходи",
+          "correct": false
+        },
+        {
           "value": "двері",
           "correct": true
-        },
-        {
-          "value": "стіна",
-          "correct": false
-        },
-        {
-          "value": "вікно",
-          "correct": false
         }
       ]
     },
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Haus",
+          "correct": false
+        },
+        {
           "value": "Wand",
           "correct": true
         },
         {
-          "value": "Zaun",
-          "correct": false
-        },
-        {
-          "value": "Tür",
+          "value": "Schornstein",
           "correct": false
         }
       ]
@@ -179,7 +179,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "будинок",
+          "value": "дах",
           "correct": false
         },
         {
@@ -187,7 +187,7 @@
           "correct": true
         },
         {
-          "value": "паркан",
+          "value": "димар",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Schornstein",
+          "correct": false
+        },
+        {
+          "value": "Wand",
+          "correct": false
+        },
+        {
           "value": "Boden",
           "correct": true
-        },
-        {
-          "value": "Dachziegel",
-          "correct": false
-        },
-        {
-          "value": "Tür",
-          "correct": false
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "будинок",
-          "correct": false
-        },
-        {
-          "value": "стіна",
-          "correct": false
-        },
-        {
           "value": "підлога",
           "correct": true
+        },
+        {
+          "value": "сходи",
+          "correct": false
+        },
+        {
+          "value": "димар",
+          "correct": false
         }
       ]
     },
@@ -240,11 +240,11 @@
           "correct": true
         },
         {
-          "value": "Haus",
+          "value": "Fenster",
           "correct": false
         },
         {
-          "value": "Zaun",
+          "value": "Boden",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "будинок",
+          "correct": false
+        },
+        {
+          "value": "дах",
+          "correct": false
+        },
+        {
           "value": "сходи",
           "correct": true
-        },
-        {
-          "value": "черепиця",
-          "correct": false
-        },
-        {
-          "value": "двері",
-          "correct": false
         }
       ]
     },
@@ -278,7 +278,7 @@
           "correct": false
         },
         {
-          "value": "Zaun",
+          "value": "Tür",
           "correct": false
         },
         {
@@ -293,16 +293,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "підлога",
+          "correct": false
+        },
+        {
+          "value": "паркан",
+          "correct": false
+        },
+        {
           "value": "димар",
           "correct": true
-        },
-        {
-          "value": "стіна",
-          "correct": false
-        },
-        {
-          "value": "дах",
-          "correct": false
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Fenster",
-          "correct": false
-        },
-        {
-          "value": "Dach",
-          "correct": false
-        },
-        {
           "value": "Zaun",
           "correct": true
+        },
+        {
+          "value": "Tür",
+          "correct": false
+        },
+        {
+          "value": "Fenster",
+          "correct": false
         }
       ]
     },
@@ -331,15 +331,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "підлога",
-          "correct": false
-        },
-        {
           "value": "паркан",
           "correct": true
         },
         {
-          "value": "двері",
+          "value": "черепиця",
+          "correct": false
+        },
+        {
+          "value": "вікно",
           "correct": false
         }
       ]
@@ -350,7 +350,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Fenster",
+          "value": "Treppe",
           "correct": false
         },
         {
@@ -358,7 +358,7 @@
           "correct": true
         },
         {
-          "value": "Schornstein",
+          "value": "Haus",
           "correct": false
         }
       ]
@@ -369,11 +369,11 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "димар",
+          "value": "вікно",
           "correct": false
         },
         {
-          "value": "сходи",
+          "value": "димар",
           "correct": false
         },
         {

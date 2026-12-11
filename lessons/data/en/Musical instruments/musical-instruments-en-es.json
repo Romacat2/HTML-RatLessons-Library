@@ -1,5 +1,5 @@
 {
-  "id": "lesson_9680674757019_7cf255",
+  "id": "lesson_6293026706598_b4dce2",
   "title": "Instrumentos musicales 🇪🇸",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "trompeta",
+          "value": "arpa",
+          "correct": false
+        },
+        {
+          "value": "piano",
           "correct": false
         },
         {
           "value": "guitarra",
           "correct": true
-        },
-        {
-          "value": "saxofón",
-          "correct": false
         }
       ]
     },
@@ -27,11 +27,11 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "violin",
+          "value": "drum",
           "correct": false
         },
         {
-          "value": "flute",
+          "value": "cello",
           "correct": false
         },
         {
@@ -46,87 +46,11 @@
       "lang": null,
       "options": [
         {
-          "value": "arpa",
-          "correct": false
-        },
-        {
-          "value": "violonchelo",
-          "correct": false
-        },
-        {
-          "value": "piano",
-          "correct": true
-        }
-      ]
-    },
-    {
-      "question": "piano",
-      "audio": true,
-      "lang": "es-es",
-      "options": [
-        {
-          "value": "guitar",
-          "correct": false
-        },
-        {
           "value": "piano",
           "correct": true
         },
         {
-          "value": "accordion",
-          "correct": false
-        }
-      ]
-    },
-    {
-      "question": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Violin_VL100.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "audio": false,
-      "lang": null,
-      "options": [
-        {
-          "value": "guitarra",
-          "correct": false
-        },
-        {
-          "value": "tambor",
-          "correct": false
-        },
-        {
-          "value": "violín",
-          "correct": true
-        }
-      ]
-    },
-    {
-      "question": "violín",
-      "audio": true,
-      "lang": "es-es",
-      "options": [
-        {
-          "value": "trumpet",
-          "correct": false
-        },
-        {
-          "value": "piano",
-          "correct": false
-        },
-        {
-          "value": "violin",
-          "correct": true
-        }
-      ]
-    },
-    {
-      "question": "https://upload.wikimedia.org/wikipedia/commons/2/2a/DrumMozartRegiment.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "audio": false,
-      "lang": null,
-      "options": [
-        {
-          "value": "tambor",
-          "correct": true
-        },
-        {
-          "value": "violín",
+          "value": "acordeón",
           "correct": false
         },
         {
@@ -136,21 +60,97 @@
       ]
     },
     {
+      "question": "piano",
+      "audio": true,
+      "lang": "es-es",
+      "options": [
+        {
+          "value": "trumpet",
+          "correct": false
+        },
+        {
+          "value": "violin",
+          "correct": false
+        },
+        {
+          "value": "piano",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Violin_VL100.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "trompeta",
+          "correct": false
+        },
+        {
+          "value": "violín",
+          "correct": true
+        },
+        {
+          "value": "violonchelo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "violín",
+      "audio": true,
+      "lang": "es-es",
+      "options": [
+        {
+          "value": "saxophone",
+          "correct": false
+        },
+        {
+          "value": "violin",
+          "correct": true
+        },
+        {
+          "value": "cello",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/2/2a/DrumMozartRegiment.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "acordeón",
+          "correct": false
+        },
+        {
+          "value": "arpa",
+          "correct": false
+        },
+        {
+          "value": "tambor",
+          "correct": true
+        }
+      ]
+    },
+    {
       "question": "tambor",
       "audio": true,
       "lang": "es-es",
       "options": [
         {
-          "value": "cello",
+          "value": "harp",
+          "correct": false
+        },
+        {
+          "value": "accordion",
           "correct": false
         },
         {
           "value": "drum",
           "correct": true
-        },
-        {
-          "value": "piano",
-          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "acordeón",
-          "correct": false
-        },
-        {
-          "value": "guitarra",
+          "value": "arpa",
           "correct": false
         },
         {
           "value": "flauta",
           "correct": true
+        },
+        {
+          "value": "tambor",
+          "correct": false
         }
       ]
     },
@@ -179,15 +179,15 @@
       "lang": "es-es",
       "options": [
         {
+          "value": "accordion",
+          "correct": false
+        },
+        {
           "value": "flute",
           "correct": true
         },
         {
-          "value": "harp",
-          "correct": false
-        },
-        {
-          "value": "piano",
+          "value": "trumpet",
           "correct": false
         }
       ]
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
+          "value": "violonchelo",
+          "correct": false
+        },
+        {
           "value": "trompeta",
           "correct": true
         },
         {
-          "value": "saxofón",
-          "correct": false
-        },
-        {
-          "value": "violín",
+          "value": "acordeón",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "piano",
-          "correct": false
-        },
-        {
-          "value": "drum",
-          "correct": false
-        },
-        {
           "value": "trumpet",
           "correct": true
+        },
+        {
+          "value": "accordion",
+          "correct": false
+        },
+        {
+          "value": "flute",
+          "correct": false
         }
       ]
     },
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "saxofón",
-          "correct": true
-        },
-        {
           "value": "violín",
           "correct": false
         },
         {
-          "value": "piano",
+          "value": "tambor",
           "correct": false
+        },
+        {
+          "value": "saxofón",
+          "correct": true
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "flute",
+          "value": "trumpet",
+          "correct": false
+        },
+        {
+          "value": "cello",
           "correct": false
         },
         {
           "value": "saxophone",
           "correct": true
-        },
-        {
-          "value": "violin",
-          "correct": false
         }
       ]
     },
@@ -274,11 +274,11 @@
       "lang": null,
       "options": [
         {
-          "value": "violonchelo",
+          "value": "violín",
           "correct": false
         },
         {
-          "value": "acordeón",
+          "value": "guitarra",
           "correct": false
         },
         {
@@ -297,7 +297,7 @@
           "correct": true
         },
         {
-          "value": "guitar",
+          "value": "violin",
           "correct": false
         },
         {
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
+          "value": "violín",
+          "correct": false
+        },
+        {
+          "value": "piano",
+          "correct": false
+        },
+        {
           "value": "acordeón",
           "correct": true
-        },
-        {
-          "value": "arpa",
-          "correct": false
-        },
-        {
-          "value": "trompeta",
-          "correct": false
         }
       ]
     },
@@ -331,15 +331,15 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "trumpet",
-          "correct": false
-        },
-        {
           "value": "accordion",
           "correct": true
         },
         {
-          "value": "drum",
+          "value": "flute",
+          "correct": false
+        },
+        {
+          "value": "cello",
           "correct": false
         }
       ]
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "arpa",
-          "correct": false
-        },
-        {
-          "value": "tambor",
+          "value": "violín",
           "correct": false
         },
         {
           "value": "violonchelo",
           "correct": true
+        },
+        {
+          "value": "trompeta",
+          "correct": false
         }
       ]
     },
@@ -369,15 +369,15 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "drum",
-          "correct": false
-        },
-        {
           "value": "cello",
           "correct": true
         },
         {
-          "value": "accordion",
+          "value": "trumpet",
+          "correct": false
+        },
+        {
+          "value": "violin",
           "correct": false
         }
       ]

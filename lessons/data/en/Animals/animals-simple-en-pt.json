@@ -1,5 +1,5 @@
 {
-  "id": "lesson_7613199153246_c70155",
+  "id": "lesson_2434690617308_08054f",
   "title": "Animais (fácil) 🇵🇹",
   "exercises": [
     {
@@ -8,11 +8,11 @@
       "lang": null,
       "options": [
         {
-          "value": "cavalo",
+          "value": "cabra",
           "correct": false
         },
         {
-          "value": "pato",
+          "value": "coelho",
           "correct": false
         },
         {
@@ -27,11 +27,11 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "chicken",
+          "value": "cow",
           "correct": false
         },
         {
-          "value": "sheep",
+          "value": "rabbit",
           "correct": false
         },
         {
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
-          "value": "pato",
-          "correct": false
-        },
-        {
           "value": "cão",
           "correct": true
         },
         {
-          "value": "cavalo",
+          "value": "cabra",
+          "correct": false
+        },
+        {
+          "value": "coelho",
           "correct": false
         }
       ]
@@ -65,15 +65,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "chicken",
+          "correct": false
+        },
+        {
           "value": "dog",
           "correct": true
         },
         {
-          "value": "horse",
-          "correct": false
-        },
-        {
-          "value": "cow",
+          "value": "duck",
           "correct": false
         }
       ]
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
-          "value": "cavalo",
-          "correct": false
-        },
-        {
           "value": "porco",
           "correct": true
         },
         {
-          "value": "pato",
+          "value": "coelho",
+          "correct": false
+        },
+        {
+          "value": "vaca",
           "correct": false
         }
       ]
@@ -103,15 +103,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "pig",
-          "correct": true
-        },
-        {
           "value": "sheep",
           "correct": false
         },
         {
-          "value": "chicken",
+          "value": "pig",
+          "correct": true
+        },
+        {
+          "value": "cat",
           "correct": false
         }
       ]
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
-          "value": "cavalo",
-          "correct": true
-        },
-        {
           "value": "coelho",
           "correct": false
         },
         {
-          "value": "cão",
+          "value": "cavalo",
+          "correct": true
+        },
+        {
+          "value": "porco",
           "correct": false
         }
       ]
@@ -145,11 +145,11 @@
           "correct": true
         },
         {
-          "value": "cow",
+          "value": "goat",
           "correct": false
         },
         {
-          "value": "duck",
+          "value": "cat",
           "correct": false
         }
       ]
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
-          "value": "cão",
-          "correct": false
-        },
-        {
           "value": "vaca",
           "correct": true
         },
         {
-          "value": "ovelha",
+          "value": "galinha",
+          "correct": false
+        },
+        {
+          "value": "coelho",
           "correct": false
         }
       ]
@@ -179,16 +179,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "cow",
-          "correct": true
-        },
-        {
           "value": "duck",
           "correct": false
         },
         {
-          "value": "sheep",
+          "value": "horse",
           "correct": false
+        },
+        {
+          "value": "cow",
+          "correct": true
         }
       ]
     },
@@ -202,12 +202,12 @@
           "correct": false
         },
         {
-          "value": "gato",
-          "correct": false
-        },
-        {
           "value": "ovelha",
           "correct": true
+        },
+        {
+          "value": "gato",
+          "correct": false
         }
       ]
     },
@@ -217,7 +217,7 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "pig",
+          "value": "chicken",
           "correct": false
         },
         {
@@ -225,7 +225,7 @@
           "correct": true
         },
         {
-          "value": "goat",
+          "value": "duck",
           "correct": false
         }
       ]
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
+          "value": "ovelha",
+          "correct": false
+        },
+        {
           "value": "cabra",
           "correct": true
         },
         {
-          "value": "galinha",
-          "correct": false
-        },
-        {
-          "value": "vaca",
+          "value": "coelho",
           "correct": false
         }
       ]
@@ -255,21 +255,97 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "goat",
-          "correct": true
+          "value": "chicken",
+          "correct": false
         },
         {
           "value": "duck",
           "correct": false
         },
         {
-          "value": "horse",
-          "correct": false
+          "value": "goat",
+          "correct": true
         }
       ]
     },
     {
       "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Chicken_on_the_grounds_of_Melville_Castle.jpg/960px-Chicken_on_the_grounds_of_Melville_Castle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "pato",
+          "correct": false
+        },
+        {
+          "value": "galinha",
+          "correct": true
+        },
+        {
+          "value": "ovelha",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "galinha",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "horse",
+          "correct": false
+        },
+        {
+          "value": "rabbit",
+          "correct": false
+        },
+        {
+          "value": "chicken",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ducks_in_plymouth%2C_massachusetts.jpg/1280px-Ducks_in_plymouth%2C_massachusetts.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "galinha",
+          "correct": false
+        },
+        {
+          "value": "gato",
+          "correct": false
+        },
+        {
+          "value": "pato",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "pato",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "dog",
+          "correct": false
+        },
+        {
+          "value": "duck",
+          "correct": true
+        },
+        {
+          "value": "pig",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Oryctolagus_cuniculus_Rcdo.jpg/960px-Oryctolagus_cuniculus_Rcdo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "audio": false,
       "lang": null,
       "options": [
@@ -282,84 +358,8 @@
           "correct": false
         },
         {
-          "value": "galinha",
-          "correct": true
-        }
-      ]
-    },
-    {
-      "question": "galinha",
-      "audio": true,
-      "lang": "pt-pt",
-      "options": [
-        {
-          "value": "chicken",
-          "correct": true
-        },
-        {
-          "value": "goat",
-          "correct": false
-        },
-        {
-          "value": "horse",
-          "correct": false
-        }
-      ]
-    },
-    {
-      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ducks_in_plymouth%2C_massachusetts.jpg/1280px-Ducks_in_plymouth%2C_massachusetts.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "audio": false,
-      "lang": null,
-      "options": [
-        {
-          "value": "pato",
-          "correct": true
-        },
-        {
-          "value": "ovelha",
-          "correct": false
-        },
-        {
-          "value": "cão",
-          "correct": false
-        }
-      ]
-    },
-    {
-      "question": "pato",
-      "audio": true,
-      "lang": "pt-pt",
-      "options": [
-        {
-          "value": "cat",
-          "correct": false
-        },
-        {
-          "value": "dog",
-          "correct": false
-        },
-        {
-          "value": "duck",
-          "correct": true
-        }
-      ]
-    },
-    {
-      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Oryctolagus_cuniculus_Rcdo.jpg/960px-Oryctolagus_cuniculus_Rcdo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "audio": false,
-      "lang": null,
-      "options": [
-        {
           "value": "coelho",
           "correct": true
-        },
-        {
-          "value": "pato",
-          "correct": false
-        },
-        {
-          "value": "porco",
-          "correct": false
         }
       ]
     },
@@ -369,7 +369,7 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "horse",
+          "value": "cow",
           "correct": false
         },
         {

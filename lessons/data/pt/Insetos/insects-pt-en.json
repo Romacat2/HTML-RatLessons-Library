@@ -1,5 +1,5 @@
 {
-  "id": "lesson_6950628576239_733612",
+  "id": "lesson_8308768165671_8b5077",
   "title": "Insects 🇬🇧",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "grasshopper",
+          "value": "bee",
+          "correct": true
+        },
+        {
+          "value": "fly",
           "correct": false
         },
         {
           "value": "beetle",
           "correct": false
-        },
-        {
-          "value": "bee",
-          "correct": true
         }
       ]
     },
@@ -27,7 +27,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "gafanhoto",
+          "value": "mosquito",
           "correct": false
         },
         {
@@ -35,7 +35,7 @@
           "correct": true
         },
         {
-          "value": "mosquito",
+          "value": "borboleta",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "butterfly",
-          "correct": true
-        },
-        {
-          "value": "grasshopper",
+          "value": "mosquito",
           "correct": false
         },
         {
           "value": "dragonfly",
           "correct": false
+        },
+        {
+          "value": "butterfly",
+          "correct": true
         }
       ]
     },
@@ -65,16 +65,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "libélula",
+          "value": "gafanhoto",
+          "correct": false
+        },
+        {
+          "value": "joaninha",
           "correct": false
         },
         {
           "value": "borboleta",
           "correct": true
-        },
-        {
-          "value": "formiga",
-          "correct": false
         }
       ]
     },
@@ -88,11 +88,11 @@
           "correct": true
         },
         {
-          "value": "mosquito",
+          "value": "butterfly",
           "correct": false
         },
         {
-          "value": "fly",
+          "value": "dragonfly",
           "correct": false
         }
       ]
@@ -103,11 +103,11 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "mosquito",
+          "value": "libélula",
           "correct": false
         },
         {
-          "value": "libélula",
+          "value": "mosquito",
           "correct": false
         },
         {
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
+          "value": "butterfly",
+          "correct": false
+        },
+        {
+          "value": "fly",
+          "correct": false
+        },
+        {
           "value": "spider",
           "correct": true
-        },
-        {
-          "value": "ant",
-          "correct": false
-        },
-        {
-          "value": "bee",
-          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "mosquito",
-          "correct": false
-        },
-        {
-          "value": "gafanhoto",
-          "correct": false
-        },
-        {
           "value": "aranha",
           "correct": true
+        },
+        {
+          "value": "besouro",
+          "correct": false
+        },
+        {
+          "value": "libélula",
+          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
+          "value": "mosquito",
+          "correct": false
+        },
+        {
+          "value": "fly",
+          "correct": false
+        },
+        {
           "value": "ladybug",
           "correct": true
-        },
-        {
-          "value": "beetle",
-          "correct": false
-        },
-        {
-          "value": "butterfly",
-          "correct": false
         }
       ]
     },
@@ -187,7 +187,7 @@
           "correct": true
         },
         {
-          "value": "borboleta",
+          "value": "mosca",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
+          "value": "beetle",
+          "correct": false
+        },
+        {
+          "value": "dragonfly",
+          "correct": false
+        },
+        {
           "value": "fly",
           "correct": true
-        },
-        {
-          "value": "mosquito",
-          "correct": false
-        },
-        {
-          "value": "ladybug",
-          "correct": false
         }
       ]
     },
@@ -221,11 +221,11 @@
           "correct": true
         },
         {
-          "value": "gafanhoto",
+          "value": "libélula",
           "correct": false
         },
         {
-          "value": "libélula",
+          "value": "aranha",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "bee",
-          "correct": false
-        },
-        {
-          "value": "spider",
+          "value": "dragonfly",
           "correct": false
         },
         {
           "value": "mosquito",
           "correct": true
+        },
+        {
+          "value": "grasshopper",
+          "correct": false
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "aranha",
-          "correct": false
-        },
-        {
-          "value": "mosca",
+          "value": "borboleta",
           "correct": false
         },
         {
           "value": "mosquito",
           "correct": true
+        },
+        {
+          "value": "formiga",
+          "correct": false
         }
       ]
     },
@@ -274,7 +274,7 @@
       "lang": null,
       "options": [
         {
-          "value": "bee",
+          "value": "ladybug",
           "correct": false
         },
         {
@@ -282,7 +282,7 @@
           "correct": true
         },
         {
-          "value": "spider",
+          "value": "bee",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "libélula",
-          "correct": false
-        },
-        {
-          "value": "formiga",
-          "correct": false
-        },
-        {
           "value": "besouro",
           "correct": true
+        },
+        {
+          "value": "joaninha",
+          "correct": false
+        },
+        {
+          "value": "gafanhoto",
+          "correct": false
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "bee",
-          "correct": false
-        },
-        {
-          "value": "grasshopper",
-          "correct": false
-        },
-        {
           "value": "dragonfly",
           "correct": true
+        },
+        {
+          "value": "butterfly",
+          "correct": false
+        },
+        {
+          "value": "ladybug",
+          "correct": false
         }
       ]
     },
@@ -335,11 +335,11 @@
           "correct": true
         },
         {
-          "value": "gafanhoto",
+          "value": "borboleta",
           "correct": false
         },
         {
-          "value": "mosquito",
+          "value": "formiga",
           "correct": false
         }
       ]
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "mosquito",
-          "correct": false
-        },
-        {
-          "value": "butterfly",
-          "correct": false
-        },
-        {
           "value": "grasshopper",
           "correct": true
+        },
+        {
+          "value": "bee",
+          "correct": false
+        },
+        {
+          "value": "fly",
+          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "abelha",
-          "correct": false
-        },
-        {
-          "value": "besouro",
+          "value": "libélula",
           "correct": false
         },
         {
           "value": "gafanhoto",
           "correct": true
+        },
+        {
+          "value": "joaninha",
+          "correct": false
         }
       ]
     }

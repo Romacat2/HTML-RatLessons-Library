@@ -1,5 +1,5 @@
 {
-  "id": "lesson_1548571455732_77b22e",
+  "id": "lesson_3253802088940_bcadcc",
   "title": "Cucina 🇮🇹",
   "exercises": [
     {
@@ -8,12 +8,12 @@
       "lang": null,
       "options": [
         {
-          "value": "cucchiaio",
-          "correct": false
-        },
-        {
           "value": "piatto",
           "correct": true
+        },
+        {
+          "value": "bollitore",
+          "correct": false
         },
         {
           "value": "coltello",
@@ -27,16 +27,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "сковорідка",
+          "value": "каструля",
+          "correct": false
+        },
+        {
+          "value": "виделка",
           "correct": false
         },
         {
           "value": "тарілка",
           "correct": true
-        },
-        {
-          "value": "ложка",
-          "correct": false
         }
       ]
     },
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
+          "value": "pentola",
+          "correct": false
+        },
+        {
           "value": "forchetta",
           "correct": true
         },
         {
           "value": "coltello",
-          "correct": false
-        },
-        {
-          "value": "piatto",
           "correct": false
         }
       ]
@@ -69,12 +69,12 @@
           "correct": false
         },
         {
-          "value": "виделка",
-          "correct": true
+          "value": "сковорідка",
+          "correct": false
         },
         {
-          "value": "холодильник",
-          "correct": false
+          "value": "виделка",
+          "correct": true
         }
       ]
     },
@@ -92,7 +92,7 @@
           "correct": false
         },
         {
-          "value": "padella",
+          "value": "bollitore",
           "correct": false
         }
       ]
@@ -103,7 +103,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "каструля",
+          "value": "плита",
           "correct": false
         },
         {
@@ -111,7 +111,7 @@
           "correct": true
         },
         {
-          "value": "плита",
+          "value": "холодильник",
           "correct": false
         }
       ]
@@ -126,12 +126,12 @@
           "correct": false
         },
         {
-          "value": "frigorifero",
-          "correct": false
-        },
-        {
           "value": "cucchiaio",
           "correct": true
+        },
+        {
+          "value": "forchetta",
+          "correct": false
         }
       ]
     },
@@ -141,12 +141,12 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "тарілка",
-          "correct": false
-        },
-        {
           "value": "ложка",
           "correct": true
+        },
+        {
+          "value": "виделка",
+          "correct": false
         },
         {
           "value": "плита",
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
-          "value": "frigorifero",
-          "correct": false
-        },
-        {
           "value": "pentola",
           "correct": true
         },
         {
-          "value": "coltello",
+          "value": "cucchiaio",
+          "correct": false
+        },
+        {
+          "value": "piatto",
           "correct": false
         }
       ]
@@ -179,15 +179,15 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "чайник",
+          "correct": false
+        },
+        {
           "value": "каструля",
           "correct": true
         },
         {
-          "value": "холодильник",
-          "correct": false
-        },
-        {
-          "value": "виделка",
+          "value": "чашка",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "pentola",
-          "correct": false
+          "value": "padella",
+          "correct": true
         },
         {
           "value": "coltello",
           "correct": false
         },
         {
-          "value": "padella",
-          "correct": true
+          "value": "frigorifero",
+          "correct": false
         }
       ]
     },
@@ -217,11 +217,11 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "тарілка",
+          "value": "каструля",
           "correct": false
         },
         {
-          "value": "каструля",
+          "value": "тарілка",
           "correct": false
         },
         {
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "tazza",
+          "value": "forchetta",
+          "correct": false
+        },
+        {
+          "value": "pentola",
           "correct": false
         },
         {
           "value": "fornello",
           "correct": true
-        },
-        {
-          "value": "forchetta",
-          "correct": false
         }
       ]
     },
@@ -255,15 +255,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "тарілка",
-          "correct": false
-        },
-        {
           "value": "плита",
           "correct": true
         },
         {
-          "value": "холодильник",
+          "value": "ложка",
+          "correct": false
+        },
+        {
+          "value": "каструля",
           "correct": false
         }
       ]
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
+          "value": "piatto",
+          "correct": false
+        },
+        {
           "value": "frigorifero",
           "correct": true
         },
         {
-          "value": "fornello",
-          "correct": false
-        },
-        {
-          "value": "forchetta",
+          "value": "tazza",
           "correct": false
         }
       ]
@@ -293,45 +293,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "сковорідка",
-          "correct": false
-        },
-        {
-          "value": "виделка",
-          "correct": false
-        },
-        {
           "value": "холодильник",
-          "correct": true
-        }
-      ]
-    },
-    {
-      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Cup_of_black_tea.JPG/500px-Cup_of_black_tea.JPG?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
-      "audio": false,
-      "lang": null,
-      "options": [
-        {
-          "value": "coltello",
-          "correct": false
-        },
-        {
-          "value": "tazza",
-          "correct": true
-        },
-        {
-          "value": "padella",
-          "correct": false
-        }
-      ]
-    },
-    {
-      "question": "tazza",
-      "audio": true,
-      "lang": "it-it",
-      "options": [
-        {
-          "value": "чашка",
           "correct": true
         },
         {
@@ -345,21 +307,59 @@
       ]
     },
     {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Cup_of_black_tea.JPG/500px-Cup_of_black_tea.JPG?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "fornello",
+          "correct": false
+        },
+        {
+          "value": "cucchiaio",
+          "correct": false
+        },
+        {
+          "value": "tazza",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "tazza",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "плита",
+          "correct": false
+        },
+        {
+          "value": "холодильник",
+          "correct": false
+        },
+        {
+          "value": "чашка",
+          "correct": true
+        }
+      ]
+    },
+    {
       "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Chainik3.JPG/960px-Chainik3.JPG?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "audio": false,
       "lang": null,
       "options": [
         {
-          "value": "bollitore",
-          "correct": true
+          "value": "padella",
+          "correct": false
         },
         {
           "value": "tazza",
           "correct": false
         },
         {
-          "value": "fornello",
-          "correct": false
+          "value": "bollitore",
+          "correct": true
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "плита",
-          "correct": false
-        },
-        {
-          "value": "тарілка",
+          "value": "чашка",
           "correct": false
         },
         {
           "value": "чайник",
           "correct": true
+        },
+        {
+          "value": "плита",
+          "correct": false
         }
       ]
     }

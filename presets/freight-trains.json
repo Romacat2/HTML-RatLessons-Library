@@ -1,0 +1,185 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "lessons/data/de/Güterzüge",
+    "en": "lessons/data/en/Freight trains",
+    "es": "lessons/data/es/Trenes de carga",
+    "fr": "lessons/data/fr/Trains de marchandises",
+    "it": "lessons/data/it/Treni merci",
+    "pl": "lessons/data/pl/Pociągi towarowe",
+    "pt": "lessons/data/pt/Comboios de carga",
+    "uk": "lessons/data/uk/Потяги вантажні"
+  },
+  "titles": {
+    "de": "Güterzüge",
+    "en": "Freight trains",
+    "es": "Trenes de carga",
+    "fr": "Trains de marchandises",
+    "it": "Treni merci",
+    "pl": "Pociągi towarowe",
+    "pt": "Comboios de carga",
+    "uk": "Потяги вантажні"
+  },
+  "words": [
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/DB-Eanos31805377769-0.JPG",
+      "photo_description": "DB-Eanos31805377769-0",
+      "author": "S. Hinni",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Waggon",
+        "en": "wagon",
+        "es": "vagón",
+        "fr": "wagon",
+        "it": "vagone",
+        "pl": "wagon",
+        "pt": "vagão",
+        "uk": "вагон"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/M62-001.jpg/1280px-M62-001.jpg",
+      "photo_description": "M62-001",
+      "author": "Gagarinek",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Lokomotive",
+        "en": "locomotive",
+        "es": "locomotora",
+        "fr": "locomotive",
+        "it": "locomotiva",
+        "pl": "lokomotywa",
+        "pt": "locomotiva",
+        "uk": "локомотив"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Buffer_stop_at_Leamington_Spa_railway_station_-_geograph.org.uk_-_1519251.jpg",
+      "photo_description": "Buffer stop at Leamington Spa railway station",
+      "author": "Andy F",
+      "license": "CC BY-SA 2.0",
+      "translations": {
+        "de": "Prellbock",
+        "en": "buffer stop",
+        "es": "tope de vía",
+        "fr": "heurtoir",
+        "it": "paraurti di fine binario",
+        "pl": "kozioł oporowy",
+        "pt": "para-choque de linha",
+        "uk": "тупик"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Bahnbetriebswerk_-_roundhouse.jpg/1280px-Bahnbetriebswerk_-_roundhouse.jpg",
+      "photo_description": "Bahnbetriebswerk - roundhouse",
+      "author": "Moodle2007",
+      "license": "CC BY-SA 2.0",
+      "translations": {
+        "de": "Lokschuppen",
+        "en": "depot",
+        "es": "depósito de locomotoras",
+        "fr": "dépôt",
+        "it": "deposito locomotive",
+        "pl": "lokomotywownia",
+        "pt": "depósito de locomotivas",
+        "uk": "депо"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Disused_railway_track_between_Wisbech_and_March_-_geograph.org.uk_-_2926117.jpg/960px-Disused_railway_track_between_Wisbech_and_March_-_geograph.org.uk_-_2926117.jpg",
+      "photo_description": "Disused railway track between Wisbech and March",
+      "author": "Richard Humphrey",
+      "license": "CC BY-SA 2.0",
+      "translations": {
+        "de": "Schienen",
+        "en": "rails",
+        "es": "raíles",
+        "fr": "rails",
+        "it": "rotaie",
+        "pl": "szyny",
+        "pt": "trilhos",
+        "uk": "рейки"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Станція_Київ-Петрівка_004.jpg/1920px-Станція_Київ-Петрівка_004.jpg",
+      "photo_description": "Станція Київ-Петрівка 004",
+      "author": "Leonid Andronov",
+      "license": "CC BY 3.0",
+      "translations": {
+        "de": "Bahnhof",
+        "en": "station",
+        "es": "estación",
+        "fr": "gare",
+        "it": "stazione",
+        "pl": "stacja",
+        "pt": "estação",
+        "uk": "станція"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Fotothek_df_n-10_0000350.jpg",
+      "photo_description": "Fotothek df n-10 0000350",
+      "author": "Deutsche Fotothek",
+      "license": "CC BY-SA 3.0 de",
+      "translations": {
+        "de": "Lokführer",
+        "en": "train driver",
+        "es": "maquinista",
+        "fr": "conducteur de train",
+        "it": "macchinista",
+        "pl": "maszynista",
+        "pt": "maquinista",
+        "uk": "машиніст"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Castleton_East_Junction_signal_box_59_signal_%281%29.jpg",
+      "photo_description": "Castleton East Junction signal box 59 signal",
+      "author": "David Ingham",
+      "license": "CC BY-SA 2.0",
+      "translations": {
+        "de": "Semaphor",
+        "en": "semaphore signal",
+        "es": "semáforo ferroviario",
+        "fr": "sémaphore",
+        "it": "semaforo ferroviario",
+        "pl": "semafor",
+        "pt": "semáforo ferroviário",
+        "uk": "семафор"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Attelage_Henricot.jpg/960px-Attelage_Henricot.jpg",
+      "photo_description": "Attelage Henricot",
+      "author": "François Melchior",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "automatische Kupplung",
+        "en": "automatic coupler",
+        "es": "enganche automático",
+        "fr": "attelage automatique",
+        "it": "attacco automatico",
+        "pl": "sprzęg samoczynny",
+        "pt": "engate automático",
+        "uk": "автозчепка"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Railway_turnout_-_Oulu_Finland.jpg",
+      "photo_description": "Railway turnout - Oulu Finland",
+      "author": "TeVE",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Weiche",
+        "en": "switch",
+        "es": "aguja de vía",
+        "fr": "aiguillage",
+        "it": "scambio",
+        "pl": "zwrotnica",
+        "pt": "agulha de via",
+        "uk": "стрілка"
+      }
+    }
+  ]
+}

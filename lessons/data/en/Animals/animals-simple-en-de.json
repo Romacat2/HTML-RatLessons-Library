@@ -1,5 +1,5 @@
 {
-  "id": "lesson_7547483883038_919b33",
+  "id": "lesson_7586830741209_de1902",
   "title": "Tiere (einfach) 🇩🇪",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Ziege",
+          "value": "Pferd",
+          "correct": false
+        },
+        {
+          "value": "Huhn",
           "correct": false
         },
         {
           "value": "Katze",
           "correct": true
-        },
-        {
-          "value": "Huhn",
-          "correct": false
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "dog",
+          "value": "horse",
+          "correct": false
+        },
+        {
+          "value": "duck",
           "correct": false
         },
         {
           "value": "cat",
           "correct": true
-        },
-        {
-          "value": "sheep",
-          "correct": false
         }
       ]
     },
@@ -54,7 +54,7 @@
           "correct": true
         },
         {
-          "value": "Ziege",
+          "value": "Kaninchen",
           "correct": false
         }
       ]
@@ -65,7 +65,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "chicken",
+          "value": "pig",
           "correct": false
         },
         {
@@ -73,7 +73,7 @@
           "correct": true
         },
         {
-          "value": "sheep",
+          "value": "chicken",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Ente",
+          "correct": false
+        },
+        {
           "value": "Kuh",
           "correct": false
         },
         {
           "value": "Schwein",
           "correct": true
-        },
-        {
-          "value": "Schaf",
-          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "dog",
-          "correct": false
-        },
-        {
           "value": "horse",
           "correct": false
         },
         {
           "value": "pig",
           "correct": true
+        },
+        {
+          "value": "cat",
+          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Kuh",
-          "correct": false
-        },
-        {
           "value": "Katze",
           "correct": false
         },
         {
           "value": "Pferd",
           "correct": true
+        },
+        {
+          "value": "Schaf",
+          "correct": false
         }
       ]
     },
@@ -141,15 +141,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "goat",
-          "correct": false
-        },
-        {
           "value": "horse",
           "correct": true
         },
         {
-          "value": "cat",
+          "value": "cow",
+          "correct": false
+        },
+        {
+          "value": "rabbit",
           "correct": false
         }
       ]
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Schwein",
+          "correct": false
+        },
+        {
           "value": "Kuh",
           "correct": true
         },
         {
-          "value": "Katze",
-          "correct": false
-        },
-        {
-          "value": "Hund",
+          "value": "Kaninchen",
           "correct": false
         }
       ]
@@ -179,11 +179,11 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "duck",
+          "value": "goat",
           "correct": false
         },
         {
-          "value": "pig",
+          "value": "cat",
           "correct": false
         },
         {
@@ -198,11 +198,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Ente",
+          "value": "Pferd",
           "correct": false
         },
         {
-          "value": "Hund",
+          "value": "Kuh",
           "correct": false
         },
         {
@@ -217,7 +217,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "pig",
+          "value": "dog",
           "correct": false
         },
         {
@@ -240,11 +240,11 @@
           "correct": true
         },
         {
-          "value": "Kuh",
+          "value": "Pferd",
           "correct": false
         },
         {
-          "value": "Schwein",
+          "value": "Kaninchen",
           "correct": false
         }
       ]
@@ -255,15 +255,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "cat",
+          "correct": false
+        },
+        {
           "value": "goat",
           "correct": true
         },
         {
-          "value": "sheep",
-          "correct": false
-        },
-        {
-          "value": "pig",
+          "value": "cow",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Schwein",
+          "correct": false
+        },
+        {
+          "value": "Hund",
+          "correct": false
+        },
+        {
           "value": "Huhn",
           "correct": true
-        },
-        {
-          "value": "Kuh",
-          "correct": false
-        },
-        {
-          "value": "Schaf",
-          "correct": false
         }
       ]
     },
@@ -293,16 +293,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "cow",
+          "value": "horse",
+          "correct": false
+        },
+        {
+          "value": "pig",
           "correct": false
         },
         {
           "value": "chicken",
           "correct": true
-        },
-        {
-          "value": "duck",
-          "correct": false
         }
       ]
     },
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Schwein",
-          "correct": false
-        },
-        {
           "value": "Ente",
           "correct": true
         },
         {
-          "value": "Hund",
+          "value": "Huhn",
+          "correct": false
+        },
+        {
+          "value": "Kuh",
           "correct": false
         }
       ]
@@ -331,7 +331,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "rabbit",
+          "value": "cat",
           "correct": false
         },
         {
@@ -339,7 +339,7 @@
           "correct": true
         },
         {
-          "value": "cat",
+          "value": "dog",
           "correct": false
         }
       ]
@@ -350,15 +350,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Schaf",
+          "correct": false
+        },
+        {
           "value": "Kaninchen",
           "correct": true
         },
         {
-          "value": "Ente",
-          "correct": false
-        },
-        {
-          "value": "Schwein",
+          "value": "Hund",
           "correct": false
         }
       ]
@@ -369,16 +369,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "chicken",
-          "correct": false
+          "value": "rabbit",
+          "correct": true
         },
         {
           "value": "goat",
           "correct": false
         },
         {
-          "value": "rabbit",
-          "correct": true
+          "value": "duck",
+          "correct": false
         }
       ]
     }

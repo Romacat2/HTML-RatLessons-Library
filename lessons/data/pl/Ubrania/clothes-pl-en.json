@@ -1,5 +1,5 @@
 {
-  "id": "lesson_6214406560886_049646",
+  "id": "lesson_2380941034115_03b4db",
   "title": "Clothes 🇬🇧",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
+          "value": "dress",
+          "correct": false
+        },
+        {
+          "value": "hat",
+          "correct": false
+        },
+        {
           "value": "shirt",
           "correct": true
-        },
-        {
-          "value": "scarf",
-          "correct": false
-        },
-        {
-          "value": "skirt",
-          "correct": false
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "spódnica",
-          "correct": false
-        },
-        {
-          "value": "kapelusz",
-          "correct": false
-        },
-        {
           "value": "koszula",
           "correct": true
+        },
+        {
+          "value": "sukienka",
+          "correct": false
+        },
+        {
+          "value": "rękawiczki",
+          "correct": false
         }
       ]
     },
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
+          "value": "shoes",
+          "correct": false
+        },
+        {
           "value": "trousers",
           "correct": true
         },
         {
-          "value": "jacket",
-          "correct": false
-        },
-        {
-          "value": "shoes",
+          "value": "dress",
           "correct": false
         }
       ]
@@ -65,12 +65,12 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "spódnica",
-          "correct": false
-        },
-        {
           "value": "spodnie",
           "correct": true
+        },
+        {
+          "value": "kapelusz",
+          "correct": false
         },
         {
           "value": "sukienka",
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "scarf",
-          "correct": false
+          "value": "dress",
+          "correct": true
         },
         {
           "value": "jacket",
           "correct": false
         },
         {
-          "value": "dress",
-          "correct": true
+          "value": "hat",
+          "correct": false
         }
       ]
     },
@@ -103,15 +103,15 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "sukienka",
-          "correct": true
-        },
-        {
           "value": "szalik",
           "correct": false
         },
         {
-          "value": "kapelusz",
+          "value": "sukienka",
+          "correct": true
+        },
+        {
+          "value": "koszula",
           "correct": false
         }
       ]
@@ -122,11 +122,11 @@
       "lang": null,
       "options": [
         {
-          "value": "trousers",
+          "value": "scarf",
           "correct": false
         },
         {
-          "value": "jacket",
+          "value": "gloves",
           "correct": false
         },
         {
@@ -145,11 +145,11 @@
           "correct": true
         },
         {
-          "value": "skarpetki",
+          "value": "koszula",
           "correct": false
         },
         {
-          "value": "spodnie",
+          "value": "skarpetki",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
+          "value": "shirt",
+          "correct": false
+        },
+        {
+          "value": "skirt",
+          "correct": false
+        },
+        {
           "value": "hat",
           "correct": true
-        },
-        {
-          "value": "gloves",
-          "correct": false
-        },
-        {
-          "value": "dress",
-          "correct": false
         }
       ]
     },
@@ -183,12 +183,12 @@
           "correct": false
         },
         {
-          "value": "rękawiczki",
-          "correct": false
-        },
-        {
           "value": "kapelusz",
           "correct": true
+        },
+        {
+          "value": "skarpetki",
+          "correct": false
         }
       ]
     },
@@ -198,7 +198,7 @@
       "lang": null,
       "options": [
         {
-          "value": "gloves",
+          "value": "skirt",
           "correct": false
         },
         {
@@ -206,7 +206,7 @@
           "correct": true
         },
         {
-          "value": "shoes",
+          "value": "shirt",
           "correct": false
         }
       ]
@@ -217,15 +217,15 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "skarpetki",
+          "correct": false
+        },
+        {
           "value": "kurtka",
           "correct": true
         },
         {
-          "value": "buty",
-          "correct": false
-        },
-        {
-          "value": "kapelusz",
+          "value": "spodnie",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
+          "value": "socks",
+          "correct": true
+        },
+        {
           "value": "dress",
           "correct": false
         },
         {
-          "value": "gloves",
+          "value": "skirt",
           "correct": false
-        },
-        {
-          "value": "socks",
-          "correct": true
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "sukienka",
-          "correct": false
-        },
-        {
-          "value": "koszula",
+          "value": "kapelusz",
           "correct": false
         },
         {
           "value": "skarpetki",
           "correct": true
+        },
+        {
+          "value": "koszula",
+          "correct": false
         }
       ]
     },
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
+          "value": "socks",
+          "correct": false
+        },
+        {
           "value": "gloves",
           "correct": true
         },
         {
-          "value": "scarf",
-          "correct": false
-        },
-        {
-          "value": "shoes",
+          "value": "dress",
           "correct": false
         }
       ]
@@ -293,11 +293,11 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "buty",
+          "value": "sukienka",
           "correct": false
         },
         {
-          "value": "koszula",
+          "value": "skarpetki",
           "correct": false
         },
         {
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "socks",
-          "correct": false
-        },
-        {
-          "value": "skirt",
+          "value": "shoes",
           "correct": false
         },
         {
           "value": "scarf",
           "correct": true
+        },
+        {
+          "value": "trousers",
+          "correct": false
         }
       ]
     },
@@ -335,11 +335,11 @@
           "correct": true
         },
         {
-          "value": "buty",
+          "value": "skarpetki",
           "correct": false
         },
         {
-          "value": "koszula",
+          "value": "spódnica",
           "correct": false
         }
       ]
@@ -354,7 +354,7 @@
           "correct": true
         },
         {
-          "value": "shoes",
+          "value": "socks",
           "correct": false
         },
         {
@@ -369,16 +369,16 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "szalik",
+          "correct": false
+        },
+        {
+          "value": "koszula",
+          "correct": false
+        },
+        {
           "value": "spódnica",
           "correct": true
-        },
-        {
-          "value": "skarpetki",
-          "correct": false
-        },
-        {
-          "value": "kurtka",
-          "correct": false
         }
       ]
     }

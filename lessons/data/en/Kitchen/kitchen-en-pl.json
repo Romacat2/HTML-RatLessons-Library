@@ -1,5 +1,5 @@
 {
-  "id": "lesson_8262845455633_5a7209",
+  "id": "lesson_5754297673189_03322f",
   "title": "Kuchnia 🇵🇱",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "talerz",
-          "correct": true
+          "value": "łyżka",
+          "correct": false
         },
         {
           "value": "lodówka",
           "correct": false
         },
         {
-          "value": "kuchenka",
-          "correct": false
+          "value": "talerz",
+          "correct": true
         }
       ]
     },
@@ -27,15 +27,15 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "stove",
-          "correct": false
-        },
-        {
           "value": "plate",
           "correct": true
         },
         {
-          "value": "cup",
+          "value": "pan",
+          "correct": false
+        },
+        {
+          "value": "spoon",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
+          "value": "talerz",
+          "correct": false
+        },
+        {
+          "value": "kuchenka",
+          "correct": false
+        },
+        {
           "value": "widelec",
           "correct": true
-        },
-        {
-          "value": "nóż",
-          "correct": false
-        },
-        {
-          "value": "garnek",
-          "correct": false
         }
       ]
     },
@@ -65,11 +65,11 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "spoon",
+          "value": "kettle",
           "correct": false
         },
         {
-          "value": "kettle",
+          "value": "plate",
           "correct": false
         },
         {
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
+          "value": "łyżka",
+          "correct": false
+        },
+        {
+          "value": "lodówka",
+          "correct": false
+        },
+        {
           "value": "nóż",
           "correct": true
-        },
-        {
-          "value": "talerz",
-          "correct": false
-        },
-        {
-          "value": "filiżanka",
-          "correct": false
         }
       ]
     },
@@ -103,15 +103,15 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "pan",
+          "correct": false
+        },
+        {
           "value": "knife",
           "correct": true
         },
         {
-          "value": "fork",
-          "correct": false
-        },
-        {
-          "value": "spoon",
+          "value": "stove",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "talerz",
+          "value": "patelnia",
+          "correct": false
+        },
+        {
+          "value": "garnek",
           "correct": false
         },
         {
           "value": "łyżka",
           "correct": true
-        },
-        {
-          "value": "czajnik",
-          "correct": false
         }
       ]
     },
@@ -141,11 +141,11 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "stove",
+          "value": "knife",
           "correct": false
         },
         {
-          "value": "pan",
+          "value": "stove",
           "correct": false
         },
         {
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
+          "value": "lodówka",
+          "correct": false
+        },
+        {
+          "value": "kuchenka",
+          "correct": false
+        },
+        {
           "value": "garnek",
           "correct": true
-        },
-        {
-          "value": "widelec",
-          "correct": false
-        },
-        {
-          "value": "łyżka",
-          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "pan",
+          "value": "spoon",
+          "correct": false
+        },
+        {
+          "value": "knife",
           "correct": false
         },
         {
           "value": "pot",
           "correct": true
-        },
-        {
-          "value": "cup",
-          "correct": false
         }
       ]
     },
@@ -198,12 +198,12 @@
       "lang": null,
       "options": [
         {
-          "value": "filiżanka",
-          "correct": false
-        },
-        {
           "value": "patelnia",
           "correct": true
+        },
+        {
+          "value": "garnek",
+          "correct": false
         },
         {
           "value": "widelec",
@@ -217,16 +217,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "fork",
+          "value": "stove",
+          "correct": false
+        },
+        {
+          "value": "plate",
           "correct": false
         },
         {
           "value": "pan",
           "correct": true
-        },
-        {
-          "value": "spoon",
-          "correct": false
         }
       ]
     },
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
-          "value": "lodówka",
-          "correct": false
-        },
-        {
           "value": "kuchenka",
           "correct": true
         },
         {
-          "value": "czajnik",
+          "value": "patelnia",
+          "correct": false
+        },
+        {
+          "value": "nóż",
           "correct": false
         }
       ]
@@ -255,15 +255,15 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "spoon",
+          "correct": false
+        },
+        {
           "value": "stove",
           "correct": true
         },
         {
-          "value": "knife",
-          "correct": false
-        },
-        {
-          "value": "pan",
+          "value": "cup",
           "correct": false
         }
       ]
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
+          "value": "garnek",
+          "correct": false
+        },
+        {
           "value": "lodówka",
           "correct": true
         },
         {
-          "value": "łyżka",
-          "correct": false
-        },
-        {
-          "value": "filiżanka",
+          "value": "patelnia",
           "correct": false
         }
       ]
@@ -293,7 +293,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "pan",
+          "value": "plate",
           "correct": false
         },
         {
@@ -316,12 +316,12 @@
           "correct": false
         },
         {
-          "value": "talerz",
-          "correct": false
-        },
-        {
           "value": "filiżanka",
           "correct": true
+        },
+        {
+          "value": "patelnia",
+          "correct": false
         }
       ]
     },
@@ -339,7 +339,7 @@
           "correct": false
         },
         {
-          "value": "kettle",
+          "value": "pot",
           "correct": false
         }
       ]
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
+          "value": "lodówka",
+          "correct": false
+        },
+        {
+          "value": "filiżanka",
+          "correct": false
+        },
+        {
           "value": "czajnik",
           "correct": true
-        },
-        {
-          "value": "talerz",
-          "correct": false
-        },
-        {
-          "value": "garnek",
-          "correct": false
         }
       ]
     },
@@ -369,15 +369,15 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "fork",
-          "correct": false
-        },
-        {
           "value": "kettle",
           "correct": true
         },
         {
-          "value": "pot",
+          "value": "knife",
+          "correct": false
+        },
+        {
+          "value": "refrigerator",
           "correct": false
         }
       ]

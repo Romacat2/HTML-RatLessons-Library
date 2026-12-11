@@ -1,0 +1,387 @@
+{
+  "id": "lesson_5329841781620_3733a9",
+  "title": "Nourriture 🇫🇷",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Wiener_Wuerstchen_%28fcm%29.jpg/960px-Wiener_Wuerstchen_%28fcm%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "saucisse",
+          "correct": true
+        },
+        {
+          "value": "beurre",
+          "correct": false
+        },
+        {
+          "value": "farine",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "saucisse",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "Wurst",
+          "correct": true
+        },
+        {
+          "value": "Butter",
+          "correct": false
+        },
+        {
+          "value": "Zucker",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Glass_of_Milk_%2833657535532%29.jpg/960px-Glass_of_Milk_%2833657535532%29.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "lait",
+          "correct": true
+        },
+        {
+          "value": "saucisse",
+          "correct": false
+        },
+        {
+          "value": "beurre",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "lait",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "Zucker",
+          "correct": false
+        },
+        {
+          "value": "Mehl",
+          "correct": false
+        },
+        {
+          "value": "Milch",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Assorted_bread.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sucre",
+          "correct": false
+        },
+        {
+          "value": "œuf",
+          "correct": false
+        },
+        {
+          "value": "pain",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "pain",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "Wurst",
+          "correct": false
+        },
+        {
+          "value": "Salz",
+          "correct": false
+        },
+        {
+          "value": "Brot",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Emmentaler.jpg/500px-Emmentaler.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "pain",
+          "correct": false
+        },
+        {
+          "value": "fromage",
+          "correct": true
+        },
+        {
+          "value": "miel",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "fromage",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "Wurst",
+          "correct": false
+        },
+        {
+          "value": "Honig",
+          "correct": false
+        },
+        {
+          "value": "Käse",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Maslo_002.jpg/500px-Maslo_002.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "beurre",
+          "correct": true
+        },
+        {
+          "value": "sucre",
+          "correct": false
+        },
+        {
+          "value": "lait",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "beurre",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "Salz",
+          "correct": false
+        },
+        {
+          "value": "Käse",
+          "correct": false
+        },
+        {
+          "value": "Butter",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Eggs-5486.JPG/500px-Eggs-5486.JPG?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "lait",
+          "correct": false
+        },
+        {
+          "value": "miel",
+          "correct": false
+        },
+        {
+          "value": "œuf",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "œuf",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "Ei",
+          "correct": true
+        },
+        {
+          "value": "Honig",
+          "correct": false
+        },
+        {
+          "value": "Salz",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/MielCristalizada.jpg/500px-MielCristalizada.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "œuf",
+          "correct": false
+        },
+        {
+          "value": "miel",
+          "correct": true
+        },
+        {
+          "value": "farine",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "miel",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "Zucker",
+          "correct": false
+        },
+        {
+          "value": "Salz",
+          "correct": false
+        },
+        {
+          "value": "Honig",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sugar-01.jpg/960px-Sugar-01.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sucre",
+          "correct": true
+        },
+        {
+          "value": "pain",
+          "correct": false
+        },
+        {
+          "value": "beurre",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sucre",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "Milch",
+          "correct": false
+        },
+        {
+          "value": "Zucker",
+          "correct": true
+        },
+        {
+          "value": "Wurst",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Salt_-_grinding_1.jpg/960px-Salt_-_grinding_1.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "fromage",
+          "correct": false
+        },
+        {
+          "value": "saucisse",
+          "correct": false
+        },
+        {
+          "value": "sel",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "sel",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "Zucker",
+          "correct": false
+        },
+        {
+          "value": "Salz",
+          "correct": true
+        },
+        {
+          "value": "Butter",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/All-Purpose_Flour_%284107895947%29.jpg/1280px-All-Purpose_Flour_%284107895947%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "miel",
+          "correct": false
+        },
+        {
+          "value": "œuf",
+          "correct": false
+        },
+        {
+          "value": "farine",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "farine",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "Brot",
+          "correct": false
+        },
+        {
+          "value": "Wurst",
+          "correct": false
+        },
+        {
+          "value": "Mehl",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "type": "lessons"
+}

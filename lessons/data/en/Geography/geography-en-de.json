@@ -1,5 +1,5 @@
 {
-  "id": "lesson_2111636720383_604ecf",
+  "id": "lesson_4275196894684_6dd596",
   "title": "Geografie 🇩🇪",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Küste",
+          "value": "Meer",
+          "correct": false
+        },
+        {
+          "value": "Vulkan",
           "correct": false
         },
         {
           "value": "Berg",
           "correct": true
-        },
-        {
-          "value": "Meer",
-          "correct": false
         }
       ]
     },
@@ -27,11 +27,11 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "river",
+          "value": "coast",
           "correct": false
         },
         {
-          "value": "valley",
+          "value": "island",
           "correct": false
         },
         {
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Vulkan",
+          "value": "Berg",
+          "correct": false
+        },
+        {
+          "value": "Insel",
           "correct": false
         },
         {
           "value": "Fluss",
           "correct": true
-        },
-        {
-          "value": "Berg",
-          "correct": false
         }
       ]
     },
@@ -65,16 +65,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "sea",
-          "correct": false
-        },
-        {
-          "value": "coast",
+          "value": "volcano",
           "correct": false
         },
         {
           "value": "river",
           "correct": true
+        },
+        {
+          "value": "mountain",
+          "correct": false
         }
       ]
     },
@@ -84,12 +84,12 @@
       "lang": null,
       "options": [
         {
-          "value": "See",
-          "correct": true
+          "value": "Insel",
+          "correct": false
         },
         {
-          "value": "Meer",
-          "correct": false
+          "value": "See",
+          "correct": true
         },
         {
           "value": "Tal",
@@ -103,16 +103,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "lake",
+          "correct": true
+        },
+        {
           "value": "volcano",
           "correct": false
         },
         {
-          "value": "coast",
+          "value": "waterfall",
           "correct": false
-        },
-        {
-          "value": "lake",
-          "correct": true
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Berg",
+          "correct": false
+        },
+        {
+          "value": "Wüste",
+          "correct": false
+        },
+        {
           "value": "Meer",
           "correct": true
-        },
-        {
-          "value": "Tal",
-          "correct": false
-        },
-        {
-          "value": "Küste",
-          "correct": false
         }
       ]
     },
@@ -141,15 +141,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "coast",
-          "correct": false
-        },
-        {
           "value": "sea",
           "correct": true
         },
         {
-          "value": "waterfall",
+          "value": "island",
+          "correct": false
+        },
+        {
+          "value": "coast",
           "correct": false
         }
       ]
@@ -164,11 +164,11 @@
           "correct": true
         },
         {
-          "value": "See",
+          "value": "Fluss",
           "correct": false
         },
         {
-          "value": "Vulkan",
+          "value": "Berg",
           "correct": false
         }
       ]
@@ -179,16 +179,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "coast",
-          "correct": false
-        },
-        {
-          "value": "desert",
-          "correct": false
-        },
-        {
           "value": "island",
           "correct": true
+        },
+        {
+          "value": "mountain",
+          "correct": false
+        },
+        {
+          "value": "lake",
+          "correct": false
         }
       ]
     },
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Fluss",
-          "correct": false
-        },
-        {
-          "value": "Vulkan",
-          "correct": false
-        },
-        {
           "value": "Wüste",
           "correct": true
+        },
+        {
+          "value": "Berg",
+          "correct": false
+        },
+        {
+          "value": "Küste",
+          "correct": false
         }
       ]
     },
@@ -217,11 +217,11 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "volcano",
+          "value": "island",
           "correct": false
         },
         {
-          "value": "mountain",
+          "value": "waterfall",
           "correct": false
         },
         {
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Insel",
+          "correct": false
+        },
+        {
           "value": "Tal",
           "correct": true
         },
         {
-          "value": "Küste",
-          "correct": false
-        },
-        {
-          "value": "Berg",
+          "value": "Vulkan",
           "correct": false
         }
       ]
@@ -259,11 +259,11 @@
           "correct": true
         },
         {
-          "value": "lake",
+          "value": "island",
           "correct": false
         },
         {
-          "value": "sea",
+          "value": "waterfall",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Meer",
+          "value": "Wüste",
+          "correct": false
+        },
+        {
+          "value": "See",
           "correct": false
         },
         {
           "value": "Vulkan",
           "correct": true
-        },
-        {
-          "value": "Berg",
-          "correct": false
         }
       ]
     },
@@ -301,7 +301,7 @@
           "correct": true
         },
         {
-          "value": "desert",
+          "value": "island",
           "correct": false
         }
       ]
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Berg",
-          "correct": false
-        },
-        {
-          "value": "Insel",
+          "value": "Tal",
           "correct": false
         },
         {
           "value": "Wasserfall",
           "correct": true
+        },
+        {
+          "value": "Küste",
+          "correct": false
         }
       ]
     },
@@ -331,7 +331,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "volcano",
+          "value": "mountain",
           "correct": false
         },
         {
@@ -354,12 +354,12 @@
           "correct": false
         },
         {
-          "value": "Wasserfall",
-          "correct": false
-        },
-        {
           "value": "Küste",
           "correct": true
+        },
+        {
+          "value": "Wasserfall",
+          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "mountain",
+          "value": "lake",
+          "correct": false
+        },
+        {
+          "value": "river",
           "correct": false
         },
         {
           "value": "coast",
           "correct": true
-        },
-        {
-          "value": "sea",
-          "correct": false
         }
       ]
     }

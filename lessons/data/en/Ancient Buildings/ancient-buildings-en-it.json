@@ -1,5 +1,5 @@
 {
-  "id": "lesson_5389555564498_daadff",
+  "id": "lesson_4989684107524_c9446f",
   "title": "Edifici antichi 🇮🇹",
   "exercises": [
     {
@@ -8,7 +8,7 @@
       "lang": null,
       "options": [
         {
-          "value": "tempio",
+          "value": "chiesa",
           "correct": false
         },
         {
@@ -16,7 +16,7 @@
           "correct": true
         },
         {
-          "value": "piramidi",
+          "value": "acquedotto",
           "correct": false
         }
       ]
@@ -27,11 +27,11 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "temple",
+          "value": "windmills",
           "correct": false
         },
         {
-          "value": "church",
+          "value": "castle",
           "correct": false
         },
         {
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
-          "value": "arco",
-          "correct": false
-        },
-        {
           "value": "piramidi",
           "correct": true
         },
         {
-          "value": "acquedotto",
+          "value": "arena",
+          "correct": false
+        },
+        {
+          "value": "tempio",
           "correct": false
         }
       ]
@@ -69,11 +69,11 @@
           "correct": true
         },
         {
-          "value": "aqueduct",
+          "value": "arch",
           "correct": false
         },
         {
-          "value": "windmills",
+          "value": "temple",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "arco",
-          "correct": false
-        },
-        {
           "value": "fortezza",
           "correct": false
         },
         {
           "value": "tempio",
           "correct": true
+        },
+        {
+          "value": "piramidi",
+          "correct": false
         }
       ]
     },
@@ -103,7 +103,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "arch",
+          "value": "pyramids",
           "correct": false
         },
         {
@@ -111,7 +111,7 @@
           "correct": true
         },
         {
-          "value": "fortress",
+          "value": "arena",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "acquedotto",
-          "correct": false
-        },
-        {
-          "value": "arena",
+          "value": "tempio",
           "correct": false
         },
         {
           "value": "castello",
           "correct": true
+        },
+        {
+          "value": "obelisco",
+          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "pyramids",
+          "correct": false
+        },
+        {
+          "value": "church",
+          "correct": false
+        },
+        {
           "value": "castle",
           "correct": true
-        },
-        {
-          "value": "fortress",
-          "correct": false
-        },
-        {
-          "value": "obelisk",
-          "correct": false
         }
       ]
     },
@@ -168,7 +168,7 @@
           "correct": true
         },
         {
-          "value": "tempio",
+          "value": "acquedotto",
           "correct": false
         }
       ]
@@ -179,16 +179,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "fortress",
-          "correct": true
-        },
-        {
           "value": "temple",
           "correct": false
         },
         {
-          "value": "castle",
+          "value": "arena",
           "correct": false
+        },
+        {
+          "value": "fortress",
+          "correct": true
         }
       ]
     },
@@ -198,7 +198,7 @@
       "lang": null,
       "options": [
         {
-          "value": "tempio",
+          "value": "chiesa",
           "correct": false
         },
         {
@@ -221,11 +221,11 @@
           "correct": true
         },
         {
-          "value": "temple",
+          "value": "fortress",
           "correct": false
         },
         {
-          "value": "obelisk",
+          "value": "arena",
           "correct": false
         }
       ]
@@ -236,7 +236,7 @@
       "lang": null,
       "options": [
         {
-          "value": "arco",
+          "value": "tempio",
           "correct": false
         },
         {
@@ -244,7 +244,7 @@
           "correct": true
         },
         {
-          "value": "piramidi",
+          "value": "arco",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "arch",
+          "value": "aqueduct",
+          "correct": false
+        },
+        {
+          "value": "arena",
           "correct": false
         },
         {
           "value": "obelisk",
           "correct": true
-        },
-        {
-          "value": "fortress",
-          "correct": false
         }
       ]
     },
@@ -274,11 +274,11 @@
       "lang": null,
       "options": [
         {
-          "value": "acquedotto",
+          "value": "chiesa",
           "correct": false
         },
         {
-          "value": "tempio",
+          "value": "acquedotto",
           "correct": false
         },
         {
@@ -293,7 +293,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "castle",
+          "value": "aqueduct",
           "correct": false
         },
         {
@@ -301,7 +301,7 @@
           "correct": true
         },
         {
-          "value": "temple",
+          "value": "obelisk",
           "correct": false
         }
       ]
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
+          "value": "fortezza",
+          "correct": false
+        },
+        {
           "value": "arena",
           "correct": false
         },
         {
           "value": "mulini a vento",
           "correct": true
-        },
-        {
-          "value": "arco",
-          "correct": false
         }
       ]
     },
@@ -331,15 +331,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "castle",
-          "correct": false
-        },
-        {
           "value": "windmills",
           "correct": true
         },
         {
-          "value": "pyramids",
+          "value": "aqueduct",
+          "correct": false
+        },
+        {
+          "value": "arch",
           "correct": false
         }
       ]
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "fortezza",
-          "correct": false
-        },
-        {
-          "value": "castello",
+          "value": "acquedotto",
           "correct": false
         },
         {
           "value": "chiesa",
           "correct": true
+        },
+        {
+          "value": "arco",
+          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "arch",
-          "correct": false
-        },
-        {
           "value": "fortress",
           "correct": false
         },
         {
           "value": "church",
           "correct": true
+        },
+        {
+          "value": "windmills",
+          "correct": false
         }
       ]
     }

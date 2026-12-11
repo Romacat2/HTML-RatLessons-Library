@@ -1,5 +1,5 @@
 {
-  "id": "lesson_5338108447266_786db8",
+  "id": "lesson_2566129005684_25c282",
   "title": "Office 🇬🇧",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "whiteboard",
-          "correct": true
-        },
-        {
           "value": "folder",
           "correct": false
         },
         {
-          "value": "printer",
+          "value": "paperclips",
           "correct": false
+        },
+        {
+          "value": "whiteboard",
+          "correct": true
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "segregator",
-          "correct": false
-        },
-        {
-          "value": "notesy",
+          "value": "klawiatura",
           "correct": false
         },
         {
           "value": "tablica suchościeralna",
           "correct": true
+        },
+        {
+          "value": "segregator",
+          "correct": false
         }
       ]
     },
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
+          "value": "printer",
+          "correct": false
+        },
+        {
           "value": "office chair",
           "correct": true
         },
         {
-          "value": "folder",
-          "correct": false
-        },
-        {
-          "value": "computer",
+          "value": "mouse",
           "correct": false
         }
       ]
@@ -65,7 +65,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "mysz",
+          "value": "komputer",
           "correct": false
         },
         {
@@ -73,7 +73,7 @@
           "correct": true
         },
         {
-          "value": "segregator",
+          "value": "notesy",
           "correct": false
         }
       ]
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
+          "value": "mouse",
+          "correct": false
+        },
+        {
           "value": "computer",
           "correct": true
         },
         {
-          "value": "whiteboard",
-          "correct": false
-        },
-        {
-          "value": "folder",
+          "value": "stapler",
           "correct": false
         }
       ]
@@ -107,12 +107,12 @@
           "correct": false
         },
         {
-          "value": "komputer",
-          "correct": true
+          "value": "zszywacz",
+          "correct": false
         },
         {
-          "value": "segregator",
-          "correct": false
+          "value": "komputer",
+          "correct": true
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "computer",
-          "correct": false
-        },
-        {
-          "value": "whiteboard",
+          "value": "printer",
           "correct": false
         },
         {
           "value": "keyboard",
           "correct": true
+        },
+        {
+          "value": "office chair",
+          "correct": false
         }
       ]
     },
@@ -141,12 +141,12 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "klawiatura",
-          "correct": true
+          "value": "drukarka",
+          "correct": false
         },
         {
-          "value": "tablica suchościeralna",
-          "correct": false
+          "value": "klawiatura",
+          "correct": true
         },
         {
           "value": "segregator",
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "mouse",
-          "correct": true
-        },
-        {
-          "value": "computer",
-          "correct": false
-        },
-        {
           "value": "paperclips",
           "correct": false
+        },
+        {
+          "value": "folder",
+          "correct": false
+        },
+        {
+          "value": "mouse",
+          "correct": true
         }
       ]
     },
@@ -183,11 +183,11 @@
           "correct": true
         },
         {
-          "value": "drukarka",
+          "value": "notesy",
           "correct": false
         },
         {
-          "value": "segregator",
+          "value": "zszywacz",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "notebooks",
+          "value": "stapler",
+          "correct": false
+        },
+        {
+          "value": "whiteboard",
           "correct": false
         },
         {
           "value": "printer",
           "correct": true
-        },
-        {
-          "value": "office chair",
-          "correct": false
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "mysz",
-          "correct": false
-        },
-        {
-          "value": "segregator",
-          "correct": false
-        },
-        {
           "value": "drukarka",
           "correct": true
+        },
+        {
+          "value": "spinacze biurowe",
+          "correct": false
+        },
+        {
+          "value": "tablica suchościeralna",
+          "correct": false
         }
       ]
     },
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "folder",
+          "value": "keyboard",
+          "correct": false
+        },
+        {
+          "value": "mouse",
           "correct": false
         },
         {
           "value": "stapler",
           "correct": true
-        },
-        {
-          "value": "computer",
-          "correct": false
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "drukarka",
-          "correct": false
-        },
-        {
-          "value": "komputer",
-          "correct": false
-        },
-        {
           "value": "zszywacz",
           "correct": true
+        },
+        {
+          "value": "notesy",
+          "correct": false
+        },
+        {
+          "value": "fotel biurowy",
+          "correct": false
         }
       ]
     },
@@ -274,11 +274,11 @@
       "lang": null,
       "options": [
         {
-          "value": "whiteboard",
+          "value": "office chair",
           "correct": false
         },
         {
-          "value": "notebooks",
+          "value": "computer",
           "correct": false
         },
         {
@@ -293,11 +293,11 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "mysz",
+          "value": "fotel biurowy",
           "correct": false
         },
         {
-          "value": "zszywacz",
+          "value": "komputer",
           "correct": false
         },
         {
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "printer",
-          "correct": false
-        },
-        {
-          "value": "mouse",
-          "correct": false
-        },
-        {
           "value": "notebooks",
           "correct": true
+        },
+        {
+          "value": "computer",
+          "correct": false
+        },
+        {
+          "value": "office chair",
+          "correct": false
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "notesy",
-          "correct": true
+          "value": "spinacze biurowe",
+          "correct": false
         },
         {
           "value": "zszywacz",
           "correct": false
         },
         {
-          "value": "tablica suchościeralna",
-          "correct": false
+          "value": "notesy",
+          "correct": true
         }
       ]
     },
@@ -354,11 +354,11 @@
           "correct": true
         },
         {
-          "value": "keyboard",
+          "value": "office chair",
           "correct": false
         },
         {
-          "value": "stapler",
+          "value": "printer",
           "correct": false
         }
       ]
@@ -369,7 +369,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "komputer",
+          "value": "notesy",
           "correct": false
         },
         {
@@ -377,7 +377,7 @@
           "correct": true
         },
         {
-          "value": "fotel biurowy",
+          "value": "komputer",
           "correct": false
         }
       ]

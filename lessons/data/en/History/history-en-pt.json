@@ -1,5 +1,5 @@
 {
-  "id": "lesson_9937429144067_53fcd5",
+  "id": "lesson_1974647917973_aca6cd",
   "title": "História 🇵🇹",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "coroa",
-          "correct": false
-        },
-        {
           "value": "escudo",
           "correct": false
         },
         {
           "value": "lança",
           "correct": true
+        },
+        {
+          "value": "arco",
+          "correct": false
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "scroll",
-          "correct": false
-        },
-        {
-          "value": "shield",
+          "value": "bow",
           "correct": false
         },
         {
           "value": "spear",
           "correct": true
+        },
+        {
+          "value": "scroll",
+          "correct": false
         }
       ]
     },
@@ -46,7 +46,7 @@
       "lang": null,
       "options": [
         {
-          "value": "coroa",
+          "value": "lança",
           "correct": false
         },
         {
@@ -54,7 +54,7 @@
           "correct": true
         },
         {
-          "value": "castelo",
+          "value": "pergaminho",
           "correct": false
         }
       ]
@@ -65,7 +65,7 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "castle",
+          "value": "spear",
           "correct": false
         },
         {
@@ -73,7 +73,7 @@
           "correct": true
         },
         {
-          "value": "sailing ship",
+          "value": "bow",
           "correct": false
         }
       ]
@@ -84,11 +84,11 @@
       "lang": null,
       "options": [
         {
-          "value": "capacete",
+          "value": "coroa",
           "correct": false
         },
         {
-          "value": "espada",
+          "value": "pergaminho",
           "correct": false
         },
         {
@@ -103,16 +103,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "scroll",
-          "correct": false
-        },
-        {
-          "value": "castle",
+          "value": "sword",
           "correct": false
         },
         {
           "value": "shield",
           "correct": true
+        },
+        {
+          "value": "candle",
+          "correct": false
         }
       ]
     },
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
+          "value": "escudo",
+          "correct": false
+        },
+        {
           "value": "capacete",
           "correct": true
         },
         {
-          "value": "veleiro",
-          "correct": false
-        },
-        {
-          "value": "espada",
+          "value": "vela",
           "correct": false
         }
       ]
@@ -141,15 +141,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "scroll",
+          "correct": false
+        },
+        {
           "value": "helmet",
           "correct": true
         },
         {
-          "value": "candle",
-          "correct": false
-        },
-        {
-          "value": "sailing ship",
+          "value": "castle",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "pergaminho",
-          "correct": false
-        },
-        {
-          "value": "coroa",
-          "correct": false
-        },
-        {
           "value": "arco",
           "correct": true
+        },
+        {
+          "value": "vela",
+          "correct": false
+        },
+        {
+          "value": "pergaminho",
+          "correct": false
         }
       ]
     },
@@ -183,11 +183,11 @@
           "correct": true
         },
         {
-          "value": "sword",
+          "value": "helmet",
           "correct": false
         },
         {
-          "value": "spear",
+          "value": "candle",
           "correct": false
         }
       ]
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
-          "value": "arco",
-          "correct": false
-        },
-        {
           "value": "coroa",
           "correct": true
         },
         {
-          "value": "escudo",
+          "value": "capacete",
+          "correct": false
+        },
+        {
+          "value": "castelo",
           "correct": false
         }
       ]
@@ -217,15 +217,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "shield",
+          "correct": false
+        },
+        {
           "value": "crown",
           "correct": true
         },
         {
-          "value": "bow",
-          "correct": false
-        },
-        {
-          "value": "castle",
+          "value": "helmet",
           "correct": false
         }
       ]
@@ -236,11 +236,11 @@
       "lang": null,
       "options": [
         {
-          "value": "pergaminho",
+          "value": "vela",
           "correct": false
         },
         {
-          "value": "lança",
+          "value": "coroa",
           "correct": false
         },
         {
@@ -255,15 +255,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "scroll",
+          "correct": false
+        },
+        {
           "value": "sailing ship",
           "correct": true
         },
         {
-          "value": "spear",
-          "correct": false
-        },
-        {
-          "value": "scroll",
+          "value": "crown",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "espada",
-          "correct": false
-        },
-        {
-          "value": "coroa",
-          "correct": false
-        },
-        {
           "value": "castelo",
           "correct": true
+        },
+        {
+          "value": "escudo",
+          "correct": false
+        },
+        {
+          "value": "arco",
+          "correct": false
         }
       ]
     },
@@ -293,16 +293,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "candle",
-          "correct": false
-        },
-        {
-          "value": "sword",
-          "correct": false
-        },
-        {
           "value": "castle",
           "correct": true
+        },
+        {
+          "value": "shield",
+          "correct": false
+        },
+        {
+          "value": "crown",
+          "correct": false
         }
       ]
     },
@@ -312,7 +312,7 @@
       "lang": null,
       "options": [
         {
-          "value": "arco",
+          "value": "coroa",
           "correct": false
         },
         {
@@ -320,7 +320,7 @@
           "correct": true
         },
         {
-          "value": "castelo",
+          "value": "arco",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "helmet",
-          "correct": false
-        },
-        {
-          "value": "castle",
-          "correct": false
-        },
-        {
           "value": "candle",
           "correct": true
+        },
+        {
+          "value": "scroll",
+          "correct": false
+        },
+        {
+          "value": "sword",
+          "correct": false
         }
       ]
     },
@@ -354,12 +354,12 @@
           "correct": false
         },
         {
-          "value": "castelo",
-          "correct": false
-        },
-        {
           "value": "pergaminho",
           "correct": true
+        },
+        {
+          "value": "castelo",
+          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "spear",
-          "correct": false
-        },
-        {
-          "value": "castle",
+          "value": "sailing ship",
           "correct": false
         },
         {
           "value": "scroll",
           "correct": true
+        },
+        {
+          "value": "spear",
+          "correct": false
         }
       ]
     }

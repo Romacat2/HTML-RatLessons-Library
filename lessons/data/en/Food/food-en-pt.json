@@ -1,5 +1,5 @@
 {
-  "id": "lesson_3128258382605_cf09b8",
+  "id": "lesson_4397762035054_65fbee",
   "title": "Comida 🇵🇹",
   "exercises": [
     {
@@ -8,11 +8,11 @@
       "lang": null,
       "options": [
         {
-          "value": "queijo",
+          "value": "açúcar",
           "correct": false
         },
         {
-          "value": "pão",
+          "value": "manteiga",
           "correct": false
         },
         {
@@ -27,15 +27,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "milk",
-          "correct": false
-        },
-        {
           "value": "sausage",
           "correct": true
         },
         {
-          "value": "salt",
+          "value": "flour",
+          "correct": false
+        },
+        {
+          "value": "bread",
           "correct": false
         }
       ]
@@ -46,11 +46,11 @@
       "lang": null,
       "options": [
         {
-          "value": "açúcar",
+          "value": "manteiga",
           "correct": false
         },
         {
-          "value": "mel",
+          "value": "pão",
           "correct": false
         },
         {
@@ -65,12 +65,12 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "milk",
-          "correct": true
+          "value": "flour",
+          "correct": false
         },
         {
-          "value": "bread",
-          "correct": false
+          "value": "milk",
+          "correct": true
         },
         {
           "value": "honey",
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "manteiga",
+          "value": "leite",
+          "correct": false
+        },
+        {
+          "value": "ovo",
           "correct": false
         },
         {
           "value": "pão",
           "correct": true
-        },
-        {
-          "value": "mel",
-          "correct": false
         }
       ]
     },
@@ -103,7 +103,7 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "cheese",
+          "value": "sugar",
           "correct": false
         },
         {
@@ -111,7 +111,7 @@
           "correct": true
         },
         {
-          "value": "milk",
+          "value": "egg",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
+          "value": "farinha",
+          "correct": false
+        },
+        {
+          "value": "sal",
+          "correct": false
+        },
+        {
           "value": "queijo",
           "correct": true
-        },
-        {
-          "value": "açúcar",
-          "correct": false
-        },
-        {
-          "value": "pão",
-          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "milk",
+          "value": "sugar",
+          "correct": false
+        },
+        {
+          "value": "flour",
           "correct": false
         },
         {
           "value": "cheese",
           "correct": true
-        },
-        {
-          "value": "salt",
-          "correct": false
         }
       ]
     },
@@ -164,11 +164,11 @@
           "correct": true
         },
         {
-          "value": "ovo",
+          "value": "sal",
           "correct": false
         },
         {
-          "value": "sal",
+          "value": "farinha",
           "correct": false
         }
       ]
@@ -179,16 +179,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "flour",
-          "correct": false
-        },
-        {
-          "value": "egg",
-          "correct": false
-        },
-        {
           "value": "butter",
           "correct": true
+        },
+        {
+          "value": "cheese",
+          "correct": false
+        },
+        {
+          "value": "salt",
+          "correct": false
         }
       ]
     },
@@ -198,7 +198,7 @@
       "lang": null,
       "options": [
         {
-          "value": "salsicha",
+          "value": "pão",
           "correct": false
         },
         {
@@ -225,7 +225,7 @@
           "correct": true
         },
         {
-          "value": "salt",
+          "value": "butter",
           "correct": false
         }
       ]
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
-          "value": "leite",
-          "correct": false
-        },
-        {
           "value": "mel",
           "correct": true
         },
         {
-          "value": "pão",
+          "value": "farinha",
+          "correct": false
+        },
+        {
+          "value": "açúcar",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "honey",
-          "correct": true
+          "value": "egg",
+          "correct": false
         },
         {
           "value": "sausage",
           "correct": false
         },
         {
-          "value": "bread",
-          "correct": false
+          "value": "honey",
+          "correct": true
         }
       ]
     },
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "açúcar",
-          "correct": true
-        },
-        {
-          "value": "salsicha",
+          "value": "farinha",
           "correct": false
         },
         {
           "value": "pão",
           "correct": false
+        },
+        {
+          "value": "açúcar",
+          "correct": true
         }
       ]
     },
@@ -293,15 +293,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "bread",
-          "correct": false
-        },
-        {
           "value": "sugar",
           "correct": true
         },
         {
-          "value": "honey",
+          "value": "butter",
+          "correct": false
+        },
+        {
+          "value": "cheese",
           "correct": false
         }
       ]
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
-          "value": "mel",
-          "correct": false
-        },
-        {
           "value": "sal",
           "correct": true
         },
         {
-          "value": "leite",
+          "value": "manteiga",
+          "correct": false
+        },
+        {
+          "value": "açúcar",
           "correct": false
         }
       ]
@@ -350,11 +350,11 @@
       "lang": null,
       "options": [
         {
-          "value": "pão",
+          "value": "sal",
           "correct": false
         },
         {
-          "value": "açúcar",
+          "value": "ovo",
           "correct": false
         },
         {
@@ -369,16 +369,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "butter",
-          "correct": false
-        },
-        {
-          "value": "honey",
+          "value": "sausage",
           "correct": false
         },
         {
           "value": "flour",
           "correct": true
+        },
+        {
+          "value": "butter",
+          "correct": false
         }
       ]
     }

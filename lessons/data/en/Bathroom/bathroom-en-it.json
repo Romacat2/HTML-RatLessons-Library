@@ -1,5 +1,5 @@
 {
-  "id": "lesson_9979310364333_14d9db",
+  "id": "lesson_9258844022061_8d3eb0",
   "title": "Bagno 🇮🇹",
   "exercises": [
     {
@@ -8,7 +8,7 @@
       "lang": null,
       "options": [
         {
-          "value": "vasca da bagno",
+          "value": "sapone",
           "correct": false
         },
         {
@@ -16,7 +16,7 @@
           "correct": true
         },
         {
-          "value": "pettine",
+          "value": "shampoo",
           "correct": false
         }
       ]
@@ -31,11 +31,11 @@
           "correct": true
         },
         {
-          "value": "toothbrush",
+          "value": "bathtub",
           "correct": false
         },
         {
-          "value": "sink",
+          "value": "toilet",
           "correct": false
         }
       ]
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
-          "value": "WC",
-          "correct": false
-        },
-        {
           "value": "asciugamano",
           "correct": true
         },
         {
-          "value": "shampoo",
+          "value": "doccia",
+          "correct": false
+        },
+        {
+          "value": "WC",
           "correct": false
         }
       ]
@@ -69,11 +69,11 @@
           "correct": true
         },
         {
-          "value": "toothbrush",
+          "value": "shampoo",
           "correct": false
         },
         {
-          "value": "sink",
+          "value": "shower",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "shampoo",
-          "correct": false
-        },
-        {
-          "value": "vasca da bagno",
+          "value": "WC",
           "correct": false
         },
         {
           "value": "sapone",
           "correct": true
+        },
+        {
+          "value": "asciugamano",
+          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "towel",
-          "correct": false
-        },
-        {
-          "value": "toilet paper",
+          "value": "bathtub",
           "correct": false
         },
         {
           "value": "soap",
           "correct": true
+        },
+        {
+          "value": "shampoo",
+          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "doccia",
-          "correct": false
-        },
-        {
-          "value": "pettine",
-          "correct": false
-        },
-        {
           "value": "spazzolino da denti",
           "correct": true
+        },
+        {
+          "value": "sapone",
+          "correct": false
+        },
+        {
+          "value": "shampoo",
+          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "soap",
+          "value": "toilet",
+          "correct": false
+        },
+        {
+          "value": "toilet paper",
           "correct": false
         },
         {
           "value": "toothbrush",
           "correct": true
-        },
-        {
-          "value": "shower",
-          "correct": false
         }
       ]
     },
@@ -160,7 +160,7 @@
       "lang": null,
       "options": [
         {
-          "value": "shampoo",
+          "value": "carta igienica",
           "correct": false
         },
         {
@@ -179,15 +179,15 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "toilet",
+          "correct": false
+        },
+        {
           "value": "sink",
           "correct": true
         },
         {
-          "value": "toilet paper",
-          "correct": false
-        },
-        {
-          "value": "bathtub",
+          "value": "towel",
           "correct": false
         }
       ]
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
-          "value": "asciugamano",
-          "correct": false
-        },
-        {
           "value": "vasca da bagno",
           "correct": true
         },
         {
-          "value": "shampoo",
+          "value": "asciugamano",
+          "correct": false
+        },
+        {
+          "value": "doccia",
           "correct": false
         }
       ]
@@ -217,11 +217,11 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "comb",
+          "value": "toilet",
           "correct": false
         },
         {
-          "value": "towel",
+          "value": "shampoo",
           "correct": false
         },
         {
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "carta igienica",
+          "value": "doccia",
+          "correct": true
+        },
+        {
+          "value": "pettine",
           "correct": false
         },
         {
           "value": "sapone",
           "correct": false
-        },
-        {
-          "value": "doccia",
-          "correct": true
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "bathtub",
-          "correct": false
-        },
-        {
-          "value": "shampoo",
-          "correct": false
-        },
-        {
           "value": "shower",
           "correct": true
+        },
+        {
+          "value": "toothbrush",
+          "correct": false
+        },
+        {
+          "value": "sink",
+          "correct": false
         }
       ]
     },
@@ -278,12 +278,12 @@
           "correct": false
         },
         {
-          "value": "pettine",
-          "correct": false
-        },
-        {
           "value": "WC",
           "correct": true
+        },
+        {
+          "value": "sapone",
+          "correct": false
         }
       ]
     },
@@ -293,16 +293,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "bathtub",
-          "correct": false
-        },
-        {
-          "value": "towel",
+          "value": "soap",
           "correct": false
         },
         {
           "value": "toilet",
           "correct": true
+        },
+        {
+          "value": "toothbrush",
+          "correct": false
         }
       ]
     },
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
+          "value": "carta igienica",
+          "correct": false
+        },
+        {
           "value": "shampoo",
           "correct": true
         },
         {
-          "value": "WC",
-          "correct": false
-        },
-        {
-          "value": "doccia",
+          "value": "vasca da bagno",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "shampoo",
-          "correct": true
-        },
-        {
-          "value": "toilet",
+          "value": "toilet paper",
           "correct": false
         },
         {
           "value": "comb",
           "correct": false
+        },
+        {
+          "value": "shampoo",
+          "correct": true
         }
       ]
     },
@@ -354,12 +354,12 @@
           "correct": false
         },
         {
-          "value": "pettine",
-          "correct": true
+          "value": "doccia",
+          "correct": false
         },
         {
-          "value": "sapone",
-          "correct": false
+          "value": "pettine",
+          "correct": true
         }
       ]
     },
@@ -369,11 +369,11 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "toothbrush",
+          "value": "toilet paper",
           "correct": false
         },
         {
-          "value": "toilet",
+          "value": "toothbrush",
           "correct": false
         },
         {

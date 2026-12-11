@@ -1,5 +1,5 @@
 {
-  "id": "lesson_9723581774312_576a64",
+  "id": "lesson_2261298251582_c4cb29",
   "title": "Edifícios antigos 🇵🇹",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "castelo",
-          "correct": false
-        },
-        {
-          "value": "templo",
+          "value": "fortaleza",
           "correct": false
         },
         {
           "value": "arena",
           "correct": true
+        },
+        {
+          "value": "templo",
+          "correct": false
         }
       ]
     },
@@ -27,15 +27,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "aqueduct",
+          "correct": false
+        },
+        {
           "value": "arena",
           "correct": true
         },
         {
-          "value": "windmills",
-          "correct": false
-        },
-        {
-          "value": "temple",
+          "value": "obelisk",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "arco",
-          "correct": false
-        },
-        {
-          "value": "fortaleza",
-          "correct": false
-        },
-        {
           "value": "pirâmides",
           "correct": true
+        },
+        {
+          "value": "castelo",
+          "correct": false
+        },
+        {
+          "value": "igreja",
+          "correct": false
         }
       ]
     },
@@ -65,12 +65,12 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "church",
-          "correct": false
-        },
-        {
           "value": "pyramids",
           "correct": true
+        },
+        {
+          "value": "windmills",
+          "correct": false
         },
         {
           "value": "castle",
@@ -92,7 +92,7 @@
           "correct": true
         },
         {
-          "value": "moinhos de vento",
+          "value": "aqueduto",
           "correct": false
         }
       ]
@@ -103,15 +103,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "obelisk",
-          "correct": false
-        },
-        {
           "value": "temple",
           "correct": true
         },
         {
-          "value": "fortress",
+          "value": "arch",
+          "correct": false
+        },
+        {
+          "value": "church",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
+          "value": "igreja",
+          "correct": false
+        },
+        {
+          "value": "fortaleza",
+          "correct": false
+        },
+        {
           "value": "castelo",
           "correct": true
-        },
-        {
-          "value": "aqueduto",
-          "correct": false
-        },
-        {
-          "value": "arena",
-          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "windmills",
-          "correct": false
+          "value": "castle",
+          "correct": true
         },
         {
           "value": "temple",
           "correct": false
         },
         {
-          "value": "castle",
-          "correct": true
+          "value": "arch",
+          "correct": false
         }
       ]
     },
@@ -160,11 +160,11 @@
       "lang": null,
       "options": [
         {
-          "value": "arco",
+          "value": "aqueduto",
           "correct": false
         },
         {
-          "value": "pirâmides",
+          "value": "moinhos de vento",
           "correct": false
         },
         {
@@ -179,7 +179,7 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "castle",
+          "value": "obelisk",
           "correct": false
         },
         {
@@ -187,7 +187,7 @@
           "correct": true
         },
         {
-          "value": "church",
+          "value": "castle",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "fortaleza",
-          "correct": false
-        },
-        {
-          "value": "arco",
+          "value": "castelo",
           "correct": false
         },
         {
           "value": "aqueduto",
           "correct": true
+        },
+        {
+          "value": "pirâmides",
+          "correct": false
         }
       ]
     },
@@ -217,15 +217,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "windmills",
-          "correct": false
-        },
-        {
           "value": "aqueduct",
           "correct": true
         },
         {
           "value": "arch",
+          "correct": false
+        },
+        {
+          "value": "windmills",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "arena",
-          "correct": false
-        },
-        {
-          "value": "pirâmides",
+          "value": "igreja",
           "correct": false
         },
         {
           "value": "obelisco",
           "correct": true
+        },
+        {
+          "value": "moinhos de vento",
+          "correct": false
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "church",
+          "value": "obelisk",
+          "correct": true
+        },
+        {
+          "value": "windmills",
           "correct": false
         },
         {
           "value": "pyramids",
           "correct": false
-        },
-        {
-          "value": "obelisk",
-          "correct": true
         }
       ]
     },
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "fortaleza",
+          "value": "aqueduto",
+          "correct": false
+        },
+        {
+          "value": "obelisco",
           "correct": false
         },
         {
           "value": "arco",
           "correct": true
-        },
-        {
-          "value": "moinhos de vento",
-          "correct": false
         }
       ]
     },
@@ -301,7 +301,7 @@
           "correct": false
         },
         {
-          "value": "windmills",
+          "value": "temple",
           "correct": false
         }
       ]
@@ -312,7 +312,7 @@
       "lang": null,
       "options": [
         {
-          "value": "templo",
+          "value": "igreja",
           "correct": false
         },
         {
@@ -320,7 +320,7 @@
           "correct": true
         },
         {
-          "value": "castelo",
+          "value": "fortaleza",
           "correct": false
         }
       ]
@@ -335,12 +335,12 @@
           "correct": false
         },
         {
-          "value": "windmills",
-          "correct": true
-        },
-        {
           "value": "temple",
           "correct": false
+        },
+        {
+          "value": "windmills",
+          "correct": true
         }
       ]
     },
@@ -354,7 +354,7 @@
           "correct": true
         },
         {
-          "value": "castelo",
+          "value": "arena",
           "correct": false
         },
         {
@@ -369,16 +369,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "fortress",
+          "value": "aqueduct",
+          "correct": false
+        },
+        {
+          "value": "pyramids",
           "correct": false
         },
         {
           "value": "church",
           "correct": true
-        },
-        {
-          "value": "arena",
-          "correct": false
         }
       ]
     }

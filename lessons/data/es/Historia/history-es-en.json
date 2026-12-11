@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4724703993915_add8d6",
+  "id": "lesson_7874648074903_395079",
   "title": "History 🇬🇧",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "crown",
+          "value": "shield",
+          "correct": false
+        },
+        {
+          "value": "bow",
           "correct": false
         },
         {
           "value": "spear",
           "correct": true
-        },
-        {
-          "value": "helmet",
-          "correct": false
         }
       ]
     },
@@ -27,15 +27,15 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "casco",
-          "correct": false
-        },
-        {
           "value": "lanza",
           "correct": true
         },
         {
-          "value": "espada",
+          "value": "escudo",
+          "correct": false
+        },
+        {
+          "value": "casco",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "spear",
-          "correct": false
-        },
-        {
-          "value": "bow",
+          "value": "castle",
           "correct": false
         },
         {
           "value": "sword",
           "correct": true
+        },
+        {
+          "value": "spear",
+          "correct": false
         }
       ]
     },
@@ -65,16 +65,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "casco",
-          "correct": false
-        },
-        {
-          "value": "lanza",
-          "correct": false
-        },
-        {
           "value": "espada",
           "correct": true
+        },
+        {
+          "value": "arco",
+          "correct": false
+        },
+        {
+          "value": "barco de vela",
+          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "sailing ship",
+          "value": "spear",
+          "correct": false
+        },
+        {
+          "value": "candle",
           "correct": false
         },
         {
           "value": "shield",
           "correct": true
-        },
-        {
-          "value": "crown",
-          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "barco de vela",
-          "correct": false
-        },
-        {
-          "value": "casco",
+          "value": "castillo",
           "correct": false
         },
         {
           "value": "escudo",
           "correct": true
+        },
+        {
+          "value": "vela",
+          "correct": false
         }
       ]
     },
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
-          "value": "sailing ship",
-          "correct": false
-        },
-        {
           "value": "helmet",
           "correct": true
         },
         {
-          "value": "bow",
+          "value": "sailing ship",
+          "correct": false
+        },
+        {
+          "value": "shield",
           "correct": false
         }
       ]
@@ -141,11 +141,11 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "barco de vela",
+          "value": "pergamino",
           "correct": false
         },
         {
-          "value": "vela",
+          "value": "corona",
           "correct": false
         },
         {
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
-          "value": "candle",
-          "correct": false
-        },
-        {
           "value": "bow",
           "correct": true
         },
         {
-          "value": "sailing ship",
+          "value": "candle",
+          "correct": false
+        },
+        {
+          "value": "spear",
           "correct": false
         }
       ]
@@ -179,15 +179,15 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "escudo",
-          "correct": false
-        },
-        {
           "value": "arco",
           "correct": true
         },
         {
-          "value": "pergamino",
+          "value": "vela",
+          "correct": false
+        },
+        {
+          "value": "barco de vela",
           "correct": false
         }
       ]
@@ -202,11 +202,11 @@
           "correct": true
         },
         {
-          "value": "spear",
+          "value": "shield",
           "correct": false
         },
         {
-          "value": "castle",
+          "value": "sword",
           "correct": false
         }
       ]
@@ -217,11 +217,11 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "casco",
+          "value": "barco de vela",
           "correct": false
         },
         {
-          "value": "escudo",
+          "value": "lanza",
           "correct": false
         },
         {
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
-          "value": "scroll",
-          "correct": false
-        },
-        {
           "value": "sailing ship",
           "correct": true
         },
         {
-          "value": "bow",
+          "value": "spear",
+          "correct": false
+        },
+        {
+          "value": "candle",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "espada",
+          "correct": false
+        },
+        {
+          "value": "lanza",
+          "correct": false
+        },
+        {
           "value": "barco de vela",
           "correct": true
-        },
-        {
-          "value": "arco",
-          "correct": false
-        },
-        {
-          "value": "vela",
-          "correct": false
         }
       ]
     },
@@ -278,11 +278,11 @@
           "correct": true
         },
         {
-          "value": "helmet",
+          "value": "shield",
           "correct": false
         },
         {
-          "value": "candle",
+          "value": "helmet",
           "correct": false
         }
       ]
@@ -297,11 +297,11 @@
           "correct": true
         },
         {
-          "value": "lanza",
+          "value": "barco de vela",
           "correct": false
         },
         {
-          "value": "pergamino",
+          "value": "casco",
           "correct": false
         }
       ]
@@ -312,11 +312,11 @@
       "lang": null,
       "options": [
         {
-          "value": "scroll",
+          "value": "shield",
           "correct": false
         },
         {
-          "value": "sword",
+          "value": "crown",
           "correct": false
         },
         {
@@ -331,16 +331,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "pergamino",
-          "correct": false
-        },
-        {
-          "value": "barco de vela",
-          "correct": false
-        },
-        {
           "value": "vela",
           "correct": true
+        },
+        {
+          "value": "arco",
+          "correct": false
+        },
+        {
+          "value": "espada",
+          "correct": false
         }
       ]
     },
@@ -350,12 +350,12 @@
       "lang": null,
       "options": [
         {
-          "value": "sailing ship",
-          "correct": false
-        },
-        {
           "value": "scroll",
           "correct": true
+        },
+        {
+          "value": "spear",
+          "correct": false
         },
         {
           "value": "bow",
@@ -369,7 +369,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "vela",
+          "value": "espada",
           "correct": false
         },
         {

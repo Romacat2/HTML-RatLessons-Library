@@ -1,5 +1,5 @@
 {
-  "id": "lesson_8623252283755_4d2256",
+  "id": "lesson_7592021671522_b911ba",
   "title": "History 🇬🇧",
   "exercises": [
     {
@@ -12,11 +12,11 @@
           "correct": true
         },
         {
-          "value": "crown",
+          "value": "helmet",
           "correct": false
         },
         {
-          "value": "helmet",
+          "value": "bow",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "bougie",
-          "correct": false
-        },
-        {
-          "value": "couronne",
-          "correct": false
-        },
-        {
           "value": "lance",
           "correct": true
+        },
+        {
+          "value": "casque",
+          "correct": false
+        },
+        {
+          "value": "épée",
+          "correct": false
         }
       ]
     },
@@ -46,7 +46,7 @@
       "lang": null,
       "options": [
         {
-          "value": "shield",
+          "value": "spear",
           "correct": false
         },
         {
@@ -54,7 +54,7 @@
           "correct": true
         },
         {
-          "value": "bow",
+          "value": "sailing ship",
           "correct": false
         }
       ]
@@ -65,11 +65,11 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "voilier",
+          "value": "parchemin",
           "correct": false
         },
         {
-          "value": "parchemin",
+          "value": "lance",
           "correct": false
         },
         {
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
+          "value": "spear",
+          "correct": false
+        },
+        {
           "value": "shield",
           "correct": true
         },
         {
-          "value": "helmet",
-          "correct": false
-        },
-        {
-          "value": "sailing ship",
+          "value": "castle",
           "correct": false
         }
       ]
@@ -103,7 +103,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "château",
+          "value": "parchemin",
           "correct": false
         },
         {
@@ -111,7 +111,7 @@
           "correct": true
         },
         {
-          "value": "lance",
+          "value": "bougie",
           "correct": false
         }
       ]
@@ -122,7 +122,7 @@
       "lang": null,
       "options": [
         {
-          "value": "crown",
+          "value": "bow",
           "correct": false
         },
         {
@@ -130,7 +130,7 @@
           "correct": true
         },
         {
-          "value": "bow",
+          "value": "scroll",
           "correct": false
         }
       ]
@@ -141,7 +141,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "château",
+          "value": "épée",
           "correct": false
         },
         {
@@ -149,7 +149,7 @@
           "correct": true
         },
         {
-          "value": "parchemin",
+          "value": "lance",
           "correct": false
         }
       ]
@@ -160,11 +160,11 @@
       "lang": null,
       "options": [
         {
-          "value": "scroll",
+          "value": "castle",
           "correct": false
         },
         {
-          "value": "spear",
+          "value": "candle",
           "correct": false
         },
         {
@@ -183,11 +183,11 @@
           "correct": true
         },
         {
-          "value": "voilier",
+          "value": "casque",
           "correct": false
         },
         {
-          "value": "bouclier",
+          "value": "parchemin",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "castle",
-          "correct": false
-        },
-        {
-          "value": "helmet",
+          "value": "shield",
           "correct": false
         },
         {
           "value": "crown",
           "correct": true
+        },
+        {
+          "value": "scroll",
+          "correct": false
         }
       ]
     },
@@ -217,15 +217,15 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "lance",
-          "correct": false
-        },
-        {
           "value": "couronne",
           "correct": true
         },
         {
-          "value": "voilier",
+          "value": "arc",
+          "correct": false
+        },
+        {
+          "value": "casque",
           "correct": false
         }
       ]
@@ -240,11 +240,11 @@
           "correct": true
         },
         {
-          "value": "scroll",
+          "value": "shield",
           "correct": false
         },
         {
-          "value": "candle",
+          "value": "bow",
           "correct": false
         }
       ]
@@ -255,11 +255,11 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "bouclier",
+          "value": "arc",
           "correct": false
         },
         {
-          "value": "parchemin",
+          "value": "casque",
           "correct": false
         },
         {
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "candle",
-          "correct": false
-        },
-        {
-          "value": "scroll",
-          "correct": false
-        },
-        {
           "value": "castle",
           "correct": true
+        },
+        {
+          "value": "sword",
+          "correct": false
+        },
+        {
+          "value": "sailing ship",
+          "correct": false
         }
       ]
     },
@@ -293,16 +293,16 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "casque",
+          "correct": false
+        },
+        {
           "value": "bouclier",
           "correct": false
         },
         {
           "value": "château",
           "correct": true
-        },
-        {
-          "value": "couronne",
-          "correct": false
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "sailing ship",
-          "correct": false
+          "value": "candle",
+          "correct": true
         },
         {
           "value": "shield",
           "correct": false
         },
         {
-          "value": "candle",
-          "correct": true
+          "value": "bow",
+          "correct": false
         }
       ]
     },
@@ -331,15 +331,15 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "casque",
-          "correct": false
-        },
-        {
           "value": "bougie",
           "correct": true
         },
         {
           "value": "arc",
+          "correct": false
+        },
+        {
+          "value": "château",
           "correct": false
         }
       ]
@@ -354,12 +354,12 @@
           "correct": false
         },
         {
-          "value": "sword",
-          "correct": false
-        },
-        {
           "value": "scroll",
           "correct": true
+        },
+        {
+          "value": "shield",
+          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "voilier",
-          "correct": false
-        },
-        {
-          "value": "casque",
-          "correct": false
-        },
-        {
           "value": "parchemin",
           "correct": true
+        },
+        {
+          "value": "arc",
+          "correct": false
+        },
+        {
+          "value": "lance",
+          "correct": false
         }
       ]
     }

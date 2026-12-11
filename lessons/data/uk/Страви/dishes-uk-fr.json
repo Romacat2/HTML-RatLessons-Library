@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4961374211365_a4232f",
+  "id": "lesson_4811437156202_990bfa",
   "title": "Plats 🇫🇷",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "pommes de terre sautées",
+          "value": "pizza",
+          "correct": true
+        },
+        {
+          "value": "omelette",
           "correct": false
         },
         {
           "value": "salade",
           "correct": false
-        },
-        {
-          "value": "pizza",
-          "correct": true
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "піца",
-          "correct": true
-        },
-        {
-          "value": "салат",
+          "value": "смажена картопля",
           "correct": false
         },
         {
           "value": "паста",
           "correct": false
+        },
+        {
+          "value": "піца",
+          "correct": true
         }
       ]
     },
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "pâtes",
+          "value": "sushi",
+          "correct": false
+        },
+        {
+          "value": "pizza",
           "correct": false
         },
         {
           "value": "soupe",
           "correct": true
-        },
-        {
-          "value": "salade",
-          "correct": false
         }
       ]
     },
@@ -69,12 +69,12 @@
           "correct": false
         },
         {
-          "value": "суші",
-          "correct": false
-        },
-        {
           "value": "суп",
           "correct": true
+        },
+        {
+          "value": "суші",
+          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "soupe",
+          "value": "sushi",
+          "correct": false
+        },
+        {
+          "value": "pizza",
           "correct": false
         },
         {
           "value": "sandwich",
           "correct": true
-        },
-        {
-          "value": "sushi",
-          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "смажена картопля",
+          "value": "суп",
+          "correct": false
+        },
+        {
+          "value": "паста",
           "correct": false
         },
         {
           "value": "бутерброд",
           "correct": true
-        },
-        {
-          "value": "суші",
-          "correct": false
         }
       ]
     },
@@ -141,11 +141,11 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "суп",
+          "value": "суші",
           "correct": false
         },
         {
-          "value": "смажена картопля",
+          "value": "гамбургер",
           "correct": false
         },
         {
@@ -164,11 +164,11 @@
           "correct": true
         },
         {
-          "value": "burger",
+          "value": "sushi",
           "correct": false
         },
         {
-          "value": "sandwich",
+          "value": "salade",
           "correct": false
         }
       ]
@@ -179,16 +179,16 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "салат",
+          "correct": false
+        },
+        {
+          "value": "бутерброд",
+          "correct": false
+        },
+        {
           "value": "паста",
           "correct": true
-        },
-        {
-          "value": "гамбургер",
-          "correct": false
-        },
-        {
-          "value": "млинці",
-          "correct": false
         }
       ]
     },
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
-          "value": "sandwich",
-          "correct": false
-        },
-        {
           "value": "crêpes",
           "correct": true
         },
         {
-          "value": "soupe",
+          "value": "pizza",
+          "correct": false
+        },
+        {
+          "value": "sushi",
           "correct": false
         }
       ]
@@ -221,11 +221,11 @@
           "correct": true
         },
         {
-          "value": "суші",
+          "value": "салат",
           "correct": false
         },
         {
-          "value": "паста",
+          "value": "піца",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "crêpes",
+          "value": "burger",
+          "correct": false
+        },
+        {
+          "value": "pâtes",
           "correct": false
         },
         {
           "value": "omelette",
           "correct": true
-        },
-        {
-          "value": "pâtes",
-          "correct": false
         }
       ]
     },
@@ -255,15 +255,15 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "суші",
+          "correct": false
+        },
+        {
           "value": "омлет",
           "correct": true
         },
         {
-          "value": "бутерброд",
-          "correct": false
-        },
-        {
-          "value": "млинці",
+          "value": "паста",
           "correct": false
         }
       ]
@@ -274,11 +274,11 @@
       "lang": null,
       "options": [
         {
-          "value": "pizza",
+          "value": "pommes de terre sautées",
           "correct": false
         },
         {
-          "value": "burger",
+          "value": "omelette",
           "correct": false
         },
         {
@@ -293,11 +293,11 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "піца",
+          "value": "паста",
           "correct": false
         },
         {
-          "value": "суп",
+          "value": "бутерброд",
           "correct": false
         },
         {
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "burger",
-          "correct": true
-        },
-        {
-          "value": "pizza",
-          "correct": false
-        },
-        {
           "value": "salade",
           "correct": false
+        },
+        {
+          "value": "soupe",
+          "correct": false
+        },
+        {
+          "value": "burger",
+          "correct": true
         }
       ]
     },
@@ -331,7 +331,7 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "суп",
+          "value": "паста",
           "correct": false
         },
         {
@@ -350,15 +350,15 @@
       "lang": null,
       "options": [
         {
+          "value": "burger",
+          "correct": false
+        },
+        {
           "value": "pommes de terre sautées",
           "correct": true
         },
         {
           "value": "sandwich",
-          "correct": false
-        },
-        {
-          "value": "salade",
           "correct": false
         }
       ]
@@ -369,16 +369,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "салат",
-          "correct": false
-        },
-        {
-          "value": "млинці",
+          "value": "паста",
           "correct": false
         },
         {
           "value": "смажена картопля",
           "correct": true
+        },
+        {
+          "value": "омлет",
+          "correct": false
         }
       ]
     }

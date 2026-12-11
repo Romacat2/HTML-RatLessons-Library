@@ -1,5 +1,5 @@
 {
-  "id": "lesson_9033564987027_dd60e7",
+  "id": "lesson_7429084887852_41184b",
   "title": "Trasporti 🇮🇹",
   "exercises": [
     {
@@ -12,11 +12,11 @@
           "correct": true
         },
         {
-          "value": "autobus",
+          "value": "elicottero",
           "correct": false
         },
         {
-          "value": "bicicletta",
+          "value": "camion",
           "correct": false
         }
       ]
@@ -27,15 +27,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "bicycle",
-          "correct": false
-        },
-        {
           "value": "car",
           "correct": true
         },
         {
-          "value": "tram",
+          "value": "helicopter",
+          "correct": false
+        },
+        {
+          "value": "ship",
           "correct": false
         }
       ]
@@ -46,11 +46,11 @@
       "lang": null,
       "options": [
         {
-          "value": "elicottero",
+          "value": "treno",
           "correct": false
         },
         {
-          "value": "motocicletta",
+          "value": "tram",
           "correct": false
         },
         {
@@ -65,11 +65,11 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "helicopter",
+          "value": "airplane",
           "correct": false
         },
         {
-          "value": "truck",
+          "value": "tram",
           "correct": false
         },
         {
@@ -84,7 +84,7 @@
       "lang": null,
       "options": [
         {
-          "value": "camion",
+          "value": "elicottero",
           "correct": false
         },
         {
@@ -92,7 +92,7 @@
           "correct": true
         },
         {
-          "value": "elicottero",
+          "value": "motocicletta",
           "correct": false
         }
       ]
@@ -103,16 +103,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "motorcycle",
-          "correct": false
-        },
-        {
-          "value": "ship",
-          "correct": false
-        },
-        {
           "value": "train",
           "correct": true
+        },
+        {
+          "value": "bus",
+          "correct": false
+        },
+        {
+          "value": "tram",
+          "correct": false
         }
       ]
     },
@@ -122,7 +122,7 @@
       "lang": null,
       "options": [
         {
-          "value": "elicottero",
+          "value": "nave",
           "correct": false
         },
         {
@@ -130,7 +130,7 @@
           "correct": true
         },
         {
-          "value": "motocicletta",
+          "value": "autobus",
           "correct": false
         }
       ]
@@ -141,12 +141,12 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "tram",
-          "correct": false
-        },
-        {
           "value": "airplane",
           "correct": true
+        },
+        {
+          "value": "car",
+          "correct": false
         },
         {
           "value": "helicopter",
@@ -164,11 +164,11 @@
           "correct": true
         },
         {
-          "value": "motocicletta",
+          "value": "autobus",
           "correct": false
         },
         {
-          "value": "bicicletta",
+          "value": "aereo",
           "correct": false
         }
       ]
@@ -179,15 +179,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "helicopter",
-          "correct": false
-        },
-        {
           "value": "ship",
           "correct": true
         },
         {
-          "value": "motorcycle",
+          "value": "bus",
+          "correct": false
+        },
+        {
+          "value": "truck",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "autobus",
-          "correct": false
-        },
-        {
-          "value": "camion",
+          "value": "nave",
           "correct": false
         },
         {
           "value": "bicicletta",
           "correct": true
+        },
+        {
+          "value": "autobus",
+          "correct": false
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "car",
+          "correct": false
+        },
+        {
+          "value": "truck",
+          "correct": false
+        },
+        {
           "value": "bicycle",
           "correct": true
-        },
-        {
-          "value": "bus",
-          "correct": false
-        },
-        {
-          "value": "motorcycle",
-          "correct": false
         }
       ]
     },
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "elicottero",
-          "correct": false
-        },
-        {
           "value": "bicicletta",
           "correct": false
         },
         {
           "value": "motocicletta",
           "correct": true
+        },
+        {
+          "value": "nave",
+          "correct": false
         }
       ]
     },
@@ -255,15 +255,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "tram",
-          "correct": false
-        },
-        {
           "value": "motorcycle",
           "correct": true
         },
         {
-          "value": "car",
+          "value": "bus",
+          "correct": false
+        },
+        {
+          "value": "helicopter",
           "correct": false
         }
       ]
@@ -274,11 +274,11 @@
       "lang": null,
       "options": [
         {
-          "value": "autobus",
+          "value": "nave",
           "correct": false
         },
         {
-          "value": "automobile",
+          "value": "autobus",
           "correct": false
         },
         {
@@ -297,11 +297,11 @@
           "correct": true
         },
         {
-          "value": "train",
+          "value": "helicopter",
           "correct": false
         },
         {
-          "value": "ship",
+          "value": "tram",
           "correct": false
         }
       ]
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
+          "value": "aereo",
+          "correct": false
+        },
+        {
+          "value": "camion",
+          "correct": false
+        },
+        {
           "value": "elicottero",
           "correct": true
-        },
-        {
-          "value": "autobus",
-          "correct": false
-        },
-        {
-          "value": "automobile",
-          "correct": false
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "car",
-          "correct": false
-        },
-        {
-          "value": "bicycle",
+          "value": "train",
           "correct": false
         },
         {
           "value": "helicopter",
           "correct": true
+        },
+        {
+          "value": "ship",
+          "correct": false
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
+          "value": "camion",
+          "correct": false
+        },
+        {
+          "value": "bicicletta",
+          "correct": false
+        },
+        {
           "value": "tram",
           "correct": true
-        },
-        {
-          "value": "elicottero",
-          "correct": false
-        },
-        {
-          "value": "aereo",
-          "correct": false
         }
       ]
     },
@@ -369,15 +369,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "airplane",
-          "correct": false
-        },
-        {
           "value": "tram",
           "correct": true
         },
         {
-          "value": "motorcycle",
+          "value": "airplane",
+          "correct": false
+        },
+        {
+          "value": "train",
           "correct": false
         }
       ]

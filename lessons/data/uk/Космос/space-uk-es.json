@@ -1,5 +1,5 @@
 {
-  "id": "lesson_7664821749281_554aec",
+  "id": "lesson_2594367507095_a48da0",
   "title": "Espacio 🇪🇸",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "satélite",
-          "correct": false
-        },
-        {
           "value": "telescopio",
           "correct": false
         },
         {
           "value": "cohete",
           "correct": true
+        },
+        {
+          "value": "luna",
+          "correct": false
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "сонце",
+          "value": "астронавт",
+          "correct": false
+        },
+        {
+          "value": "планета",
           "correct": false
         },
         {
           "value": "ракета",
           "correct": true
-        },
-        {
-          "value": "телескоп",
-          "correct": false
         }
       ]
     },
@@ -50,12 +50,12 @@
           "correct": false
         },
         {
-          "value": "estrellas",
-          "correct": false
-        },
-        {
           "value": "planeta",
           "correct": true
+        },
+        {
+          "value": "cohete",
+          "correct": false
         }
       ]
     },
@@ -65,15 +65,15 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "планета",
-          "correct": true
-        },
-        {
           "value": "ракета",
           "correct": false
         },
         {
-          "value": "сонце",
+          "value": "планета",
+          "correct": true
+        },
+        {
+          "value": "астронавт",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "astronauta",
-          "correct": false
-        },
-        {
           "value": "cohete",
           "correct": false
         },
         {
           "value": "estrellas",
           "correct": true
+        },
+        {
+          "value": "luna",
+          "correct": false
         }
       ]
     },
@@ -107,11 +107,11 @@
           "correct": true
         },
         {
-          "value": "ракета",
+          "value": "супутник",
           "correct": false
         },
         {
-          "value": "місяць",
+          "value": "ракета",
           "correct": false
         }
       ]
@@ -126,11 +126,11 @@
           "correct": true
         },
         {
-          "value": "planeta",
+          "value": "galaxia",
           "correct": false
         },
         {
-          "value": "satélite",
+          "value": "telescopio",
           "correct": false
         }
       ]
@@ -141,49 +141,11 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "сонце",
-          "correct": false
-        },
-        {
-          "value": "планета",
+          "value": "супутник",
           "correct": false
         },
         {
           "value": "місяць",
-          "correct": true
-        }
-      ]
-    },
-    {
-      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg/1280px-The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg?utm_source=uk.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-      "audio": false,
-      "lang": null,
-      "options": [
-        {
-          "value": "telescopio",
-          "correct": false
-        },
-        {
-          "value": "sol",
-          "correct": true
-        },
-        {
-          "value": "galaxia",
-          "correct": false
-        }
-      ]
-    },
-    {
-      "question": "sol",
-      "audio": true,
-      "lang": "es-es",
-      "options": [
-        {
-          "value": "місяць",
-          "correct": false
-        },
-        {
-          "value": "сонце",
           "correct": true
         },
         {
@@ -193,12 +155,50 @@
       ]
     },
     {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg/1280px-The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg?utm_source=uk.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "planeta",
+          "correct": false
+        },
+        {
+          "value": "satélite",
+          "correct": false
+        },
+        {
+          "value": "sol",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "sol",
+      "audio": true,
+      "lang": "es-es",
+      "options": [
+        {
+          "value": "астронавт",
+          "correct": false
+        },
+        {
+          "value": "супутник",
+          "correct": false
+        },
+        {
+          "value": "сонце",
+          "correct": true
+        }
+      ]
+    },
+    {
       "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bruce_McCandless_II_during_EVA_in_1984.jpg/960px-Bruce_McCandless_II_during_EVA_in_1984.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "audio": false,
       "lang": null,
       "options": [
         {
-          "value": "galaxia",
+          "value": "telescopio",
           "correct": false
         },
         {
@@ -217,16 +217,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "супутник",
-          "correct": false
-        },
-        {
-          "value": "телескоп",
+          "value": "комета",
           "correct": false
         },
         {
           "value": "астронавт",
           "correct": true
+        },
+        {
+          "value": "телескоп",
+          "correct": false
         }
       ]
     },
@@ -240,11 +240,11 @@
           "correct": true
         },
         {
-          "value": "telescopio",
+          "value": "cometa",
           "correct": false
         },
         {
-          "value": "luna",
+          "value": "astronauta",
           "correct": false
         }
       ]
@@ -255,7 +255,7 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "місяць",
+          "value": "планета",
           "correct": false
         },
         {
@@ -263,7 +263,7 @@
           "correct": true
         },
         {
-          "value": "ракета",
+          "value": "астронавт",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
+          "value": "luna",
+          "correct": false
+        },
+        {
+          "value": "satélite",
+          "correct": false
+        },
+        {
           "value": "cometa",
           "correct": true
-        },
-        {
-          "value": "sol",
-          "correct": false
-        },
-        {
-          "value": "astronauta",
-          "correct": false
         }
       ]
     },
@@ -293,7 +293,7 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "місяць",
+          "value": "супутник",
           "correct": false
         },
         {
@@ -301,7 +301,7 @@
           "correct": true
         },
         {
-          "value": "галактика",
+          "value": "місяць",
           "correct": false
         }
       ]
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "astronauta",
-          "correct": false
+          "value": "telescopio",
+          "correct": true
         },
         {
           "value": "estrellas",
           "correct": false
         },
         {
-          "value": "telescopio",
-          "correct": true
+          "value": "satélite",
+          "correct": false
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "астронавт",
-          "correct": false
-        },
-        {
           "value": "місяць",
           "correct": false
         },
         {
           "value": "телескоп",
           "correct": true
+        },
+        {
+          "value": "сонце",
+          "correct": false
         }
       ]
     },
@@ -350,11 +350,11 @@
       "lang": null,
       "options": [
         {
-          "value": "telescopio",
+          "value": "sol",
           "correct": false
         },
         {
-          "value": "cometa",
+          "value": "astronauta",
           "correct": false
         },
         {
@@ -369,16 +369,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "місяць",
-          "correct": false
-        },
-        {
-          "value": "телескоп",
-          "correct": false
-        },
-        {
           "value": "галактика",
           "correct": true
+        },
+        {
+          "value": "сонце",
+          "correct": false
+        },
+        {
+          "value": "комета",
+          "correct": false
         }
       ]
     }

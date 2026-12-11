@@ -1,5 +1,5 @@
 {
-  "id": "lesson_5195582666773_0f010d",
+  "id": "lesson_4912393645422_8353db",
   "title": "Ciudad 🇪🇸",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
-          "value": "parada de autobús",
-          "correct": false
-        },
-        {
           "value": "puente",
           "correct": true
         },
         {
-          "value": "semáforo",
+          "value": "plaza",
+          "correct": false
+        },
+        {
+          "value": "paso de peatones",
           "correct": false
         }
       ]
@@ -27,7 +27,7 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "автобусна зупинка",
+          "value": "світлофор",
           "correct": false
         },
         {
@@ -35,7 +35,7 @@
           "correct": true
         },
         {
-          "value": "вулиця",
+          "value": "парк",
           "correct": false
         }
       ]
@@ -46,7 +46,7 @@
       "lang": null,
       "options": [
         {
-          "value": "parque",
+          "value": "paso de peatones",
           "correct": false
         },
         {
@@ -65,16 +65,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "автобусна зупинка",
-          "correct": false
-        },
-        {
           "value": "пішохідний перехід",
           "correct": false
         },
         {
           "value": "вулиця",
           "correct": true
+        },
+        {
+          "value": "парк",
+          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "parada de autobús",
+          "value": "banco",
+          "correct": false
+        },
+        {
+          "value": "fuente",
           "correct": false
         },
         {
           "value": "semáforo",
           "correct": true
-        },
-        {
-          "value": "calle",
-          "correct": false
         }
       ]
     },
@@ -103,15 +103,15 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "міст",
-          "correct": false
-        },
-        {
           "value": "світлофор",
           "correct": true
         },
         {
           "value": "площа",
+          "correct": false
+        },
+        {
+          "value": "міст",
           "correct": false
         }
       ]
@@ -122,7 +122,7 @@
       "lang": null,
       "options": [
         {
-          "value": "plaza",
+          "value": "parada de autobús",
           "correct": false
         },
         {
@@ -130,7 +130,7 @@
           "correct": true
         },
         {
-          "value": "parque",
+          "value": "acera",
           "correct": false
         }
       ]
@@ -141,7 +141,7 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "фонтан",
+          "value": "світлофор",
           "correct": false
         },
         {
@@ -164,11 +164,11 @@
           "correct": true
         },
         {
-          "value": "fuente",
+          "value": "calle",
           "correct": false
         },
         {
-          "value": "paso de peatones",
+          "value": "semáforo",
           "correct": false
         }
       ]
@@ -179,16 +179,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "лавка",
-          "correct": false
-        },
-        {
-          "value": "вулиця",
-          "correct": false
-        },
-        {
           "value": "парк",
           "correct": true
+        },
+        {
+          "value": "площа",
+          "correct": false
+        },
+        {
+          "value": "лавка",
+          "correct": false
         }
       ]
     },
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
-          "value": "parada de autobús",
-          "correct": false
-        },
-        {
           "value": "fuente",
           "correct": true
         },
         {
-          "value": "banco",
+          "value": "calle",
+          "correct": false
+        },
+        {
+          "value": "paso de peatones",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "es-es",
       "options": [
         {
+          "value": "вулиця",
+          "correct": false
+        },
+        {
+          "value": "тротуар",
+          "correct": false
+        },
+        {
           "value": "фонтан",
           "correct": true
-        },
-        {
-          "value": "площа",
-          "correct": false
-        },
-        {
-          "value": "парк",
-          "correct": false
         }
       ]
     },
@@ -236,7 +236,7 @@
       "lang": null,
       "options": [
         {
-          "value": "fuente",
+          "value": "parada de autobús",
           "correct": false
         },
         {
@@ -244,7 +244,7 @@
           "correct": true
         },
         {
-          "value": "parada de autobús",
+          "value": "fuente",
           "correct": false
         }
       ]
@@ -259,12 +259,12 @@
           "correct": false
         },
         {
-          "value": "пішохідний перехід",
-          "correct": true
-        },
-        {
           "value": "тротуар",
           "correct": false
+        },
+        {
+          "value": "пішохідний перехід",
+          "correct": true
         }
       ]
     },
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "puente",
+          "value": "fuente",
+          "correct": false
+        },
+        {
+          "value": "parada de autobús",
           "correct": false
         },
         {
           "value": "acera",
           "correct": true
-        },
-        {
-          "value": "semáforo",
-          "correct": false
         }
       ]
     },
@@ -293,15 +293,15 @@
       "lang": "es-es",
       "options": [
         {
+          "value": "площа",
+          "correct": false
+        },
+        {
           "value": "тротуар",
           "correct": true
         },
         {
-          "value": "міст",
-          "correct": false
-        },
-        {
-          "value": "площа",
+          "value": "фонтан",
           "correct": false
         }
       ]
@@ -312,7 +312,7 @@
       "lang": null,
       "options": [
         {
-          "value": "acera",
+          "value": "parada de autobús",
           "correct": false
         },
         {
@@ -320,7 +320,7 @@
           "correct": true
         },
         {
-          "value": "parque",
+          "value": "puente",
           "correct": false
         }
       ]
@@ -331,15 +331,15 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "автобусна зупинка",
-          "correct": false
-        },
-        {
           "value": "площа",
           "correct": true
         },
         {
-          "value": "світлофор",
+          "value": "автобусна зупинка",
+          "correct": false
+        },
+        {
+          "value": "парк",
           "correct": false
         }
       ]
@@ -350,15 +350,15 @@
       "lang": null,
       "options": [
         {
-          "value": "parada de autobús",
-          "correct": true
-        },
-        {
           "value": "plaza",
           "correct": false
         },
         {
-          "value": "semáforo",
+          "value": "parada de autobús",
+          "correct": true
+        },
+        {
+          "value": "paso de peatones",
           "correct": false
         }
       ]
@@ -369,7 +369,7 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "пішохідний перехід",
+          "value": "міст",
           "correct": false
         },
         {
@@ -377,7 +377,7 @@
           "correct": true
         },
         {
-          "value": "світлофор",
+          "value": "тротуар",
           "correct": false
         }
       ]

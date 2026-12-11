@@ -1,5 +1,5 @@
 {
-  "id": "lesson_2047917635506_689119",
+  "id": "lesson_2790571900512_a4e34e",
   "title": "City 🇬🇧",
   "exercises": [
     {
@@ -8,11 +8,11 @@
       "lang": null,
       "options": [
         {
-          "value": "bus stop",
+          "value": "park",
           "correct": false
         },
         {
-          "value": "sidewalk",
+          "value": "crosswalk",
           "correct": false
         },
         {
@@ -27,16 +27,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "площа",
-          "correct": false
-        },
-        {
-          "value": "автобусна зупинка",
+          "value": "парк",
           "correct": false
         },
         {
           "value": "міст",
           "correct": true
+        },
+        {
+          "value": "тротуар",
+          "correct": false
         }
       ]
     },
@@ -54,7 +54,7 @@
           "correct": false
         },
         {
-          "value": "sidewalk",
+          "value": "bus stop",
           "correct": false
         }
       ]
@@ -65,16 +65,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "тротуар",
-          "correct": false
-        },
-        {
-          "value": "площа",
-          "correct": false
-        },
-        {
           "value": "вулиця",
           "correct": true
+        },
+        {
+          "value": "фонтан",
+          "correct": false
+        },
+        {
+          "value": "міст",
+          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "sidewalk",
-          "correct": false
+          "value": "traffic light",
+          "correct": true
         },
         {
           "value": "fountain",
           "correct": false
         },
         {
-          "value": "traffic light",
-          "correct": true
+          "value": "crosswalk",
+          "correct": false
         }
       ]
     },
@@ -103,15 +103,15 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "тротуар",
+          "correct": false
+        },
+        {
           "value": "світлофор",
           "correct": true
         },
         {
-          "value": "фонтан",
-          "correct": false
-        },
-        {
-          "value": "автобусна зупинка",
+          "value": "пішохідний перехід",
           "correct": false
         }
       ]
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
-          "value": "traffic light",
-          "correct": false
-        },
-        {
           "value": "bench",
           "correct": true
         },
         {
-          "value": "park",
+          "value": "sidewalk",
+          "correct": false
+        },
+        {
+          "value": "fountain",
           "correct": false
         }
       ]
@@ -141,15 +141,15 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "вулиця",
-          "correct": false
-        },
-        {
           "value": "лавка",
           "correct": true
         },
         {
-          "value": "площа",
+          "value": "парк",
+          "correct": false
+        },
+        {
+          "value": "пішохідний перехід",
           "correct": false
         }
       ]
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
-          "value": "bridge",
-          "correct": false
-        },
-        {
           "value": "park",
           "correct": true
         },
         {
           "value": "square",
+          "correct": false
+        },
+        {
+          "value": "bridge",
           "correct": false
         }
       ]
@@ -179,16 +179,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "тротуар",
+          "value": "світлофор",
+          "correct": false
+        },
+        {
+          "value": "автобусна зупинка",
           "correct": false
         },
         {
           "value": "парк",
           "correct": true
-        },
-        {
-          "value": "площа",
-          "correct": false
         }
       ]
     },
@@ -198,12 +198,12 @@
       "lang": null,
       "options": [
         {
-          "value": "fountain",
-          "correct": true
+          "value": "traffic light",
+          "correct": false
         },
         {
-          "value": "crosswalk",
-          "correct": false
+          "value": "fountain",
+          "correct": true
         },
         {
           "value": "street",
@@ -217,7 +217,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "пішохідний перехід",
+          "value": "площа",
           "correct": false
         },
         {
@@ -225,7 +225,7 @@
           "correct": true
         },
         {
-          "value": "площа",
+          "value": "парк",
           "correct": false
         }
       ]
@@ -236,11 +236,11 @@
       "lang": null,
       "options": [
         {
-          "value": "bridge",
+          "value": "sidewalk",
           "correct": false
         },
         {
-          "value": "bench",
+          "value": "street",
           "correct": false
         },
         {
@@ -255,15 +255,15 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "міст",
+          "correct": false
+        },
+        {
           "value": "пішохідний перехід",
           "correct": true
         },
         {
-          "value": "тротуар",
-          "correct": false
-        },
-        {
-          "value": "автобусна зупинка",
+          "value": "світлофор",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
+          "value": "fountain",
+          "correct": false
+        },
+        {
+          "value": "traffic light",
+          "correct": false
+        },
+        {
           "value": "sidewalk",
           "correct": true
-        },
-        {
-          "value": "bench",
-          "correct": false
-        },
-        {
-          "value": "bridge",
-          "correct": false
         }
       ]
     },
@@ -293,12 +293,12 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "тротуар",
-          "correct": true
+          "value": "площа",
+          "correct": false
         },
         {
-          "value": "пішохідний перехід",
-          "correct": false
+          "value": "тротуар",
+          "correct": true
         },
         {
           "value": "лавка",
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
+          "value": "park",
+          "correct": false
+        },
+        {
           "value": "square",
           "correct": true
         },
         {
-          "value": "street",
-          "correct": false
-        },
-        {
-          "value": "bus stop",
+          "value": "bench",
           "correct": false
         }
       ]
@@ -335,11 +335,11 @@
           "correct": true
         },
         {
-          "value": "пішохідний перехід",
+          "value": "тротуар",
           "correct": false
         },
         {
-          "value": "автобусна зупинка",
+          "value": "лавка",
           "correct": false
         }
       ]
@@ -350,15 +350,15 @@
       "lang": null,
       "options": [
         {
+          "value": "traffic light",
+          "correct": false
+        },
+        {
           "value": "bus stop",
           "correct": true
         },
         {
-          "value": "fountain",
-          "correct": false
-        },
-        {
-          "value": "bridge",
+          "value": "street",
           "correct": false
         }
       ]
@@ -369,16 +369,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "вулиця",
-          "correct": false
-        },
-        {
-          "value": "фонтан",
-          "correct": false
-        },
-        {
           "value": "автобусна зупинка",
           "correct": true
+        },
+        {
+          "value": "лавка",
+          "correct": false
+        },
+        {
+          "value": "міст",
+          "correct": false
         }
       ]
     }

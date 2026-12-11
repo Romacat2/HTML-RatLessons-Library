@@ -1,5 +1,5 @@
 {
-  "id": "lesson_9637902902604_07eb9a",
+  "id": "lesson_3012249243390_aa390d",
   "title": "Essen 🇩🇪",
   "exercises": [
     {
@@ -8,11 +8,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Salz",
+          "value": "Zucker",
           "correct": false
         },
         {
-          "value": "Milch",
+          "value": "Ei",
           "correct": false
         },
         {
@@ -27,16 +27,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "ковбаса",
-          "correct": true
+          "value": "борошно",
+          "correct": false
         },
         {
           "value": "сир",
           "correct": false
         },
         {
-          "value": "цукор",
-          "correct": false
+          "value": "ковбаса",
+          "correct": true
         }
       ]
     },
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Salz",
-          "correct": false
-        },
-        {
-          "value": "Brot",
+          "value": "Zucker",
           "correct": false
         },
         {
           "value": "Milch",
           "correct": true
+        },
+        {
+          "value": "Ei",
+          "correct": false
         }
       ]
     },
@@ -69,11 +69,11 @@
           "correct": true
         },
         {
-          "value": "масло",
+          "value": "яйце",
           "correct": false
         },
         {
-          "value": "ковбаса",
+          "value": "борошно",
           "correct": false
         }
       ]
@@ -84,7 +84,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Zucker",
+          "value": "Honig",
           "correct": false
         },
         {
@@ -92,7 +92,7 @@
           "correct": true
         },
         {
-          "value": "Honig",
+          "value": "Wurst",
           "correct": false
         }
       ]
@@ -103,15 +103,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "сир",
+          "correct": false
+        },
+        {
           "value": "хліб",
           "correct": true
         },
         {
-          "value": "сіль",
-          "correct": false
-        },
-        {
-          "value": "масло",
+          "value": "ковбаса",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Zucker",
-          "correct": false
-        },
-        {
-          "value": "Ei",
-          "correct": false
-        },
-        {
           "value": "Käse",
           "correct": true
+        },
+        {
+          "value": "Honig",
+          "correct": false
+        },
+        {
+          "value": "Brot",
+          "correct": false
         }
       ]
     },
@@ -141,12 +141,12 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "сир",
-          "correct": true
-        },
-        {
           "value": "ковбаса",
           "correct": false
+        },
+        {
+          "value": "сир",
+          "correct": true
         },
         {
           "value": "яйце",
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Käse",
-          "correct": false
-        },
-        {
           "value": "Butter",
           "correct": true
         },
         {
-          "value": "Ei",
+          "value": "Milch",
+          "correct": false
+        },
+        {
+          "value": "Mehl",
           "correct": false
         }
       ]
@@ -179,16 +179,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "масло",
-          "correct": true
+          "value": "сіль",
+          "correct": false
         },
         {
           "value": "ковбаса",
           "correct": false
         },
         {
-          "value": "цукор",
-          "correct": false
+          "value": "масло",
+          "correct": true
         }
       ]
     },
@@ -198,7 +198,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Käse",
+          "value": "Butter",
           "correct": false
         },
         {
@@ -225,7 +225,7 @@
           "correct": false
         },
         {
-          "value": "цукор",
+          "value": "сіль",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Butter",
+          "value": "Milch",
+          "correct": false
+        },
+        {
+          "value": "Käse",
           "correct": false
         },
         {
           "value": "Honig",
           "correct": true
-        },
-        {
-          "value": "Mehl",
-          "correct": false
         }
       ]
     },
@@ -255,7 +255,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "яйце",
+          "value": "сир",
           "correct": false
         },
         {
@@ -282,7 +282,7 @@
           "correct": true
         },
         {
-          "value": "Mehl",
+          "value": "Milch",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "цукор",
-          "correct": true
-        },
-        {
-          "value": "борошно",
+          "value": "сіль",
           "correct": false
         },
         {
           "value": "яйце",
           "correct": false
+        },
+        {
+          "value": "цукор",
+          "correct": true
         }
       ]
     },
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Butter",
+          "correct": false
+        },
+        {
           "value": "Salz",
           "correct": true
         },
         {
           "value": "Milch",
-          "correct": false
-        },
-        {
-          "value": "Ei",
           "correct": false
         }
       ]
@@ -331,11 +331,11 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "молоко",
+          "value": "мед",
           "correct": false
         },
         {
-          "value": "цукор",
+          "value": "яйце",
           "correct": false
         },
         {
@@ -354,12 +354,12 @@
           "correct": false
         },
         {
-          "value": "Mehl",
-          "correct": true
-        },
-        {
           "value": "Käse",
           "correct": false
+        },
+        {
+          "value": "Mehl",
+          "correct": true
         }
       ]
     },
@@ -369,15 +369,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "яйце",
-          "correct": false
-        },
-        {
           "value": "борошно",
           "correct": true
         },
         {
-          "value": "масло",
+          "value": "молоко",
+          "correct": false
+        },
+        {
+          "value": "сир",
           "correct": false
         }
       ]

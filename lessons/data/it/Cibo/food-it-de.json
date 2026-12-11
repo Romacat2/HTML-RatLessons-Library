@@ -1,0 +1,387 @@
+{
+  "id": "lesson_4584263011904_7c9a08",
+  "title": "Essen 🇩🇪",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Wiener_Wuerstchen_%28fcm%29.jpg/960px-Wiener_Wuerstchen_%28fcm%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Ei",
+          "correct": false
+        },
+        {
+          "value": "Mehl",
+          "correct": false
+        },
+        {
+          "value": "Wurst",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Wurst",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "burro",
+          "correct": false
+        },
+        {
+          "value": "salsiccia",
+          "correct": true
+        },
+        {
+          "value": "farina",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Glass_of_Milk_%2833657535532%29.jpg/960px-Glass_of_Milk_%2833657535532%29.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Käse",
+          "correct": false
+        },
+        {
+          "value": "Milch",
+          "correct": true
+        },
+        {
+          "value": "Mehl",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Milch",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "latte",
+          "correct": true
+        },
+        {
+          "value": "uovo",
+          "correct": false
+        },
+        {
+          "value": "zucchero",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Assorted_bread.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Ei",
+          "correct": false
+        },
+        {
+          "value": "Honig",
+          "correct": false
+        },
+        {
+          "value": "Brot",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Brot",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "salsiccia",
+          "correct": false
+        },
+        {
+          "value": "pane",
+          "correct": true
+        },
+        {
+          "value": "formaggio",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Emmentaler.jpg/500px-Emmentaler.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Käse",
+          "correct": true
+        },
+        {
+          "value": "Mehl",
+          "correct": false
+        },
+        {
+          "value": "Butter",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Käse",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "formaggio",
+          "correct": true
+        },
+        {
+          "value": "latte",
+          "correct": false
+        },
+        {
+          "value": "burro",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Maslo_002.jpg/500px-Maslo_002.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Butter",
+          "correct": true
+        },
+        {
+          "value": "Käse",
+          "correct": false
+        },
+        {
+          "value": "Brot",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Butter",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "salsiccia",
+          "correct": false
+        },
+        {
+          "value": "burro",
+          "correct": true
+        },
+        {
+          "value": "miele",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Eggs-5486.JPG/500px-Eggs-5486.JPG?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Wurst",
+          "correct": false
+        },
+        {
+          "value": "Ei",
+          "correct": true
+        },
+        {
+          "value": "Mehl",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Ei",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "formaggio",
+          "correct": false
+        },
+        {
+          "value": "uovo",
+          "correct": true
+        },
+        {
+          "value": "miele",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/MielCristalizada.jpg/500px-MielCristalizada.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Honig",
+          "correct": true
+        },
+        {
+          "value": "Zucker",
+          "correct": false
+        },
+        {
+          "value": "Butter",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Honig",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "miele",
+          "correct": true
+        },
+        {
+          "value": "formaggio",
+          "correct": false
+        },
+        {
+          "value": "burro",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sugar-01.jpg/960px-Sugar-01.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Ei",
+          "correct": false
+        },
+        {
+          "value": "Zucker",
+          "correct": true
+        },
+        {
+          "value": "Honig",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Zucker",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "miele",
+          "correct": false
+        },
+        {
+          "value": "sale",
+          "correct": false
+        },
+        {
+          "value": "zucchero",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Salt_-_grinding_1.jpg/960px-Salt_-_grinding_1.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Wurst",
+          "correct": false
+        },
+        {
+          "value": "Salz",
+          "correct": true
+        },
+        {
+          "value": "Zucker",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Salz",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "sale",
+          "correct": true
+        },
+        {
+          "value": "uovo",
+          "correct": false
+        },
+        {
+          "value": "miele",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/All-Purpose_Flour_%284107895947%29.jpg/1280px-All-Purpose_Flour_%284107895947%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Mehl",
+          "correct": true
+        },
+        {
+          "value": "Salz",
+          "correct": false
+        },
+        {
+          "value": "Wurst",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Mehl",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "farina",
+          "correct": true
+        },
+        {
+          "value": "sale",
+          "correct": false
+        },
+        {
+          "value": "formaggio",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "lessons"
+}

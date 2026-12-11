@@ -1,5 +1,5 @@
 {
-  "id": "lesson_1395250285321_5c02eb",
+  "id": "lesson_2170067647589_6db52a",
   "title": "Obst und Gemüse 🇩🇪",
   "exercises": [
     {
@@ -12,11 +12,11 @@
           "correct": true
         },
         {
-          "value": "Aubergine",
+          "value": "Spargel",
           "correct": false
         },
         {
-          "value": "Kiwi",
+          "value": "Granatapfel",
           "correct": false
         }
       ]
@@ -27,7 +27,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "баклажан",
+          "value": "гарбуз",
           "correct": false
         },
         {
@@ -35,7 +35,7 @@
           "correct": true
         },
         {
-          "value": "гарбуз",
+          "value": "цвітна капуста",
           "correct": false
         }
       ]
@@ -46,7 +46,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Kiwi",
+          "value": "Kürbis",
           "correct": false
         },
         {
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Avocado",
-          "correct": false
-        },
-        {
-          "value": "Papaya",
-          "correct": false
-        },
-        {
           "value": "Artischocke",
           "correct": true
+        },
+        {
+          "value": "Granatapfel",
+          "correct": false
+        },
+        {
+          "value": "Avocado",
+          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "гранат",
-          "correct": false
-        },
-        {
-          "value": "спаржа",
+          "value": "авокадо",
           "correct": false
         },
         {
           "value": "артишок",
           "correct": true
+        },
+        {
+          "value": "гранат",
+          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Granatapfel",
+          "value": "Avocado",
+          "correct": false
+        },
+        {
+          "value": "Artischocke",
           "correct": false
         },
         {
           "value": "Kürbis",
           "correct": true
-        },
-        {
-          "value": "Brokkoli",
-          "correct": false
         }
       ]
     },
@@ -141,15 +141,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "артишок",
-          "correct": false
-        },
-        {
           "value": "гарбуз",
           "correct": true
         },
         {
-          "value": "авокадо",
+          "value": "артишок",
+          "correct": false
+        },
+        {
+          "value": "баклажан",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Aubergine",
-          "correct": true
-        },
-        {
-          "value": "Kiwi",
+          "value": "Papaya",
           "correct": false
         },
         {
           "value": "Kürbis",
           "correct": false
+        },
+        {
+          "value": "Aubergine",
+          "correct": true
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "папая",
+          "value": "ківі",
+          "correct": false
+        },
+        {
+          "value": "гранат",
           "correct": false
         },
         {
           "value": "баклажан",
           "correct": true
-        },
-        {
-          "value": "ківі",
-          "correct": false
         }
       ]
     },
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Aubergine",
-          "correct": false
-        },
-        {
           "value": "Papaya",
           "correct": true
         },
         {
-          "value": "Avocado",
+          "value": "Blumenkohl",
+          "correct": false
+        },
+        {
+          "value": "Spargel",
           "correct": false
         }
       ]
@@ -217,11 +217,11 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "спаржа",
+          "value": "гарбуз",
           "correct": false
         },
         {
-          "value": "артишок",
+          "value": "авокадо",
           "correct": false
         },
         {
@@ -236,11 +236,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Artischocke",
+          "value": "Brokkoli",
           "correct": false
         },
         {
-          "value": "Papaya",
+          "value": "Blumenkohl",
           "correct": false
         },
         {
@@ -255,16 +255,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "ківі",
+          "value": "броколі",
+          "correct": false
+        },
+        {
+          "value": "цвітна капуста",
           "correct": false
         },
         {
           "value": "гранат",
           "correct": true
-        },
-        {
-          "value": "папая",
-          "correct": false
         }
       ]
     },
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Spargel",
+          "correct": false
+        },
+        {
           "value": "Kiwi",
           "correct": true
         },
         {
-          "value": "Papaya",
-          "correct": false
-        },
-        {
-          "value": "Aubergine",
+          "value": "Blumenkohl",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "гранат",
-          "correct": false
-        },
-        {
-          "value": "гарбуз",
-          "correct": false
-        },
-        {
           "value": "ківі",
           "correct": true
+        },
+        {
+          "value": "броколі",
+          "correct": false
+        },
+        {
+          "value": "авокадо",
+          "correct": false
         }
       ]
     },
@@ -312,11 +312,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Kürbis",
+          "value": "Aubergine",
           "correct": false
         },
         {
-          "value": "Brokkoli",
+          "value": "Blumenkohl",
           "correct": false
         },
         {
@@ -331,15 +331,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "баклажан",
-          "correct": false
-        },
-        {
           "value": "спаржа",
           "correct": true
         },
         {
-          "value": "папая",
+          "value": "ківі",
+          "correct": false
+        },
+        {
+          "value": "гарбуз",
           "correct": false
         }
       ]
@@ -350,15 +350,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Avocado",
-          "correct": false
-        },
-        {
           "value": "Blumenkohl",
           "correct": true
         },
         {
-          "value": "Granatapfel",
+          "value": "Kiwi",
+          "correct": false
+        },
+        {
+          "value": "Artischocke",
           "correct": false
         }
       ]
@@ -369,16 +369,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "авокадо",
+          "correct": false
+        },
+        {
           "value": "гарбуз",
           "correct": false
         },
         {
           "value": "цвітна капуста",
           "correct": true
-        },
-        {
-          "value": "папая",
-          "correct": false
         }
       ]
     }

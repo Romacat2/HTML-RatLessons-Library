@@ -1,5 +1,5 @@
 {
-  "id": "lesson_7791738118595_e848a0",
+  "id": "lesson_7902054567609_50d08b",
   "title": "Casa 🇮🇹",
   "exercises": [
     {
@@ -8,7 +8,7 @@
       "lang": null,
       "options": [
         {
-          "value": "scale",
+          "value": "tetto",
           "correct": false
         },
         {
@@ -16,7 +16,7 @@
           "correct": true
         },
         {
-          "value": "tetto",
+          "value": "pavimento",
           "correct": false
         }
       ]
@@ -27,15 +27,15 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "roof",
+          "correct": false
+        },
+        {
           "value": "house",
           "correct": true
         },
         {
-          "value": "window",
-          "correct": false
-        },
-        {
-          "value": "fence",
+          "value": "floor",
           "correct": false
         }
       ]
@@ -46,11 +46,11 @@
       "lang": null,
       "options": [
         {
-          "value": "porta",
+          "value": "camino",
           "correct": false
         },
         {
-          "value": "pavimento",
+          "value": "muro",
           "correct": false
         },
         {
@@ -69,11 +69,11 @@
           "correct": true
         },
         {
-          "value": "wall",
+          "value": "door",
           "correct": false
         },
         {
-          "value": "fence",
+          "value": "wall",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "casa",
-          "correct": false
-        },
-        {
-          "value": "muro",
+          "value": "porta",
           "correct": false
         },
         {
           "value": "finestra",
           "correct": true
+        },
+        {
+          "value": "tegola",
+          "correct": false
         }
       ]
     },
@@ -103,11 +103,11 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "stairs",
+          "value": "floor",
           "correct": false
         },
         {
-          "value": "wall",
+          "value": "door",
           "correct": false
         },
         {
@@ -122,12 +122,12 @@
       "lang": null,
       "options": [
         {
-          "value": "recinzione",
-          "correct": false
-        },
-        {
           "value": "porta",
           "correct": true
+        },
+        {
+          "value": "finestra",
+          "correct": false
         },
         {
           "value": "pavimento",
@@ -141,15 +141,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "floor",
-          "correct": false
-        },
-        {
           "value": "door",
           "correct": true
         },
         {
-          "value": "window",
+          "value": "floor",
+          "correct": false
+        },
+        {
+          "value": "chimney",
           "correct": false
         }
       ]
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
-          "value": "casa",
-          "correct": false
-        },
-        {
           "value": "muro",
           "correct": true
         },
         {
-          "value": "pavimento",
+          "value": "porta",
+          "correct": false
+        },
+        {
+          "value": "tegola",
           "correct": false
         }
       ]
@@ -179,16 +179,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "window",
-          "correct": false
-        },
-        {
-          "value": "floor",
+          "value": "roof tile",
           "correct": false
         },
         {
           "value": "wall",
           "correct": true
+        },
+        {
+          "value": "chimney",
+          "correct": false
         }
       ]
     },
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "pavimento",
-          "correct": true
+          "value": "casa",
+          "correct": false
         },
         {
           "value": "camino",
           "correct": false
         },
         {
-          "value": "casa",
-          "correct": false
+          "value": "pavimento",
+          "correct": true
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "floor",
+          "correct": true
+        },
+        {
           "value": "roof tile",
           "correct": false
         },
         {
-          "value": "window",
+          "value": "wall",
           "correct": false
-        },
-        {
-          "value": "floor",
-          "correct": true
         }
       ]
     },
@@ -236,12 +236,12 @@
       "lang": null,
       "options": [
         {
-          "value": "casa",
-          "correct": false
-        },
-        {
           "value": "scale",
           "correct": true
+        },
+        {
+          "value": "casa",
+          "correct": false
         },
         {
           "value": "tetto",
@@ -255,16 +255,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "chimney",
-          "correct": false
-        },
-        {
-          "value": "house",
+          "value": "fence",
           "correct": false
         },
         {
           "value": "stairs",
           "correct": true
+        },
+        {
+          "value": "wall",
+          "correct": false
         }
       ]
     },
@@ -278,11 +278,11 @@
           "correct": true
         },
         {
-          "value": "casa",
+          "value": "tetto",
           "correct": false
         },
         {
-          "value": "recinzione",
+          "value": "tegola",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "roof",
+          "correct": false
+        },
+        {
+          "value": "window",
+          "correct": false
+        },
+        {
           "value": "chimney",
           "correct": true
-        },
-        {
-          "value": "fence",
-          "correct": false
-        },
-        {
-          "value": "roof tile",
-          "correct": false
         }
       ]
     },
@@ -312,7 +312,7 @@
       "lang": null,
       "options": [
         {
-          "value": "muro",
+          "value": "tetto",
           "correct": false
         },
         {
@@ -320,7 +320,7 @@
           "correct": true
         },
         {
-          "value": "porta",
+          "value": "camino",
           "correct": false
         }
       ]
@@ -335,12 +335,12 @@
           "correct": false
         },
         {
-          "value": "fence",
-          "correct": true
+          "value": "roof",
+          "correct": false
         },
         {
-          "value": "chimney",
-          "correct": false
+          "value": "fence",
+          "correct": true
         }
       ]
     },
@@ -350,11 +350,11 @@
       "lang": null,
       "options": [
         {
-          "value": "muro",
+          "value": "recinzione",
           "correct": false
         },
         {
-          "value": "finestra",
+          "value": "pavimento",
           "correct": false
         },
         {
@@ -369,15 +369,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "house",
-          "correct": false
-        },
-        {
           "value": "roof tile",
           "correct": true
         },
         {
-          "value": "window",
+          "value": "fence",
+          "correct": false
+        },
+        {
+          "value": "door",
           "correct": false
         }
       ]

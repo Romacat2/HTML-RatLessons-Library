@@ -1,5 +1,5 @@
 {
-  "id": "lesson_1576839343790_eafdb3",
+  "id": "lesson_6048263941614_3af741",
   "title": "Zwierzęta (średni poziom) 🇵🇱",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "jeleń",
+          "value": "niedźwiedź",
+          "correct": false
+        },
+        {
+          "value": "żyrafa",
           "correct": false
         },
         {
           "value": "delfin",
           "correct": true
-        },
-        {
-          "value": "lew",
-          "correct": false
         }
       ]
     },
@@ -31,7 +31,7 @@
           "correct": false
         },
         {
-          "value": "deer",
+          "value": "zebra",
           "correct": false
         },
         {
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "lis",
-          "correct": false
-        },
-        {
-          "value": "delfin",
+          "value": "tygrys",
           "correct": false
         },
         {
           "value": "słoń",
           "correct": true
+        },
+        {
+          "value": "zebra",
+          "correct": false
         }
       ]
     },
@@ -65,16 +65,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "fox",
-          "correct": false
-        },
-        {
-          "value": "wolf",
+          "value": "dolphin",
           "correct": false
         },
         {
           "value": "elephant",
           "correct": true
+        },
+        {
+          "value": "lion",
+          "correct": false
         }
       ]
     },
@@ -84,7 +84,7 @@
       "lang": null,
       "options": [
         {
-          "value": "delfin",
+          "value": "jeleń",
           "correct": false
         },
         {
@@ -92,7 +92,7 @@
           "correct": true
         },
         {
-          "value": "żyrafa",
+          "value": "delfin",
           "correct": false
         }
       ]
@@ -103,12 +103,12 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "lion",
-          "correct": true
+          "value": "zebra",
+          "correct": false
         },
         {
-          "value": "tiger",
-          "correct": false
+          "value": "lion",
+          "correct": true
         },
         {
           "value": "deer",
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
+          "value": "wilk",
+          "correct": false
+        },
+        {
+          "value": "żyrafa",
+          "correct": false
+        },
+        {
           "value": "tygrys",
           "correct": true
-        },
-        {
-          "value": "słoń",
-          "correct": false
-        },
-        {
-          "value": "zebra",
-          "correct": false
         }
       ]
     },
@@ -141,7 +141,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "lion",
+          "value": "bear",
           "correct": false
         },
         {
@@ -149,7 +149,7 @@
           "correct": true
         },
         {
-          "value": "wolf",
+          "value": "lion",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "jeleń",
+          "value": "lew",
+          "correct": false
+        },
+        {
+          "value": "tygrys",
           "correct": false
         },
         {
           "value": "niedźwiedź",
           "correct": true
-        },
-        {
-          "value": "wilk",
-          "correct": false
         }
       ]
     },
@@ -179,12 +179,12 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "bear",
-          "correct": true
+          "value": "tiger",
+          "correct": false
         },
         {
-          "value": "zebra",
-          "correct": false
+          "value": "bear",
+          "correct": true
         },
         {
           "value": "wolf",
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
+          "value": "lew",
+          "correct": false
+        },
+        {
           "value": "wilk",
           "correct": true
         },
         {
-          "value": "tygrys",
-          "correct": false
-        },
-        {
-          "value": "delfin",
+          "value": "lis",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "wolf",
-          "correct": true
-        },
-        {
           "value": "deer",
           "correct": false
         },
         {
-          "value": "elephant",
+          "value": "lion",
           "correct": false
+        },
+        {
+          "value": "wolf",
+          "correct": true
         }
       ]
     },
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
+          "value": "wilk",
+          "correct": false
+        },
+        {
           "value": "lis",
           "correct": true
         },
         {
-          "value": "niedźwiedź",
-          "correct": false
-        },
-        {
-          "value": "jeleń",
+          "value": "tygrys",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "bear",
+          "value": "zebra",
+          "correct": false
+        },
+        {
+          "value": "lion",
           "correct": false
         },
         {
           "value": "fox",
           "correct": true
-        },
-        {
-          "value": "lion",
-          "correct": false
         }
       ]
     },
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "jeleń",
-          "correct": true
-        },
-        {
           "value": "lis",
           "correct": false
         },
         {
-          "value": "tygrys",
+          "value": "jeleń",
+          "correct": true
+        },
+        {
+          "value": "słoń",
           "correct": false
         }
       ]
@@ -293,7 +293,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "bear",
+          "value": "dolphin",
           "correct": false
         },
         {
@@ -301,7 +301,7 @@
           "correct": true
         },
         {
-          "value": "wolf",
+          "value": "tiger",
           "correct": false
         }
       ]
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "wilk",
+          "value": "żyrafa",
+          "correct": true
+        },
+        {
+          "value": "lew",
           "correct": false
         },
         {
           "value": "delfin",
           "correct": false
-        },
-        {
-          "value": "żyrafa",
-          "correct": true
         }
       ]
     },
@@ -331,11 +331,11 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "fox",
+          "value": "lion",
           "correct": false
         },
         {
-          "value": "lion",
+          "value": "dolphin",
           "correct": false
         },
         {
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "tygrys",
-          "correct": false
-        },
-        {
-          "value": "lis",
-          "correct": false
-        },
-        {
           "value": "zebra",
           "correct": true
+        },
+        {
+          "value": "słoń",
+          "correct": false
+        },
+        {
+          "value": "lew",
+          "correct": false
         }
       ]
     },
@@ -369,15 +369,15 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "tiger",
-          "correct": false
-        },
-        {
           "value": "zebra",
           "correct": true
         },
         {
-          "value": "fox",
+          "value": "bear",
+          "correct": false
+        },
+        {
+          "value": "lion",
           "correct": false
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "id": "lesson_5511126176601_1e0be5",
+  "id": "lesson_6145887064678_5096a3",
   "title": "Cuisine 🇫🇷",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
-          "value": "cuisinière",
-          "correct": false
-        },
-        {
           "value": "assiette",
           "correct": true
         },
         {
           "value": "marmite",
+          "correct": false
+        },
+        {
+          "value": "réfrigérateur",
           "correct": false
         }
       ]
@@ -27,7 +27,7 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "сковорідка",
+          "value": "каструля",
           "correct": false
         },
         {
@@ -35,7 +35,7 @@
           "correct": true
         },
         {
-          "value": "ніж",
+          "value": "холодильник",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "cuisinière",
-          "correct": false
-        },
-        {
           "value": "couteau",
           "correct": false
         },
         {
           "value": "fourchette",
           "correct": true
+        },
+        {
+          "value": "poêle",
+          "correct": false
         }
       ]
     },
@@ -65,16 +65,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "ніж",
+          "value": "сковорідка",
+          "correct": false
+        },
+        {
+          "value": "каструля",
           "correct": false
         },
         {
           "value": "виделка",
           "correct": true
-        },
-        {
-          "value": "холодильник",
-          "correct": false
         }
       ]
     },
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
-          "value": "bouilloire",
-          "correct": false
-        },
-        {
           "value": "couteau",
           "correct": true
         },
         {
-          "value": "réfrigérateur",
+          "value": "cuillère",
+          "correct": false
+        },
+        {
+          "value": "poêle",
           "correct": false
         }
       ]
@@ -103,16 +103,16 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "ніж",
+          "correct": true
+        },
+        {
           "value": "холодильник",
           "correct": false
         },
         {
-          "value": "сковорідка",
+          "value": "плита",
           "correct": false
-        },
-        {
-          "value": "ніж",
-          "correct": true
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
+          "value": "réfrigérateur",
+          "correct": false
+        },
+        {
+          "value": "fourchette",
+          "correct": false
+        },
+        {
           "value": "cuillère",
           "correct": true
-        },
-        {
-          "value": "bouilloire",
-          "correct": false
-        },
-        {
-          "value": "marmite",
-          "correct": false
         }
       ]
     },
@@ -141,7 +141,7 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "чашка",
+          "value": "сковорідка",
           "correct": false
         },
         {
@@ -149,7 +149,7 @@
           "correct": true
         },
         {
-          "value": "виделка",
+          "value": "ніж",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
+          "value": "réfrigérateur",
+          "correct": false
+        },
+        {
+          "value": "assiette",
+          "correct": false
+        },
+        {
           "value": "marmite",
           "correct": true
-        },
-        {
-          "value": "couteau",
-          "correct": false
-        },
-        {
-          "value": "bouilloire",
-          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "чашка",
-          "correct": false
-        },
-        {
-          "value": "холодильник",
+          "value": "ложка",
           "correct": false
         },
         {
           "value": "каструля",
           "correct": true
+        },
+        {
+          "value": "сковорідка",
+          "correct": false
         }
       ]
     },
@@ -198,7 +198,7 @@
       "lang": null,
       "options": [
         {
-          "value": "réfrigérateur",
+          "value": "cuisinière",
           "correct": false
         },
         {
@@ -206,7 +206,7 @@
           "correct": true
         },
         {
-          "value": "marmite",
+          "value": "couteau",
           "correct": false
         }
       ]
@@ -221,11 +221,11 @@
           "correct": true
         },
         {
-          "value": "ложка",
+          "value": "холодильник",
           "correct": false
         },
         {
-          "value": "ніж",
+          "value": "виделка",
           "correct": false
         }
       ]
@@ -240,11 +240,11 @@
           "correct": true
         },
         {
-          "value": "cuillère",
+          "value": "fourchette",
           "correct": false
         },
         {
-          "value": "fourchette",
+          "value": "bouilloire",
           "correct": false
         }
       ]
@@ -255,11 +255,11 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "виделка",
+          "value": "сковорідка",
           "correct": false
         },
         {
-          "value": "чашка",
+          "value": "каструля",
           "correct": false
         },
         {
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
+          "value": "couteau",
+          "correct": false
+        },
+        {
+          "value": "assiette",
+          "correct": false
+        },
+        {
           "value": "réfrigérateur",
           "correct": true
-        },
-        {
-          "value": "fourchette",
-          "correct": false
-        },
-        {
-          "value": "cuillère",
-          "correct": false
         }
       ]
     },
@@ -293,16 +293,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "каструля",
-          "correct": false
-        },
-        {
-          "value": "сковорідка",
+          "value": "чайник",
           "correct": false
         },
         {
           "value": "холодильник",
           "correct": true
+        },
+        {
+          "value": "плита",
+          "correct": false
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
+          "value": "tasse",
+          "correct": true
+        },
+        {
           "value": "réfrigérateur",
           "correct": false
         },
         {
-          "value": "poêle",
+          "value": "marmite",
           "correct": false
-        },
-        {
-          "value": "tasse",
-          "correct": true
         }
       ]
     },
@@ -335,11 +335,11 @@
           "correct": true
         },
         {
-          "value": "плита",
+          "value": "ніж",
           "correct": false
         },
         {
-          "value": "виделка",
+          "value": "каструля",
           "correct": false
         }
       ]
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "marmite",
-          "correct": false
-        },
-        {
-          "value": "cuillère",
+          "value": "couteau",
           "correct": false
         },
         {
           "value": "bouilloire",
           "correct": true
+        },
+        {
+          "value": "cuisinière",
+          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "ложка",
+          "value": "сковорідка",
+          "correct": false
+        },
+        {
+          "value": "плита",
           "correct": false
         },
         {
           "value": "чайник",
           "correct": true
-        },
-        {
-          "value": "тарілка",
-          "correct": false
         }
       ]
     }

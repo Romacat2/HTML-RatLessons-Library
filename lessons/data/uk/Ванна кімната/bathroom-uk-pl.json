@@ -1,5 +1,5 @@
 {
-  "id": "lesson_3343722871251_fb3b0a",
+  "id": "lesson_6911474292725_8c137f",
   "title": "Łazienka 🇵🇱",
   "exercises": [
     {
@@ -12,11 +12,11 @@
           "correct": true
         },
         {
-          "value": "szampon",
+          "value": "toaleta",
           "correct": false
         },
         {
-          "value": "szczoteczka do zębów",
+          "value": "szampon",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "зубна щітка",
+          "correct": false
+        },
+        {
           "value": "унітаз",
           "correct": false
         },
         {
           "value": "туалетний папір",
           "correct": true
-        },
-        {
-          "value": "зубна щітка",
-          "correct": false
         }
       ]
     },
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
+          "value": "toaleta",
+          "correct": false
+        },
+        {
+          "value": "mydło",
+          "correct": false
+        },
+        {
           "value": "ręcznik",
           "correct": true
-        },
-        {
-          "value": "wanna",
-          "correct": false
-        },
-        {
-          "value": "prysznic",
-          "correct": false
         }
       ]
     },
@@ -65,11 +65,11 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "туалетний папір",
+          "value": "раковина",
           "correct": false
         },
         {
-          "value": "гребінець",
+          "value": "мило",
           "correct": false
         },
         {
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
+          "value": "ręcznik",
+          "correct": false
+        },
+        {
+          "value": "szczoteczka do zębów",
+          "correct": false
+        },
+        {
           "value": "mydło",
           "correct": true
-        },
-        {
-          "value": "wanna",
-          "correct": false
-        },
-        {
-          "value": "szampon",
-          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "унітаз",
-          "correct": false
-        },
-        {
           "value": "туалетний папір",
           "correct": false
         },
         {
           "value": "мило",
           "correct": true
+        },
+        {
+          "value": "унітаз",
+          "correct": false
         }
       ]
     },
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
-          "value": "grzebień",
-          "correct": false
-        },
-        {
           "value": "szczoteczka do zębów",
           "correct": true
         },
         {
-          "value": "mydło",
+          "value": "prysznic",
+          "correct": false
+        },
+        {
+          "value": "papier toaletowy",
           "correct": false
         }
       ]
@@ -141,7 +141,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "мило",
+          "value": "раковина",
           "correct": false
         },
         {
@@ -149,7 +149,7 @@
           "correct": true
         },
         {
-          "value": "туалетний папір",
+          "value": "шампунь",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
+          "value": "ręcznik",
+          "correct": false
+        },
+        {
+          "value": "wanna",
+          "correct": false
+        },
+        {
           "value": "umywalka",
           "correct": true
-        },
-        {
-          "value": "papier toaletowy",
-          "correct": false
-        },
-        {
-          "value": "prysznic",
-          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "зубна щітка",
-          "correct": false
-        },
-        {
-          "value": "душ",
+          "value": "туалетний папір",
           "correct": false
         },
         {
           "value": "раковина",
           "correct": true
+        },
+        {
+          "value": "ванна",
+          "correct": false
         }
       ]
     },
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "szampon",
+          "value": "papier toaletowy",
+          "correct": false
+        },
+        {
+          "value": "mydło",
           "correct": false
         },
         {
           "value": "wanna",
           "correct": true
-        },
-        {
-          "value": "toaleta",
-          "correct": false
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "ванна",
-          "correct": true
+          "value": "мило",
+          "correct": false
         },
         {
           "value": "гребінець",
           "correct": false
         },
         {
-          "value": "рушник",
-          "correct": false
+          "value": "ванна",
+          "correct": true
         }
       ]
     },
@@ -236,7 +236,7 @@
       "lang": null,
       "options": [
         {
-          "value": "toaleta",
+          "value": "umywalka",
           "correct": false
         },
         {
@@ -244,7 +244,7 @@
           "correct": true
         },
         {
-          "value": "papier toaletowy",
+          "value": "toaleta",
           "correct": false
         }
       ]
@@ -259,11 +259,11 @@
           "correct": true
         },
         {
-          "value": "мило",
+          "value": "унітаз",
           "correct": false
         },
         {
-          "value": "унітаз",
+          "value": "туалетний папір",
           "correct": false
         }
       ]
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
+          "value": "ręcznik",
+          "correct": false
+        },
+        {
           "value": "toaleta",
           "correct": true
         },
         {
-          "value": "grzebień",
-          "correct": false
-        },
-        {
-          "value": "papier toaletowy",
+          "value": "umywalka",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "раковина",
+          "value": "душ",
+          "correct": false
+        },
+        {
+          "value": "гребінець",
           "correct": false
         },
         {
           "value": "унітаз",
           "correct": true
-        },
-        {
-          "value": "зубна щітка",
-          "correct": false
         }
       ]
     },
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
-          "value": "toaleta",
-          "correct": false
-        },
-        {
           "value": "szampon",
           "correct": true
         },
         {
-          "value": "papier toaletowy",
+          "value": "szczoteczka do zębów",
+          "correct": false
+        },
+        {
+          "value": "toaleta",
           "correct": false
         }
       ]
@@ -331,7 +331,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "душ",
+          "value": "мило",
           "correct": false
         },
         {
@@ -339,7 +339,7 @@
           "correct": true
         },
         {
-          "value": "рушник",
+          "value": "гребінець",
           "correct": false
         }
       ]
@@ -350,7 +350,7 @@
       "lang": null,
       "options": [
         {
-          "value": "umywalka",
+          "value": "prysznic",
           "correct": false
         },
         {
@@ -358,7 +358,7 @@
           "correct": true
         },
         {
-          "value": "ręcznik",
+          "value": "umywalka",
           "correct": false
         }
       ]
@@ -369,16 +369,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "душ",
+          "value": "гребінець",
+          "correct": true
+        },
+        {
+          "value": "мило",
           "correct": false
         },
         {
           "value": "раковина",
           "correct": false
-        },
-        {
-          "value": "гребінець",
-          "correct": true
         }
       ]
     }

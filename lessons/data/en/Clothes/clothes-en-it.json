@@ -1,5 +1,5 @@
 {
-  "id": "lesson_6078553080533_454499",
+  "id": "lesson_8953598937649_b82340",
   "title": "Abbigliamento 🇮🇹",
   "exercises": [
     {
@@ -12,12 +12,12 @@
           "correct": false
         },
         {
-          "value": "pantaloni",
-          "correct": false
-        },
-        {
           "value": "camicia",
           "correct": true
+        },
+        {
+          "value": "sciarpa",
+          "correct": false
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "shirt",
-          "correct": true
+          "value": "jacket",
+          "correct": false
         },
         {
           "value": "scarf",
           "correct": false
         },
         {
-          "value": "jacket",
-          "correct": false
+          "value": "shirt",
+          "correct": true
         }
       ]
     },
@@ -46,7 +46,7 @@
       "lang": null,
       "options": [
         {
-          "value": "guanti",
+          "value": "scarpe",
           "correct": false
         },
         {
@@ -54,7 +54,7 @@
           "correct": true
         },
         {
-          "value": "gonna",
+          "value": "guanti",
           "correct": false
         }
       ]
@@ -65,11 +65,11 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "hat",
+          "value": "jacket",
           "correct": false
         },
         {
-          "value": "dress",
+          "value": "socks",
           "correct": false
         },
         {
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "gonna",
+          "value": "pantaloni",
+          "correct": false
+        },
+        {
+          "value": "guanti",
           "correct": false
         },
         {
           "value": "vestito",
           "correct": true
-        },
-        {
-          "value": "sciarpa",
-          "correct": false
         }
       ]
     },
@@ -107,11 +107,11 @@
           "correct": true
         },
         {
-          "value": "hat",
+          "value": "jacket",
           "correct": false
         },
         {
-          "value": "socks",
+          "value": "shoes",
           "correct": false
         }
       ]
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
+          "value": "sciarpa",
+          "correct": false
+        },
+        {
           "value": "scarpe",
           "correct": true
         },
         {
-          "value": "cappello",
-          "correct": false
-        },
-        {
-          "value": "pantaloni",
+          "value": "vestito",
           "correct": false
         }
       ]
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
-          "value": "cappello",
-          "correct": true
-        },
-        {
           "value": "vestito",
           "correct": false
         },
         {
-          "value": "gonna",
+          "value": "cappello",
+          "correct": true
+        },
+        {
+          "value": "guanti",
           "correct": false
         }
       ]
@@ -179,15 +179,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "trousers",
-          "correct": false
-        },
-        {
           "value": "hat",
           "correct": true
         },
         {
-          "value": "dress",
+          "value": "shoes",
+          "correct": false
+        },
+        {
+          "value": "socks",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "calzini",
-          "correct": false
-        },
-        {
-          "value": "cappello",
+          "value": "sciarpa",
           "correct": false
         },
         {
           "value": "giacca",
           "correct": true
+        },
+        {
+          "value": "vestito",
+          "correct": false
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "shirt",
+          "value": "gloves",
+          "correct": false
+        },
+        {
+          "value": "trousers",
           "correct": false
         },
         {
           "value": "jacket",
           "correct": true
-        },
-        {
-          "value": "scarf",
-          "correct": false
         }
       ]
     },
@@ -240,11 +240,11 @@
           "correct": true
         },
         {
-          "value": "sciarpa",
+          "value": "scarpe",
           "correct": false
         },
         {
-          "value": "scarpe",
+          "value": "vestito",
           "correct": false
         }
       ]
@@ -255,11 +255,11 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "jacket",
+          "value": "skirt",
           "correct": false
         },
         {
-          "value": "scarf",
+          "value": "jacket",
           "correct": false
         },
         {
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "gonna",
-          "correct": false
+          "value": "guanti",
+          "correct": true
         },
         {
           "value": "vestito",
           "correct": false
         },
         {
-          "value": "guanti",
-          "correct": true
+          "value": "cappello",
+          "correct": false
         }
       ]
     },
@@ -293,16 +293,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "shirt",
-          "correct": false
-        },
-        {
-          "value": "dress",
+          "value": "scarf",
           "correct": false
         },
         {
           "value": "gloves",
           "correct": true
+        },
+        {
+          "value": "hat",
+          "correct": false
         }
       ]
     },
@@ -312,11 +312,11 @@
       "lang": null,
       "options": [
         {
-          "value": "vestito",
+          "value": "cappello",
           "correct": false
         },
         {
-          "value": "guanti",
+          "value": "vestito",
           "correct": false
         },
         {
@@ -331,7 +331,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "socks",
+          "value": "skirt",
           "correct": false
         },
         {
@@ -350,11 +350,11 @@
       "lang": null,
       "options": [
         {
-          "value": "scarpe",
+          "value": "giacca",
           "correct": false
         },
         {
-          "value": "vestito",
+          "value": "pantaloni",
           "correct": false
         },
         {
@@ -369,11 +369,11 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "hat",
+          "value": "dress",
           "correct": false
         },
         {
-          "value": "trousers",
+          "value": "shirt",
           "correct": false
         },
         {

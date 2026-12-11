@@ -14,13 +14,17 @@
   1. Питає, для яких мов цей урок рідний (матриця визначає, які мови вони вчать).
   2. Питає кількість слів (за замовчуванням 10) і назву уроку кожною мовою,
      яку вчать.
-  3. Для кожного слова питає URL картинки, короткий опис фото (для
-     attribution.html), автора та ліцензію -- один раз, бо фото спільне
-     для всіх мов -- а потім переклад слова на кожній мові, яку вчать.
+  3. Для кожного слова питає URL картинки АБО емодзі (один з двох, або
+     жодного -- тоді вправа 1 використовує нерідне слово замість
+     візуального стимулу), короткий опис (для attribution.html, лише якщо
+     є картинка), автора та ліцензію (лише якщо є картинка) -- один раз,
+     бо стимул спільний для всіх мов -- а потім переклад слова на кожній
+     мові, яку вчать.
   4. Генерує JSON-файл уроку для кожної пари (рідна мова -> мова, яку
      вчать), питає, у яку папку його покласти (папка визначається рідною
      мовою учня), та оновлює manifest.json у цій папці.
-  5. Оновлює єдиний attribution.html у корені проєкту.
+  5. Оновлює єдиний attribution.html у корені проєкту (лише для слів із
+     картинкою -- емодзі та слова без стимулу атрибуції не потребують).
 
 Пакетний режим (--from-file) робить те саме, але всі дані бере з одного
 JSON-файлу замість інтерактивних питань -- зручно для переробки старих
@@ -85,16 +89,9 @@ TTS_CODES = {
 }
 
 
-# Матриця "хто кого вчить" (за замовчуванням, зашита в коді):
-#   - українська вчить усі інші мови;
-#   - англійська вчить усі, крім української;
-#   - усі інші мови вчать лише англійську.
+# Матриця "хто кого вчить": кожна мова вчить усі інші мови.
 def languages_taught_by(native: str) -> list:
-    if native == "uk":
-        return [l for l in ALL_LANGS if l != "uk"]
-    if native == "en":
-        return [l for l in ALL_LANGS if l not in ("en", "uk")]
-    return ["en"]
+    return [l for l in ALL_LANGS if l != native]
 
 
 # --------------------------------------------------------------------------
@@ -136,6 +133,11 @@ def ask(prompt: str, default: str = None) -> str:
         if answer:
             return answer
         print("  Це поле обов'язкове, спробуйте ще раз.")
+
+
+def ask_optional(prompt: str) -> str:
+    """Як ask(), але порожня відповідь -- це валідна відповідь (повертає '')."""
+    return input(f"{prompt} (Enter, щоб пропустити): ").strip()
 
 
 def ask_int(prompt: str, default: int) -> int:
@@ -207,14 +209,41 @@ def get_tts_code(lang: str) -> str:
 
 @dataclass
 class WordEntry:
-    """Одне слово уроку: фото + переклади на кожній learner-мові."""
+    """Одне слово уроку: візуальний стимул (картинка АБО емодзі АБО нічого)
+    + переклади на кожній learner-мові.
 
-    image_url: str
-    photo_description: str
-    author: str
-    license: str
+    Рівно одне з image_url / emoji заповнене, або обидва порожні -- тоді
+    вправа 1 використовує нерідне (learn_lang) слово замість стимулу, так
+    само як вправа 2, тільки без аудіо-підказки.
+
+    photo_description/author/license стосуються лише image_url і при
+    emoji/no-visual не використовуються (і не потрапляють в
+    attribution.html).
+    """
+
+    image_url: str = ""
+    emoji: str = ""
+    photo_description: str = ""
+    author: str = ""
+    license: str = ""
     # lang_code -> слово цією мовою (мовою, яку вчать)
     translations: dict = field(default_factory=dict)
+
+    @property
+    def has_image(self) -> bool:
+        return bool(self.image_url)
+
+    @property
+    def has_emoji(self) -> bool:
+        return bool(self.emoji)
+
+    @property
+    def stimulus_kind(self) -> str:
+        if self.has_image:
+            return "image"
+        if self.has_emoji:
+            return "emoji"
+        return "word"
 
 
 # --------------------------------------------------------------------------
@@ -245,7 +274,12 @@ def build_lesson_json(
             chosen = random.sample(other_indices, min(count, len(other_indices)))
             return chosen
 
-        # Вправа 1: картинка -> вибір слова мовою, яку вчать.
+        # Вправа 1: стимул -> вибір слова мовою, яку вчать.
+        #   - є картинка: question = URL картинки (як раніше), audio=False.
+        #   - немає картинки, є емодзі: question = емодзі-символ, audio=False.
+        #   - немає жодного стимулу: question = саме нерідне (learn_lang)
+        #     слово, без аудіо -- учень впізнає написане слово, а не вимову
+        #     (аудіо-варіант уже є у вправі 2).
         wrong_idx_1 = wrong_pair(2)
         options_1 = [{"value": learn_word, "correct": True}]
         for j in wrong_idx_1:
@@ -254,9 +288,16 @@ def build_lesson_json(
             )
         random.shuffle(options_1)
 
+        if word.has_image:
+            question_1 = word.image_url
+        elif word.has_emoji:
+            question_1 = word.emoji
+        else:
+            question_1 = learn_word
+
         exercises.append(
             {
-                "question": word.image_url,
+                "question": question_1,
                 "audio": False,
                 "lang": None,
                 "options": options_1,
@@ -376,11 +417,22 @@ ATTRIBUTION_MARKER_START = "<!-- LESSON_WIZARD_TOPICS_START -->"
 def update_attribution_html(path: str, topic_title_en: str, words: list):
     """Додає/оновлює блок теми в attribution.html.
 
+    Бере до уваги лише слова з картинкою (word.has_image) -- емодзі та
+    слова без візуального стимулу не потребують атрибуції фото. Якщо
+    жодне слово теми не має картинки, блок теми не створюється/видаляється
+    (якщо раніше існував з картинками, а тепер усі прибрали -- старий блок
+    лишиться; це свідомий компроміс, щоб не видаляти дані мовчки).
+
     Якщо файл не існує -- створює мінімальний каркас зі списком тем.
     Якщо блок з такою назвою теми вже є -- замінює його повністю.
     """
+    image_words = [w for w in words if w.has_image]
+    if not image_words:
+        print("  (Жодне слово теми не має картинки -- attribution.html не змінюється.)")
+        return
+
     items_html = []
-    for w in words:
+    for w in image_words:
         # "Опис фото — слово" (англійською)
         en_word = w.translations.get("en", "")
         title = w.photo_description
@@ -586,7 +638,8 @@ def generate_lesson_files(
             base_folder = os.path.join(project_root, "lessons", "data", native)
             update_parent_manifests(base_folder, folder)
 
-    # Оновити attribution.html (спільний, одна тема = одне фото-набір).
+    # Оновити attribution.html (спільний, одна тема = одне фото-набір;
+    # слова без картинки пропускаються всередині функції).
     update_attribution_html(attribution_path, titles["en"], words)
 
     print("\nГотово! Усі уроки та attribution.html оновлено.")
@@ -630,15 +683,27 @@ def run_interactive():
     if "en" not in titles:
         titles["en"] = ask("  Назва уроку (Англійська, для файлу attribution)")
 
-    # 4. Для кожного слова: фото + атрибуція один раз, потім переклади.
+    # 4. Для кожного слова: стимул (картинка/емодзі/нічого) + переклади.
     words = []
     print(f"\nТепер введіть {word_count} слів:")
     for i in range(1, word_count + 1):
         print(f"\n-- Слово {i}/{word_count} --")
-        image_url = ask("  URL картинки")
-        photo_description = ask("  Короткий опис фото (англійською, для attribution)")
-        author = ask("  Автор фото")
-        license_ = ask("  Ліцензія")
+        image_url = ask_optional("  URL картинки")
+        emoji = ""
+        photo_description = ""
+        author = ""
+        license_ = ""
+        if image_url:
+            photo_description = ask(
+                "  Короткий опис фото (англійською, для attribution)"
+            )
+            author = ask("  Автор фото")
+            license_ = ask("  Ліцензія")
+        else:
+            emoji = ask_optional(
+                "  Емодзі для цього слова (якщо теж немає -- буде показано "
+                "саме слово замість картинки/емодзі)"
+            )
 
         translations = {}
         for lang in translation_langs:
@@ -647,6 +712,7 @@ def run_interactive():
         words.append(
             WordEntry(
                 image_url=image_url,
+                emoji=emoji,
                 photo_description=photo_description,
                 author=author,
                 license=license_,
@@ -678,7 +744,14 @@ def _require(d: dict, key: str, context: str):
 
 def load_lesson_input(path: str):
     """Читає та валідує пакетний JSON-файл. Повертає (native_langs, titles,
-    words, folders) або кидає LessonInputError з описом проблеми."""
+    words, folders) або кидає LessonInputError з описом проблеми.
+
+    Кожне слово в 'words' повинно мати РІВНО ОДНЕ з полів 'image_url' /
+    'emoji' заповненим непорожнім рядком, або ЖОДНОГО з них (тоді вправа 1
+    покаже саме нерідне слово замість візуального стимулу). Якщо заповнені
+    обидва -- це помилка вхідних даних (неоднозначно, який стимул мався на
+    увазі). 'photo_description' / 'author' / 'license' обов'язкові лише
+    якщо є 'image_url'."""
 
     if not os.path.exists(path):
         raise LessonInputError(f"Файл не знайдено: {path}")
@@ -740,10 +813,25 @@ def load_lesson_input(path: str):
         if not isinstance(raw_word, dict):
             raise LessonInputError(f"{ctx}: елемент має бути об'єктом")
 
-        image_url = _require(raw_word, "image_url", ctx)
-        photo_description = _require(raw_word, "photo_description", ctx)
-        author = _require(raw_word, "author", ctx)
-        license_ = _require(raw_word, "license", ctx)
+        image_url = str(raw_word.get("image_url", "")).strip()
+        emoji = str(raw_word.get("emoji", "")).strip()
+
+        if image_url and emoji:
+            raise LessonInputError(
+                f"{ctx}: задані і 'image_url', і 'emoji' -- вкажіть лише "
+                f"один візуальний стимул (або жодного)"
+            )
+
+        photo_description = ""
+        author = ""
+        license_ = ""
+        if image_url:
+            photo_description = str(
+                _require(raw_word, "photo_description", ctx)
+            ).strip()
+            author = str(_require(raw_word, "author", ctx)).strip()
+            license_ = str(_require(raw_word, "license", ctx)).strip()
+
         translations = _require(raw_word, "translations", ctx)
 
         if not isinstance(translations, dict):
@@ -759,10 +847,11 @@ def load_lesson_input(path: str):
 
         words.append(
             WordEntry(
-                image_url=str(image_url).strip(),
-                photo_description=str(photo_description).strip(),
-                author=str(author).strip(),
-                license=str(license_).strip(),
+                image_url=image_url,
+                emoji=emoji,
+                photo_description=photo_description,
+                author=author,
+                license=license_,
                 translations={k: str(v).strip() for k, v in translations.items()},
             )
         )

@@ -1,5 +1,5 @@
 {
-  "id": "lesson_2752014309937_8030ad",
+  "id": "lesson_6116100244268_41d631",
   "title": "Animali (facile) 🇮🇹",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "cane",
-          "correct": false
-        },
-        {
-          "value": "cavallo",
-          "correct": false
-        },
-        {
           "value": "gatto",
           "correct": true
+        },
+        {
+          "value": "capra",
+          "correct": false
+        },
+        {
+          "value": "maiale",
+          "correct": false
         }
       ]
     },
@@ -27,15 +27,15 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "вівця",
+          "correct": false
+        },
+        {
           "value": "кіт",
           "correct": true
         },
         {
-          "value": "качка",
-          "correct": false
-        },
-        {
-          "value": "курка",
+          "value": "коза",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "cavallo",
-          "correct": false
-        },
-        {
-          "value": "gallina",
+          "value": "coniglio",
           "correct": false
         },
         {
           "value": "cane",
           "correct": true
+        },
+        {
+          "value": "cavallo",
+          "correct": false
         }
       ]
     },
@@ -65,7 +65,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "кіт",
+          "value": "кінь",
           "correct": false
         },
         {
@@ -73,7 +73,7 @@
           "correct": true
         },
         {
-          "value": "корова",
+          "value": "качка",
           "correct": false
         }
       ]
@@ -84,11 +84,11 @@
       "lang": null,
       "options": [
         {
-          "value": "mucca",
+          "value": "coniglio",
           "correct": false
         },
         {
-          "value": "gatto",
+          "value": "capra",
           "correct": false
         },
         {
@@ -103,16 +103,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "коза",
+          "value": "корова",
+          "correct": false
+        },
+        {
+          "value": "собака",
           "correct": false
         },
         {
           "value": "свиня",
           "correct": true
-        },
-        {
-          "value": "кінь",
-          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "mucca",
+          "value": "cane",
+          "correct": false
+        },
+        {
+          "value": "maiale",
           "correct": false
         },
         {
           "value": "cavallo",
           "correct": true
-        },
-        {
-          "value": "gallina",
-          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "свиня",
-          "correct": false
+          "value": "кінь",
+          "correct": true
         },
         {
           "value": "качка",
           "correct": false
         },
         {
-          "value": "кінь",
-          "correct": true
+          "value": "собака",
+          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "pecora",
-          "correct": false
-        },
-        {
-          "value": "capra",
+          "value": "cane",
           "correct": false
         },
         {
           "value": "mucca",
           "correct": true
+        },
+        {
+          "value": "gallina",
+          "correct": false
         }
       ]
     },
@@ -179,11 +179,11 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "качка",
+          "value": "кролик",
           "correct": false
         },
         {
-          "value": "собака",
+          "value": "свиня",
           "correct": false
         },
         {
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "maiale",
+          "value": "capra",
+          "correct": false
+        },
+        {
+          "value": "coniglio",
           "correct": false
         },
         {
           "value": "pecora",
           "correct": true
-        },
-        {
-          "value": "gallina",
-          "correct": false
         }
       ]
     },
@@ -217,15 +217,15 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "кролик",
+          "correct": false
+        },
+        {
           "value": "вівця",
           "correct": true
         },
         {
-          "value": "собака",
-          "correct": false
-        },
-        {
-          "value": "кінь",
+          "value": "коза",
           "correct": false
         }
       ]
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
-          "value": "mucca",
-          "correct": false
-        },
-        {
           "value": "capra",
           "correct": true
         },
         {
           "value": "gallina",
+          "correct": false
+        },
+        {
+          "value": "cavallo",
           "correct": false
         }
       ]
@@ -255,7 +255,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "собака",
+          "value": "вівця",
           "correct": false
         },
         {
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "gallina",
-          "correct": true
+          "value": "cane",
+          "correct": false
         },
         {
           "value": "coniglio",
           "correct": false
         },
         {
-          "value": "pecora",
-          "correct": false
+          "value": "gallina",
+          "correct": true
         }
       ]
     },
@@ -293,16 +293,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "вівця",
+          "value": "кролик",
+          "correct": false
+        },
+        {
+          "value": "кінь",
           "correct": false
         },
         {
           "value": "курка",
           "correct": true
-        },
-        {
-          "value": "качка",
-          "correct": false
         }
       ]
     },
@@ -316,11 +316,11 @@
           "correct": true
         },
         {
-          "value": "capra",
+          "value": "gallina",
           "correct": false
         },
         {
-          "value": "mucca",
+          "value": "cane",
           "correct": false
         }
       ]
@@ -331,7 +331,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "свиня",
+          "value": "кінь",
           "correct": false
         },
         {
@@ -339,7 +339,7 @@
           "correct": true
         },
         {
-          "value": "коза",
+          "value": "кролик",
           "correct": false
         }
       ]
@@ -354,11 +354,11 @@
           "correct": true
         },
         {
-          "value": "cavallo",
+          "value": "capra",
           "correct": false
         },
         {
-          "value": "gallina",
+          "value": "cane",
           "correct": false
         }
       ]
@@ -369,15 +369,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "кролик",
-          "correct": true
-        },
-        {
           "value": "кінь",
           "correct": false
         },
         {
-          "value": "коза",
+          "value": "кролик",
+          "correct": true
+        },
+        {
+          "value": "собака",
           "correct": false
         }
       ]

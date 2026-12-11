@@ -1,5 +1,5 @@
 {
-  "id": "lesson_3108190403989_906f88",
+  "id": "lesson_7419819247556_1e8d16",
   "title": "Biuro 🇵🇱",
   "exercises": [
     {
@@ -12,11 +12,11 @@
           "correct": true
         },
         {
-          "value": "mysz",
+          "value": "segregator",
           "correct": false
         },
         {
-          "value": "notesy",
+          "value": "klawiatura",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "комп'ютерна миша",
+          "value": "блокноти",
+          "correct": false
+        },
+        {
+          "value": "комп'ютер",
           "correct": false
         },
         {
           "value": "маркерна дошка",
           "correct": true
-        },
-        {
-          "value": "папка",
-          "correct": false
         }
       ]
     },
@@ -50,12 +50,12 @@
           "correct": false
         },
         {
-          "value": "fotel biurowy",
-          "correct": true
+          "value": "zszywacz",
+          "correct": false
         },
         {
-          "value": "notesy",
-          "correct": false
+          "value": "fotel biurowy",
+          "correct": true
         }
       ]
     },
@@ -65,12 +65,12 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "папка",
-          "correct": false
-        },
-        {
           "value": "офісне крісло",
           "correct": true
+        },
+        {
+          "value": "степлер",
+          "correct": false
         },
         {
           "value": "комп'ютер",
@@ -92,7 +92,7 @@
           "correct": true
         },
         {
-          "value": "zszywacz",
+          "value": "klawiatura",
           "correct": false
         }
       ]
@@ -103,7 +103,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "маркерна дошка",
+          "value": "папка",
           "correct": false
         },
         {
@@ -111,7 +111,7 @@
           "correct": true
         },
         {
-          "value": "клавіатура",
+          "value": "комп'ютерна миша",
           "correct": false
         }
       ]
@@ -122,11 +122,11 @@
       "lang": null,
       "options": [
         {
-          "value": "fotel biurowy",
+          "value": "notesy",
           "correct": false
         },
         {
-          "value": "mysz",
+          "value": "drukarka",
           "correct": false
         },
         {
@@ -141,16 +141,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "маркерна дошка",
-          "correct": false
-        },
-        {
-          "value": "степлер",
-          "correct": false
-        },
-        {
           "value": "клавіатура",
           "correct": true
+        },
+        {
+          "value": "блокноти",
+          "correct": false
+        },
+        {
+          "value": "маркерна дошка",
+          "correct": false
         }
       ]
     },
@@ -164,12 +164,12 @@
           "correct": false
         },
         {
-          "value": "segregator",
-          "correct": false
-        },
-        {
           "value": "mysz",
           "correct": true
+        },
+        {
+          "value": "spinacze biurowe",
+          "correct": false
         }
       ]
     },
@@ -179,12 +179,12 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "комп'ютерна миша",
-          "correct": true
+          "value": "блокноти",
+          "correct": false
         },
         {
-          "value": "клавіатура",
-          "correct": false
+          "value": "комп'ютерна миша",
+          "correct": true
         },
         {
           "value": "папка",
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "komputer",
+          "value": "notesy",
+          "correct": false
+        },
+        {
+          "value": "klawiatura",
           "correct": false
         },
         {
           "value": "drukarka",
           "correct": true
-        },
-        {
-          "value": "tablica suchościeralna",
-          "correct": false
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "папка",
-          "correct": false
-        },
-        {
-          "value": "скріпки",
+          "value": "комп'ютерна миша",
           "correct": false
         },
         {
           "value": "принтер",
           "correct": true
+        },
+        {
+          "value": "офісне крісло",
+          "correct": false
         }
       ]
     },
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
+          "value": "fotel biurowy",
+          "correct": false
+        },
+        {
+          "value": "segregator",
+          "correct": false
+        },
+        {
           "value": "zszywacz",
           "correct": true
-        },
-        {
-          "value": "komputer",
-          "correct": false
-        },
-        {
-          "value": "spinacze biurowe",
-          "correct": false
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "маркерна дошка",
+          "correct": false
+        },
+        {
+          "value": "клавіатура",
+          "correct": false
+        },
+        {
           "value": "степлер",
           "correct": true
-        },
-        {
-          "value": "принтер",
-          "correct": false
-        },
-        {
-          "value": "комп'ютер",
-          "correct": false
         }
       ]
     },
@@ -293,11 +293,11 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "комп'ютер",
+          "value": "папка",
           "correct": false
         },
         {
-          "value": "принтер",
+          "value": "комп'ютер",
           "correct": false
         },
         {
@@ -316,11 +316,11 @@
           "correct": true
         },
         {
-          "value": "fotel biurowy",
+          "value": "tablica suchościeralna",
           "correct": false
         },
         {
-          "value": "komputer",
+          "value": "spinacze biurowe",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "комп'ютерна миша",
+          "value": "офісне крісло",
+          "correct": false
+        },
+        {
+          "value": "скріпки",
           "correct": false
         },
         {
           "value": "блокноти",
           "correct": true
-        },
-        {
-          "value": "скріпки",
-          "correct": false
         }
       ]
     },
@@ -350,15 +350,15 @@
       "lang": null,
       "options": [
         {
+          "value": "spinacze biurowe",
+          "correct": false
+        },
+        {
           "value": "segregator",
           "correct": true
         },
         {
-          "value": "notesy",
-          "correct": false
-        },
-        {
-          "value": "spinacze biurowe",
+          "value": "zszywacz",
           "correct": false
         }
       ]
@@ -369,11 +369,11 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "комп'ютер",
+          "value": "степлер",
           "correct": false
         },
         {
-          "value": "скріпки",
+          "value": "офісне крісло",
           "correct": false
         },
         {

@@ -1,5 +1,5 @@
 {
-  "id": "lesson_7824950990949_846a58",
+  "id": "lesson_6917576465779_7b3f23",
   "title": "Schulsachen 🇩🇪",
   "exercises": [
     {
@@ -8,7 +8,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Buch",
+          "value": "Schere",
           "correct": false
         },
         {
@@ -16,7 +16,7 @@
           "correct": true
         },
         {
-          "value": "Federmäppchen",
+          "value": "Buntstifte",
           "correct": false
         }
       ]
@@ -27,15 +27,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "pencil",
-          "correct": true
-        },
-        {
           "value": "book",
           "correct": false
         },
         {
-          "value": "ruler",
+          "value": "pencil",
+          "correct": true
+        },
+        {
+          "value": "pen",
           "correct": false
         }
       ]
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Lineal",
-          "correct": false
-        },
-        {
           "value": "Kugelschreiber",
           "correct": true
         },
         {
           "value": "Schere",
+          "correct": false
+        },
+        {
+          "value": "Schulheft",
           "correct": false
         }
       ]
@@ -65,11 +65,11 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "eraser",
+          "value": "crayons",
           "correct": false
         },
         {
-          "value": "pencil",
+          "value": "ruler",
           "correct": false
         },
         {
@@ -84,11 +84,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Kugelschreiber",
+          "value": "Buntstifte",
           "correct": false
         },
         {
-          "value": "Schere",
+          "value": "Lineal",
           "correct": false
         },
         {
@@ -103,16 +103,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "pencil case",
+          "value": "backpack",
+          "correct": false
+        },
+        {
+          "value": "book",
           "correct": false
         },
         {
           "value": "notebook",
           "correct": true
-        },
-        {
-          "value": "ruler",
-          "correct": false
         }
       ]
     },
@@ -126,7 +126,7 @@
           "correct": false
         },
         {
-          "value": "Lineal",
+          "value": "Rucksack",
           "correct": false
         },
         {
@@ -141,15 +141,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "pen",
+          "correct": false
+        },
+        {
           "value": "book",
           "correct": true
         },
         {
-          "value": "pencil case",
-          "correct": false
-        },
-        {
-          "value": "backpack",
+          "value": "ruler",
           "correct": false
         }
       ]
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Lineal",
+          "correct": false
+        },
+        {
           "value": "Rucksack",
           "correct": true
         },
         {
-          "value": "Bleistift",
-          "correct": false
-        },
-        {
-          "value": "Buntstifte",
+          "value": "Radiergummi",
           "correct": false
         }
       ]
@@ -179,7 +179,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "pen",
+          "value": "crayons",
           "correct": false
         },
         {
@@ -187,7 +187,7 @@
           "correct": true
         },
         {
-          "value": "notebook",
+          "value": "book",
           "correct": false
         }
       ]
@@ -198,11 +198,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Bleistift",
+          "value": "Kugelschreiber",
           "correct": false
         },
         {
-          "value": "Schere",
+          "value": "Rucksack",
           "correct": false
         },
         {
@@ -217,15 +217,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "scissors",
-          "correct": false
-        },
-        {
           "value": "eraser",
           "correct": true
         },
         {
-          "value": "pencil",
+          "value": "book",
+          "correct": false
+        },
+        {
+          "value": "ruler",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Buntstifte",
+          "correct": false
+        },
+        {
+          "value": "Schere",
+          "correct": false
+        },
+        {
           "value": "Lineal",
           "correct": true
-        },
-        {
-          "value": "Kugelschreiber",
-          "correct": false
-        },
-        {
-          "value": "Federmäppchen",
-          "correct": false
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "crayons",
+          "correct": false
+        },
+        {
+          "value": "pencil",
+          "correct": false
+        },
+        {
           "value": "ruler",
           "correct": true
-        },
-        {
-          "value": "backpack",
-          "correct": false
-        },
-        {
-          "value": "eraser",
-          "correct": false
         }
       ]
     },
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Kugelschreiber",
+          "correct": false
+        },
+        {
+          "value": "Lineal",
+          "correct": false
+        },
+        {
           "value": "Schere",
           "correct": true
-        },
-        {
-          "value": "Schulheft",
-          "correct": false
-        },
-        {
-          "value": "Bleistift",
-          "correct": false
         }
       ]
     },
@@ -293,15 +293,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "ruler",
+          "correct": false
+        },
+        {
           "value": "scissors",
           "correct": true
         },
         {
-          "value": "eraser",
-          "correct": false
-        },
-        {
-          "value": "ruler",
+          "value": "crayons",
           "correct": false
         }
       ]
@@ -316,11 +316,11 @@
           "correct": true
         },
         {
-          "value": "Kugelschreiber",
+          "value": "Buch",
           "correct": false
         },
         {
-          "value": "Federmäppchen",
+          "value": "Radiergummi",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "pencil",
-          "correct": false
-        },
-        {
-          "value": "pencil case",
+          "value": "backpack",
           "correct": false
         },
         {
           "value": "crayons",
           "correct": true
+        },
+        {
+          "value": "ruler",
+          "correct": false
         }
       ]
     },
@@ -350,7 +350,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Radiergummi",
+          "value": "Kugelschreiber",
           "correct": false
         },
         {
@@ -358,7 +358,7 @@
           "correct": true
         },
         {
-          "value": "Kugelschreiber",
+          "value": "Rucksack",
           "correct": false
         }
       ]
@@ -369,16 +369,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "notebook",
-          "correct": false
-        },
-        {
-          "value": "pen",
+          "value": "eraser",
           "correct": false
         },
         {
           "value": "pencil case",
           "correct": true
+        },
+        {
+          "value": "book",
+          "correct": false
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "id": "lesson_7979107837161_b49446",
+  "id": "lesson_1374043146183_d22c84",
   "title": "Maison 🇫🇷",
   "exercises": [
     {
@@ -12,11 +12,11 @@
           "correct": true
         },
         {
-          "value": "mur",
+          "value": "cheminée",
           "correct": false
         },
         {
-          "value": "sol",
+          "value": "porte",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "підлога",
+          "value": "димар",
+          "correct": false
+        },
+        {
+          "value": "вікно",
           "correct": false
         },
         {
           "value": "будинок",
           "correct": true
-        },
-        {
-          "value": "двері",
-          "correct": false
         }
       ]
     },
@@ -46,11 +46,11 @@
       "lang": null,
       "options": [
         {
-          "value": "mur",
+          "value": "sol",
           "correct": false
         },
         {
-          "value": "sol",
+          "value": "escalier",
           "correct": false
         },
         {
@@ -69,11 +69,11 @@
           "correct": true
         },
         {
-          "value": "вікно",
+          "value": "підлога",
           "correct": false
         },
         {
-          "value": "паркан",
+          "value": "будинок",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
+          "value": "fenêtre",
+          "correct": true
+        },
+        {
           "value": "cheminée",
           "correct": false
         },
         {
-          "value": "tuile",
+          "value": "mur",
           "correct": false
-        },
-        {
-          "value": "fenêtre",
-          "correct": true
         }
       ]
     },
@@ -103,15 +103,15 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "будинок",
+          "correct": false
+        },
+        {
           "value": "вікно",
           "correct": true
         },
         {
-          "value": "димар",
-          "correct": false
-        },
-        {
-          "value": "двері",
+          "value": "дах",
           "correct": false
         }
       ]
@@ -122,11 +122,11 @@
       "lang": null,
       "options": [
         {
-          "value": "clôture",
+          "value": "tuile",
           "correct": false
         },
         {
-          "value": "sol",
+          "value": "cheminée",
           "correct": false
         },
         {
@@ -141,16 +141,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "двері",
-          "correct": true
-        },
-        {
-          "value": "будинок",
-          "correct": false
-        },
-        {
           "value": "стіна",
           "correct": false
+        },
+        {
+          "value": "черепиця",
+          "correct": false
+        },
+        {
+          "value": "двері",
+          "correct": true
         }
       ]
     },
@@ -164,11 +164,11 @@
           "correct": true
         },
         {
-          "value": "sol",
+          "value": "porte",
           "correct": false
         },
         {
-          "value": "porte",
+          "value": "sol",
           "correct": false
         }
       ]
@@ -179,16 +179,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "вікно",
+          "value": "паркан",
+          "correct": false
+        },
+        {
+          "value": "черепиця",
           "correct": false
         },
         {
           "value": "стіна",
           "correct": true
-        },
-        {
-          "value": "двері",
-          "correct": false
         }
       ]
     },
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
+          "value": "sol",
+          "correct": true
+        },
+        {
           "value": "toit",
           "correct": false
         },
         {
           "value": "fenêtre",
           "correct": false
-        },
-        {
-          "value": "sol",
-          "correct": true
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "вікно",
-          "correct": false
+          "value": "підлога",
+          "correct": true
         },
         {
           "value": "сходи",
           "correct": false
         },
         {
-          "value": "підлога",
-          "correct": true
+          "value": "черепиця",
+          "correct": false
         }
       ]
     },
@@ -236,7 +236,7 @@
       "lang": null,
       "options": [
         {
-          "value": "maison",
+          "value": "toit",
           "correct": false
         },
         {
@@ -244,7 +244,7 @@
           "correct": true
         },
         {
-          "value": "toit",
+          "value": "fenêtre",
           "correct": false
         }
       ]
@@ -255,15 +255,15 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "двері",
+          "correct": false
+        },
+        {
           "value": "сходи",
           "correct": true
         },
         {
-          "value": "паркан",
-          "correct": false
-        },
-        {
-          "value": "черепиця",
+          "value": "вікно",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "mur",
+          "value": "porte",
+          "correct": false
+        },
+        {
+          "value": "escalier",
           "correct": false
         },
         {
           "value": "cheminée",
           "correct": true
-        },
-        {
-          "value": "fenêtre",
-          "correct": false
         }
       ]
     },
@@ -293,15 +293,15 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "вікно",
-          "correct": false
-        },
-        {
           "value": "димар",
           "correct": true
         },
         {
-          "value": "підлога",
+          "value": "дах",
+          "correct": false
+        },
+        {
+          "value": "стіна",
           "correct": false
         }
       ]
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "mur",
-          "correct": false
+          "value": "clôture",
+          "correct": true
         },
         {
           "value": "escalier",
           "correct": false
         },
         {
-          "value": "clôture",
-          "correct": true
+          "value": "toit",
+          "correct": false
         }
       ]
     },
@@ -331,11 +331,11 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "двері",
+          "value": "підлога",
           "correct": false
         },
         {
-          "value": "вікно",
+          "value": "будинок",
           "correct": false
         },
         {
@@ -350,7 +350,7 @@
       "lang": null,
       "options": [
         {
-          "value": "clôture",
+          "value": "mur",
           "correct": false
         },
         {
@@ -358,7 +358,7 @@
           "correct": true
         },
         {
-          "value": "sol",
+          "value": "maison",
           "correct": false
         }
       ]
@@ -369,16 +369,16 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "сходи",
+          "correct": false
+        },
+        {
+          "value": "вікно",
+          "correct": false
+        },
+        {
           "value": "черепиця",
           "correct": true
-        },
-        {
-          "value": "стіна",
-          "correct": false
-        },
-        {
-          "value": "дах",
-          "correct": false
         }
       ]
     }

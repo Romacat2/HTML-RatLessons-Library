@@ -1,5 +1,5 @@
 {
-  "id": "lesson_8049412724094_6ad58f",
+  "id": "lesson_8719277072030_f7fc12",
   "title": "Mobili 🇮🇹",
   "exercises": [
     {
@@ -12,12 +12,12 @@
           "correct": false
         },
         {
-          "value": "tavolo",
-          "correct": true
+          "value": "vaso",
+          "correct": false
         },
         {
-          "value": "cuscino",
-          "correct": false
+          "value": "tavolo",
+          "correct": true
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "штора",
+          "value": "лампа",
+          "correct": false
+        },
+        {
+          "value": "ліжко",
           "correct": false
         },
         {
           "value": "стіл",
           "correct": true
-        },
-        {
-          "value": "шафа",
-          "correct": false
         }
       ]
     },
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
+          "value": "tenda",
+          "correct": false
+        },
+        {
           "value": "sedia",
           "correct": true
         },
         {
           "value": "lampada",
-          "correct": false
-        },
-        {
-          "value": "tappeto",
           "correct": false
         }
       ]
@@ -69,11 +69,11 @@
           "correct": true
         },
         {
-          "value": "подушка",
+          "value": "ліжко",
           "correct": false
         },
         {
-          "value": "стіл",
+          "value": "диван",
           "correct": false
         }
       ]
@@ -84,7 +84,7 @@
       "lang": null,
       "options": [
         {
-          "value": "armadio",
+          "value": "vaso",
           "correct": false
         },
         {
@@ -92,7 +92,7 @@
           "correct": true
         },
         {
-          "value": "tappeto",
+          "value": "divano",
           "correct": false
         }
       ]
@@ -107,12 +107,12 @@
           "correct": false
         },
         {
-          "value": "ліжко",
-          "correct": true
+          "value": "подушка",
+          "correct": false
         },
         {
-          "value": "ваза",
-          "correct": false
+          "value": "ліжко",
+          "correct": true
         }
       ]
     },
@@ -122,7 +122,7 @@
       "lang": null,
       "options": [
         {
-          "value": "sedia",
+          "value": "letto",
           "correct": false
         },
         {
@@ -130,7 +130,7 @@
           "correct": true
         },
         {
-          "value": "armadio",
+          "value": "tenda",
           "correct": false
         }
       ]
@@ -141,11 +141,11 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "ваза",
+          "value": "лампа",
           "correct": false
         },
         {
-          "value": "ліжко",
+          "value": "стіл",
           "correct": false
         },
         {
@@ -160,11 +160,11 @@
       "lang": null,
       "options": [
         {
-          "value": "cuscino",
+          "value": "vaso",
           "correct": false
         },
         {
-          "value": "sedia",
+          "value": "tavolo",
           "correct": false
         },
         {
@@ -179,7 +179,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "стіл",
+          "value": "килим",
           "correct": false
         },
         {
@@ -187,7 +187,7 @@
           "correct": true
         },
         {
-          "value": "штора",
+          "value": "стіл",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
+          "value": "sedia",
+          "correct": false
+        },
+        {
           "value": "divano",
           "correct": false
         },
         {
           "value": "lampada",
           "correct": true
-        },
-        {
-          "value": "sedia",
-          "correct": false
         }
       ]
     },
@@ -217,11 +217,11 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "килим",
+          "value": "стілець",
           "correct": false
         },
         {
-          "value": "стіл",
+          "value": "килим",
           "correct": false
         },
         {
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "tenda",
-          "correct": false
-        },
-        {
-          "value": "lampada",
+          "value": "tavolo",
           "correct": false
         },
         {
           "value": "cuscino",
           "correct": true
+        },
+        {
+          "value": "armadio",
+          "correct": false
         }
       ]
     },
@@ -259,11 +259,11 @@
           "correct": true
         },
         {
-          "value": "штора",
+          "value": "стіл",
           "correct": false
         },
         {
-          "value": "ліжко",
+          "value": "диван",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "tavolo",
-          "correct": false
-        },
-        {
-          "value": "lampada",
-          "correct": false
-        },
-        {
           "value": "tenda",
           "correct": true
+        },
+        {
+          "value": "tappeto",
+          "correct": false
+        },
+        {
+          "value": "cuscino",
+          "correct": false
         }
       ]
     },
@@ -297,7 +297,7 @@
           "correct": true
         },
         {
-          "value": "ліжко",
+          "value": "стілець",
           "correct": false
         },
         {
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "vaso",
-          "correct": false
-        },
-        {
-          "value": "cuscino",
+          "value": "armadio",
           "correct": false
         },
         {
           "value": "tappeto",
           "correct": true
+        },
+        {
+          "value": "letto",
+          "correct": false
         }
       ]
     },
@@ -335,11 +335,11 @@
           "correct": true
         },
         {
-          "value": "стілець",
+          "value": "диван",
           "correct": false
         },
         {
-          "value": "ліжко",
+          "value": "стіл",
           "correct": false
         }
       ]
@@ -350,11 +350,11 @@
       "lang": null,
       "options": [
         {
-          "value": "tenda",
+          "value": "divano",
           "correct": false
         },
         {
-          "value": "cuscino",
+          "value": "tenda",
           "correct": false
         },
         {
@@ -369,16 +369,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "килим",
-          "correct": false
-        },
-        {
-          "value": "штора",
+          "value": "ліжко",
           "correct": false
         },
         {
           "value": "ваза",
           "correct": true
+        },
+        {
+          "value": "подушка",
+          "correct": false
         }
       ]
     }

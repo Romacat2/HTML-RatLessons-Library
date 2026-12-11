@@ -1,5 +1,5 @@
 {
-  "id": "lesson_9304335185997_12ddc6",
+  "id": "lesson_5015753549338_03525b",
   "title": "Casa 🇪🇸",
   "exercises": [
     {
@@ -12,12 +12,12 @@
           "correct": false
         },
         {
-          "value": "teja",
-          "correct": false
-        },
-        {
           "value": "casa",
           "correct": true
+        },
+        {
+          "value": "pared",
+          "correct": false
         }
       ]
     },
@@ -27,15 +27,15 @@
       "lang": "es-es",
       "options": [
         {
+          "value": "сходи",
+          "correct": false
+        },
+        {
           "value": "будинок",
           "correct": true
         },
         {
-          "value": "паркан",
-          "correct": false
-        },
-        {
-          "value": "вікно",
+          "value": "стіна",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "valla",
-          "correct": false
-        },
-        {
-          "value": "suelo",
-          "correct": false
-        },
-        {
           "value": "tejado",
           "correct": true
+        },
+        {
+          "value": "puerta",
+          "correct": false
+        },
+        {
+          "value": "teja",
+          "correct": false
         }
       ]
     },
@@ -73,7 +73,7 @@
           "correct": false
         },
         {
-          "value": "димар",
+          "value": "сходи",
           "correct": false
         }
       ]
@@ -84,7 +84,7 @@
       "lang": null,
       "options": [
         {
-          "value": "tejado",
+          "value": "escaleras",
           "correct": false
         },
         {
@@ -92,7 +92,7 @@
           "correct": true
         },
         {
-          "value": "valla",
+          "value": "puerta",
           "correct": false
         }
       ]
@@ -103,7 +103,7 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "сходи",
+          "value": "підлога",
           "correct": false
         },
         {
@@ -111,7 +111,7 @@
           "correct": true
         },
         {
-          "value": "підлога",
+          "value": "двері",
           "correct": false
         }
       ]
@@ -130,7 +130,7 @@
           "correct": false
         },
         {
-          "value": "suelo",
+          "value": "valla",
           "correct": false
         }
       ]
@@ -141,16 +141,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "двері",
-          "correct": true
+          "value": "будинок",
+          "correct": false
         },
         {
           "value": "черепиця",
           "correct": false
         },
         {
-          "value": "димар",
-          "correct": false
+          "value": "двері",
+          "correct": true
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
+          "value": "tejado",
+          "correct": false
+        },
+        {
+          "value": "teja",
+          "correct": false
+        },
+        {
           "value": "pared",
           "correct": true
-        },
-        {
-          "value": "valla",
-          "correct": false
-        },
-        {
-          "value": "ventana",
-          "correct": false
         }
       ]
     },
@@ -179,7 +179,7 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "вікно",
+          "value": "двері",
           "correct": false
         },
         {
@@ -187,7 +187,7 @@
           "correct": true
         },
         {
-          "value": "паркан",
+          "value": "димар",
           "correct": false
         }
       ]
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
+          "value": "casa",
+          "correct": false
+        },
+        {
           "value": "suelo",
           "correct": true
         },
         {
-          "value": "pared",
-          "correct": false
-        },
-        {
-          "value": "chimenea",
+          "value": "teja",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "сходи",
+          "value": "димар",
+          "correct": false
+        },
+        {
+          "value": "будинок",
           "correct": false
         },
         {
           "value": "підлога",
           "correct": true
-        },
-        {
-          "value": "будинок",
-          "correct": false
         }
       ]
     },
@@ -240,12 +240,12 @@
           "correct": false
         },
         {
-          "value": "chimenea",
-          "correct": false
-        },
-        {
           "value": "escaleras",
           "correct": true
+        },
+        {
+          "value": "pared",
+          "correct": false
         }
       ]
     },
@@ -259,11 +259,11 @@
           "correct": true
         },
         {
-          "value": "черепиця",
+          "value": "паркан",
           "correct": false
         },
         {
-          "value": "стіна",
+          "value": "двері",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "valla",
+          "value": "chimenea",
+          "correct": true
+        },
+        {
+          "value": "ventana",
           "correct": false
         },
         {
           "value": "teja",
           "correct": false
-        },
-        {
-          "value": "chimenea",
-          "correct": true
         }
       ]
     },
@@ -293,7 +293,7 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "вікно",
+          "value": "двері",
           "correct": false
         },
         {
@@ -301,7 +301,7 @@
           "correct": true
         },
         {
-          "value": "дах",
+          "value": "сходи",
           "correct": false
         }
       ]
@@ -316,7 +316,7 @@
           "correct": true
         },
         {
-          "value": "chimenea",
+          "value": "escaleras",
           "correct": false
         },
         {
@@ -331,15 +331,15 @@
       "lang": "es-es",
       "options": [
         {
+          "value": "черепиця",
+          "correct": false
+        },
+        {
           "value": "паркан",
           "correct": true
         },
         {
-          "value": "двері",
-          "correct": false
-        },
-        {
-          "value": "стіна",
+          "value": "будинок",
           "correct": false
         }
       ]
@@ -350,7 +350,7 @@
       "lang": null,
       "options": [
         {
-          "value": "suelo",
+          "value": "pared",
           "correct": false
         },
         {
@@ -358,7 +358,7 @@
           "correct": true
         },
         {
-          "value": "casa",
+          "value": "escaleras",
           "correct": false
         }
       ]
@@ -369,16 +369,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "сходи",
+          "value": "двері",
+          "correct": false
+        },
+        {
+          "value": "будинок",
           "correct": false
         },
         {
           "value": "черепиця",
           "correct": true
-        },
-        {
-          "value": "паркан",
-          "correct": false
         }
       ]
     }

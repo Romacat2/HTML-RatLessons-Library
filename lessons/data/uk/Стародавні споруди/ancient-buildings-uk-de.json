@@ -1,5 +1,5 @@
 {
-  "id": "lesson_6472689138996_9fcc39",
+  "id": "lesson_8391475260816_b7abfc",
   "title": "Antike Bauwerke 🇩🇪",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Pyramiden",
-          "correct": false
-        },
-        {
           "value": "Arena",
           "correct": true
         },
         {
           "value": "Schloss",
+          "correct": false
+        },
+        {
+          "value": "Windmühlen",
           "correct": false
         }
       ]
@@ -27,11 +27,11 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "піраміди",
+          "value": "фортеця",
           "correct": false
         },
         {
-          "value": "акведук",
+          "value": "арка",
           "correct": false
         },
         {
@@ -46,11 +46,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Obelisk",
+          "value": "Windmühlen",
           "correct": false
         },
         {
-          "value": "Bogen",
+          "value": "Obelisk",
           "correct": false
         },
         {
@@ -65,15 +65,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "піраміди",
-          "correct": true
-        },
-        {
           "value": "фортеця",
           "correct": false
         },
         {
-          "value": "арка",
+          "value": "піраміди",
+          "correct": true
+        },
+        {
+          "value": "замок",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Obelisk",
-          "correct": false
-        },
-        {
-          "value": "Bogen",
-          "correct": false
-        },
-        {
           "value": "Tempel",
           "correct": true
+        },
+        {
+          "value": "Kirche",
+          "correct": false
+        },
+        {
+          "value": "Festung",
+          "correct": false
         }
       ]
     },
@@ -103,15 +103,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "арка",
+          "correct": false
+        },
+        {
           "value": "храм",
           "correct": true
         },
         {
-          "value": "обеліск",
-          "correct": false
-        },
-        {
-          "value": "фортеця",
+          "value": "церква",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Aquädukt",
+          "value": "Kirche",
+          "correct": false
+        },
+        {
+          "value": "Tempel",
           "correct": false
         },
         {
           "value": "Schloss",
           "correct": true
-        },
-        {
-          "value": "Arena",
-          "correct": false
         }
       ]
     },
@@ -141,15 +141,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "піраміди",
+          "correct": false
+        },
+        {
           "value": "замок",
           "correct": true
         },
         {
-          "value": "арка",
-          "correct": false
-        },
-        {
-          "value": "храм",
+          "value": "арена",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Schloss",
-          "correct": false
-        },
-        {
-          "value": "Tempel",
+          "value": "Bogen",
           "correct": false
         },
         {
           "value": "Festung",
           "correct": true
+        },
+        {
+          "value": "Pyramiden",
+          "correct": false
         }
       ]
     },
@@ -183,11 +183,11 @@
           "correct": true
         },
         {
-          "value": "церква",
+          "value": "млини",
           "correct": false
         },
         {
-          "value": "обеліск",
+          "value": "піраміди",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Aquädukt",
-          "correct": true
-        },
-        {
           "value": "Pyramiden",
           "correct": false
         },
         {
-          "value": "Bogen",
+          "value": "Kirche",
           "correct": false
+        },
+        {
+          "value": "Aquädukt",
+          "correct": true
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "фортеця",
+          "value": "храм",
+          "correct": false
+        },
+        {
+          "value": "арка",
           "correct": false
         },
         {
           "value": "акведук",
           "correct": true
-        },
-        {
-          "value": "храм",
-          "correct": false
         }
       ]
     },
@@ -244,7 +244,7 @@
           "correct": false
         },
         {
-          "value": "Kirche",
+          "value": "Festung",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "обеліск",
-          "correct": true
-        },
-        {
-          "value": "арка",
+          "value": "арена",
           "correct": false
         },
         {
           "value": "акведук",
           "correct": false
+        },
+        {
+          "value": "обеліск",
+          "correct": true
         }
       ]
     },
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Bogen",
+          "correct": true
+        },
+        {
           "value": "Tempel",
           "correct": false
         },
         {
           "value": "Obelisk",
           "correct": false
-        },
-        {
-          "value": "Bogen",
-          "correct": true
         }
       ]
     },
@@ -293,16 +293,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "млини",
-          "correct": false
-        },
-        {
-          "value": "фортеця",
+          "value": "замок",
           "correct": false
         },
         {
           "value": "арка",
           "correct": true
+        },
+        {
+          "value": "фортеця",
+          "correct": false
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Arena",
-          "correct": false
-        },
-        {
-          "value": "Bogen",
+          "value": "Festung",
           "correct": false
         },
         {
           "value": "Windmühlen",
           "correct": true
+        },
+        {
+          "value": "Bogen",
+          "correct": false
         }
       ]
     },
@@ -331,11 +331,11 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "обеліск",
+          "value": "храм",
           "correct": false
         },
         {
-          "value": "храм",
+          "value": "акведук",
           "correct": false
         },
         {
@@ -350,7 +350,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Obelisk",
+          "value": "Tempel",
           "correct": false
         },
         {
@@ -358,7 +358,7 @@
           "correct": true
         },
         {
-          "value": "Windmühlen",
+          "value": "Festung",
           "correct": false
         }
       ]
@@ -369,16 +369,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "обеліск",
+          "value": "акведук",
+          "correct": false
+        },
+        {
+          "value": "млини",
           "correct": false
         },
         {
           "value": "церква",
           "correct": true
-        },
-        {
-          "value": "арена",
-          "correct": false
         }
       ]
     }

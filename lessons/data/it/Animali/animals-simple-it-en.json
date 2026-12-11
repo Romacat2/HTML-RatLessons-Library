@@ -1,5 +1,5 @@
 {
-  "id": "lesson_3242474653000_36bcdb",
+  "id": "lesson_7818204413338_9fa926",
   "title": "Animals (simple) 🇬🇧",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "chicken",
-          "correct": false
-        },
-        {
-          "value": "horse",
-          "correct": false
-        },
-        {
           "value": "cat",
           "correct": true
+        },
+        {
+          "value": "cow",
+          "correct": false
+        },
+        {
+          "value": "dog",
+          "correct": false
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "cane",
+          "correct": false
+        },
+        {
+          "value": "capra",
+          "correct": false
+        },
+        {
           "value": "gatto",
           "correct": true
-        },
-        {
-          "value": "pecora",
-          "correct": false
-        },
-        {
-          "value": "gallina",
-          "correct": false
         }
       ]
     },
@@ -46,11 +46,11 @@
       "lang": null,
       "options": [
         {
-          "value": "cow",
+          "value": "horse",
           "correct": false
         },
         {
-          "value": "pig",
+          "value": "cow",
           "correct": false
         },
         {
@@ -65,15 +65,15 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "pecora",
+          "correct": false
+        },
+        {
           "value": "cane",
           "correct": true
         },
         {
           "value": "cavallo",
-          "correct": false
-        },
-        {
-          "value": "maiale",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "pig",
-          "correct": true
+          "value": "sheep",
+          "correct": false
         },
         {
           "value": "cat",
           "correct": false
         },
         {
-          "value": "dog",
-          "correct": false
+          "value": "pig",
+          "correct": true
         }
       ]
     },
@@ -103,15 +103,15 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "pecora",
+          "correct": false
+        },
+        {
           "value": "maiale",
           "correct": true
         },
         {
-          "value": "mucca",
-          "correct": false
-        },
-        {
-          "value": "gallina",
+          "value": "coniglio",
           "correct": false
         }
       ]
@@ -126,11 +126,11 @@
           "correct": true
         },
         {
-          "value": "cow",
+          "value": "sheep",
           "correct": false
         },
         {
-          "value": "dog",
+          "value": "duck",
           "correct": false
         }
       ]
@@ -141,7 +141,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "cane",
+          "value": "gallina",
           "correct": false
         },
         {
@@ -149,7 +149,7 @@
           "correct": true
         },
         {
-          "value": "capra",
+          "value": "gatto",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "cow",
-          "correct": true
-        },
-        {
-          "value": "pig",
-          "correct": false
-        },
-        {
           "value": "cat",
           "correct": false
+        },
+        {
+          "value": "chicken",
+          "correct": false
+        },
+        {
+          "value": "cow",
+          "correct": true
         }
       ]
     },
@@ -179,15 +179,15 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "anatra",
-          "correct": false
-        },
-        {
           "value": "mucca",
           "correct": true
         },
         {
-          "value": "pecora",
+          "value": "coniglio",
+          "correct": false
+        },
+        {
+          "value": "cane",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
+          "value": "pig",
+          "correct": false
+        },
+        {
+          "value": "dog",
+          "correct": false
+        },
+        {
           "value": "sheep",
           "correct": true
-        },
-        {
-          "value": "duck",
-          "correct": false
-        },
-        {
-          "value": "horse",
-          "correct": false
         }
       ]
     },
@@ -217,7 +217,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "cane",
+          "value": "anatra",
           "correct": false
         },
         {
@@ -225,7 +225,7 @@
           "correct": true
         },
         {
-          "value": "maiale",
+          "value": "capra",
           "correct": false
         }
       ]
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
+          "value": "dog",
+          "correct": false
+        },
+        {
           "value": "goat",
           "correct": true
         },
         {
-          "value": "duck",
-          "correct": false
-        },
-        {
-          "value": "dog",
+          "value": "cow",
           "correct": false
         }
       ]
@@ -255,11 +255,11 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "maiale",
+          "value": "gallina",
           "correct": false
         },
         {
-          "value": "mucca",
+          "value": "gatto",
           "correct": false
         },
         {
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "duck",
-          "correct": false
-        },
-        {
           "value": "chicken",
           "correct": true
         },
         {
-          "value": "pig",
+          "value": "cow",
+          "correct": false
+        },
+        {
+          "value": "dog",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "cavallo",
+          "correct": false
+        },
+        {
+          "value": "maiale",
+          "correct": false
+        },
+        {
           "value": "gallina",
           "correct": true
-        },
-        {
-          "value": "pecora",
-          "correct": false
-        },
-        {
-          "value": "anatra",
-          "correct": false
         }
       ]
     },
@@ -312,7 +312,7 @@
       "lang": null,
       "options": [
         {
-          "value": "sheep",
+          "value": "dog",
           "correct": false
         },
         {
@@ -331,15 +331,15 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "maiale",
+          "correct": false
+        },
+        {
           "value": "anatra",
           "correct": true
         },
         {
-          "value": "gallina",
-          "correct": false
-        },
-        {
-          "value": "mucca",
+          "value": "cavallo",
           "correct": false
         }
       ]
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "cow",
-          "correct": false
-        },
-        {
           "value": "chicken",
           "correct": false
         },
         {
           "value": "rabbit",
           "correct": true
+        },
+        {
+          "value": "duck",
+          "correct": false
         }
       ]
     },
@@ -369,12 +369,12 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "gatto",
-          "correct": false
-        },
-        {
           "value": "coniglio",
           "correct": true
+        },
+        {
+          "value": "gallina",
+          "correct": false
         },
         {
           "value": "mucca",

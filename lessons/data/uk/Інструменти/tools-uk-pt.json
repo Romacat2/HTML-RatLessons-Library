@@ -1,5 +1,5 @@
 {
-  "id": "lesson_2927626872416_1c205f",
+  "id": "lesson_3938321246763_653c42",
   "title": "Ferramentas 🇵🇹",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
+          "value": "fita métrica",
+          "correct": false
+        },
+        {
           "value": "martelo",
           "correct": true
         },
         {
-          "value": "alicate",
-          "correct": false
-        },
-        {
-          "value": "prego",
+          "value": "chave de porcas",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "викрутка",
-          "correct": false
-        },
-        {
-          "value": "гайковий ключ",
+          "value": "гвинт",
           "correct": false
         },
         {
           "value": "молоток",
           "correct": true
+        },
+        {
+          "value": "пилка",
+          "correct": false
         }
       ]
     },
@@ -46,7 +46,7 @@
       "lang": null,
       "options": [
         {
-          "value": "fita métrica",
+          "value": "martelo",
           "correct": false
         },
         {
@@ -54,7 +54,7 @@
           "correct": true
         },
         {
-          "value": "chave de porcas",
+          "value": "fita métrica",
           "correct": false
         }
       ]
@@ -65,16 +65,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "драбина",
-          "correct": false
+          "value": "дриль",
+          "correct": true
         },
         {
           "value": "пасатижі",
           "correct": false
         },
         {
-          "value": "дриль",
-          "correct": true
+          "value": "викрутка",
+          "correct": false
         }
       ]
     },
@@ -84,11 +84,11 @@
       "lang": null,
       "options": [
         {
-          "value": "fita métrica",
+          "value": "martelo",
           "correct": false
         },
         {
-          "value": "parafuso",
+          "value": "prego",
           "correct": false
         },
         {
@@ -103,16 +103,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "пилка",
-          "correct": false
-        },
-        {
-          "value": "пасатижі",
+          "value": "драбина",
           "correct": false
         },
         {
           "value": "викрутка",
           "correct": true
+        },
+        {
+          "value": "дриль",
+          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "alicate",
-          "correct": false
-        },
-        {
-          "value": "martelo",
+          "value": "berbequim",
           "correct": false
         },
         {
           "value": "serra",
           "correct": true
+        },
+        {
+          "value": "fita métrica",
+          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "гвинт",
-          "correct": false
-        },
-        {
-          "value": "цвях",
-          "correct": false
-        },
-        {
           "value": "пилка",
           "correct": true
+        },
+        {
+          "value": "гайковий ключ",
+          "correct": false
+        },
+        {
+          "value": "дриль",
+          "correct": false
         }
       ]
     },
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
-          "value": "chave de fendas",
-          "correct": false
-        },
-        {
           "value": "chave de porcas",
           "correct": true
         },
         {
           "value": "martelo",
+          "correct": false
+        },
+        {
+          "value": "chave de fendas",
           "correct": false
         }
       ]
@@ -179,16 +179,16 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "молоток",
+          "correct": false
+        },
+        {
+          "value": "пасатижі",
+          "correct": false
+        },
+        {
           "value": "гайковий ключ",
           "correct": true
-        },
-        {
-          "value": "гвинт",
-          "correct": false
-        },
-        {
-          "value": "викрутка",
-          "correct": false
         }
       ]
     },
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
-          "value": "prego",
-          "correct": false
-        },
-        {
           "value": "alicate",
           "correct": true
         },
         {
           "value": "fita métrica",
+          "correct": false
+        },
+        {
+          "value": "parafuso",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "рулетка",
+          "value": "дриль",
+          "correct": false
+        },
+        {
+          "value": "молоток",
           "correct": false
         },
         {
           "value": "пасатижі",
           "correct": true
-        },
-        {
-          "value": "пилка",
-          "correct": false
         }
       ]
     },
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
+          "value": "parafuso",
+          "correct": true
+        },
+        {
           "value": "escada",
           "correct": false
         },
         {
           "value": "martelo",
           "correct": false
-        },
-        {
-          "value": "parafuso",
-          "correct": true
         }
       ]
     },
@@ -255,15 +255,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "драбина",
+          "correct": false
+        },
+        {
           "value": "гвинт",
           "correct": true
         },
         {
-          "value": "пасатижі",
-          "correct": false
-        },
-        {
-          "value": "молоток",
+          "value": "дриль",
           "correct": false
         }
       ]
@@ -278,11 +278,11 @@
           "correct": true
         },
         {
-          "value": "serra",
+          "value": "alicate",
           "correct": false
         },
         {
-          "value": "alicate",
+          "value": "berbequim",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "гвинт",
-          "correct": false
-        },
-        {
-          "value": "викрутка",
+          "value": "молоток",
           "correct": false
         },
         {
           "value": "цвях",
           "correct": true
+        },
+        {
+          "value": "гвинт",
+          "correct": false
         }
       ]
     },
@@ -312,7 +312,7 @@
       "lang": null,
       "options": [
         {
-          "value": "chave de fendas",
+          "value": "martelo",
           "correct": false
         },
         {
@@ -331,11 +331,11 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "пасатижі",
+          "value": "гайковий ключ",
           "correct": false
         },
         {
-          "value": "драбина",
+          "value": "пилка",
           "correct": false
         },
         {
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "berbequim",
+          "value": "martelo",
+          "correct": false
+        },
+        {
+          "value": "serra",
           "correct": false
         },
         {
           "value": "escada",
           "correct": true
-        },
-        {
-          "value": "parafuso",
-          "correct": false
         }
       ]
     },
@@ -373,11 +373,11 @@
           "correct": true
         },
         {
-          "value": "рулетка",
+          "value": "гайковий ключ",
           "correct": false
         },
         {
-          "value": "пасатижі",
+          "value": "молоток",
           "correct": false
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4206427315704_84f8ff",
+  "id": "lesson_4250284682453_95209f",
   "title": "Owoce i warzywa 🇵🇱",
   "exercises": [
     {
@@ -8,49 +8,11 @@
       "lang": null,
       "options": [
         {
-          "value": "dynia",
-          "correct": false
-        },
-        {
-          "value": "papaja",
-          "correct": false
-        },
-        {
           "value": "brokuł",
           "correct": true
-        }
-      ]
-    },
-    {
-      "question": "brokuł",
-      "audio": true,
-      "lang": "pl-pl",
-      "options": [
-        {
-          "value": "броколі",
-          "correct": true
         },
         {
-          "value": "авокадо",
-          "correct": false
-        },
-        {
-          "value": "цвітна капуста",
-          "correct": false
-        }
-      ]
-    },
-    {
-      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Avocado_Hass_-_single_and_halved.jpg/1280px-Avocado_Hass_-_single_and_halved.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "audio": false,
-      "lang": null,
-      "options": [
-        {
-          "value": "awokado",
-          "correct": true
-        },
-        {
-          "value": "dynia",
+          "value": "kalafior",
           "correct": false
         },
         {
@@ -60,21 +22,59 @@
       ]
     },
     {
+      "question": "brokuł",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "цвітна капуста",
+          "correct": false
+        },
+        {
+          "value": "авокадо",
+          "correct": false
+        },
+        {
+          "value": "броколі",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Avocado_Hass_-_single_and_halved.jpg/1280px-Avocado_Hass_-_single_and_halved.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "bakłażan",
+          "correct": false
+        },
+        {
+          "value": "dynia",
+          "correct": false
+        },
+        {
+          "value": "awokado",
+          "correct": true
+        }
+      ]
+    },
+    {
       "question": "awokado",
       "audio": true,
       "lang": "pl-pl",
       "options": [
         {
+          "value": "гранат",
+          "correct": false
+        },
+        {
+          "value": "гарбуз",
+          "correct": false
+        },
+        {
           "value": "авокадо",
           "correct": true
-        },
-        {
-          "value": "артишок",
-          "correct": false
-        },
-        {
-          "value": "ківі",
-          "correct": false
         }
       ]
     },
@@ -88,7 +88,7 @@
           "correct": false
         },
         {
-          "value": "awokado",
+          "value": "papaja",
           "correct": false
         },
         {
@@ -103,7 +103,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "гарбуз",
+          "value": "баклажан",
           "correct": false
         },
         {
@@ -111,7 +111,7 @@
           "correct": true
         },
         {
-          "value": "броколі",
+          "value": "цвітна капуста",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "dynia",
-          "correct": true
-        },
-        {
-          "value": "karczoch",
-          "correct": false
-        },
-        {
           "value": "brokuł",
           "correct": false
+        },
+        {
+          "value": "granat",
+          "correct": false
+        },
+        {
+          "value": "dynia",
+          "correct": true
         }
       ]
     },
@@ -141,7 +141,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "спаржа",
+          "value": "баклажан",
           "correct": false
         },
         {
@@ -149,7 +149,7 @@
           "correct": true
         },
         {
-          "value": "броколі",
+          "value": "авокадо",
           "correct": false
         }
       ]
@@ -168,7 +168,7 @@
           "correct": false
         },
         {
-          "value": "papaja",
+          "value": "dynia",
           "correct": false
         }
       ]
@@ -183,11 +183,11 @@
           "correct": true
         },
         {
-          "value": "спаржа",
+          "value": "папая",
           "correct": false
         },
         {
-          "value": "ківі",
+          "value": "артишок",
           "correct": false
         }
       ]
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
-          "value": "dynia",
-          "correct": false
-        },
-        {
           "value": "papaja",
           "correct": true
         },
         {
-          "value": "szparag",
+          "value": "bakłażan",
+          "correct": false
+        },
+        {
+          "value": "dynia",
           "correct": false
         }
       ]
@@ -221,7 +221,7 @@
           "correct": false
         },
         {
-          "value": "гарбуз",
+          "value": "баклажан",
           "correct": false
         },
         {
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
-          "value": "awokado",
-          "correct": false
-        },
-        {
           "value": "granat",
           "correct": true
         },
         {
-          "value": "papaja",
+          "value": "kiwi",
+          "correct": false
+        },
+        {
+          "value": "kalafior",
           "correct": false
         }
       ]
@@ -255,15 +255,15 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "спаржа",
-          "correct": false
-        },
-        {
           "value": "гранат",
           "correct": true
         },
         {
-          "value": "гарбуз",
+          "value": "баклажан",
+          "correct": false
+        },
+        {
+          "value": "ківі",
           "correct": false
         }
       ]
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "papaja",
-          "correct": false
-        },
-        {
           "value": "kiwi",
           "correct": true
         },
         {
-          "value": "szparag",
+          "value": "kalafior",
+          "correct": false
+        },
+        {
+          "value": "dynia",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "гранат",
+          "value": "ківі",
+          "correct": true
+        },
+        {
+          "value": "спаржа",
           "correct": false
         },
         {
           "value": "гарбуз",
           "correct": false
-        },
-        {
-          "value": "ківі",
-          "correct": true
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "karczoch",
+          "value": "kiwi",
+          "correct": false
+        },
+        {
+          "value": "kalafior",
           "correct": false
         },
         {
           "value": "szparag",
           "correct": true
-        },
-        {
-          "value": "dynia",
-          "correct": false
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "гранат",
-          "correct": false
-        },
-        {
-          "value": "баклажан",
+          "value": "ківі",
           "correct": false
         },
         {
           "value": "спаржа",
           "correct": true
+        },
+        {
+          "value": "артишок",
+          "correct": false
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
+          "value": "awokado",
+          "correct": false
+        },
+        {
+          "value": "papaja",
+          "correct": false
+        },
+        {
           "value": "kalafior",
           "correct": true
-        },
-        {
-          "value": "szparag",
-          "correct": false
-        },
-        {
-          "value": "granat",
-          "correct": false
         }
       ]
     },
@@ -369,15 +369,15 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "гарбуз",
+          "correct": false
+        },
+        {
           "value": "цвітна капуста",
           "correct": true
         },
         {
-          "value": "броколі",
-          "correct": false
-        },
-        {
-          "value": "артишок",
+          "value": "ківі",
           "correct": false
         }
       ]

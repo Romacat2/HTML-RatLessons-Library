@@ -1,5 +1,5 @@
 {
-  "id": "lesson_5185068814362_ef8745",
+  "id": "lesson_7426700017035_03e519",
   "title": "Historia 🇵🇱",
   "exercises": [
     {
@@ -12,11 +12,11 @@
           "correct": true
         },
         {
-          "value": "tarcza",
+          "value": "żaglowiec",
           "correct": false
         },
         {
-          "value": "łuk",
+          "value": "zwój",
           "correct": false
         }
       ]
@@ -27,15 +27,15 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "вітрильник",
-          "correct": false
-        },
-        {
           "value": "спис",
           "correct": true
         },
         {
-          "value": "свічка",
+          "value": "вітрильник",
+          "correct": false
+        },
+        {
+          "value": "шолом",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "korona",
-          "correct": false
-        },
-        {
-          "value": "tarcza",
+          "value": "łuk",
           "correct": false
         },
         {
           "value": "miecz",
           "correct": true
+        },
+        {
+          "value": "włócznia",
+          "correct": false
         }
       ]
     },
@@ -65,16 +65,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "вітрильник",
-          "correct": false
-        },
-        {
-          "value": "лук",
-          "correct": false
-        },
-        {
           "value": "меч",
           "correct": true
+        },
+        {
+          "value": "спис",
+          "correct": false
+        },
+        {
+          "value": "шолом",
+          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "świeca",
-          "correct": false
-        },
-        {
-          "value": "łuk",
-          "correct": false
-        },
-        {
           "value": "tarcza",
           "correct": true
+        },
+        {
+          "value": "zwój",
+          "correct": false
+        },
+        {
+          "value": "hełm",
+          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "лук",
-          "correct": false
-        },
-        {
-          "value": "сувій",
+          "value": "меч",
           "correct": false
         },
         {
           "value": "щит",
           "correct": true
+        },
+        {
+          "value": "лук",
+          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "zwój",
+          "value": "żaglowiec",
+          "correct": false
+        },
+        {
+          "value": "miecz",
           "correct": false
         },
         {
           "value": "hełm",
           "correct": true
-        },
-        {
-          "value": "żaglowiec",
-          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "шолом",
+          "correct": true
+        },
+        {
           "value": "щит",
           "correct": false
         },
         {
-          "value": "корона",
+          "value": "вітрильник",
           "correct": false
-        },
-        {
-          "value": "шолом",
-          "correct": true
         }
       ]
     },
@@ -160,7 +160,7 @@
       "lang": null,
       "options": [
         {
-          "value": "hełm",
+          "value": "miecz",
           "correct": false
         },
         {
@@ -168,7 +168,7 @@
           "correct": true
         },
         {
-          "value": "zamek",
+          "value": "hełm",
           "correct": false
         }
       ]
@@ -179,15 +179,15 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "корона",
+          "correct": false
+        },
+        {
           "value": "лук",
           "correct": true
         },
         {
-          "value": "замок",
-          "correct": false
-        },
-        {
-          "value": "корона",
+          "value": "шолом",
           "correct": false
         }
       ]
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
-          "value": "włócznia",
-          "correct": false
-        },
-        {
           "value": "korona",
           "correct": true
         },
         {
           "value": "zamek",
+          "correct": false
+        },
+        {
+          "value": "żaglowiec",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "лук",
+          "value": "свічка",
+          "correct": false
+        },
+        {
+          "value": "меч",
           "correct": false
         },
         {
           "value": "корона",
           "correct": true
-        },
-        {
-          "value": "спис",
-          "correct": false
         }
       ]
     },
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
+          "value": "korona",
+          "correct": false
+        },
+        {
           "value": "żaglowiec",
           "correct": true
         },
         {
-          "value": "tarcza",
-          "correct": false
-        },
-        {
-          "value": "hełm",
+          "value": "świeca",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "шолом",
+          "value": "замок",
+          "correct": false
+        },
+        {
+          "value": "корона",
           "correct": false
         },
         {
           "value": "вітрильник",
           "correct": true
-        },
-        {
-          "value": "лук",
-          "correct": false
         }
       ]
     },
@@ -274,7 +274,7 @@
       "lang": null,
       "options": [
         {
-          "value": "tarcza",
+          "value": "włócznia",
           "correct": false
         },
         {
@@ -293,16 +293,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "свічка",
+          "value": "спис",
+          "correct": false
+        },
+        {
+          "value": "лук",
           "correct": false
         },
         {
           "value": "замок",
           "correct": true
-        },
-        {
-          "value": "меч",
-          "correct": false
         }
       ]
     },
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
+          "value": "korona",
+          "correct": false
+        },
+        {
           "value": "świeca",
           "correct": true
         },
         {
-          "value": "łuk",
-          "correct": false
-        },
-        {
-          "value": "tarcza",
+          "value": "zamek",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "замок",
+          "correct": false
+        },
+        {
+          "value": "лук",
+          "correct": false
+        },
+        {
           "value": "свічка",
           "correct": true
-        },
-        {
-          "value": "шолом",
-          "correct": false
-        },
-        {
-          "value": "корона",
-          "correct": false
         }
       ]
     },
@@ -350,7 +350,7 @@
       "lang": null,
       "options": [
         {
-          "value": "tarcza",
+          "value": "świeca",
           "correct": false
         },
         {
@@ -358,7 +358,7 @@
           "correct": true
         },
         {
-          "value": "miecz",
+          "value": "tarcza",
           "correct": false
         }
       ]
@@ -369,16 +369,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "щит",
-          "correct": false
-        },
-        {
-          "value": "замок",
-          "correct": false
-        },
-        {
           "value": "сувій",
           "correct": true
+        },
+        {
+          "value": "вітрильник",
+          "correct": false
+        },
+        {
+          "value": "корона",
+          "correct": false
         }
       ]
     }

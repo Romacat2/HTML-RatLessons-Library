@@ -1,5 +1,5 @@
 {
-  "id": "lesson_2629847409339_305a87",
+  "id": "lesson_5990633247614_bde3bd",
   "title": "Tiere (mittel) 🇩🇪",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Bär",
+          "value": "Hirsch",
+          "correct": false
+        },
+        {
+          "value": "Zebra",
           "correct": false
         },
         {
           "value": "Delfin",
           "correct": true
-        },
-        {
-          "value": "Tiger",
-          "correct": false
         }
       ]
     },
@@ -27,15 +27,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "лев",
-          "correct": false
-        },
-        {
           "value": "дельфін",
           "correct": true
         },
         {
-          "value": "вовк",
+          "value": "зебра",
+          "correct": false
+        },
+        {
+          "value": "олень",
           "correct": false
         }
       ]
@@ -46,7 +46,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Tiger",
+          "value": "Hirsch",
           "correct": false
         },
         {
@@ -65,16 +65,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "слон",
-          "correct": true
+          "value": "лев",
+          "correct": false
         },
         {
           "value": "дельфін",
           "correct": false
         },
         {
-          "value": "лисиця",
-          "correct": false
+          "value": "слон",
+          "correct": true
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Bär",
+          "correct": false
+        },
+        {
+          "value": "Zebra",
+          "correct": false
+        },
+        {
           "value": "Löwe",
           "correct": true
-        },
-        {
-          "value": "Elefant",
-          "correct": false
-        },
-        {
-          "value": "Tiger",
-          "correct": false
         }
       ]
     },
@@ -107,11 +107,11 @@
           "correct": true
         },
         {
-          "value": "слон",
+          "value": "зебра",
           "correct": false
         },
         {
-          "value": "дельфін",
+          "value": "ведмідь",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Elefant",
-          "correct": false
-        },
-        {
-          "value": "Giraffe",
-          "correct": false
-        },
-        {
           "value": "Tiger",
           "correct": true
+        },
+        {
+          "value": "Bär",
+          "correct": false
+        },
+        {
+          "value": "Elefant",
+          "correct": false
         }
       ]
     },
@@ -141,7 +141,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "вовк",
+          "value": "зебра",
           "correct": false
         },
         {
@@ -149,7 +149,7 @@
           "correct": true
         },
         {
-          "value": "зебра",
+          "value": "ведмідь",
           "correct": false
         }
       ]
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Löwe",
-          "correct": false
-        },
-        {
           "value": "Bär",
           "correct": true
         },
         {
-          "value": "Delfin",
+          "value": "Tiger",
+          "correct": false
+        },
+        {
+          "value": "Fuchs",
           "correct": false
         }
       ]
@@ -179,16 +179,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "лисиця",
-          "correct": false
-        },
-        {
-          "value": "олень",
-          "correct": false
-        },
-        {
           "value": "ведмідь",
           "correct": true
+        },
+        {
+          "value": "зебра",
+          "correct": false
+        },
+        {
+          "value": "слон",
+          "correct": false
         }
       ]
     },
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Hirsch",
+          "correct": false
+        },
+        {
           "value": "Wolf",
           "correct": true
         },
         {
-          "value": "Delfin",
-          "correct": false
-        },
-        {
-          "value": "Zebra",
+          "value": "Fuchs",
           "correct": false
         }
       ]
@@ -217,7 +217,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "ведмідь",
+          "value": "лев",
           "correct": false
         },
         {
@@ -225,7 +225,7 @@
           "correct": true
         },
         {
-          "value": "лев",
+          "value": "ведмідь",
           "correct": false
         }
       ]
@@ -236,7 +236,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Wolf",
+          "value": "Bär",
           "correct": false
         },
         {
@@ -244,7 +244,7 @@
           "correct": true
         },
         {
-          "value": "Giraffe",
+          "value": "Elefant",
           "correct": false
         }
       ]
@@ -255,12 +255,12 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "тигр",
-          "correct": false
-        },
-        {
           "value": "лисиця",
           "correct": true
+        },
+        {
+          "value": "вовк",
+          "correct": false
         },
         {
           "value": "слон",
@@ -274,7 +274,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Fuchs",
+          "value": "Delfin",
           "correct": false
         },
         {
@@ -282,7 +282,7 @@
           "correct": true
         },
         {
-          "value": "Bär",
+          "value": "Tiger",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "зебра",
+          "correct": false
+        },
+        {
           "value": "лисиця",
           "correct": false
         },
         {
           "value": "олень",
           "correct": true
-        },
-        {
-          "value": "вовк",
-          "correct": false
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Löwe",
+          "value": "Hirsch",
+          "correct": false
+        },
+        {
+          "value": "Fuchs",
           "correct": false
         },
         {
           "value": "Giraffe",
           "correct": true
-        },
-        {
-          "value": "Delfin",
-          "correct": false
         }
       ]
     },
@@ -331,15 +331,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "лисиця",
-          "correct": false
-        },
-        {
           "value": "жирафа",
           "correct": true
         },
         {
-          "value": "олень",
+          "value": "лисиця",
+          "correct": false
+        },
+        {
+          "value": "слон",
           "correct": false
         }
       ]
@@ -350,11 +350,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Giraffe",
+          "value": "Hirsch",
           "correct": false
         },
         {
-          "value": "Löwe",
+          "value": "Tiger",
           "correct": false
         },
         {
@@ -369,16 +369,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "зебра",
-          "correct": true
-        },
-        {
-          "value": "слон",
-          "correct": false
-        },
-        {
           "value": "лисиця",
           "correct": false
+        },
+        {
+          "value": "жирафа",
+          "correct": false
+        },
+        {
+          "value": "зебра",
+          "correct": true
         }
       ]
     }

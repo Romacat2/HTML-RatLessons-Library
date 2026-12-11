@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4731058948314_44da82",
+  "id": "lesson_2700374988260_7eac85",
   "title": "Cucina 🇮🇹",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
+          "value": "fornello",
+          "correct": false
+        },
+        {
           "value": "piatto",
           "correct": true
         },
         {
-          "value": "padella",
-          "correct": false
-        },
-        {
-          "value": "forchetta",
+          "value": "bollitore",
           "correct": false
         }
       ]
@@ -31,11 +31,11 @@
           "correct": true
         },
         {
-          "value": "cup",
+          "value": "refrigerator",
           "correct": false
         },
         {
-          "value": "pan",
+          "value": "knife",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "frigorifero",
-          "correct": false
-        },
-        {
-          "value": "bollitore",
+          "value": "fornello",
           "correct": false
         },
         {
           "value": "forchetta",
           "correct": true
+        },
+        {
+          "value": "pentola",
+          "correct": false
         }
       ]
     },
@@ -65,11 +65,11 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "cup",
+          "value": "pot",
           "correct": false
         },
         {
-          "value": "kettle",
+          "value": "stove",
           "correct": false
         },
         {
@@ -84,7 +84,7 @@
       "lang": null,
       "options": [
         {
-          "value": "fornello",
+          "value": "padella",
           "correct": false
         },
         {
@@ -92,7 +92,7 @@
           "correct": true
         },
         {
-          "value": "piatto",
+          "value": "tazza",
           "correct": false
         }
       ]
@@ -103,11 +103,11 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "cup",
+          "value": "pan",
           "correct": false
         },
         {
-          "value": "kettle",
+          "value": "plate",
           "correct": false
         },
         {
@@ -126,11 +126,11 @@
           "correct": true
         },
         {
-          "value": "tazza",
+          "value": "coltello",
           "correct": false
         },
         {
-          "value": "pentola",
+          "value": "frigorifero",
           "correct": false
         }
       ]
@@ -141,16 +141,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "cup",
-          "correct": false
-        },
-        {
-          "value": "refrigerator",
-          "correct": false
-        },
-        {
           "value": "spoon",
           "correct": true
+        },
+        {
+          "value": "fork",
+          "correct": false
+        },
+        {
+          "value": "kettle",
+          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "forchetta",
+          "value": "cucchiaio",
+          "correct": false
+        },
+        {
+          "value": "tazza",
           "correct": false
         },
         {
           "value": "pentola",
           "correct": true
-        },
-        {
-          "value": "tazza",
-          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "kettle",
-          "correct": false
-        },
-        {
           "value": "refrigerator",
           "correct": false
         },
         {
           "value": "pot",
           "correct": true
+        },
+        {
+          "value": "fork",
+          "correct": false
         }
       ]
     },
@@ -202,11 +202,11 @@
           "correct": true
         },
         {
-          "value": "cucchiaio",
+          "value": "forchetta",
           "correct": false
         },
         {
-          "value": "bollitore",
+          "value": "pentola",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "pan",
-          "correct": true
+          "value": "spoon",
+          "correct": false
         },
         {
           "value": "kettle",
           "correct": false
         },
         {
-          "value": "refrigerator",
-          "correct": false
+          "value": "pan",
+          "correct": true
         }
       ]
     },
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
-          "value": "frigorifero",
-          "correct": false
-        },
-        {
           "value": "fornello",
           "correct": true
         },
         {
-          "value": "cucchiaio",
+          "value": "piatto",
+          "correct": false
+        },
+        {
+          "value": "padella",
           "correct": false
         }
       ]
@@ -255,12 +255,12 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "knife",
-          "correct": false
-        },
-        {
           "value": "stove",
           "correct": true
+        },
+        {
+          "value": "pan",
+          "correct": false
         },
         {
           "value": "fork",
@@ -278,11 +278,11 @@
           "correct": true
         },
         {
-          "value": "bollitore",
+          "value": "piatto",
           "correct": false
         },
         {
-          "value": "fornello",
+          "value": "padella",
           "correct": false
         }
       ]
@@ -293,11 +293,11 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "pan",
+          "value": "stove",
           "correct": false
         },
         {
-          "value": "pot",
+          "value": "kettle",
           "correct": false
         },
         {
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "frigorifero",
-          "correct": false
-        },
-        {
-          "value": "bollitore",
+          "value": "forchetta",
           "correct": false
         },
         {
           "value": "tazza",
           "correct": true
+        },
+        {
+          "value": "coltello",
+          "correct": false
         }
       ]
     },
@@ -331,15 +331,15 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "kettle",
+          "correct": false
+        },
+        {
           "value": "cup",
           "correct": true
         },
         {
-          "value": "pot",
-          "correct": false
-        },
-        {
-          "value": "kettle",
+          "value": "stove",
           "correct": false
         }
       ]
@@ -350,15 +350,15 @@
       "lang": null,
       "options": [
         {
-          "value": "tazza",
-          "correct": false
-        },
-        {
           "value": "bollitore",
           "correct": true
         },
         {
-          "value": "cucchiaio",
+          "value": "forchetta",
+          "correct": false
+        },
+        {
+          "value": "fornello",
           "correct": false
         }
       ]
@@ -369,15 +369,15 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "pan",
+          "correct": false
+        },
+        {
           "value": "kettle",
           "correct": true
         },
         {
-          "value": "spoon",
-          "correct": false
-        },
-        {
-          "value": "pan",
+          "value": "fork",
           "correct": false
         }
       ]

@@ -1,0 +1,387 @@
+{
+  "id": "lesson_8123826845962_820d13",
+  "title": "Farben 🇩🇪",
+  "exercises": [
+    {
+      "question": "🔴",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "rot",
+          "correct": true
+        },
+        {
+          "value": "blau",
+          "correct": false
+        },
+        {
+          "value": "gelb",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "rot",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "жовтий",
+          "correct": false
+        },
+        {
+          "value": "синій",
+          "correct": false
+        },
+        {
+          "value": "червоний",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "🟠",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "blau",
+          "correct": false
+        },
+        {
+          "value": "orange",
+          "correct": true
+        },
+        {
+          "value": "gelb",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "orange",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "зелений",
+          "correct": false
+        },
+        {
+          "value": "фіолетовий",
+          "correct": false
+        },
+        {
+          "value": "помаранчевий",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "🟡",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "braun",
+          "correct": false
+        },
+        {
+          "value": "gelb",
+          "correct": true
+        },
+        {
+          "value": "rosa",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "gelb",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "жовтий",
+          "correct": true
+        },
+        {
+          "value": "білий",
+          "correct": false
+        },
+        {
+          "value": "червоний",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🟢",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "rosa",
+          "correct": false
+        },
+        {
+          "value": "grün",
+          "correct": true
+        },
+        {
+          "value": "schwarz",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "grün",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "чорний",
+          "correct": false
+        },
+        {
+          "value": "зелений",
+          "correct": true
+        },
+        {
+          "value": "синій",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🔵",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "rot",
+          "correct": false
+        },
+        {
+          "value": "blau",
+          "correct": true
+        },
+        {
+          "value": "rosa",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "blau",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "синій",
+          "correct": true
+        },
+        {
+          "value": "білий",
+          "correct": false
+        },
+        {
+          "value": "червоний",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🟣",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "lila",
+          "correct": true
+        },
+        {
+          "value": "weiß",
+          "correct": false
+        },
+        {
+          "value": "rot",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "lila",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "фіолетовий",
+          "correct": true
+        },
+        {
+          "value": "зелений",
+          "correct": false
+        },
+        {
+          "value": "помаранчевий",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🟤",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "blau",
+          "correct": false
+        },
+        {
+          "value": "braun",
+          "correct": true
+        },
+        {
+          "value": "schwarz",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "braun",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "чорний",
+          "correct": false
+        },
+        {
+          "value": "коричневий",
+          "correct": true
+        },
+        {
+          "value": "фіолетовий",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "⚫",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "grün",
+          "correct": false
+        },
+        {
+          "value": "braun",
+          "correct": false
+        },
+        {
+          "value": "schwarz",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "schwarz",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "чорний",
+          "correct": true
+        },
+        {
+          "value": "помаранчевий",
+          "correct": false
+        },
+        {
+          "value": "червоний",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "⚪",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "weiß",
+          "correct": true
+        },
+        {
+          "value": "blau",
+          "correct": false
+        },
+        {
+          "value": "grün",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "weiß",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "помаранчевий",
+          "correct": false
+        },
+        {
+          "value": "білий",
+          "correct": true
+        },
+        {
+          "value": "фіолетовий",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🩷",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "lila",
+          "correct": false
+        },
+        {
+          "value": "rosa",
+          "correct": true
+        },
+        {
+          "value": "grün",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "rosa",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "рожевий",
+          "correct": true
+        },
+        {
+          "value": "чорний",
+          "correct": false
+        },
+        {
+          "value": "жовтий",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "lessons"
+}

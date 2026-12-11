@@ -1,5 +1,5 @@
 {
-  "id": "lesson_6137664257978_70326c",
+  "id": "lesson_9166036444132_6fdb5e",
   "title": "Badezimmer 🇩🇪",
   "exercises": [
     {
@@ -8,11 +8,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Seife",
+          "value": "Toilette",
           "correct": false
         },
         {
-          "value": "Waschbecken",
+          "value": "Dusche",
           "correct": false
         },
         {
@@ -27,16 +27,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "рушник",
-          "correct": false
-        },
-        {
-          "value": "ванна",
-          "correct": false
-        },
-        {
           "value": "туалетний папір",
           "correct": true
+        },
+        {
+          "value": "раковина",
+          "correct": false
+        },
+        {
+          "value": "гребінець",
+          "correct": false
         }
       ]
     },
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Handtuch",
-          "correct": true
-        },
-        {
           "value": "Dusche",
           "correct": false
         },
         {
-          "value": "Kamm",
+          "value": "Handtuch",
+          "correct": true
+        },
+        {
+          "value": "Badewanne",
           "correct": false
         }
       ]
@@ -69,11 +69,11 @@
           "correct": true
         },
         {
-          "value": "раковина",
+          "value": "гребінець",
           "correct": false
         },
         {
-          "value": "шампунь",
+          "value": "туалетний папір",
           "correct": false
         }
       ]
@@ -84,12 +84,12 @@
       "lang": null,
       "options": [
         {
-          "value": "Zahnbürste",
-          "correct": false
-        },
-        {
           "value": "Seife",
           "correct": true
+        },
+        {
+          "value": "Shampoo",
+          "correct": false
         },
         {
           "value": "Badewanne",
@@ -103,7 +103,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "гребінець",
+          "value": "ванна",
           "correct": false
         },
         {
@@ -111,7 +111,7 @@
           "correct": true
         },
         {
-          "value": "рушник",
+          "value": "душ",
           "correct": false
         }
       ]
@@ -122,12 +122,12 @@
       "lang": null,
       "options": [
         {
-          "value": "Zahnbürste",
-          "correct": true
+          "value": "Dusche",
+          "correct": false
         },
         {
-          "value": "Toilette",
-          "correct": false
+          "value": "Zahnbürste",
+          "correct": true
         },
         {
           "value": "Handtuch",
@@ -141,11 +141,11 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "туалетний папір",
+          "value": "рушник",
           "correct": false
         },
         {
-          "value": "шампунь",
+          "value": "душ",
           "correct": false
         },
         {
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Badewanne",
-          "correct": false
-        },
-        {
-          "value": "Handtuch",
-          "correct": false
-        },
-        {
           "value": "Waschbecken",
           "correct": true
+        },
+        {
+          "value": "Toilette",
+          "correct": false
+        },
+        {
+          "value": "Toilettenpapier",
+          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "раковина",
-          "correct": true
-        },
-        {
-          "value": "унітаз",
+          "value": "рушник",
           "correct": false
         },
         {
           "value": "ванна",
           "correct": false
+        },
+        {
+          "value": "раковина",
+          "correct": true
         }
       ]
     },
@@ -202,11 +202,11 @@
           "correct": true
         },
         {
-          "value": "Seife",
+          "value": "Dusche",
           "correct": false
         },
         {
-          "value": "Toilettenpapier",
+          "value": "Zahnbürste",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "шампунь",
-          "correct": false
-        },
-        {
-          "value": "гребінець",
+          "value": "раковина",
           "correct": false
         },
         {
           "value": "ванна",
           "correct": true
+        },
+        {
+          "value": "мило",
+          "correct": false
         }
       ]
     },
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Handtuch",
-          "correct": false
-        },
-        {
           "value": "Dusche",
           "correct": true
         },
         {
           "value": "Toilette",
+          "correct": false
+        },
+        {
+          "value": "Shampoo",
           "correct": false
         }
       ]
@@ -255,15 +255,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "ванна",
-          "correct": false
-        },
-        {
           "value": "душ",
           "correct": true
         },
         {
-          "value": "рушник",
+          "value": "раковина",
+          "correct": false
+        },
+        {
+          "value": "шампунь",
           "correct": false
         }
       ]
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Seife",
+          "correct": false
+        },
+        {
           "value": "Toilette",
           "correct": true
         },
         {
-          "value": "Dusche",
-          "correct": false
-        },
-        {
-          "value": "Toilettenpapier",
+          "value": "Handtuch",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "туалетний папір",
+          "value": "унітаз",
+          "correct": true
+        },
+        {
+          "value": "мило",
           "correct": false
         },
         {
           "value": "гребінець",
           "correct": false
-        },
-        {
-          "value": "унітаз",
-          "correct": true
         }
       ]
     },
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Zahnbürste",
+          "correct": false
+        },
+        {
           "value": "Shampoo",
           "correct": true
         },
         {
-          "value": "Badewanne",
-          "correct": false
-        },
-        {
-          "value": "Kamm",
+          "value": "Waschbecken",
           "correct": false
         }
       ]
@@ -331,15 +331,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "гребінець",
-          "correct": false
-        },
-        {
           "value": "шампунь",
           "correct": true
         },
         {
-          "value": "унітаз",
+          "value": "душ",
+          "correct": false
+        },
+        {
+          "value": "туалетний папір",
           "correct": false
         }
       ]
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Toilette",
-          "correct": false
-        },
-        {
-          "value": "Badewanne",
+          "value": "Zahnbürste",
           "correct": false
         },
         {
           "value": "Kamm",
           "correct": true
+        },
+        {
+          "value": "Dusche",
+          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "шампунь",
+          "value": "зубна щітка",
+          "correct": false
+        },
+        {
+          "value": "душ",
           "correct": false
         },
         {
           "value": "гребінець",
           "correct": true
-        },
-        {
-          "value": "зубна щітка",
-          "correct": false
         }
       ]
     }

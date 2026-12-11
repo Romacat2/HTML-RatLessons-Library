@@ -1,5 +1,5 @@
 {
-  "id": "lesson_9401164309791_6f7889",
+  "id": "lesson_7568764082911_dac9f6",
   "title": "Clothes 🇬🇧",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "shirt",
-          "correct": true
-        },
-        {
-          "value": "skirt",
-          "correct": false
-        },
-        {
           "value": "socks",
           "correct": false
+        },
+        {
+          "value": "scarf",
+          "correct": false
+        },
+        {
+          "value": "shirt",
+          "correct": true
         }
       ]
     },
@@ -27,15 +27,15 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "falda",
-          "correct": false
-        },
-        {
           "value": "camisa",
           "correct": true
         },
         {
-          "value": "bufanda",
+          "value": "guantes",
+          "correct": false
+        },
+        {
+          "value": "sombrero",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "skirt",
-          "correct": false
-        },
-        {
-          "value": "shirt",
-          "correct": false
-        },
-        {
           "value": "trousers",
           "correct": true
+        },
+        {
+          "value": "jacket",
+          "correct": false
+        },
+        {
+          "value": "dress",
+          "correct": false
         }
       ]
     },
@@ -65,16 +65,16 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "camisa",
+          "correct": false
+        },
+        {
+          "value": "bufanda",
+          "correct": false
+        },
+        {
           "value": "pantalones",
           "correct": true
-        },
-        {
-          "value": "zapatos",
-          "correct": false
-        },
-        {
-          "value": "vestido",
-          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "hat",
-          "correct": false
-        },
-        {
-          "value": "skirt",
-          "correct": false
-        },
-        {
           "value": "dress",
           "correct": true
+        },
+        {
+          "value": "shirt",
+          "correct": false
+        },
+        {
+          "value": "trousers",
+          "correct": false
         }
       ]
     },
@@ -107,11 +107,11 @@
           "correct": true
         },
         {
-          "value": "bufanda",
+          "value": "pantalones",
           "correct": false
         },
         {
-          "value": "chaqueta",
+          "value": "bufanda",
           "correct": false
         }
       ]
@@ -126,11 +126,11 @@
           "correct": true
         },
         {
-          "value": "trousers",
+          "value": "socks",
           "correct": false
         },
         {
-          "value": "jacket",
+          "value": "dress",
           "correct": false
         }
       ]
@@ -141,16 +141,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "vestido",
-          "correct": false
-        },
-        {
-          "value": "calcetines",
+          "value": "falda",
           "correct": false
         },
         {
           "value": "zapatos",
           "correct": true
+        },
+        {
+          "value": "pantalones",
+          "correct": false
         }
       ]
     },
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
-          "value": "trousers",
-          "correct": false
-        },
-        {
           "value": "hat",
           "correct": true
         },
         {
-          "value": "gloves",
+          "value": "socks",
+          "correct": false
+        },
+        {
+          "value": "shirt",
           "correct": false
         }
       ]
@@ -179,12 +179,12 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "sombrero",
-          "correct": true
+          "value": "pantalones",
+          "correct": false
         },
         {
-          "value": "calcetines",
-          "correct": false
+          "value": "sombrero",
+          "correct": true
         },
         {
           "value": "chaqueta",
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
+          "value": "skirt",
+          "correct": false
+        },
+        {
+          "value": "trousers",
+          "correct": false
+        },
+        {
           "value": "jacket",
           "correct": true
-        },
-        {
-          "value": "socks",
-          "correct": false
-        },
-        {
-          "value": "dress",
-          "correct": false
         }
       ]
     },
@@ -217,12 +217,12 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "calcetines",
-          "correct": false
-        },
-        {
           "value": "chaqueta",
           "correct": true
+        },
+        {
+          "value": "guantes",
+          "correct": false
         },
         {
           "value": "zapatos",
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "shirt",
-          "correct": false
-        },
-        {
-          "value": "shoes",
+          "value": "gloves",
           "correct": false
         },
         {
           "value": "socks",
           "correct": true
+        },
+        {
+          "value": "shoes",
+          "correct": false
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "chaqueta",
-          "correct": false
-        },
-        {
-          "value": "vestido",
+          "value": "pantalones",
           "correct": false
         },
         {
           "value": "calcetines",
           "correct": true
+        },
+        {
+          "value": "guantes",
+          "correct": false
         }
       ]
     },
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "scarf",
-          "correct": false
-        },
-        {
           "value": "gloves",
           "correct": true
         },
         {
-          "value": "trousers",
+          "value": "dress",
+          "correct": false
+        },
+        {
+          "value": "skirt",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "pantalones",
-          "correct": false
-        },
-        {
-          "value": "falda",
-          "correct": false
-        },
-        {
           "value": "guantes",
           "correct": true
+        },
+        {
+          "value": "calcetines",
+          "correct": false
+        },
+        {
+          "value": "bufanda",
+          "correct": false
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "socks",
-          "correct": false
-        },
-        {
-          "value": "trousers",
-          "correct": false
-        },
-        {
           "value": "scarf",
           "correct": true
+        },
+        {
+          "value": "skirt",
+          "correct": false
+        },
+        {
+          "value": "socks",
+          "correct": false
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "guantes",
-          "correct": false
-        },
-        {
-          "value": "pantalones",
-          "correct": false
-        },
-        {
           "value": "bufanda",
           "correct": true
+        },
+        {
+          "value": "vestido",
+          "correct": false
+        },
+        {
+          "value": "sombrero",
+          "correct": false
         }
       ]
     },
@@ -354,11 +354,11 @@
           "correct": true
         },
         {
-          "value": "trousers",
+          "value": "shirt",
           "correct": false
         },
         {
-          "value": "shoes",
+          "value": "hat",
           "correct": false
         }
       ]
@@ -369,16 +369,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "bufanda",
+          "value": "chaqueta",
+          "correct": false
+        },
+        {
+          "value": "vestido",
           "correct": false
         },
         {
           "value": "falda",
           "correct": true
-        },
-        {
-          "value": "pantalones",
-          "correct": false
         }
       ]
     }

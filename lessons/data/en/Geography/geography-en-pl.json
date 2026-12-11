@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4451301884559_f514d2",
+  "id": "lesson_5252384176298_218e1a",
   "title": "Geografia 🇵🇱",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "rzeka",
-          "correct": false
-        },
-        {
-          "value": "dolina",
+          "value": "wyspa",
           "correct": false
         },
         {
           "value": "góra",
           "correct": true
+        },
+        {
+          "value": "pustynia",
+          "correct": false
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "sea",
+          "correct": false
+        },
+        {
+          "value": "volcano",
+          "correct": false
+        },
+        {
           "value": "mountain",
           "correct": true
-        },
-        {
-          "value": "coast",
-          "correct": false
-        },
-        {
-          "value": "river",
-          "correct": false
         }
       ]
     },
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "wulkan",
-          "correct": false
-        },
-        {
-          "value": "góra",
-          "correct": false
-        },
-        {
           "value": "rzeka",
           "correct": true
+        },
+        {
+          "value": "wodospad",
+          "correct": false
+        },
+        {
+          "value": "wyspa",
+          "correct": false
         }
       ]
     },
@@ -65,12 +65,12 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "mountain",
-          "correct": false
-        },
-        {
           "value": "river",
           "correct": true
+        },
+        {
+          "value": "waterfall",
+          "correct": false
         },
         {
           "value": "volcano",
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "morze",
+          "value": "dolina",
+          "correct": false
+        },
+        {
+          "value": "góra",
           "correct": false
         },
         {
           "value": "jezioro",
           "correct": true
-        },
-        {
-          "value": "dolina",
-          "correct": false
         }
       ]
     },
@@ -107,7 +107,7 @@
           "correct": false
         },
         {
-          "value": "island",
+          "value": "volcano",
           "correct": false
         },
         {
@@ -145,7 +145,7 @@
           "correct": false
         },
         {
-          "value": "coast",
+          "value": "desert",
           "correct": false
         },
         {
@@ -160,11 +160,11 @@
       "lang": null,
       "options": [
         {
-          "value": "rzeka",
+          "value": "jezioro",
           "correct": false
         },
         {
-          "value": "wulkan",
+          "value": "morze",
           "correct": false
         },
         {
@@ -179,15 +179,15 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "waterfall",
-          "correct": false
-        },
-        {
           "value": "island",
           "correct": true
         },
         {
-          "value": "coast",
+          "value": "waterfall",
+          "correct": false
+        },
+        {
+          "value": "volcano",
           "correct": false
         }
       ]
@@ -198,11 +198,11 @@
       "lang": null,
       "options": [
         {
-          "value": "wyspa",
+          "value": "góra",
           "correct": false
         },
         {
-          "value": "wybrzeże",
+          "value": "dolina",
           "correct": false
         },
         {
@@ -217,16 +217,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "island",
-          "correct": false
-        },
-        {
-          "value": "coast",
+          "value": "lake",
           "correct": false
         },
         {
           "value": "desert",
           "correct": true
+        },
+        {
+          "value": "river",
+          "correct": false
         }
       ]
     },
@@ -236,11 +236,11 @@
       "lang": null,
       "options": [
         {
-          "value": "wodospad",
+          "value": "pustynia",
           "correct": false
         },
         {
-          "value": "pustynia",
+          "value": "wulkan",
           "correct": false
         },
         {
@@ -255,15 +255,15 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "valley",
-          "correct": true
-        },
-        {
           "value": "island",
           "correct": false
         },
         {
-          "value": "coast",
+          "value": "valley",
+          "correct": true
+        },
+        {
+          "value": "volcano",
           "correct": false
         }
       ]
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "wyspa",
-          "correct": false
-        },
-        {
           "value": "wulkan",
           "correct": true
         },
         {
-          "value": "dolina",
+          "value": "jezioro",
+          "correct": false
+        },
+        {
+          "value": "pustynia",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "river",
+          "correct": false
+        },
+        {
+          "value": "coast",
+          "correct": false
+        },
+        {
           "value": "volcano",
           "correct": true
-        },
-        {
-          "value": "lake",
-          "correct": false
-        },
-        {
-          "value": "valley",
-          "correct": false
         }
       ]
     },
@@ -316,11 +316,11 @@
           "correct": true
         },
         {
-          "value": "dolina",
+          "value": "wulkan",
           "correct": false
         },
         {
-          "value": "góra",
+          "value": "wyspa",
           "correct": false
         }
       ]
@@ -331,15 +331,15 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "volcano",
+          "correct": false
+        },
+        {
           "value": "waterfall",
           "correct": true
         },
         {
-          "value": "sea",
-          "correct": false
-        },
-        {
-          "value": "desert",
+          "value": "lake",
           "correct": false
         }
       ]
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "wulkan",
-          "correct": false
-        },
-        {
-          "value": "jezioro",
-          "correct": false
-        },
-        {
           "value": "wybrzeże",
           "correct": true
+        },
+        {
+          "value": "pustynia",
+          "correct": false
+        },
+        {
+          "value": "wyspa",
+          "correct": false
         }
       ]
     },
@@ -369,15 +369,15 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "sea",
+          "correct": false
+        },
+        {
           "value": "coast",
           "correct": true
         },
         {
-          "value": "volcano",
-          "correct": false
-        },
-        {
-          "value": "river",
+          "value": "mountain",
           "correct": false
         }
       ]

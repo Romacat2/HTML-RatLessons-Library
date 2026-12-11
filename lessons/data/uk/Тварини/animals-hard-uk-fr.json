@@ -1,5 +1,5 @@
 {
-  "id": "lesson_6252781310226_f5158c",
+  "id": "lesson_7099760928130_56896b",
   "title": "Animaux (difficile) 🇫🇷",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "baleine",
-          "correct": true
+          "value": "chauve-souris",
+          "correct": false
         },
         {
           "value": "hibou",
           "correct": false
         },
         {
-          "value": "chauve-souris",
-          "correct": false
+          "value": "baleine",
+          "correct": true
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "їжак",
+          "value": "бегемот",
+          "correct": false
+        },
+        {
+          "value": "білка",
           "correct": false
         },
         {
           "value": "кит",
           "correct": true
-        },
-        {
-          "value": "бегемот",
-          "correct": false
         }
       ]
     },
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
-          "value": "manchot",
-          "correct": false
-        },
-        {
           "value": "rhinocéros",
           "correct": true
         },
         {
-          "value": "chauve-souris",
+          "value": "hibou",
+          "correct": false
+        },
+        {
+          "value": "pieuvre",
           "correct": false
         }
       ]
@@ -65,12 +65,12 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "носоріг",
-          "correct": true
+          "value": "кажан",
+          "correct": false
         },
         {
-          "value": "бегемот",
-          "correct": false
+          "value": "носоріг",
+          "correct": true
         },
         {
           "value": "сова",
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "écureuil",
-          "correct": false
-        },
-        {
-          "value": "rhinocéros",
+          "value": "manchot",
           "correct": false
         },
         {
           "value": "hippopotame",
           "correct": true
+        },
+        {
+          "value": "hérisson",
+          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "бегемот",
+          "correct": true
+        },
+        {
           "value": "пінгвін",
           "correct": false
         },
         {
-          "value": "їжак",
+          "value": "черепаха",
           "correct": false
-        },
-        {
-          "value": "бегемот",
-          "correct": true
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
+          "value": "tortue",
+          "correct": false
+        },
+        {
           "value": "chauve-souris",
           "correct": false
         },
         {
           "value": "écureuil",
           "correct": true
-        },
-        {
-          "value": "tortue",
-          "correct": false
         }
       ]
     },
@@ -141,7 +141,7 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "кит",
+          "value": "кажан",
           "correct": false
         },
         {
@@ -149,7 +149,7 @@
           "correct": true
         },
         {
-          "value": "сова",
+          "value": "носоріг",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "chauve-souris",
+          "value": "hérisson",
+          "correct": true
+        },
+        {
+          "value": "hibou",
           "correct": false
         },
         {
           "value": "manchot",
           "correct": false
-        },
-        {
-          "value": "hérisson",
-          "correct": true
         }
       ]
     },
@@ -183,11 +183,11 @@
           "correct": true
         },
         {
-          "value": "носоріг",
+          "value": "черепаха",
           "correct": false
         },
         {
-          "value": "сова",
+          "value": "кит",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
+          "value": "hibou",
+          "correct": false
+        },
+        {
+          "value": "hérisson",
+          "correct": false
+        },
+        {
           "value": "tortue",
           "correct": true
-        },
-        {
-          "value": "rhinocéros",
-          "correct": false
-        },
-        {
-          "value": "manchot",
-          "correct": false
         }
       ]
     },
@@ -217,11 +217,11 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "їжак",
+          "value": "пінгвін",
           "correct": false
         },
         {
-          "value": "восьминіг",
+          "value": "кит",
           "correct": false
         },
         {
@@ -236,11 +236,11 @@
       "lang": null,
       "options": [
         {
-          "value": "manchot",
+          "value": "écureuil",
           "correct": false
         },
         {
-          "value": "chauve-souris",
+          "value": "rhinocéros",
           "correct": false
         },
         {
@@ -255,15 +255,15 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "кит",
-          "correct": false
-        },
-        {
           "value": "восьминіг",
           "correct": true
         },
         {
-          "value": "бегемот",
+          "value": "пінгвін",
+          "correct": false
+        },
+        {
+          "value": "кажан",
           "correct": false
         }
       ]
@@ -274,11 +274,11 @@
       "lang": null,
       "options": [
         {
-          "value": "chauve-souris",
+          "value": "rhinocéros",
           "correct": false
         },
         {
-          "value": "écureuil",
+          "value": "hibou",
           "correct": false
         },
         {
@@ -293,16 +293,16 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "сова",
+          "correct": false
+        },
+        {
+          "value": "носоріг",
+          "correct": false
+        },
+        {
           "value": "пінгвін",
           "correct": true
-        },
-        {
-          "value": "бегемот",
-          "correct": false
-        },
-        {
-          "value": "кажан",
-          "correct": false
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "écureuil",
+          "value": "hippopotame",
+          "correct": false
+        },
+        {
+          "value": "pieuvre",
           "correct": false
         },
         {
           "value": "hibou",
           "correct": true
-        },
-        {
-          "value": "rhinocéros",
-          "correct": false
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "кит",
-          "correct": false
-        },
-        {
-          "value": "черепаха",
-          "correct": false
-        },
-        {
           "value": "сова",
           "correct": true
+        },
+        {
+          "value": "пінгвін",
+          "correct": false
+        },
+        {
+          "value": "кажан",
+          "correct": false
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
+          "value": "baleine",
+          "correct": false
+        },
+        {
+          "value": "hibou",
+          "correct": false
+        },
+        {
           "value": "chauve-souris",
           "correct": true
-        },
-        {
-          "value": "hérisson",
-          "correct": false
-        },
-        {
-          "value": "tortue",
-          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "білка",
-          "correct": false
-        },
-        {
-          "value": "черепаха",
-          "correct": false
-        },
-        {
           "value": "кажан",
           "correct": true
+        },
+        {
+          "value": "носоріг",
+          "correct": false
+        },
+        {
+          "value": "сова",
+          "correct": false
         }
       ]
     }

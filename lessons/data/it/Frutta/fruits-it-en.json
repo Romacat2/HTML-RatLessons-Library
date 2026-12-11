@@ -1,5 +1,5 @@
 {
-  "id": "lesson_7344977610852_f4f279",
+  "id": "lesson_3553554342702_1b38bc",
   "title": "Fruits 🇬🇧",
   "exercises": [
     {
@@ -12,11 +12,11 @@
           "correct": true
         },
         {
-          "value": "strawberry",
+          "value": "cherry",
           "correct": false
         },
         {
-          "value": "orange",
+          "value": "grapes",
           "correct": false
         }
       ]
@@ -27,15 +27,15 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "mela",
-          "correct": true
-        },
-        {
           "value": "fragola",
           "correct": false
         },
         {
-          "value": "arancia",
+          "value": "mela",
+          "correct": true
+        },
+        {
+          "value": "ananas",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "watermelon",
-          "correct": false
-        },
-        {
-          "value": "cherry",
+          "value": "apple",
           "correct": false
         },
         {
           "value": "banana",
           "correct": true
+        },
+        {
+          "value": "grapes",
+          "correct": false
         }
       ]
     },
@@ -65,15 +65,15 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "ciliegia",
+          "correct": false
+        },
+        {
           "value": "banana",
           "correct": true
         },
         {
           "value": "fragola",
-          "correct": false
-        },
-        {
-          "value": "uva",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "lemon",
-          "correct": false
-        },
-        {
-          "value": "watermelon",
+          "value": "pineapple",
           "correct": false
         },
         {
           "value": "orange",
           "correct": true
+        },
+        {
+          "value": "pear",
+          "correct": false
         }
       ]
     },
@@ -107,11 +107,11 @@
           "correct": true
         },
         {
-          "value": "fragola",
+          "value": "banana",
           "correct": false
         },
         {
-          "value": "uva",
+          "value": "anguria",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "grapes",
-          "correct": false
-        },
-        {
-          "value": "strawberry",
-          "correct": false
-        },
-        {
           "value": "lemon",
           "correct": true
+        },
+        {
+          "value": "watermelon",
+          "correct": false
+        },
+        {
+          "value": "pineapple",
+          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "anguria",
-          "correct": false
-        },
-        {
-          "value": "uva",
+          "value": "ananas",
           "correct": false
         },
         {
           "value": "limone",
           "correct": true
+        },
+        {
+          "value": "uva",
+          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "grapes",
-          "correct": true
+          "value": "banana",
+          "correct": false
         },
         {
           "value": "cherry",
           "correct": false
         },
         {
-          "value": "apple",
-          "correct": false
+          "value": "grapes",
+          "correct": true
         }
       ]
     },
@@ -179,15 +179,15 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "pera",
+          "correct": false
+        },
+        {
           "value": "uva",
           "correct": true
         },
         {
           "value": "mela",
-          "correct": false
-        },
-        {
-          "value": "anguria",
           "correct": false
         }
       ]
@@ -198,7 +198,7 @@
       "lang": null,
       "options": [
         {
-          "value": "pineapple",
+          "value": "orange",
           "correct": false
         },
         {
@@ -217,15 +217,15 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "uva",
-          "correct": false
-        },
-        {
           "value": "fragola",
           "correct": true
         },
         {
-          "value": "anguria",
+          "value": "limone",
+          "correct": false
+        },
+        {
+          "value": "banana",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
+          "value": "orange",
+          "correct": false
+        },
+        {
+          "value": "cherry",
+          "correct": false
+        },
+        {
           "value": "pineapple",
           "correct": true
-        },
-        {
-          "value": "grapes",
-          "correct": false
-        },
-        {
-          "value": "lemon",
-          "correct": false
         }
       ]
     },
@@ -259,11 +259,11 @@
           "correct": true
         },
         {
-          "value": "uva",
+          "value": "anguria",
           "correct": false
         },
         {
-          "value": "banana",
+          "value": "mela",
           "correct": false
         }
       ]
@@ -274,7 +274,7 @@
       "lang": null,
       "options": [
         {
-          "value": "grapes",
+          "value": "apple",
           "correct": false
         },
         {
@@ -282,7 +282,7 @@
           "correct": true
         },
         {
-          "value": "lemon",
+          "value": "pineapple",
           "correct": false
         }
       ]
@@ -297,7 +297,7 @@
           "correct": true
         },
         {
-          "value": "ananas",
+          "value": "arancia",
           "correct": false
         },
         {
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
+          "value": "apple",
+          "correct": false
+        },
+        {
           "value": "cherry",
           "correct": true
         },
         {
-          "value": "pineapple",
-          "correct": false
-        },
-        {
-          "value": "strawberry",
+          "value": "watermelon",
           "correct": false
         }
       ]
@@ -331,7 +331,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "ananas",
+          "value": "banana",
           "correct": false
         },
         {
@@ -339,7 +339,7 @@
           "correct": true
         },
         {
-          "value": "mela",
+          "value": "fragola",
           "correct": false
         }
       ]
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
+          "value": "apple",
+          "correct": false
+        },
+        {
+          "value": "cherry",
+          "correct": false
+        },
+        {
           "value": "pear",
           "correct": true
-        },
-        {
-          "value": "strawberry",
-          "correct": false
-        },
-        {
-          "value": "lemon",
-          "correct": false
         }
       ]
     },
@@ -373,11 +373,11 @@
           "correct": true
         },
         {
-          "value": "ciliegia",
+          "value": "mela",
           "correct": false
         },
         {
-          "value": "limone",
+          "value": "anguria",
           "correct": false
         }
       ]

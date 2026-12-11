@@ -1,5 +1,5 @@
 {
-  "id": "lesson_5720694033104_8625c3",
+  "id": "lesson_3396481530846_5b2679",
   "title": "Transportes 🇵🇹",
   "exercises": [
     {
@@ -12,7 +12,7 @@
           "correct": false
         },
         {
-          "value": "elétrico",
+          "value": "motociclo",
           "correct": false
         },
         {
@@ -27,15 +27,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "airplane",
-          "correct": false
-        },
-        {
           "value": "car",
           "correct": true
         },
         {
           "value": "bus",
+          "correct": false
+        },
+        {
+          "value": "helicopter",
           "correct": false
         }
       ]
@@ -54,7 +54,7 @@
           "correct": false
         },
         {
-          "value": "helicóptero",
+          "value": "navio",
           "correct": false
         }
       ]
@@ -65,15 +65,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "truck",
+          "correct": false
+        },
+        {
           "value": "bus",
           "correct": true
         },
         {
-          "value": "train",
-          "correct": false
-        },
-        {
-          "value": "car",
+          "value": "bicycle",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "comboio",
-          "correct": true
+          "value": "motociclo",
+          "correct": false
         },
         {
           "value": "bicicleta",
           "correct": false
         },
         {
-          "value": "motociclo",
-          "correct": false
+          "value": "comboio",
+          "correct": true
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "train",
-          "correct": true
+          "value": "tram",
+          "correct": false
         },
         {
           "value": "airplane",
           "correct": false
         },
         {
-          "value": "ship",
-          "correct": false
+          "value": "train",
+          "correct": true
         }
       ]
     },
@@ -126,12 +126,12 @@
           "correct": false
         },
         {
-          "value": "autocarro",
-          "correct": false
-        },
-        {
           "value": "avião",
           "correct": true
+        },
+        {
+          "value": "comboio",
+          "correct": false
         }
       ]
     },
@@ -141,15 +141,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "ship",
-          "correct": false
-        },
-        {
           "value": "airplane",
           "correct": true
         },
         {
-          "value": "car",
+          "value": "motorcycle",
+          "correct": false
+        },
+        {
+          "value": "ship",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "bicicleta",
-          "correct": false
-        },
-        {
-          "value": "helicóptero",
-          "correct": false
-        },
-        {
           "value": "navio",
           "correct": true
+        },
+        {
+          "value": "comboio",
+          "correct": false
+        },
+        {
+          "value": "elétrico",
+          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "truck",
-          "correct": false
-        },
-        {
-          "value": "helicopter",
+          "value": "tram",
           "correct": false
         },
         {
           "value": "ship",
           "correct": true
+        },
+        {
+          "value": "bus",
+          "correct": false
         }
       ]
     },
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "elétrico",
+          "value": "bicicleta",
+          "correct": true
+        },
+        {
+          "value": "avião",
           "correct": false
         },
         {
           "value": "helicóptero",
           "correct": false
-        },
-        {
-          "value": "bicicleta",
-          "correct": true
         }
       ]
     },
@@ -221,11 +221,11 @@
           "correct": true
         },
         {
-          "value": "truck",
+          "value": "motorcycle",
           "correct": false
         },
         {
-          "value": "ship",
+          "value": "helicopter",
           "correct": false
         }
       ]
@@ -240,11 +240,11 @@
           "correct": true
         },
         {
-          "value": "avião",
+          "value": "autocarro",
           "correct": false
         },
         {
-          "value": "autocarro",
+          "value": "comboio",
           "correct": false
         }
       ]
@@ -255,15 +255,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "tram",
+          "correct": false
+        },
+        {
           "value": "motorcycle",
           "correct": true
         },
         {
           "value": "train",
-          "correct": false
-        },
-        {
-          "value": "bicycle",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "helicóptero",
-          "correct": false
-        },
-        {
-          "value": "avião",
+          "value": "carro",
           "correct": false
         },
         {
           "value": "camião",
           "correct": true
+        },
+        {
+          "value": "avião",
+          "correct": false
         }
       ]
     },
@@ -293,15 +293,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "bus",
+          "correct": false
+        },
+        {
           "value": "truck",
           "correct": true
         },
         {
-          "value": "car",
-          "correct": false
-        },
-        {
-          "value": "motorcycle",
+          "value": "bicycle",
           "correct": false
         }
       ]
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "motociclo",
-          "correct": false
-        },
-        {
-          "value": "bicicleta",
+          "value": "comboio",
           "correct": false
         },
         {
           "value": "helicóptero",
           "correct": true
+        },
+        {
+          "value": "bicicleta",
+          "correct": false
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "airplane",
-          "correct": false
-        },
-        {
-          "value": "ship",
-          "correct": false
-        },
-        {
           "value": "helicopter",
           "correct": true
+        },
+        {
+          "value": "car",
+          "correct": false
+        },
+        {
+          "value": "train",
+          "correct": false
         }
       ]
     },
@@ -358,7 +358,7 @@
           "correct": true
         },
         {
-          "value": "autocarro",
+          "value": "comboio",
           "correct": false
         }
       ]
@@ -369,15 +369,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "truck",
-          "correct": false
-        },
-        {
           "value": "tram",
           "correct": true
         },
         {
-          "value": "airplane",
+          "value": "motorcycle",
+          "correct": false
+        },
+        {
+          "value": "car",
           "correct": false
         }
       ]

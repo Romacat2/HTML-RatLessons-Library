@@ -1,0 +1,185 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "lessons/data/de/Personenzüge",
+    "en": "lessons/data/en/Passenger trains",
+    "es": "lessons/data/es/Trenes de pasajeros",
+    "fr": "lessons/data/fr/Trains de voyageurs",
+    "it": "lessons/data/it/Treni passeggeri",
+    "pl": "lessons/data/pl/Pociągi pasażerskie",
+    "pt": "lessons/data/pt/Comboios de passageiros",
+    "uk": "lessons/data/uk/Потяги пасажирські"
+  },
+  "titles": {
+    "de": "Personenzüge",
+    "en": "Passenger trains",
+    "es": "Trenes de pasajeros",
+    "fr": "Trains de voyageurs",
+    "it": "Treni passeggeri",
+    "pl": "Pociągi pasażerskie",
+    "pt": "Comboios de passageiros",
+    "uk": "Потяги пасажирські"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/CRH2A-4028_at_Pearl_River_West_Bridge_%2820180924125904%29.jpg/1280px-CRH2A-4028_at_Pearl_River_West_Bridge_%2820180924125904%29.jpg",
+      "photo_description": "CRH2A-4028 at Pearl River West Bridge",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Zug",
+        "en": "train",
+        "es": "tren",
+        "fr": "train",
+        "it": "treno",
+        "pl": "pociąg",
+        "pt": "comboio",
+        "uk": "поїзд"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/ЧС7-308%2C_Україна%2C_Дніпропетровська_область%2C_станція_Дніпропетровськ_%28Trainpix_93161%29.jpg",
+      "photo_description": "ЧС7-308, Україна, Дніпропетровська область, станція Дніпропетровськ",
+      "author": "Andrey Kurmelyov",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Elektrolokomotive",
+        "en": "electric locomotive",
+        "es": "locomotora eléctrica",
+        "fr": "locomotive électrique",
+        "it": "locomotiva elettrica",
+        "pl": "lokomotywa elektryczna",
+        "pt": "locomotiva elétrica",
+        "uk": "електровоз"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/20221219_PKP_Intercity_TLK_47100_Spodek_compartment_train.jpg/1920px-20221219_PKP_Intercity_TLK_47100_Spodek_compartment_train.jpg",
+      "photo_description": "PKP Intercity TLK 47100 Spodek compartment train",
+      "author": "Abraham",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Abteil",
+        "en": "compartment",
+        "es": "compartimento",
+        "fr": "compartiment",
+        "it": "scompartimento",
+        "pl": "przedział",
+        "pt": "compartimento",
+        "uk": "купе"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Fallblattanzeigetafel_ausschnitt_ffm_hbf.jpg/960px-Fallblattanzeigetafel_ausschnitt_ffm_hbf.jpg",
+      "photo_description": "Fallblattanzeigetafel ausschnitt ffm hbf",
+      "author": "Ratopi",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Anzeigetafel",
+        "en": "departure board",
+        "es": "tablón de salidas",
+        "fr": "tableau d'affichage",
+        "it": "tabellone orari",
+        "pl": "tablica odjazdów",
+        "pt": "painel de partidas",
+        "uk": "табло"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Stacja_trojeścina_panorama.JPG/960px-Stacja_trojeścina_panorama.JPG",
+      "photo_description": "Stacja trojeścina panorama",
+      "author": "A1",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Bahnsteig",
+        "en": "platform",
+        "es": "andén",
+        "fr": "quai",
+        "it": "marciapiede (ferroviario)",
+        "pl": "peron",
+        "pt": "plataforma",
+        "uk": "перон"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Metro_kiev_dnipro.JPG/1280px-Metro_kiev_dnipro.JPG",
+      "photo_description": "Metro kiev dnipro",
+      "author": "Serhiy Koshelyev",
+      "license": "Public Domain",
+      "translations": {
+        "de": "U-Bahn",
+        "en": "metro / subway",
+        "es": "metro",
+        "fr": "métro",
+        "it": "metropolitana",
+        "pl": "metro",
+        "pt": "metro",
+        "uk": "метрополітен"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Залізничний_вокзал_%28Жмеринка%29_02.JPG/960px-Залізничний_вокзал_%28Жмеринка%29_02.JPG",
+      "photo_description": "Залізничний вокзал (Жмеринка) 02",
+      "author": "Posterrr",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Hauptbahnhof",
+        "en": "railway station",
+        "es": "estación de tren",
+        "fr": "gare",
+        "it": "stazione ferroviaria",
+        "pl": "dworzec kolejowy",
+        "pt": "estação ferroviária",
+        "uk": "вокзал"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Shanghai_Metro_Line_1_20140221_125425.jpg/960px-Shanghai_Metro_Line_1_20140221_125425.jpg",
+      "photo_description": "Shanghai Metro Line 1",
+      "author": "Qa003qa003",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Vorraum (Wagenübergang)",
+        "en": "vestibule",
+        "es": "vestíbulo (del vagón)",
+        "fr": "plateforme d'intercirculation",
+        "it": "vestibolo (vagone)",
+        "pl": "przedsionek (wagonu)",
+        "pt": "vestíbulo (do vagão)",
+        "uk": "тамбур"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Turnstiles_in_Alewife_station%2C_August_2005.jpg/960px-Turnstiles_in_Alewife_station%2C_August_2005.jpg",
+      "photo_description": "Turnstiles in Alewife station",
+      "author": "ArnoldReinhold",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Drehkreuz",
+        "en": "turnstile",
+        "es": "torniquete",
+        "fr": "tourniquet",
+        "it": "tornello",
+        "pl": "bramka obrotowa",
+        "pt": "torniquete",
+        "uk": "турнікет"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Restaurant_car_in_Austria.jpg/960px-Restaurant_car_in_Austria.jpg",
+      "photo_description": "Restaurant car in Austria",
+      "author": "JIP",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Speisewagen",
+        "en": "dining car",
+        "es": "vagón restaurante",
+        "fr": "wagon-restaurant",
+        "it": "vagone ristorante",
+        "pl": "wagon restauracyjny",
+        "pt": "vagão-restaurante",
+        "uk": "вагон-ресторан"
+      }
+    }
+  ]
+}

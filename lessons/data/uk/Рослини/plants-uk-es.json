@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4189555685650_41208b",
+  "id": "lesson_2652743524212_f744e1",
   "title": "Plantas 🇪🇸",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "raíz",
+          "value": "bosque",
+          "correct": false
+        },
+        {
+          "value": "flor",
           "correct": false
         },
         {
           "value": "árbol",
           "correct": true
-        },
-        {
-          "value": "arbusto",
-          "correct": false
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "es-es",
       "options": [
         {
+          "value": "дерево",
+          "correct": true
+        },
+        {
           "value": "корінь",
           "correct": false
         },
         {
           "value": "листок",
           "correct": false
-        },
-        {
-          "value": "дерево",
-          "correct": true
         }
       ]
     },
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
+          "value": "hierba",
+          "correct": false
+        },
+        {
           "value": "flor",
           "correct": true
         },
         {
-          "value": "rama",
-          "correct": false
-        },
-        {
-          "value": "árbol",
+          "value": "bosque",
           "correct": false
         }
       ]
@@ -65,15 +65,15 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "листок",
-          "correct": false
-        },
-        {
           "value": "квітка",
           "correct": true
         },
         {
-          "value": "гілка",
+          "value": "гриб",
+          "correct": false
+        },
+        {
+          "value": "ліс",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "raíz",
-          "correct": false
-        },
-        {
-          "value": "rama",
+          "value": "seta",
           "correct": false
         },
         {
           "value": "hierba",
           "correct": true
+        },
+        {
+          "value": "árbol",
+          "correct": false
         }
       ]
     },
@@ -103,15 +103,15 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "ліс",
-          "correct": false
-        },
-        {
           "value": "трава",
           "correct": true
         },
         {
-          "value": "гілка",
+          "value": "кущ",
+          "correct": false
+        },
+        {
+          "value": "корінь",
           "correct": false
         }
       ]
@@ -126,11 +126,11 @@
           "correct": true
         },
         {
-          "value": "arbusto",
+          "value": "flor",
           "correct": false
         },
         {
-          "value": "semilla",
+          "value": "árbol",
           "correct": false
         }
       ]
@@ -141,16 +141,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "кущ",
+          "value": "квітка",
+          "correct": false
+        },
+        {
+          "value": "ліс",
           "correct": false
         },
         {
           "value": "листок",
           "correct": true
-        },
-        {
-          "value": "квітка",
-          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "seta",
-          "correct": true
-        },
-        {
           "value": "hierba",
           "correct": false
         },
         {
-          "value": "hoja",
+          "value": "semilla",
           "correct": false
+        },
+        {
+          "value": "seta",
+          "correct": true
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "кущ",
-          "correct": false
-        },
-        {
-          "value": "листок",
+          "value": "квітка",
           "correct": false
         },
         {
           "value": "гриб",
           "correct": true
+        },
+        {
+          "value": "насіння",
+          "correct": false
         }
       ]
     },
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "rama",
-          "correct": false
-        },
-        {
-          "value": "semilla",
+          "value": "árbol",
           "correct": false
         },
         {
           "value": "arbusto",
           "correct": true
+        },
+        {
+          "value": "seta",
+          "correct": false
         }
       ]
     },
@@ -221,12 +221,12 @@
           "correct": false
         },
         {
-          "value": "кущ",
-          "correct": true
+          "value": "квітка",
+          "correct": false
         },
         {
-          "value": "трава",
-          "correct": false
+          "value": "кущ",
+          "correct": true
         }
       ]
     },
@@ -240,11 +240,11 @@
           "correct": true
         },
         {
-          "value": "hierba",
+          "value": "bosque",
           "correct": false
         },
         {
-          "value": "semilla",
+          "value": "árbol",
           "correct": false
         }
       ]
@@ -255,7 +255,7 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "ліс",
+          "value": "листок",
           "correct": false
         },
         {
@@ -263,7 +263,7 @@
           "correct": true
         },
         {
-          "value": "трава",
+          "value": "кущ",
           "correct": false
         }
       ]
@@ -278,11 +278,11 @@
           "correct": true
         },
         {
-          "value": "hierba",
+          "value": "flor",
           "correct": false
         },
         {
-          "value": "árbol",
+          "value": "bosque",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "насіння",
-          "correct": true
-        },
-        {
-          "value": "гриб",
+          "value": "гілка",
           "correct": false
         },
         {
           "value": "квітка",
           "correct": false
+        },
+        {
+          "value": "насіння",
+          "correct": true
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "seta",
+          "value": "bosque",
+          "correct": false
+        },
+        {
+          "value": "árbol",
           "correct": false
         },
         {
           "value": "rama",
           "correct": true
-        },
-        {
-          "value": "bosque",
-          "correct": false
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "дерево",
-          "correct": false
-        },
-        {
-          "value": "квітка",
+          "value": "насіння",
           "correct": false
         },
         {
           "value": "гілка",
           "correct": true
+        },
+        {
+          "value": "корінь",
+          "correct": false
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "seta",
+          "value": "hoja",
+          "correct": false
+        },
+        {
+          "value": "flor",
           "correct": false
         },
         {
           "value": "bosque",
           "correct": true
-        },
-        {
-          "value": "árbol",
-          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "гілка",
-          "correct": false
-        },
-        {
-          "value": "квітка",
-          "correct": false
-        },
-        {
           "value": "ліс",
           "correct": true
+        },
+        {
+          "value": "корінь",
+          "correct": false
+        },
+        {
+          "value": "дерево",
+          "correct": false
         }
       ]
     }

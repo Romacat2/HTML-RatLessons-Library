@@ -1,5 +1,5 @@
 {
-  "id": "lesson_3136977162100_b233af",
+  "id": "lesson_2714839246745_9eff4a",
   "title": "Sport 🇫🇷",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "patins",
+          "value": "raquette",
+          "correct": false
+        },
+        {
+          "value": "ski",
           "correct": false
         },
         {
           "value": "ballon",
           "correct": true
-        },
-        {
-          "value": "piscine",
-          "correct": false
         }
       ]
     },
@@ -27,11 +27,11 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "ворота",
+          "value": "ковзани",
           "correct": false
         },
         {
-          "value": "лижі",
+          "value": "ракетка",
           "correct": false
         },
         {
@@ -46,7 +46,7 @@
       "lang": null,
       "options": [
         {
-          "value": "patins",
+          "value": "gants de boxe",
           "correct": false
         },
         {
@@ -65,7 +65,7 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "м'яч",
+          "value": "басейн",
           "correct": false
         },
         {
@@ -73,7 +73,7 @@
           "correct": true
         },
         {
-          "value": "велосипед",
+          "value": "шолом",
           "correct": false
         }
       ]
@@ -84,12 +84,12 @@
       "lang": null,
       "options": [
         {
-          "value": "patins",
-          "correct": true
+          "value": "casque",
+          "correct": false
         },
         {
-          "value": "piscine",
-          "correct": false
+          "value": "patins",
+          "correct": true
         },
         {
           "value": "vélo",
@@ -103,16 +103,16 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "ворота",
+          "correct": false
+        },
+        {
+          "value": "басейн",
+          "correct": false
+        },
+        {
           "value": "ковзани",
           "correct": true
-        },
-        {
-          "value": "ракетка",
-          "correct": false
-        },
-        {
-          "value": "лижі",
-          "correct": false
         }
       ]
     },
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
-          "value": "ballon",
-          "correct": false
-        },
-        {
           "value": "vélo",
           "correct": true
         },
         {
-          "value": "sifflet",
+          "value": "piscine",
+          "correct": false
+        },
+        {
+          "value": "but",
           "correct": false
         }
       ]
@@ -141,16 +141,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "боксерські рукавички",
+          "value": "лижі",
+          "correct": false
+        },
+        {
+          "value": "свисток",
           "correct": false
         },
         {
           "value": "велосипед",
           "correct": true
-        },
-        {
-          "value": "ковзани",
-          "correct": false
         }
       ]
     },
@@ -160,11 +160,11 @@
       "lang": null,
       "options": [
         {
-          "value": "patins",
+          "value": "ski",
           "correct": false
         },
         {
-          "value": "gants de boxe",
+          "value": "sifflet",
           "correct": false
         },
         {
@@ -179,16 +179,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "велосипед",
-          "correct": false
-        },
-        {
-          "value": "лижі",
+          "value": "свисток",
           "correct": false
         },
         {
           "value": "шолом",
           "correct": true
+        },
+        {
+          "value": "басейн",
+          "correct": false
         }
       ]
     },
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
-          "value": "casque",
-          "correct": false
-        },
-        {
           "value": "but",
           "correct": true
         },
         {
-          "value": "patins",
+          "value": "sifflet",
+          "correct": false
+        },
+        {
+          "value": "ballon",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "ракетка",
-          "correct": false
-        },
-        {
-          "value": "басейн",
+          "value": "м'яч",
           "correct": false
         },
         {
           "value": "ворота",
           "correct": true
+        },
+        {
+          "value": "ковзани",
+          "correct": false
         }
       ]
     },
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "raquette",
+          "value": "piscine",
+          "correct": true
+        },
+        {
+          "value": "but",
           "correct": false
         },
         {
           "value": "sifflet",
           "correct": false
-        },
-        {
-          "value": "piscine",
-          "correct": true
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "м'яч",
-          "correct": false
-        },
-        {
-          "value": "ракетка",
-          "correct": false
-        },
-        {
           "value": "басейн",
           "correct": true
+        },
+        {
+          "value": "лижі",
+          "correct": false
+        },
+        {
+          "value": "боксерські рукавички",
+          "correct": false
         }
       ]
     },
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
+          "value": "piscine",
+          "correct": false
+        },
+        {
           "value": "ski",
           "correct": true
         },
         {
-          "value": "vélo",
-          "correct": false
-        },
-        {
-          "value": "raquette",
+          "value": "sifflet",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "ковзани",
+          "value": "лижі",
+          "correct": true
+        },
+        {
+          "value": "басейн",
           "correct": false
         },
         {
           "value": "свисток",
           "correct": false
-        },
-        {
-          "value": "лижі",
-          "correct": true
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "gants de boxe",
-          "correct": true
-        },
-        {
           "value": "ballon",
           "correct": false
         },
         {
-          "value": "patins",
+          "value": "vélo",
           "correct": false
+        },
+        {
+          "value": "gants de boxe",
+          "correct": true
         }
       ]
     },
@@ -335,7 +335,7 @@
           "correct": false
         },
         {
-          "value": "ракетка",
+          "value": "шолом",
           "correct": false
         },
         {
@@ -350,7 +350,7 @@
       "lang": null,
       "options": [
         {
-          "value": "but",
+          "value": "patins",
           "correct": false
         },
         {
@@ -358,7 +358,7 @@
           "correct": true
         },
         {
-          "value": "vélo",
+          "value": "gants de boxe",
           "correct": false
         }
       ]
@@ -373,11 +373,11 @@
           "correct": true
         },
         {
-          "value": "ракетка",
+          "value": "ковзани",
           "correct": false
         },
         {
-          "value": "лижі",
+          "value": "ракетка",
           "correct": false
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "id": "lesson_7726295714005_7e29b5",
+  "id": "lesson_9909610031828_52295b",
   "title": "Insects 🇬🇧",
   "exercises": [
     {
@@ -8,11 +8,11 @@
       "lang": null,
       "options": [
         {
-          "value": "grasshopper",
+          "value": "beetle",
           "correct": false
         },
         {
-          "value": "ant",
+          "value": "fly",
           "correct": false
         },
         {
@@ -27,16 +27,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "павук",
-          "correct": false
-        },
-        {
-          "value": "муха",
+          "value": "коник-стрибунець",
           "correct": false
         },
         {
           "value": "бджола",
           "correct": true
+        },
+        {
+          "value": "павук",
+          "correct": false
         }
       ]
     },
@@ -50,12 +50,12 @@
           "correct": false
         },
         {
-          "value": "butterfly",
-          "correct": true
+          "value": "ladybug",
+          "correct": false
         },
         {
-          "value": "spider",
-          "correct": false
+          "value": "butterfly",
+          "correct": true
         }
       ]
     },
@@ -65,15 +65,15 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "павук",
+          "correct": false
+        },
+        {
           "value": "метелик",
           "correct": true
         },
         {
-          "value": "коник-стрибунець",
-          "correct": false
-        },
-        {
-          "value": "муха",
+          "value": "бджола",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
+          "value": "bee",
+          "correct": false
+        },
+        {
+          "value": "ladybug",
+          "correct": false
+        },
+        {
           "value": "ant",
           "correct": true
-        },
-        {
-          "value": "mosquito",
-          "correct": false
-        },
-        {
-          "value": "butterfly",
-          "correct": false
         }
       ]
     },
@@ -103,12 +103,12 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "метелик",
-          "correct": false
-        },
-        {
           "value": "мурашка",
           "correct": true
+        },
+        {
+          "value": "комар",
+          "correct": false
         },
         {
           "value": "коник-стрибунець",
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "grasshopper",
-          "correct": false
-        },
-        {
-          "value": "mosquito",
+          "value": "ant",
           "correct": false
         },
         {
           "value": "spider",
           "correct": true
+        },
+        {
+          "value": "mosquito",
+          "correct": false
         }
       ]
     },
@@ -141,11 +141,11 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "мурашка",
+          "value": "муха",
           "correct": false
         },
         {
-          "value": "бджола",
+          "value": "мурашка",
           "correct": false
         },
         {
@@ -164,12 +164,12 @@
           "correct": false
         },
         {
-          "value": "spider",
-          "correct": false
-        },
-        {
           "value": "ladybug",
           "correct": true
+        },
+        {
+          "value": "spider",
+          "correct": false
         }
       ]
     },
@@ -187,7 +187,7 @@
           "correct": false
         },
         {
-          "value": "муха",
+          "value": "павук",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "spider",
-          "correct": false
-        },
-        {
-          "value": "mosquito",
+          "value": "grasshopper",
           "correct": false
         },
         {
           "value": "fly",
           "correct": true
+        },
+        {
+          "value": "ant",
+          "correct": false
         }
       ]
     },
@@ -217,15 +217,15 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "бабка",
+          "correct": false
+        },
+        {
           "value": "муха",
           "correct": true
         },
         {
-          "value": "сонечко",
-          "correct": false
-        },
-        {
-          "value": "бабка",
+          "value": "комар",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
+          "value": "mosquito",
+          "correct": true
+        },
+        {
           "value": "spider",
           "correct": false
         },
         {
-          "value": "bee",
+          "value": "beetle",
           "correct": false
-        },
-        {
-          "value": "mosquito",
-          "correct": true
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "бабка",
-          "correct": false
-        },
-        {
-          "value": "муха",
+          "value": "мурашка",
           "correct": false
         },
         {
           "value": "комар",
           "correct": true
+        },
+        {
+          "value": "павук",
+          "correct": false
         }
       ]
     },
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "fly",
+          "value": "spider",
+          "correct": false
+        },
+        {
+          "value": "butterfly",
           "correct": false
         },
         {
           "value": "beetle",
           "correct": true
-        },
-        {
-          "value": "bee",
-          "correct": false
         }
       ]
     },
@@ -293,16 +293,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "жук",
-          "correct": true
-        },
-        {
-          "value": "павук",
+          "value": "мурашка",
           "correct": false
         },
         {
           "value": "муха",
           "correct": false
+        },
+        {
+          "value": "жук",
+          "correct": true
         }
       ]
     },
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
+          "value": "butterfly",
+          "correct": false
+        },
+        {
           "value": "dragonfly",
           "correct": true
         },
         {
-          "value": "ladybug",
-          "correct": false
-        },
-        {
-          "value": "fly",
+          "value": "beetle",
           "correct": false
         }
       ]
@@ -335,12 +335,12 @@
           "correct": false
         },
         {
-          "value": "сонечко",
-          "correct": false
-        },
-        {
           "value": "бабка",
           "correct": true
+        },
+        {
+          "value": "сонечко",
+          "correct": false
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "spider",
+          "value": "ant",
+          "correct": false
+        },
+        {
+          "value": "fly",
           "correct": false
         },
         {
           "value": "grasshopper",
           "correct": true
-        },
-        {
-          "value": "mosquito",
-          "correct": false
         }
       ]
     },
@@ -369,12 +369,12 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "сонечко",
-          "correct": false
-        },
-        {
           "value": "коник-стрибунець",
           "correct": true
+        },
+        {
+          "value": "бабка",
+          "correct": false
         },
         {
           "value": "комар",

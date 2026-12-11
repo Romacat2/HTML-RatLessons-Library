@@ -1,5 +1,5 @@
 {
-  "id": "lesson_1156816594908_73d0df",
+  "id": "lesson_1170286747834_6a2a44",
   "title": "Espacio 🇪🇸",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
+          "value": "galaxia",
+          "correct": false
+        },
+        {
           "value": "cohete",
           "correct": true
         },
         {
-          "value": "telescopio",
-          "correct": false
-        },
-        {
-          "value": "satélite",
+          "value": "cometa",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "sun",
-          "correct": false
-        },
-        {
-          "value": "astronaut",
+          "value": "galaxy",
           "correct": false
         },
         {
           "value": "rocket",
           "correct": true
+        },
+        {
+          "value": "comet",
+          "correct": false
         }
       ]
     },
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
+          "value": "luna",
+          "correct": false
+        },
+        {
           "value": "planeta",
           "correct": true
         },
         {
-          "value": "satélite",
-          "correct": false
-        },
-        {
-          "value": "telescopio",
+          "value": "cohete",
           "correct": false
         }
       ]
@@ -65,16 +65,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "rocket",
-          "correct": false
-        },
-        {
-          "value": "comet",
-          "correct": false
-        },
-        {
           "value": "planet",
           "correct": true
+        },
+        {
+          "value": "satellite",
+          "correct": false
+        },
+        {
+          "value": "rocket",
+          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "cometa",
-          "correct": false
-        },
-        {
-          "value": "luna",
+          "value": "galaxia",
           "correct": false
         },
         {
           "value": "estrellas",
           "correct": true
+        },
+        {
+          "value": "telescopio",
+          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "rocket",
-          "correct": false
-        },
-        {
-          "value": "sun",
+          "value": "telescope",
           "correct": false
         },
         {
           "value": "stars",
           "correct": true
+        },
+        {
+          "value": "moon",
+          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "estrellas",
-          "correct": false
-        },
-        {
-          "value": "astronauta",
+          "value": "cohete",
           "correct": false
         },
         {
           "value": "luna",
           "correct": true
+        },
+        {
+          "value": "satélite",
+          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "sun",
-          "correct": false
-        },
-        {
-          "value": "comet",
+          "value": "galaxy",
           "correct": false
         },
         {
           "value": "moon",
           "correct": true
+        },
+        {
+          "value": "astronaut",
+          "correct": false
         }
       ]
     },
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
-          "value": "luna",
-          "correct": false
-        },
-        {
           "value": "sol",
           "correct": true
         },
         {
           "value": "astronauta",
+          "correct": false
+        },
+        {
+          "value": "satélite",
           "correct": false
         }
       ]
@@ -179,15 +179,15 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "stars",
-          "correct": false
-        },
-        {
           "value": "sun",
           "correct": true
         },
         {
-          "value": "telescope",
+          "value": "stars",
+          "correct": false
+        },
+        {
+          "value": "planet",
           "correct": false
         }
       ]
@@ -198,7 +198,7 @@
       "lang": null,
       "options": [
         {
-          "value": "sol",
+          "value": "galaxia",
           "correct": false
         },
         {
@@ -206,7 +206,7 @@
           "correct": true
         },
         {
-          "value": "planeta",
+          "value": "estrellas",
           "correct": false
         }
       ]
@@ -217,11 +217,11 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "satellite",
+          "value": "moon",
           "correct": false
         },
         {
-          "value": "stars",
+          "value": "planet",
           "correct": false
         },
         {
@@ -236,7 +236,7 @@
       "lang": null,
       "options": [
         {
-          "value": "telescopio",
+          "value": "galaxia",
           "correct": false
         },
         {
@@ -244,7 +244,7 @@
           "correct": true
         },
         {
-          "value": "cohete",
+          "value": "cometa",
           "correct": false
         }
       ]
@@ -259,11 +259,11 @@
           "correct": true
         },
         {
-          "value": "comet",
+          "value": "galaxy",
           "correct": false
         },
         {
-          "value": "rocket",
+          "value": "planet",
           "correct": false
         }
       ]
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "galaxia",
-          "correct": false
-        },
-        {
           "value": "cometa",
           "correct": true
         },
         {
-          "value": "planeta",
+          "value": "galaxia",
+          "correct": false
+        },
+        {
+          "value": "telescopio",
           "correct": false
         }
       ]
@@ -293,15 +293,15 @@
       "lang": "es-es",
       "options": [
         {
+          "value": "stars",
+          "correct": false
+        },
+        {
           "value": "comet",
           "correct": true
         },
         {
-          "value": "astronaut",
-          "correct": false
-        },
-        {
-          "value": "satellite",
+          "value": "moon",
           "correct": false
         }
       ]
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
+          "value": "estrellas",
+          "correct": false
+        },
+        {
           "value": "telescopio",
           "correct": true
         },
         {
-          "value": "planeta",
-          "correct": false
-        },
-        {
-          "value": "astronauta",
+          "value": "galaxia",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "es-es",
       "options": [
         {
+          "value": "planet",
+          "correct": false
+        },
+        {
+          "value": "astronaut",
+          "correct": false
+        },
+        {
           "value": "telescope",
           "correct": true
-        },
-        {
-          "value": "comet",
-          "correct": false
-        },
-        {
-          "value": "moon",
-          "correct": false
         }
       ]
     },
@@ -350,7 +350,7 @@
       "lang": null,
       "options": [
         {
-          "value": "estrellas",
+          "value": "planeta",
           "correct": false
         },
         {
@@ -358,7 +358,7 @@
           "correct": true
         },
         {
-          "value": "cometa",
+          "value": "sol",
           "correct": false
         }
       ]
@@ -369,16 +369,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "galaxy",
-          "correct": true
+          "value": "rocket",
+          "correct": false
         },
         {
           "value": "moon",
           "correct": false
         },
         {
-          "value": "satellite",
-          "correct": false
+          "value": "galaxy",
+          "correct": true
         }
       ]
     }

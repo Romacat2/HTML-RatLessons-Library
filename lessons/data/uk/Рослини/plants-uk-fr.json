@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4599517732648_e4dcb7",
+  "id": "lesson_8514290360719_f7a186",
   "title": "Plantes 🇫🇷",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
+          "value": "fleur",
+          "correct": false
+        },
+        {
           "value": "arbre",
           "correct": true
         },
         {
-          "value": "herbe",
-          "correct": false
-        },
-        {
-          "value": "fleur",
+          "value": "champignon",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "листок",
+          "value": "насіння",
+          "correct": false
+        },
+        {
+          "value": "трава",
           "correct": false
         },
         {
           "value": "дерево",
           "correct": true
-        },
-        {
-          "value": "трава",
-          "correct": false
         }
       ]
     },
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
-          "value": "fleur",
-          "correct": true
-        },
-        {
           "value": "forêt",
           "correct": false
         },
         {
-          "value": "buisson",
+          "value": "fleur",
+          "correct": true
+        },
+        {
+          "value": "herbe",
           "correct": false
         }
       ]
@@ -69,11 +69,11 @@
           "correct": true
         },
         {
-          "value": "кущ",
+          "value": "гілка",
           "correct": false
         },
         {
-          "value": "дерево",
+          "value": "насіння",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "arbre",
-          "correct": false
+          "value": "herbe",
+          "correct": true
         },
         {
           "value": "champignon",
           "correct": false
         },
         {
-          "value": "herbe",
-          "correct": true
+          "value": "racine",
+          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "кущ",
-          "correct": false
-        },
-        {
-          "value": "гілка",
-          "correct": false
-        },
-        {
           "value": "трава",
           "correct": true
+        },
+        {
+          "value": "гриб",
+          "correct": false
+        },
+        {
+          "value": "кущ",
+          "correct": false
         }
       ]
     },
@@ -122,11 +122,11 @@
       "lang": null,
       "options": [
         {
-          "value": "branche",
+          "value": "forêt",
           "correct": false
         },
         {
-          "value": "arbre",
+          "value": "champignon",
           "correct": false
         },
         {
@@ -141,11 +141,11 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "корінь",
+          "value": "трава",
           "correct": false
         },
         {
-          "value": "ліс",
+          "value": "кущ",
           "correct": false
         },
         {
@@ -168,7 +168,7 @@
           "correct": false
         },
         {
-          "value": "arbre",
+          "value": "fleur",
           "correct": false
         }
       ]
@@ -179,16 +179,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "насіння",
-          "correct": false
-        },
-        {
-          "value": "квітка",
-          "correct": false
-        },
-        {
           "value": "гриб",
           "correct": true
+        },
+        {
+          "value": "ліс",
+          "correct": false
+        },
+        {
+          "value": "насіння",
+          "correct": false
         }
       ]
     },
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
+          "value": "herbe",
+          "correct": false
+        },
+        {
+          "value": "racine",
+          "correct": false
+        },
+        {
           "value": "buisson",
           "correct": true
-        },
-        {
-          "value": "branche",
-          "correct": false
-        },
-        {
-          "value": "graine",
-          "correct": false
         }
       ]
     },
@@ -217,15 +217,15 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "дерево",
-          "correct": false
-        },
-        {
           "value": "кущ",
           "correct": true
         },
         {
-          "value": "гілка",
+          "value": "трава",
+          "correct": false
+        },
+        {
+          "value": "ліс",
           "correct": false
         }
       ]
@@ -240,11 +240,11 @@
           "correct": true
         },
         {
-          "value": "herbe",
+          "value": "buisson",
           "correct": false
         },
         {
-          "value": "forêt",
+          "value": "champignon",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "дерево",
-          "correct": false
-        },
-        {
-          "value": "трава",
-          "correct": false
-        },
-        {
           "value": "корінь",
           "correct": true
+        },
+        {
+          "value": "насіння",
+          "correct": false
+        },
+        {
+          "value": "гілка",
+          "correct": false
         }
       ]
     },
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "arbre",
-          "correct": false
-        },
-        {
-          "value": "fleur",
-          "correct": false
-        },
-        {
           "value": "graine",
           "correct": true
+        },
+        {
+          "value": "branche",
+          "correct": false
+        },
+        {
+          "value": "forêt",
+          "correct": false
         }
       ]
     },
@@ -293,16 +293,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "гриб",
-          "correct": false
-        },
-        {
-          "value": "трава",
-          "correct": false
-        },
-        {
           "value": "насіння",
           "correct": true
+        },
+        {
+          "value": "кущ",
+          "correct": false
+        },
+        {
+          "value": "гілка",
+          "correct": false
         }
       ]
     },
@@ -312,7 +312,7 @@
       "lang": null,
       "options": [
         {
-          "value": "champignon",
+          "value": "arbre",
           "correct": false
         },
         {
@@ -320,7 +320,7 @@
           "correct": true
         },
         {
-          "value": "racine",
+          "value": "graine",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "квітка",
+          "correct": false
+        },
+        {
           "value": "трава",
           "correct": false
         },
         {
           "value": "гілка",
           "correct": true
-        },
-        {
-          "value": "насіння",
-          "correct": false
         }
       ]
     },
@@ -350,11 +350,11 @@
       "lang": null,
       "options": [
         {
-          "value": "branche",
+          "value": "champignon",
           "correct": false
         },
         {
-          "value": "arbre",
+          "value": "feuille",
           "correct": false
         },
         {
@@ -377,7 +377,7 @@
           "correct": false
         },
         {
-          "value": "трава",
+          "value": "квітка",
           "correct": false
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "id": "lesson_3434712841462_ec7674",
+  "id": "lesson_8263762895323_1a3536",
   "title": "History 🇬🇧",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
+          "value": "crown",
+          "correct": false
+        },
+        {
+          "value": "bow",
+          "correct": false
+        },
+        {
           "value": "spear",
           "correct": true
-        },
-        {
-          "value": "scroll",
-          "correct": false
-        },
-        {
-          "value": "sword",
-          "correct": false
         }
       ]
     },
@@ -31,12 +31,12 @@
           "correct": false
         },
         {
-          "value": "Burg",
-          "correct": false
-        },
-        {
           "value": "Speer",
           "correct": true
+        },
+        {
+          "value": "Schwert",
+          "correct": false
         }
       ]
     },
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "scroll",
-          "correct": false
-        },
-        {
-          "value": "sailing ship",
-          "correct": false
-        },
-        {
           "value": "sword",
           "correct": true
+        },
+        {
+          "value": "helmet",
+          "correct": false
+        },
+        {
+          "value": "bow",
+          "correct": false
         }
       ]
     },
@@ -65,7 +65,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Krone",
+          "value": "Segelschiff",
           "correct": false
         },
         {
@@ -73,7 +73,7 @@
           "correct": true
         },
         {
-          "value": "Kerze",
+          "value": "Burg",
           "correct": false
         }
       ]
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
-          "value": "castle",
-          "correct": false
-        },
-        {
           "value": "shield",
           "correct": true
         },
         {
-          "value": "sailing ship",
+          "value": "helmet",
+          "correct": false
+        },
+        {
+          "value": "castle",
           "correct": false
         }
       ]
@@ -107,11 +107,11 @@
           "correct": true
         },
         {
-          "value": "Helm",
+          "value": "Burg",
           "correct": false
         },
         {
-          "value": "Burg",
+          "value": "Kerze",
           "correct": false
         }
       ]
@@ -126,7 +126,7 @@
           "correct": true
         },
         {
-          "value": "sword",
+          "value": "bow",
           "correct": false
         },
         {
@@ -141,16 +141,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Bogen",
-          "correct": false
-        },
-        {
-          "value": "Schild",
+          "value": "Speer",
           "correct": false
         },
         {
           "value": "Helm",
           "correct": true
+        },
+        {
+          "value": "Segelschiff",
+          "correct": false
         }
       ]
     },
@@ -164,12 +164,12 @@
           "correct": false
         },
         {
-          "value": "helmet",
-          "correct": false
-        },
-        {
           "value": "bow",
           "correct": true
+        },
+        {
+          "value": "shield",
+          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Schriftrolle",
-          "correct": false
-        },
-        {
-          "value": "Krone",
-          "correct": false
-        },
-        {
           "value": "Bogen",
           "correct": true
+        },
+        {
+          "value": "Helm",
+          "correct": false
+        },
+        {
+          "value": "Burg",
+          "correct": false
         }
       ]
     },
@@ -202,11 +202,11 @@
           "correct": true
         },
         {
-          "value": "bow",
+          "value": "sword",
           "correct": false
         },
         {
-          "value": "castle",
+          "value": "candle",
           "correct": false
         }
       ]
@@ -221,11 +221,11 @@
           "correct": true
         },
         {
-          "value": "Schriftrolle",
+          "value": "Kerze",
           "correct": false
         },
         {
-          "value": "Helm",
+          "value": "Burg",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
+          "value": "scroll",
+          "correct": false
+        },
+        {
+          "value": "castle",
+          "correct": false
+        },
+        {
           "value": "sailing ship",
           "correct": true
-        },
-        {
-          "value": "bow",
-          "correct": false
-        },
-        {
-          "value": "spear",
-          "correct": false
         }
       ]
     },
@@ -255,12 +255,12 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Segelschiff",
-          "correct": true
+          "value": "Bogen",
+          "correct": false
         },
         {
-          "value": "Helm",
-          "correct": false
+          "value": "Segelschiff",
+          "correct": true
         },
         {
           "value": "Schriftrolle",
@@ -278,7 +278,7 @@
           "correct": false
         },
         {
-          "value": "spear",
+          "value": "candle",
           "correct": false
         },
         {
@@ -293,11 +293,11 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Segelschiff",
+          "value": "Bogen",
           "correct": false
         },
         {
-          "value": "Kerze",
+          "value": "Speer",
           "correct": false
         },
         {
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
+          "value": "shield",
+          "correct": false
+        },
+        {
           "value": "bow",
           "correct": false
         },
         {
           "value": "candle",
           "correct": true
-        },
-        {
-          "value": "sword",
-          "correct": false
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Kerze",
-          "correct": true
-        },
-        {
           "value": "Speer",
           "correct": false
         },
         {
-          "value": "Helm",
+          "value": "Schwert",
           "correct": false
+        },
+        {
+          "value": "Kerze",
+          "correct": true
         }
       ]
     },
@@ -350,7 +350,7 @@
       "lang": null,
       "options": [
         {
-          "value": "spear",
+          "value": "bow",
           "correct": false
         },
         {
@@ -358,7 +358,7 @@
           "correct": true
         },
         {
-          "value": "candle",
+          "value": "helmet",
           "correct": false
         }
       ]
@@ -369,7 +369,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "Schwert",
+          "value": "Helm",
           "correct": false
         },
         {
@@ -377,7 +377,7 @@
           "correct": true
         },
         {
-          "value": "Segelschiff",
+          "value": "Schild",
           "correct": false
         }
       ]

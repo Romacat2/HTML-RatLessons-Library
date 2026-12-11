@@ -1,5 +1,5 @@
 {
-  "id": "lesson_9743969432308_cceb49",
+  "id": "lesson_9436761805328_485dd8",
   "title": "Ufficio 🇮🇹",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "computer",
+          "value": "tastiera",
+          "correct": false
+        },
+        {
+          "value": "quaderni",
           "correct": false
         },
         {
           "value": "lavagna bianca",
           "correct": true
-        },
-        {
-          "value": "tastiera",
-          "correct": false
         }
       ]
     },
@@ -27,7 +27,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "office chair",
+          "value": "notebooks",
           "correct": false
         },
         {
@@ -46,11 +46,11 @@
       "lang": null,
       "options": [
         {
-          "value": "graffette",
+          "value": "pinzatrice",
           "correct": false
         },
         {
-          "value": "stampante",
+          "value": "raccoglitore",
           "correct": false
         },
         {
@@ -65,16 +65,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "mouse",
-          "correct": false
-        },
-        {
-          "value": "paperclips",
+          "value": "printer",
           "correct": false
         },
         {
           "value": "office chair",
           "correct": true
+        },
+        {
+          "value": "stapler",
+          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "mouse",
-          "correct": false
-        },
-        {
-          "value": "stampante",
-          "correct": false
-        },
-        {
           "value": "computer",
           "correct": true
+        },
+        {
+          "value": "lavagna bianca",
+          "correct": false
+        },
+        {
+          "value": "mouse",
+          "correct": false
         }
       ]
     },
@@ -103,15 +103,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "computer",
-          "correct": true
-        },
-        {
           "value": "printer",
           "correct": false
         },
         {
-          "value": "keyboard",
+          "value": "computer",
+          "correct": true
+        },
+        {
+          "value": "paperclips",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "quaderni",
+          "value": "raccoglitore",
+          "correct": false
+        },
+        {
+          "value": "computer",
           "correct": false
         },
         {
           "value": "tastiera",
           "correct": true
-        },
-        {
-          "value": "mouse",
-          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "mouse",
+          "correct": false
+        },
+        {
+          "value": "stapler",
+          "correct": false
+        },
+        {
           "value": "keyboard",
           "correct": true
-        },
-        {
-          "value": "printer",
-          "correct": false
-        },
-        {
-          "value": "folder",
-          "correct": false
         }
       ]
     },
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
+          "value": "lavagna bianca",
+          "correct": false
+        },
+        {
           "value": "mouse",
           "correct": true
         },
         {
-          "value": "quaderni",
-          "correct": false
-        },
-        {
-          "value": "graffette",
+          "value": "computer",
           "correct": false
         }
       ]
@@ -179,16 +179,16 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "folder",
+          "correct": false
+        },
+        {
+          "value": "paperclips",
+          "correct": false
+        },
+        {
           "value": "mouse",
           "correct": true
-        },
-        {
-          "value": "office chair",
-          "correct": false
-        },
-        {
-          "value": "whiteboard",
-          "correct": false
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "keyboard",
-          "correct": false
-        },
-        {
-          "value": "computer",
+          "value": "whiteboard",
           "correct": false
         },
         {
           "value": "printer",
           "correct": true
+        },
+        {
+          "value": "mouse",
+          "correct": false
         }
       ]
     },
@@ -236,11 +236,11 @@
       "lang": null,
       "options": [
         {
-          "value": "mouse",
+          "value": "computer",
           "correct": false
         },
         {
-          "value": "raccoglitore",
+          "value": "tastiera",
           "correct": false
         },
         {
@@ -255,15 +255,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "keyboard",
-          "correct": false
-        },
-        {
           "value": "stapler",
           "correct": true
         },
         {
-          "value": "office chair",
+          "value": "keyboard",
+          "correct": false
+        },
+        {
+          "value": "computer",
           "correct": false
         }
       ]
@@ -274,7 +274,7 @@
       "lang": null,
       "options": [
         {
-          "value": "mouse",
+          "value": "quaderni",
           "correct": false
         },
         {
@@ -282,7 +282,7 @@
           "correct": true
         },
         {
-          "value": "stampante",
+          "value": "tastiera",
           "correct": false
         }
       ]
@@ -293,7 +293,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "notebooks",
+          "value": "mouse",
           "correct": false
         },
         {
@@ -301,7 +301,7 @@
           "correct": true
         },
         {
-          "value": "printer",
+          "value": "whiteboard",
           "correct": false
         }
       ]
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
-          "value": "tastiera",
-          "correct": false
-        },
-        {
           "value": "quaderni",
           "correct": true
         },
         {
-          "value": "mouse",
+          "value": "pinzatrice",
+          "correct": false
+        },
+        {
+          "value": "tastiera",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "notebooks",
+          "correct": true
+        },
+        {
           "value": "mouse",
           "correct": false
         },
         {
-          "value": "paperclips",
+          "value": "keyboard",
           "correct": false
-        },
-        {
-          "value": "notebooks",
-          "correct": true
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "raccoglitore",
-          "correct": true
+          "value": "tastiera",
+          "correct": false
         },
         {
           "value": "stampante",
           "correct": false
         },
         {
-          "value": "sedia da ufficio",
-          "correct": false
+          "value": "raccoglitore",
+          "correct": true
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "whiteboard",
-          "correct": false
-        },
-        {
-          "value": "computer",
+          "value": "stapler",
           "correct": false
         },
         {
           "value": "folder",
           "correct": true
+        },
+        {
+          "value": "whiteboard",
+          "correct": false
         }
       ]
     }

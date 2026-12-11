@@ -1,5 +1,5 @@
 {
-  "id": "lesson_9593304118665_d2a00e",
+  "id": "lesson_8289017243375_e35aba",
   "title": "Podróże 🇵🇱",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
+          "value": "mapa",
+          "correct": false
+        },
+        {
           "value": "walizka",
           "correct": true
         },
         {
-          "value": "plecak",
-          "correct": false
-        },
-        {
-          "value": "bilet",
+          "value": "wiza",
           "correct": false
         }
       ]
@@ -31,11 +31,11 @@
           "correct": true
         },
         {
-          "value": "ticket",
+          "value": "visa",
           "correct": false
         },
         {
-          "value": "hotel",
+          "value": "compass",
           "correct": false
         }
       ]
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
+          "value": "plecak",
+          "correct": false
+        },
+        {
           "value": "paszporty",
           "correct": true
         },
         {
           "value": "lotnisko",
-          "correct": false
-        },
-        {
-          "value": "walizka",
           "correct": false
         }
       ]
@@ -65,16 +65,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "ticket",
-          "correct": false
-        },
-        {
-          "value": "airport",
-          "correct": false
-        },
-        {
           "value": "passports",
           "correct": true
+        },
+        {
+          "value": "suitcase",
+          "correct": false
+        },
+        {
+          "value": "border checkpoint",
+          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "paszporty",
+          "value": "hotel",
+          "correct": false
+        },
+        {
+          "value": "mapa",
           "correct": false
         },
         {
           "value": "wiza",
           "correct": true
-        },
-        {
-          "value": "przejście graniczne",
-          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "visa",
-          "correct": true
-        },
-        {
-          "value": "compass",
+          "value": "passports",
           "correct": false
         },
         {
           "value": "suitcase",
           "correct": false
+        },
+        {
+          "value": "visa",
+          "correct": true
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "walizka",
+          "value": "wiza",
+          "correct": false
+        },
+        {
+          "value": "kompas",
           "correct": false
         },
         {
           "value": "przejście graniczne",
           "correct": true
-        },
-        {
-          "value": "kompas",
-          "correct": false
         }
       ]
     },
@@ -145,11 +145,11 @@
           "correct": true
         },
         {
-          "value": "map",
+          "value": "hotel",
           "correct": false
         },
         {
-          "value": "compass",
+          "value": "backpack",
           "correct": false
         }
       ]
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
+          "value": "hotel",
+          "correct": false
+        },
+        {
           "value": "bilet",
           "correct": true
         },
         {
-          "value": "mapa",
-          "correct": false
-        },
-        {
-          "value": "lotnisko",
+          "value": "wiza",
           "correct": false
         }
       ]
@@ -179,16 +179,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "hotel",
+          "value": "passports",
+          "correct": false
+        },
+        {
+          "value": "visa",
           "correct": false
         },
         {
           "value": "ticket",
           "correct": true
-        },
-        {
-          "value": "suitcase",
-          "correct": false
         }
       ]
     },
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
-          "value": "bilet",
-          "correct": false
-        },
-        {
           "value": "mapa",
           "correct": true
         },
         {
-          "value": "hotel",
+          "value": "plecak",
+          "correct": false
+        },
+        {
+          "value": "walizka",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "map",
-          "correct": true
+          "value": "passports",
+          "correct": false
         },
         {
           "value": "visa",
           "correct": false
         },
         {
-          "value": "airport",
-          "correct": false
+          "value": "map",
+          "correct": true
         }
       ]
     },
@@ -236,7 +236,7 @@
       "lang": null,
       "options": [
         {
-          "value": "wiza",
+          "value": "mapa",
           "correct": false
         },
         {
@@ -255,15 +255,15 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "passports",
+          "correct": false
+        },
+        {
           "value": "backpack",
           "correct": true
         },
         {
           "value": "border checkpoint",
-          "correct": false
-        },
-        {
-          "value": "suitcase",
           "correct": false
         }
       ]
@@ -278,11 +278,11 @@
           "correct": true
         },
         {
-          "value": "walizka",
+          "value": "kompas",
           "correct": false
         },
         {
-          "value": "wiza",
+          "value": "bilet",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "suitcase",
+          "correct": false
+        },
+        {
           "value": "airport",
           "correct": false
         },
         {
           "value": "hotel",
           "correct": true
-        },
-        {
-          "value": "visa",
-          "correct": false
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "hotel",
-          "correct": false
-        },
-        {
-          "value": "przejście graniczne",
-          "correct": false
-        },
-        {
           "value": "lotnisko",
           "correct": true
+        },
+        {
+          "value": "walizka",
+          "correct": false
+        },
+        {
+          "value": "kompas",
+          "correct": false
         }
       ]
     },
@@ -335,12 +335,12 @@
           "correct": false
         },
         {
-          "value": "suitcase",
-          "correct": false
-        },
-        {
           "value": "airport",
           "correct": true
+        },
+        {
+          "value": "hotel",
+          "correct": false
         }
       ]
     },
@@ -350,15 +350,15 @@
       "lang": null,
       "options": [
         {
+          "value": "walizka",
+          "correct": false
+        },
+        {
           "value": "kompas",
           "correct": true
         },
         {
           "value": "mapa",
-          "correct": false
-        },
-        {
-          "value": "bilet",
           "correct": false
         }
       ]
@@ -369,7 +369,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "airport",
+          "value": "map",
           "correct": false
         },
         {
@@ -377,7 +377,7 @@
           "correct": true
         },
         {
-          "value": "hotel",
+          "value": "border checkpoint",
           "correct": false
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "id": "lesson_6553932535799_61bc43",
+  "id": "lesson_1177976572788_4f8e23",
   "title": "Ville 🇫🇷",
   "exercises": [
     {
@@ -8,11 +8,11 @@
       "lang": null,
       "options": [
         {
-          "value": "trottoir",
+          "value": "place",
           "correct": false
         },
         {
-          "value": "fontaine",
+          "value": "rue",
           "correct": false
         },
         {
@@ -31,11 +31,11 @@
           "correct": true
         },
         {
-          "value": "світлофор",
+          "value": "вулиця",
           "correct": false
         },
         {
-          "value": "тротуар",
+          "value": "лавка",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "pont",
-          "correct": false
-        },
-        {
           "value": "banc",
           "correct": false
         },
         {
           "value": "rue",
           "correct": true
+        },
+        {
+          "value": "pont",
+          "correct": false
         }
       ]
     },
@@ -65,16 +65,16 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "фонтан",
+          "correct": false
+        },
+        {
+          "value": "парк",
+          "correct": false
+        },
+        {
           "value": "вулиця",
           "correct": true
-        },
-        {
-          "value": "автобусна зупинка",
-          "correct": false
-        },
-        {
-          "value": "лавка",
-          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
+          "value": "pont",
+          "correct": false
+        },
+        {
+          "value": "rue",
+          "correct": false
+        },
+        {
           "value": "feu de circulation",
           "correct": true
-        },
-        {
-          "value": "trottoir",
-          "correct": false
-        },
-        {
-          "value": "arrêt de bus",
-          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "парк",
+          "correct": false
+        },
+        {
+          "value": "вулиця",
+          "correct": false
+        },
+        {
           "value": "світлофор",
           "correct": true
-        },
-        {
-          "value": "лавка",
-          "correct": false
-        },
-        {
-          "value": "пішохідний перехід",
-          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "banc",
-          "correct": true
-        },
-        {
-          "value": "rue",
-          "correct": false
-        },
-        {
           "value": "place",
           "correct": false
+        },
+        {
+          "value": "passage piéton",
+          "correct": false
+        },
+        {
+          "value": "banc",
+          "correct": true
         }
       ]
     },
@@ -141,15 +141,15 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "площа",
+          "correct": false
+        },
+        {
           "value": "лавка",
           "correct": true
         },
         {
-          "value": "автобусна зупинка",
-          "correct": false
-        },
-        {
-          "value": "тротуар",
+          "value": "пішохідний перехід",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
+          "value": "arrêt de bus",
+          "correct": false
+        },
+        {
+          "value": "fontaine",
+          "correct": false
+        },
+        {
           "value": "parc",
           "correct": true
-        },
-        {
-          "value": "place",
-          "correct": false
-        },
-        {
-          "value": "feu de circulation",
-          "correct": false
         }
       ]
     },
@@ -179,7 +179,7 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "світлофор",
+          "value": "лавка",
           "correct": false
         },
         {
@@ -187,7 +187,7 @@
           "correct": true
         },
         {
-          "value": "пішохідний перехід",
+          "value": "світлофор",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "pont",
-          "correct": false
-        },
-        {
-          "value": "rue",
+          "value": "banc",
           "correct": false
         },
         {
           "value": "fontaine",
           "correct": true
+        },
+        {
+          "value": "place",
+          "correct": false
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "тротуар",
-          "correct": false
-        },
-        {
-          "value": "автобусна зупинка",
-          "correct": false
-        },
-        {
           "value": "фонтан",
           "correct": true
+        },
+        {
+          "value": "лавка",
+          "correct": false
+        },
+        {
+          "value": "тротуар",
+          "correct": false
         }
       ]
     },
@@ -240,7 +240,7 @@
           "correct": false
         },
         {
-          "value": "pont",
+          "value": "trottoir",
           "correct": false
         },
         {
@@ -255,15 +255,15 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "світлофор",
+          "correct": false
+        },
+        {
           "value": "пішохідний перехід",
           "correct": true
         },
         {
-          "value": "парк",
-          "correct": false
-        },
-        {
-          "value": "лавка",
+          "value": "площа",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "rue",
+          "value": "trottoir",
+          "correct": true
+        },
+        {
+          "value": "arrêt de bus",
           "correct": false
         },
         {
           "value": "banc",
           "correct": false
-        },
-        {
-          "value": "trottoir",
-          "correct": true
         }
       ]
     },
@@ -293,7 +293,7 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "вулиця",
+          "value": "парк",
           "correct": false
         },
         {
@@ -301,7 +301,7 @@
           "correct": true
         },
         {
-          "value": "пішохідний перехід",
+          "value": "світлофор",
           "correct": false
         }
       ]
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
+          "value": "rue",
+          "correct": false
+        },
+        {
           "value": "place",
           "correct": true
         },
         {
-          "value": "trottoir",
-          "correct": false
-        },
-        {
-          "value": "feu de circulation",
+          "value": "passage piéton",
           "correct": false
         }
       ]
@@ -339,7 +339,7 @@
           "correct": false
         },
         {
-          "value": "тротуар",
+          "value": "фонтан",
           "correct": false
         }
       ]
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "parc",
-          "correct": false
-        },
-        {
           "value": "pont",
           "correct": false
         },
         {
           "value": "arrêt de bus",
           "correct": true
+        },
+        {
+          "value": "banc",
+          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "пішохідний перехід",
-          "correct": false
-        },
-        {
-          "value": "міст",
+          "value": "площа",
           "correct": false
         },
         {
           "value": "автобусна зупинка",
           "correct": true
+        },
+        {
+          "value": "тротуар",
+          "correct": false
         }
       ]
     }

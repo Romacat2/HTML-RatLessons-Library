@@ -1,5 +1,5 @@
 {
-  "id": "lesson_3263774378766_7bc704",
+  "id": "lesson_3700617190991_559b62",
   "title": "Roupas 🇵🇹",
   "exercises": [
     {
@@ -12,11 +12,11 @@
           "correct": true
         },
         {
-          "value": "luvas",
+          "value": "chapéu",
           "correct": false
         },
         {
-          "value": "sapatos",
+          "value": "meias",
           "correct": false
         }
       ]
@@ -27,7 +27,7 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "socks",
+          "value": "jacket",
           "correct": false
         },
         {
@@ -35,7 +35,7 @@
           "correct": true
         },
         {
-          "value": "skirt",
+          "value": "dress",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "camisa",
+          "value": "saia",
+          "correct": false
+        },
+        {
+          "value": "meias",
           "correct": false
         },
         {
           "value": "calças",
           "correct": true
-        },
-        {
-          "value": "luvas",
-          "correct": false
         }
       ]
     },
@@ -69,12 +69,12 @@
           "correct": false
         },
         {
-          "value": "trousers",
-          "correct": true
+          "value": "hat",
+          "correct": false
         },
         {
-          "value": "jacket",
-          "correct": false
+          "value": "trousers",
+          "correct": true
         }
       ]
     },
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
+          "value": "calças",
+          "correct": false
+        },
+        {
           "value": "vestido",
           "correct": true
         },
         {
           "value": "camisa",
-          "correct": false
-        },
-        {
-          "value": "sapatos",
           "correct": false
         }
       ]
@@ -111,7 +111,7 @@
           "correct": false
         },
         {
-          "value": "trousers",
+          "value": "shirt",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "saia",
-          "correct": false
-        },
-        {
-          "value": "calças",
-          "correct": false
-        },
-        {
           "value": "sapatos",
           "correct": true
+        },
+        {
+          "value": "luvas",
+          "correct": false
+        },
+        {
+          "value": "cachecol",
+          "correct": false
         }
       ]
     },
@@ -141,15 +141,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "hat",
+          "correct": false
+        },
+        {
           "value": "shoes",
           "correct": true
         },
         {
-          "value": "trousers",
-          "correct": false
-        },
-        {
-          "value": "socks",
+          "value": "gloves",
           "correct": false
         }
       ]
@@ -164,11 +164,11 @@
           "correct": true
         },
         {
-          "value": "vestido",
+          "value": "saia",
           "correct": false
         },
         {
-          "value": "casaco",
+          "value": "cachecol",
           "correct": false
         }
       ]
@@ -179,11 +179,11 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "skirt",
+          "value": "scarf",
           "correct": false
         },
         {
-          "value": "scarf",
+          "value": "shoes",
           "correct": false
         },
         {
@@ -202,11 +202,11 @@
           "correct": true
         },
         {
-          "value": "saia",
+          "value": "camisa",
           "correct": false
         },
         {
-          "value": "calças",
+          "value": "cachecol",
           "correct": false
         }
       ]
@@ -217,15 +217,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "trousers",
-          "correct": false
-        },
-        {
           "value": "jacket",
           "correct": true
         },
         {
-          "value": "hat",
+          "value": "scarf",
+          "correct": false
+        },
+        {
+          "value": "shoes",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "calças",
-          "correct": false
-        },
-        {
-          "value": "sapatos",
+          "value": "vestido",
           "correct": false
         },
         {
           "value": "meias",
           "correct": true
+        },
+        {
+          "value": "calças",
+          "correct": false
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "shirt",
+          "value": "hat",
+          "correct": false
+        },
+        {
+          "value": "jacket",
           "correct": false
         },
         {
           "value": "socks",
           "correct": true
-        },
-        {
-          "value": "gloves",
-          "correct": false
         }
       ]
     },
@@ -274,11 +274,11 @@
       "lang": null,
       "options": [
         {
-          "value": "cachecol",
+          "value": "saia",
           "correct": false
         },
         {
-          "value": "chapéu",
+          "value": "casaco",
           "correct": false
         },
         {
@@ -297,11 +297,11 @@
           "correct": true
         },
         {
-          "value": "hat",
+          "value": "socks",
           "correct": false
         },
         {
-          "value": "scarf",
+          "value": "dress",
           "correct": false
         }
       ]
@@ -312,7 +312,7 @@
       "lang": null,
       "options": [
         {
-          "value": "casaco",
+          "value": "saia",
           "correct": false
         },
         {
@@ -335,7 +335,7 @@
           "correct": true
         },
         {
-          "value": "shirt",
+          "value": "jacket",
           "correct": false
         },
         {
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "vestido",
-          "correct": false
-        },
-        {
-          "value": "calças",
+          "value": "chapéu",
           "correct": false
         },
         {
           "value": "saia",
           "correct": true
+        },
+        {
+          "value": "vestido",
+          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "socks",
+          "value": "jacket",
+          "correct": false
+        },
+        {
+          "value": "shirt",
           "correct": false
         },
         {
           "value": "skirt",
           "correct": true
-        },
-        {
-          "value": "scarf",
-          "correct": false
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "id": "lesson_8847322855613_96659b",
+  "id": "lesson_1330176064244_9f4537",
   "title": "History 🇬🇧",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
+          "value": "spear",
+          "correct": true
+        },
+        {
           "value": "helmet",
           "correct": false
         },
         {
-          "value": "candle",
+          "value": "shield",
           "correct": false
-        },
-        {
-          "value": "spear",
-          "correct": true
         }
       ]
     },
@@ -31,11 +31,11 @@
           "correct": true
         },
         {
-          "value": "шолом",
+          "value": "лук",
           "correct": false
         },
         {
-          "value": "сувій",
+          "value": "шолом",
           "correct": false
         }
       ]
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
-          "value": "spear",
-          "correct": false
-        },
-        {
           "value": "sword",
           "correct": true
         },
         {
-          "value": "castle",
+          "value": "bow",
+          "correct": false
+        },
+        {
+          "value": "sailing ship",
           "correct": false
         }
       ]
@@ -65,16 +65,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "меч",
-          "correct": true
-        },
-        {
           "value": "вітрильник",
           "correct": false
         },
         {
-          "value": "свічка",
+          "value": "спис",
           "correct": false
+        },
+        {
+          "value": "меч",
+          "correct": true
         }
       ]
     },
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
+          "value": "crown",
+          "correct": false
+        },
+        {
           "value": "shield",
           "correct": true
         },
         {
-          "value": "spear",
-          "correct": false
-        },
-        {
-          "value": "scroll",
+          "value": "sailing ship",
           "correct": false
         }
       ]
@@ -103,16 +103,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "меч",
-          "correct": false
-        },
-        {
-          "value": "шолом",
+          "value": "замок",
           "correct": false
         },
         {
           "value": "щит",
           "correct": true
+        },
+        {
+          "value": "спис",
+          "correct": false
         }
       ]
     },
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
+          "value": "castle",
+          "correct": false
+        },
+        {
           "value": "helmet",
           "correct": true
         },
         {
           "value": "shield",
-          "correct": false
-        },
-        {
-          "value": "sword",
           "correct": false
         }
       ]
@@ -141,16 +141,16 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "меч",
+          "correct": false
+        },
+        {
+          "value": "щит",
+          "correct": false
+        },
+        {
           "value": "шолом",
           "correct": true
-        },
-        {
-          "value": "спис",
-          "correct": false
-        },
-        {
-          "value": "вітрильник",
-          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "shield",
+          "value": "bow",
+          "correct": true
+        },
+        {
+          "value": "sailing ship",
           "correct": false
         },
         {
           "value": "scroll",
           "correct": false
-        },
-        {
-          "value": "bow",
-          "correct": true
         }
       ]
     },
@@ -179,15 +179,15 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "сувій",
-          "correct": false
-        },
-        {
           "value": "лук",
           "correct": true
         },
         {
           "value": "спис",
+          "correct": false
+        },
+        {
+          "value": "корона",
           "correct": false
         }
       ]
@@ -198,49 +198,11 @@
       "lang": null,
       "options": [
         {
-          "value": "bow",
-          "correct": false
-        },
-        {
-          "value": "candle",
-          "correct": false
-        },
-        {
           "value": "crown",
           "correct": true
-        }
-      ]
-    },
-    {
-      "question": "crown",
-      "audio": true,
-      "lang": "en-us",
-      "options": [
-        {
-          "value": "шолом",
-          "correct": false
         },
         {
-          "value": "замок",
-          "correct": false
-        },
-        {
-          "value": "корона",
-          "correct": true
-        }
-      ]
-    },
-    {
-      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Galleon-spanish.jpg/960px-Galleon-spanish.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "audio": false,
-      "lang": null,
-      "options": [
-        {
-          "value": "sailing ship",
-          "correct": true
-        },
-        {
-          "value": "helmet",
+          "value": "shield",
           "correct": false
         },
         {
@@ -250,21 +212,59 @@
       ]
     },
     {
+      "question": "crown",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "корона",
+          "correct": true
+        },
+        {
+          "value": "сувій",
+          "correct": false
+        },
+        {
+          "value": "спис",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Galleon-spanish.jpg/960px-Galleon-spanish.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "spear",
+          "correct": false
+        },
+        {
+          "value": "helmet",
+          "correct": false
+        },
+        {
+          "value": "sailing ship",
+          "correct": true
+        }
+      ]
+    },
+    {
       "question": "sailing ship",
       "audio": true,
       "lang": "en-us",
       "options": [
         {
-          "value": "спис",
-          "correct": false
-        },
-        {
-          "value": "корона",
-          "correct": false
-        },
-        {
           "value": "вітрильник",
           "correct": true
+        },
+        {
+          "value": "шолом",
+          "correct": false
+        },
+        {
+          "value": "свічка",
+          "correct": false
         }
       ]
     },
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "bow",
-          "correct": false
-        },
-        {
-          "value": "sword",
-          "correct": false
-        },
-        {
           "value": "castle",
           "correct": true
+        },
+        {
+          "value": "candle",
+          "correct": false
+        },
+        {
+          "value": "spear",
+          "correct": false
         }
       ]
     },
@@ -301,7 +301,7 @@
           "correct": false
         },
         {
-          "value": "щит",
+          "value": "свічка",
           "correct": false
         }
       ]
@@ -312,11 +312,11 @@
       "lang": null,
       "options": [
         {
-          "value": "sailing ship",
+          "value": "castle",
           "correct": false
         },
         {
-          "value": "helmet",
+          "value": "scroll",
           "correct": false
         },
         {
@@ -331,12 +331,12 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "свічка",
-          "correct": true
+          "value": "замок",
+          "correct": false
         },
         {
-          "value": "вітрильник",
-          "correct": false
+          "value": "свічка",
+          "correct": true
         },
         {
           "value": "спис",
@@ -350,7 +350,7 @@
       "lang": null,
       "options": [
         {
-          "value": "castle",
+          "value": "sword",
           "correct": false
         },
         {
@@ -377,7 +377,7 @@
           "correct": false
         },
         {
-          "value": "меч",
+          "value": "щит",
           "correct": false
         }
       ]

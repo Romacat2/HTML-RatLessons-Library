@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4432383852710_4e30d0",
+  "id": "lesson_7323817624184_03f068",
   "title": "Dom 🇵🇱",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
+          "value": "dom",
+          "correct": true
+        },
+        {
           "value": "komin",
           "correct": false
         },
         {
-          "value": "dach",
+          "value": "drzwi",
           "correct": false
-        },
-        {
-          "value": "dom",
-          "correct": true
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "fence",
+          "value": "roof tile",
+          "correct": false
+        },
+        {
+          "value": "door",
           "correct": false
         },
         {
           "value": "house",
           "correct": true
-        },
-        {
-          "value": "floor",
-          "correct": false
         }
       ]
     },
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "ściana",
+          "value": "okno",
+          "correct": false
+        },
+        {
+          "value": "dom",
           "correct": false
         },
         {
           "value": "dach",
           "correct": true
-        },
-        {
-          "value": "podłoga",
-          "correct": false
         }
       ]
     },
@@ -65,16 +65,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "window",
-          "correct": false
+          "value": "roof",
+          "correct": true
         },
         {
           "value": "floor",
           "correct": false
         },
         {
-          "value": "roof",
-          "correct": true
+          "value": "wall",
+          "correct": false
         }
       ]
     },
@@ -84,7 +84,7 @@
       "lang": null,
       "options": [
         {
-          "value": "drzwi",
+          "value": "dom",
           "correct": false
         },
         {
@@ -92,7 +92,7 @@
           "correct": true
         },
         {
-          "value": "dom",
+          "value": "komin",
           "correct": false
         }
       ]
@@ -103,15 +103,15 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "door",
-          "correct": false
-        },
-        {
           "value": "window",
           "correct": true
         },
         {
-          "value": "stairs",
+          "value": "fence",
+          "correct": false
+        },
+        {
+          "value": "wall",
           "correct": false
         }
       ]
@@ -126,11 +126,11 @@
           "correct": true
         },
         {
-          "value": "dachówka",
+          "value": "ogrodzenie",
           "correct": false
         },
         {
-          "value": "dom",
+          "value": "dachówka",
           "correct": false
         }
       ]
@@ -141,16 +141,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "door",
-          "correct": true
+          "value": "stairs",
+          "correct": false
         },
         {
           "value": "wall",
           "correct": false
         },
         {
-          "value": "house",
-          "correct": false
+          "value": "door",
+          "correct": true
         }
       ]
     },
@@ -160,11 +160,11 @@
       "lang": null,
       "options": [
         {
-          "value": "dom",
+          "value": "komin",
           "correct": false
         },
         {
-          "value": "schody",
+          "value": "podłoga",
           "correct": false
         },
         {
@@ -179,16 +179,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "fence",
-          "correct": false
-        },
-        {
-          "value": "roof tile",
-          "correct": false
-        },
-        {
           "value": "wall",
           "correct": true
+        },
+        {
+          "value": "window",
+          "correct": false
+        },
+        {
+          "value": "chimney",
+          "correct": false
         }
       ]
     },
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "dom",
+          "value": "komin",
+          "correct": false
+        },
+        {
+          "value": "okno",
           "correct": false
         },
         {
           "value": "podłoga",
           "correct": true
-        },
-        {
-          "value": "ogrodzenie",
-          "correct": false
         }
       ]
     },
@@ -217,15 +217,15 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "house",
-          "correct": false
-        },
-        {
           "value": "floor",
           "correct": true
         },
         {
-          "value": "roof",
+          "value": "wall",
+          "correct": false
+        },
+        {
+          "value": "door",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
+          "value": "ogrodzenie",
+          "correct": false
+        },
+        {
+          "value": "dach",
+          "correct": false
+        },
+        {
           "value": "schody",
           "correct": true
-        },
-        {
-          "value": "dom",
-          "correct": false
-        },
-        {
-          "value": "komin",
-          "correct": false
         }
       ]
     },
@@ -255,12 +255,12 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "door",
-          "correct": false
-        },
-        {
           "value": "stairs",
           "correct": true
+        },
+        {
+          "value": "wall",
+          "correct": false
         },
         {
           "value": "window",
@@ -274,7 +274,7 @@
       "lang": null,
       "options": [
         {
-          "value": "okno",
+          "value": "drzwi",
           "correct": false
         },
         {
@@ -282,7 +282,7 @@
           "correct": true
         },
         {
-          "value": "ogrodzenie",
+          "value": "ściana",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "fence",
-          "correct": false
-        },
-        {
-          "value": "wall",
-          "correct": false
-        },
-        {
           "value": "chimney",
           "correct": true
+        },
+        {
+          "value": "roof tile",
+          "correct": false
+        },
+        {
+          "value": "house",
+          "correct": false
         }
       ]
     },
@@ -312,11 +312,11 @@
       "lang": null,
       "options": [
         {
-          "value": "podłoga",
+          "value": "ściana",
           "correct": false
         },
         {
-          "value": "dom",
+          "value": "schody",
           "correct": false
         },
         {
@@ -331,7 +331,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "window",
+          "value": "roof tile",
           "correct": false
         },
         {
@@ -339,7 +339,7 @@
           "correct": true
         },
         {
-          "value": "wall",
+          "value": "floor",
           "correct": false
         }
       ]
@@ -350,11 +350,11 @@
       "lang": null,
       "options": [
         {
-          "value": "komin",
+          "value": "drzwi",
           "correct": false
         },
         {
-          "value": "ściana",
+          "value": "dach",
           "correct": false
         },
         {
@@ -369,16 +369,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "fence",
-          "correct": false
-        },
-        {
-          "value": "floor",
+          "value": "wall",
           "correct": false
         },
         {
           "value": "roof tile",
           "correct": true
+        },
+        {
+          "value": "stairs",
+          "correct": false
         }
       ]
     }

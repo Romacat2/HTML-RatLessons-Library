@@ -1,5 +1,5 @@
 {
-  "id": "lesson_6674377125883_7d9f9e",
+  "id": "lesson_5828413234314_734cd7",
   "title": "Werkzeuge 🇩🇪",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Maßband",
-          "correct": false
-        },
-        {
-          "value": "Nagel",
+          "value": "Schraube",
           "correct": false
         },
         {
           "value": "Hammer",
           "correct": true
+        },
+        {
+          "value": "Bohrmaschine",
+          "correct": false
         }
       ]
     },
@@ -27,7 +27,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "гайковий ключ",
+          "value": "викрутка",
           "correct": false
         },
         {
@@ -35,7 +35,7 @@
           "correct": true
         },
         {
-          "value": "пилка",
+          "value": "дриль",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Bohrmaschine",
-          "correct": true
-        },
-        {
-          "value": "Schraubendreher",
+          "value": "Maßband",
           "correct": false
         },
         {
           "value": "Säge",
           "correct": false
+        },
+        {
+          "value": "Bohrmaschine",
+          "correct": true
         }
       ]
     },
@@ -65,16 +65,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "пилка",
-          "correct": false
-        },
-        {
-          "value": "гвинт",
-          "correct": false
-        },
-        {
           "value": "дриль",
           "correct": true
+        },
+        {
+          "value": "рулетка",
+          "correct": false
+        },
+        {
+          "value": "викрутка",
+          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Schraubenschlüssel",
+          "value": "Maßband",
+          "correct": false
+        },
+        {
+          "value": "Leiter",
           "correct": false
         },
         {
           "value": "Schraubendreher",
           "correct": true
-        },
-        {
-          "value": "Maßband",
-          "correct": false
         }
       ]
     },
@@ -103,12 +103,12 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "пилка",
-          "correct": false
-        },
-        {
           "value": "викрутка",
           "correct": true
+        },
+        {
+          "value": "драбина",
+          "correct": false
         },
         {
           "value": "молоток",
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Schraube",
-          "correct": false
+          "value": "Säge",
+          "correct": true
         },
         {
           "value": "Leiter",
           "correct": false
         },
         {
-          "value": "Säge",
-          "correct": true
+          "value": "Maßband",
+          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "гайковий ключ",
-          "correct": false
-        },
-        {
-          "value": "рулетка",
+          "value": "гвинт",
           "correct": false
         },
         {
           "value": "пилка",
           "correct": true
+        },
+        {
+          "value": "цвях",
+          "correct": false
         }
       ]
     },
@@ -160,7 +160,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Schraubendreher",
+          "value": "Leiter",
           "correct": false
         },
         {
@@ -168,7 +168,7 @@
           "correct": true
         },
         {
-          "value": "Zange",
+          "value": "Nagel",
           "correct": false
         }
       ]
@@ -183,11 +183,11 @@
           "correct": true
         },
         {
-          "value": "пилка",
+          "value": "драбина",
           "correct": false
         },
         {
-          "value": "молоток",
+          "value": "пилка",
           "correct": false
         }
       ]
@@ -202,7 +202,7 @@
           "correct": true
         },
         {
-          "value": "Hammer",
+          "value": "Schraubenschlüssel",
           "correct": false
         },
         {
@@ -217,16 +217,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "пилка",
-          "correct": false
-        },
-        {
-          "value": "гайковий ключ",
-          "correct": false
-        },
-        {
           "value": "пасатижі",
           "correct": true
+        },
+        {
+          "value": "гвинт",
+          "correct": false
+        },
+        {
+          "value": "молоток",
+          "correct": false
         }
       ]
     },
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Maßband",
+          "value": "Schraube",
+          "correct": true
+        },
+        {
+          "value": "Schraubenschlüssel",
           "correct": false
         },
         {
           "value": "Säge",
           "correct": false
-        },
-        {
-          "value": "Schraube",
-          "correct": true
         }
       ]
     },
@@ -255,7 +255,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "рулетка",
+          "value": "драбина",
           "correct": false
         },
         {
@@ -263,7 +263,7 @@
           "correct": true
         },
         {
-          "value": "пилка",
+          "value": "пасатижі",
           "correct": false
         }
       ]
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Schraubenschlüssel",
-          "correct": false
-        },
-        {
           "value": "Nagel",
           "correct": true
         },
         {
-          "value": "Schraube",
+          "value": "Schraubendreher",
+          "correct": false
+        },
+        {
+          "value": "Zange",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "гайковий ключ",
+          "correct": false
+        },
+        {
+          "value": "рулетка",
+          "correct": false
+        },
+        {
           "value": "цвях",
           "correct": true
-        },
-        {
-          "value": "пасатижі",
-          "correct": false
-        },
-        {
-          "value": "молоток",
-          "correct": false
         }
       ]
     },
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Schraubendreher",
+          "correct": false
+        },
+        {
           "value": "Maßband",
           "correct": true
         },
         {
-          "value": "Zange",
-          "correct": false
-        },
-        {
-          "value": "Schraubenschlüssel",
+          "value": "Leiter",
           "correct": false
         }
       ]
@@ -331,15 +331,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "пасатижі",
-          "correct": false
-        },
-        {
           "value": "рулетка",
           "correct": true
         },
         {
-          "value": "цвях",
+          "value": "пилка",
+          "correct": false
+        },
+        {
+          "value": "викрутка",
           "correct": false
         }
       ]
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Säge",
+          "correct": false
+        },
+        {
+          "value": "Nagel",
+          "correct": false
+        },
+        {
           "value": "Leiter",
           "correct": true
-        },
-        {
-          "value": "Zange",
-          "correct": false
-        },
-        {
-          "value": "Schraube",
-          "correct": false
         }
       ]
     },
@@ -369,15 +369,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "гайковий ключ",
+          "correct": false
+        },
+        {
           "value": "драбина",
           "correct": true
         },
         {
-          "value": "дриль",
-          "correct": false
-        },
-        {
-          "value": "викрутка",
+          "value": "гвинт",
           "correct": false
         }
       ]

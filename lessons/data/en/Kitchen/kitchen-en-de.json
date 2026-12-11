@@ -1,5 +1,5 @@
 {
-  "id": "lesson_8797083118983_5d08cf",
+  "id": "lesson_4093492654895_62ce34",
   "title": "Küche 🇩🇪",
   "exercises": [
     {
@@ -12,11 +12,11 @@
           "correct": true
         },
         {
-          "value": "Löffel",
+          "value": "Tasse",
           "correct": false
         },
         {
-          "value": "Gabel",
+          "value": "Kühlschrank",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "pan",
-          "correct": false
-        },
-        {
-          "value": "knife",
-          "correct": false
-        },
-        {
           "value": "plate",
           "correct": true
+        },
+        {
+          "value": "cup",
+          "correct": false
+        },
+        {
+          "value": "kettle",
+          "correct": false
         }
       ]
     },
@@ -46,11 +46,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Tasse",
+          "value": "Topf",
           "correct": false
         },
         {
-          "value": "Topf",
+          "value": "Teller",
           "correct": false
         },
         {
@@ -65,16 +65,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "plate",
+          "value": "spoon",
+          "correct": false
+        },
+        {
+          "value": "refrigerator",
           "correct": false
         },
         {
           "value": "fork",
           "correct": true
-        },
-        {
-          "value": "cup",
-          "correct": false
         }
       ]
     },
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Teller",
-          "correct": false
-        },
-        {
           "value": "Messer",
           "correct": true
         },
         {
-          "value": "Tasse",
+          "value": "Wasserkocher",
+          "correct": false
+        },
+        {
+          "value": "Herd",
           "correct": false
         }
       ]
@@ -103,16 +103,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "plate",
-          "correct": false
-        },
-        {
-          "value": "stove",
+          "value": "pot",
           "correct": false
         },
         {
           "value": "knife",
           "correct": true
+        },
+        {
+          "value": "fork",
+          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Tasse",
+          "correct": false
+        },
+        {
+          "value": "Topf",
+          "correct": false
+        },
+        {
           "value": "Löffel",
           "correct": true
-        },
-        {
-          "value": "Messer",
-          "correct": false
-        },
-        {
-          "value": "Herd",
-          "correct": false
         }
       ]
     },
@@ -145,11 +145,11 @@
           "correct": true
         },
         {
-          "value": "knife",
+          "value": "refrigerator",
           "correct": false
         },
         {
-          "value": "refrigerator",
+          "value": "pan",
           "correct": false
         }
       ]
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Herd",
-          "correct": false
-        },
-        {
           "value": "Topf",
           "correct": true
         },
         {
-          "value": "Tasse",
+          "value": "Herd",
+          "correct": false
+        },
+        {
+          "value": "Wasserkocher",
           "correct": false
         }
       ]
@@ -179,7 +179,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "cup",
+          "value": "stove",
           "correct": false
         },
         {
@@ -187,7 +187,7 @@
           "correct": true
         },
         {
-          "value": "stove",
+          "value": "spoon",
           "correct": false
         }
       ]
@@ -198,11 +198,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Gabel",
+          "value": "Wasserkocher",
           "correct": false
         },
         {
-          "value": "Herd",
+          "value": "Teller",
           "correct": false
         },
         {
@@ -217,15 +217,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "spoon",
-          "correct": false
-        },
-        {
           "value": "pan",
           "correct": true
         },
         {
           "value": "pot",
+          "correct": false
+        },
+        {
+          "value": "spoon",
           "correct": false
         }
       ]
@@ -236,11 +236,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Teller",
+          "value": "Topf",
           "correct": false
         },
         {
-          "value": "Wasserkocher",
+          "value": "Löffel",
           "correct": false
         },
         {
@@ -255,15 +255,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "pan",
-          "correct": false
-        },
-        {
           "value": "stove",
           "correct": true
         },
         {
-          "value": "fork",
+          "value": "knife",
+          "correct": false
+        },
+        {
+          "value": "refrigerator",
           "correct": false
         }
       ]
@@ -278,11 +278,11 @@
           "correct": true
         },
         {
-          "value": "Pfanne",
+          "value": "Wasserkocher",
           "correct": false
         },
         {
-          "value": "Wasserkocher",
+          "value": "Gabel",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "kettle",
+          "value": "spoon",
+          "correct": false
+        },
+        {
+          "value": "pot",
           "correct": false
         },
         {
           "value": "refrigerator",
           "correct": true
-        },
-        {
-          "value": "knife",
-          "correct": false
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Pfanne",
+          "value": "Herd",
+          "correct": false
+        },
+        {
+          "value": "Kühlschrank",
           "correct": false
         },
         {
           "value": "Tasse",
           "correct": true
-        },
-        {
-          "value": "Topf",
-          "correct": false
         }
       ]
     },
@@ -335,7 +335,7 @@
           "correct": true
         },
         {
-          "value": "pan",
+          "value": "fork",
           "correct": false
         },
         {
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Pfanne",
-          "correct": false
+          "value": "Wasserkocher",
+          "correct": true
         },
         {
           "value": "Herd",
           "correct": false
         },
         {
-          "value": "Wasserkocher",
-          "correct": true
+          "value": "Löffel",
+          "correct": false
         }
       ]
     },
@@ -369,7 +369,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "pot",
+          "value": "refrigerator",
           "correct": false
         },
         {
@@ -377,7 +377,7 @@
           "correct": true
         },
         {
-          "value": "stove",
+          "value": "knife",
           "correct": false
         }
       ]

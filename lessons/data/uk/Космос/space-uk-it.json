@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4576043833971_085ab6",
+  "id": "lesson_9426461137894_078539",
   "title": "Spazio 🇮🇹",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "cometa",
+          "value": "Luna",
+          "correct": false
+        },
+        {
+          "value": "satellite",
           "correct": false
         },
         {
           "value": "razzo",
           "correct": true
-        },
-        {
-          "value": "pianeta",
-          "correct": false
         }
       ]
     },
@@ -27,15 +27,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "комета",
-          "correct": false
-        },
-        {
           "value": "ракета",
           "correct": true
         },
         {
-          "value": "зірки",
+          "value": "астронавт",
+          "correct": false
+        },
+        {
+          "value": "телескоп",
           "correct": false
         }
       ]
@@ -50,11 +50,11 @@
           "correct": true
         },
         {
-          "value": "stelle",
+          "value": "Sole",
           "correct": false
         },
         {
-          "value": "razzo",
+          "value": "galassia",
           "correct": false
         }
       ]
@@ -65,16 +65,16 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "ракета",
+          "correct": false
+        },
+        {
+          "value": "телескоп",
+          "correct": false
+        },
+        {
           "value": "планета",
           "correct": true
-        },
-        {
-          "value": "астронавт",
-          "correct": false
-        },
-        {
-          "value": "сонце",
-          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Luna",
-          "correct": false
-        },
-        {
-          "value": "astronauta",
+          "value": "telescopio",
           "correct": false
         },
         {
           "value": "stelle",
           "correct": true
+        },
+        {
+          "value": "cometa",
+          "correct": false
         }
       ]
     },
@@ -103,15 +103,15 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "галактика",
+          "correct": false
+        },
+        {
           "value": "зірки",
           "correct": true
         },
         {
-          "value": "сонце",
-          "correct": false
-        },
-        {
-          "value": "телескоп",
+          "value": "місяць",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "astronauta",
+          "value": "galassia",
+          "correct": false
+        },
+        {
+          "value": "satellite",
           "correct": false
         },
         {
           "value": "Luna",
           "correct": true
-        },
-        {
-          "value": "cometa",
-          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "планета",
-          "correct": false
-        },
-        {
-          "value": "супутник",
+          "value": "сонце",
           "correct": false
         },
         {
           "value": "місяць",
           "correct": true
+        },
+        {
+          "value": "телескоп",
+          "correct": false
         }
       ]
     },
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
+          "value": "razzo",
+          "correct": false
+        },
+        {
           "value": "Sole",
           "correct": true
         },
         {
-          "value": "cometa",
-          "correct": false
-        },
-        {
-          "value": "pianeta",
+          "value": "telescopio",
           "correct": false
         }
       ]
@@ -183,11 +183,11 @@
           "correct": true
         },
         {
-          "value": "ракета",
+          "value": "місяць",
           "correct": false
         },
         {
-          "value": "комета",
+          "value": "ракета",
           "correct": false
         }
       ]
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
+          "value": "galassia",
+          "correct": false
+        },
+        {
           "value": "astronauta",
           "correct": true
         },
         {
-          "value": "Luna",
-          "correct": false
-        },
-        {
-          "value": "stelle",
+          "value": "Sole",
           "correct": false
         }
       ]
@@ -217,15 +217,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "галактика",
-          "correct": false
-        },
-        {
           "value": "астронавт",
           "correct": true
         },
         {
-          "value": "місяць",
+          "value": "комета",
+          "correct": false
+        },
+        {
+          "value": "ракета",
           "correct": false
         }
       ]
@@ -240,11 +240,11 @@
           "correct": true
         },
         {
-          "value": "Sole",
+          "value": "astronauta",
           "correct": false
         },
         {
-          "value": "astronauta",
+          "value": "Luna",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "планета",
-          "correct": false
-        },
-        {
-          "value": "сонце",
+          "value": "місяць",
           "correct": false
         },
         {
           "value": "супутник",
           "correct": true
+        },
+        {
+          "value": "телескоп",
+          "correct": false
         }
       ]
     },
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Luna",
-          "correct": false
-        },
-        {
-          "value": "stelle",
-          "correct": false
-        },
-        {
           "value": "cometa",
           "correct": true
+        },
+        {
+          "value": "satellite",
+          "correct": false
+        },
+        {
+          "value": "Sole",
+          "correct": false
         }
       ]
     },
@@ -293,16 +293,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "планета",
-          "correct": false
-        },
-        {
-          "value": "зірки",
+          "value": "галактика",
           "correct": false
         },
         {
           "value": "комета",
           "correct": true
+        },
+        {
+          "value": "астронавт",
+          "correct": false
         }
       ]
     },
@@ -312,11 +312,11 @@
       "lang": null,
       "options": [
         {
-          "value": "razzo",
+          "value": "stelle",
           "correct": false
         },
         {
-          "value": "astronauta",
+          "value": "Sole",
           "correct": false
         },
         {
@@ -331,15 +331,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "сонце",
-          "correct": false
-        },
-        {
           "value": "телескоп",
           "correct": true
         },
         {
-          "value": "галактика",
+          "value": "місяць",
+          "correct": false
+        },
+        {
+          "value": "комета",
           "correct": false
         }
       ]
@@ -354,11 +354,11 @@
           "correct": true
         },
         {
-          "value": "astronauta",
+          "value": "pianeta",
           "correct": false
         },
         {
-          "value": "pianeta",
+          "value": "Luna",
           "correct": false
         }
       ]
@@ -369,15 +369,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "планета",
-          "correct": false
-        },
-        {
           "value": "галактика",
           "correct": true
         },
         {
-          "value": "супутник",
+          "value": "зірки",
+          "correct": false
+        },
+        {
+          "value": "планета",
           "correct": false
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "id": "lesson_2096454123657_8ffd71",
+  "id": "lesson_8789121837142_5c1a7a",
   "title": "Pflanzen 🇩🇪",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Ast",
-          "correct": false
-        },
-        {
-          "value": "Pilz",
-          "correct": false
-        },
-        {
           "value": "Baum",
           "correct": true
+        },
+        {
+          "value": "Strauch",
+          "correct": false
+        },
+        {
+          "value": "Gras",
+          "correct": false
         }
       ]
     },
@@ -27,7 +27,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "насіння",
+          "value": "гілка",
           "correct": false
         },
         {
@@ -35,7 +35,7 @@
           "correct": true
         },
         {
-          "value": "гриб",
+          "value": "квітка",
           "correct": false
         }
       ]
@@ -46,11 +46,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Blatt",
+          "value": "Wurzel",
           "correct": false
         },
         {
-          "value": "Wald",
+          "value": "Blatt",
           "correct": false
         },
         {
@@ -65,16 +65,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "дерево",
+          "correct": false
+        },
+        {
+          "value": "ліс",
+          "correct": false
+        },
+        {
           "value": "квітка",
           "correct": true
-        },
-        {
-          "value": "листок",
-          "correct": false
-        },
-        {
-          "value": "насіння",
-          "correct": false
         }
       ]
     },
@@ -84,11 +84,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Strauch",
+          "value": "Pilz",
           "correct": false
         },
         {
-          "value": "Wald",
+          "value": "Blatt",
           "correct": false
         },
         {
@@ -103,16 +103,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "корінь",
+          "value": "гриб",
+          "correct": false
+        },
+        {
+          "value": "листок",
           "correct": false
         },
         {
           "value": "трава",
           "correct": true
-        },
-        {
-          "value": "гілка",
-          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Baum",
-          "correct": false
-        },
-        {
-          "value": "Wald",
-          "correct": false
-        },
-        {
           "value": "Blatt",
           "correct": true
+        },
+        {
+          "value": "Blume",
+          "correct": false
+        },
+        {
+          "value": "Samen",
+          "correct": false
         }
       ]
     },
@@ -145,11 +145,11 @@
           "correct": true
         },
         {
-          "value": "квітка",
+          "value": "гриб",
           "correct": false
         },
         {
-          "value": "корінь",
+          "value": "гілка",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Blume",
-          "correct": false
+          "value": "Pilz",
+          "correct": true
         },
         {
           "value": "Strauch",
           "correct": false
         },
         {
-          "value": "Pilz",
-          "correct": true
+          "value": "Baum",
+          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "корінь",
-          "correct": false
-        },
-        {
           "value": "дерево",
           "correct": false
         },
         {
           "value": "гриб",
           "correct": true
+        },
+        {
+          "value": "квітка",
+          "correct": false
         }
       ]
     },
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Gras",
+          "correct": false
+        },
+        {
           "value": "Strauch",
           "correct": true
         },
         {
           "value": "Wald",
-          "correct": false
-        },
-        {
-          "value": "Baum",
           "correct": false
         }
       ]
@@ -217,15 +217,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "насіння",
-          "correct": false
-        },
-        {
           "value": "кущ",
           "correct": true
         },
         {
-          "value": "листок",
+          "value": "трава",
+          "correct": false
+        },
+        {
+          "value": "корінь",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Blume",
-          "correct": false
-        },
-        {
-          "value": "Strauch",
-          "correct": false
-        },
-        {
           "value": "Wurzel",
           "correct": true
+        },
+        {
+          "value": "Pilz",
+          "correct": false
+        },
+        {
+          "value": "Ast",
+          "correct": false
         }
       ]
     },
@@ -255,7 +255,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "трава",
+          "value": "гриб",
           "correct": false
         },
         {
@@ -263,7 +263,7 @@
           "correct": true
         },
         {
-          "value": "гриб",
+          "value": "трава",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Ast",
+          "correct": false
+        },
+        {
+          "value": "Blatt",
+          "correct": false
+        },
+        {
           "value": "Samen",
           "correct": true
-        },
-        {
-          "value": "Pilz",
-          "correct": false
-        },
-        {
-          "value": "Wald",
-          "correct": false
         }
       ]
     },
@@ -293,7 +293,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "дерево",
+          "value": "гриб",
           "correct": false
         },
         {
@@ -301,7 +301,7 @@
           "correct": true
         },
         {
-          "value": "гілка",
+          "value": "листок",
           "correct": false
         }
       ]
@@ -316,11 +316,11 @@
           "correct": true
         },
         {
-          "value": "Samen",
+          "value": "Blume",
           "correct": false
         },
         {
-          "value": "Blatt",
+          "value": "Pilz",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "гілка",
+          "correct": true
+        },
+        {
           "value": "корінь",
           "correct": false
         },
         {
-          "value": "трава",
+          "value": "квітка",
           "correct": false
-        },
-        {
-          "value": "гілка",
-          "correct": true
         }
       ]
     },
@@ -354,12 +354,12 @@
           "correct": false
         },
         {
-          "value": "Wald",
-          "correct": true
+          "value": "Samen",
+          "correct": false
         },
         {
-          "value": "Blume",
-          "correct": false
+          "value": "Wald",
+          "correct": true
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "дерево",
-          "correct": false
-        },
-        {
-          "value": "гриб",
+          "value": "насіння",
           "correct": false
         },
         {
           "value": "ліс",
           "correct": true
+        },
+        {
+          "value": "кущ",
+          "correct": false
         }
       ]
     }

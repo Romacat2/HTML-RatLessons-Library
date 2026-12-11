@@ -1,5 +1,5 @@
 {
-  "id": "lesson_6178340322350_953dd3",
+  "id": "lesson_8740977625981_847164",
   "title": "Stadt 🇩🇪",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Park",
-          "correct": false
-        },
-        {
           "value": "Brücke",
           "correct": true
         },
         {
-          "value": "Ampel",
+          "value": "Platz",
+          "correct": false
+        },
+        {
+          "value": "Gehweg",
           "correct": false
         }
       ]
@@ -27,11 +27,11 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "світлофор",
+          "value": "пішохідний перехід",
           "correct": false
         },
         {
-          "value": "тротуар",
+          "value": "вулиця",
           "correct": false
         },
         {
@@ -50,12 +50,12 @@
           "correct": false
         },
         {
-          "value": "Zebrastreifen",
-          "correct": false
-        },
-        {
           "value": "Straße",
           "correct": true
+        },
+        {
+          "value": "Gehweg",
+          "correct": false
         }
       ]
     },
@@ -65,16 +65,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "міст",
-          "correct": false
-        },
-        {
-          "value": "лавка",
+          "value": "парк",
           "correct": false
         },
         {
           "value": "вулиця",
           "correct": true
+        },
+        {
+          "value": "фонтан",
+          "correct": false
         }
       ]
     },
@@ -88,11 +88,11 @@
           "correct": true
         },
         {
-          "value": "Park",
+          "value": "Brunnen",
           "correct": false
         },
         {
-          "value": "Brücke",
+          "value": "Gehweg",
           "correct": false
         }
       ]
@@ -103,15 +103,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "площа",
-          "correct": false
-        },
-        {
           "value": "світлофор",
           "correct": true
         },
         {
-          "value": "лавка",
+          "value": "автобусна зупинка",
+          "correct": false
+        },
+        {
+          "value": "фонтан",
           "correct": false
         }
       ]
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Gehweg",
-          "correct": false
-        },
-        {
           "value": "Bank",
           "correct": true
         },
         {
-          "value": "Brücke",
+          "value": "Straße",
+          "correct": false
+        },
+        {
+          "value": "Bushaltestelle",
           "correct": false
         }
       ]
@@ -141,11 +141,11 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "автобусна зупинка",
+          "value": "світлофор",
           "correct": false
         },
         {
-          "value": "площа",
+          "value": "міст",
           "correct": false
         },
         {
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Bushaltestelle",
+          "correct": false
+        },
+        {
           "value": "Park",
           "correct": true
         },
         {
-          "value": "Brücke",
-          "correct": false
-        },
-        {
-          "value": "Bushaltestelle",
+          "value": "Straße",
           "correct": false
         }
       ]
@@ -179,7 +179,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "фонтан",
+          "value": "пішохідний перехід",
           "correct": false
         },
         {
@@ -187,7 +187,7 @@
           "correct": true
         },
         {
-          "value": "пішохідний перехід",
+          "value": "площа",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Brücke",
+          "value": "Ampel",
+          "correct": false
+        },
+        {
+          "value": "Bank",
           "correct": false
         },
         {
           "value": "Brunnen",
           "correct": true
-        },
-        {
-          "value": "Platz",
-          "correct": false
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "площа",
+          "value": "світлофор",
+          "correct": false
+        },
+        {
+          "value": "вулиця",
           "correct": false
         },
         {
           "value": "фонтан",
           "correct": true
-        },
-        {
-          "value": "пішохідний перехід",
-          "correct": false
         }
       ]
     },
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Brunnen",
+          "correct": false
+        },
+        {
           "value": "Zebrastreifen",
           "correct": true
         },
         {
-          "value": "Brücke",
-          "correct": false
-        },
-        {
-          "value": "Bank",
+          "value": "Park",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "пішохідний перехід",
-          "correct": true
-        },
-        {
-          "value": "лавка",
+          "value": "фонтан",
           "correct": false
         },
         {
           "value": "тротуар",
           "correct": false
+        },
+        {
+          "value": "пішохідний перехід",
+          "correct": true
         }
       ]
     },
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Bank",
-          "correct": false
-        },
-        {
-          "value": "Brücke",
+          "value": "Ampel",
           "correct": false
         },
         {
           "value": "Gehweg",
           "correct": true
+        },
+        {
+          "value": "Bushaltestelle",
+          "correct": false
         }
       ]
     },
@@ -293,16 +293,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "парк",
+          "value": "світлофор",
+          "correct": false
+        },
+        {
+          "value": "лавка",
           "correct": false
         },
         {
           "value": "тротуар",
           "correct": true
-        },
-        {
-          "value": "площа",
-          "correct": false
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Ampel",
-          "correct": false
-        },
-        {
-          "value": "Park",
+          "value": "Zebrastreifen",
           "correct": false
         },
         {
           "value": "Platz",
           "correct": true
+        },
+        {
+          "value": "Brücke",
+          "correct": false
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "лавка",
+          "value": "автобусна зупинка",
+          "correct": false
+        },
+        {
+          "value": "парк",
           "correct": false
         },
         {
           "value": "площа",
           "correct": true
-        },
-        {
-          "value": "парк",
-          "correct": false
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Bank",
-          "correct": false
-        },
-        {
-          "value": "Zebrastreifen",
-          "correct": false
-        },
-        {
           "value": "Bushaltestelle",
           "correct": true
+        },
+        {
+          "value": "Platz",
+          "correct": false
+        },
+        {
+          "value": "Ampel",
+          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "площа",
+          "value": "лавка",
+          "correct": false
+        },
+        {
+          "value": "парк",
           "correct": false
         },
         {
           "value": "автобусна зупинка",
           "correct": true
-        },
-        {
-          "value": "фонтан",
-          "correct": false
         }
       ]
     }

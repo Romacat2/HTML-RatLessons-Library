@@ -1,5 +1,5 @@
 {
-  "id": "lesson_6028540132150_64c0d0",
+  "id": "lesson_2550491696706_35b852",
   "title": "Fruits and vegetables 🇬🇧",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "broccoli",
-          "correct": true
-        },
-        {
           "value": "cauliflower",
           "correct": false
         },
         {
-          "value": "eggplant",
+          "value": "pomegranate",
           "correct": false
+        },
+        {
+          "value": "broccoli",
+          "correct": true
         }
       ]
     },
@@ -31,11 +31,11 @@
           "correct": true
         },
         {
-          "value": "carciofo",
+          "value": "avocado",
           "correct": false
         },
         {
-          "value": "papaya",
+          "value": "carciofo",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "pomegranate",
+          "value": "cauliflower",
+          "correct": false
+        },
+        {
+          "value": "artichoke",
           "correct": false
         },
         {
           "value": "avocado",
           "correct": true
-        },
-        {
-          "value": "papaya",
-          "correct": false
         }
       ]
     },
@@ -69,7 +69,7 @@
           "correct": true
         },
         {
-          "value": "broccoli",
+          "value": "melagrana",
           "correct": false
         },
         {
@@ -84,7 +84,7 @@
       "lang": null,
       "options": [
         {
-          "value": "avocado",
+          "value": "pomegranate",
           "correct": false
         },
         {
@@ -92,7 +92,7 @@
           "correct": true
         },
         {
-          "value": "eggplant",
+          "value": "cauliflower",
           "correct": false
         }
       ]
@@ -107,12 +107,12 @@
           "correct": false
         },
         {
-          "value": "zucca",
-          "correct": false
-        },
-        {
           "value": "carciofo",
           "correct": true
+        },
+        {
+          "value": "kiwi",
+          "correct": false
         }
       ]
     },
@@ -122,7 +122,7 @@
       "lang": null,
       "options": [
         {
-          "value": "papaya",
+          "value": "kiwi",
           "correct": false
         },
         {
@@ -130,7 +130,7 @@
           "correct": true
         },
         {
-          "value": "avocado",
+          "value": "artichoke",
           "correct": false
         }
       ]
@@ -141,16 +141,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "carciofo",
-          "correct": false
-        },
-        {
-          "value": "cavolfiore",
+          "value": "melanzana",
           "correct": false
         },
         {
           "value": "zucca",
           "correct": true
+        },
+        {
+          "value": "broccoli",
+          "correct": false
         }
       ]
     },
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
-          "value": "kiwi",
-          "correct": false
-        },
-        {
           "value": "eggplant",
           "correct": true
         },
         {
           "value": "broccoli",
+          "correct": false
+        },
+        {
+          "value": "artichoke",
           "correct": false
         }
       ]
@@ -179,7 +179,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "asparago",
+          "value": "papaya",
           "correct": false
         },
         {
@@ -187,7 +187,7 @@
           "correct": true
         },
         {
-          "value": "broccoli",
+          "value": "kiwi",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "artichoke",
-          "correct": false
+          "value": "papaya",
+          "correct": true
         },
         {
           "value": "cauliflower",
           "correct": false
         },
         {
-          "value": "papaya",
-          "correct": true
+          "value": "asparagus",
+          "correct": false
         }
       ]
     },
@@ -221,11 +221,11 @@
           "correct": true
         },
         {
-          "value": "asparago",
+          "value": "melagrana",
           "correct": false
         },
         {
-          "value": "zucca",
+          "value": "asparago",
           "correct": false
         }
       ]
@@ -240,7 +240,7 @@
           "correct": true
         },
         {
-          "value": "asparagus",
+          "value": "kiwi",
           "correct": false
         },
         {
@@ -255,15 +255,15 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "asparago",
+          "correct": false
+        },
+        {
           "value": "melagrana",
           "correct": true
         },
         {
-          "value": "papaya",
-          "correct": false
-        },
-        {
-          "value": "melanzana",
+          "value": "zucca",
           "correct": false
         }
       ]
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "broccoli",
-          "correct": false
-        },
-        {
           "value": "kiwi",
           "correct": true
         },
         {
           "value": "artichoke",
+          "correct": false
+        },
+        {
+          "value": "asparagus",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "broccoli",
+          "correct": false
+        },
+        {
+          "value": "zucca",
+          "correct": false
+        },
+        {
           "value": "kiwi",
           "correct": true
-        },
-        {
-          "value": "asparago",
-          "correct": false
-        },
-        {
-          "value": "melagrana",
-          "correct": false
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
+          "value": "pomegranate",
+          "correct": false
+        },
+        {
+          "value": "avocado",
+          "correct": false
+        },
+        {
           "value": "asparagus",
           "correct": true
-        },
-        {
-          "value": "pumpkin",
-          "correct": false
-        },
-        {
-          "value": "cauliflower",
-          "correct": false
         }
       ]
     },
@@ -331,7 +331,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "cavolfiore",
+          "value": "melanzana",
           "correct": false
         },
         {
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "broccoli",
-          "correct": false
-        },
-        {
-          "value": "asparagus",
-          "correct": false
-        },
-        {
           "value": "cauliflower",
           "correct": true
+        },
+        {
+          "value": "pomegranate",
+          "correct": false
+        },
+        {
+          "value": "artichoke",
+          "correct": false
         }
       ]
     },
@@ -373,11 +373,11 @@
           "correct": true
         },
         {
-          "value": "melagrana",
+          "value": "carciofo",
           "correct": false
         },
         {
-          "value": "asparago",
+          "value": "papaya",
           "correct": false
         }
       ]

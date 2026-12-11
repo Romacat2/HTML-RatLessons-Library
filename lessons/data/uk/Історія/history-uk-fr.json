@@ -1,5 +1,5 @@
 {
-  "id": "lesson_8687899173676_88a04d",
+  "id": "lesson_4715841277820_1ad2d7",
   "title": "Histoire 🇫🇷",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "bouclier",
-          "correct": false
-        },
-        {
-          "value": "couronne",
-          "correct": false
-        },
-        {
           "value": "lance",
           "correct": true
+        },
+        {
+          "value": "parchemin",
+          "correct": false
+        },
+        {
+          "value": "casque",
+          "correct": false
         }
       ]
     },
@@ -27,15 +27,15 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "корона",
+          "correct": false
+        },
+        {
           "value": "спис",
           "correct": true
         },
         {
-          "value": "лук",
-          "correct": false
-        },
-        {
-          "value": "меч",
+          "value": "вітрильник",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
+          "value": "parchemin",
+          "correct": false
+        },
+        {
+          "value": "casque",
+          "correct": false
+        },
+        {
           "value": "épée",
           "correct": true
-        },
-        {
-          "value": "château",
-          "correct": false
-        },
-        {
-          "value": "voilier",
-          "correct": false
         }
       ]
     },
@@ -65,16 +65,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "спис",
-          "correct": false
-        },
-        {
-          "value": "вітрильник",
-          "correct": false
-        },
-        {
           "value": "меч",
           "correct": true
+        },
+        {
+          "value": "сувій",
+          "correct": false
+        },
+        {
+          "value": "корона",
+          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
+          "value": "lance",
+          "correct": false
+        },
+        {
+          "value": "voilier",
+          "correct": false
+        },
+        {
           "value": "bouclier",
           "correct": true
-        },
-        {
-          "value": "arc",
-          "correct": false
-        },
-        {
-          "value": "couronne",
-          "correct": false
         }
       ]
     },
@@ -103,7 +103,7 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "меч",
+          "value": "спис",
           "correct": false
         },
         {
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
-          "value": "lance",
-          "correct": false
-        },
-        {
           "value": "casque",
           "correct": true
         },
         {
           "value": "château",
+          "correct": false
+        },
+        {
+          "value": "couronne",
           "correct": false
         }
       ]
@@ -141,16 +141,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "спис",
-          "correct": false
+          "value": "шолом",
+          "correct": true
         },
         {
           "value": "щит",
           "correct": false
         },
         {
-          "value": "шолом",
-          "correct": true
+          "value": "сувій",
+          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "épée",
-          "correct": false
-        },
-        {
-          "value": "casque",
+          "value": "bouclier",
           "correct": false
         },
         {
           "value": "arc",
           "correct": true
+        },
+        {
+          "value": "couronne",
+          "correct": false
         }
       ]
     },
@@ -179,15 +179,15 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "замок",
-          "correct": false
-        },
-        {
           "value": "лук",
           "correct": true
         },
         {
           "value": "шолом",
+          "correct": false
+        },
+        {
+          "value": "сувій",
           "correct": false
         }
       ]
@@ -198,11 +198,11 @@
       "lang": null,
       "options": [
         {
-          "value": "lance",
+          "value": "bougie",
           "correct": false
         },
         {
-          "value": "arc",
+          "value": "château",
           "correct": false
         },
         {
@@ -221,12 +221,12 @@
           "correct": false
         },
         {
-          "value": "меч",
-          "correct": false
-        },
-        {
           "value": "корона",
           "correct": true
+        },
+        {
+          "value": "вітрильник",
+          "correct": false
         }
       ]
     },
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "casque",
+          "value": "château",
+          "correct": false
+        },
+        {
+          "value": "parchemin",
           "correct": false
         },
         {
           "value": "voilier",
           "correct": true
-        },
-        {
-          "value": "bouclier",
-          "correct": false
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "корона",
+          "correct": false
+        },
+        {
           "value": "спис",
           "correct": false
         },
         {
           "value": "вітрильник",
           "correct": true
-        },
-        {
-          "value": "сувій",
-          "correct": false
         }
       ]
     },
@@ -282,7 +282,7 @@
           "correct": true
         },
         {
-          "value": "lance",
+          "value": "bouclier",
           "correct": false
         }
       ]
@@ -293,15 +293,15 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "корона",
-          "correct": false
-        },
-        {
           "value": "замок",
           "correct": true
         },
         {
-          "value": "спис",
+          "value": "вітрильник",
+          "correct": false
+        },
+        {
+          "value": "шолом",
           "correct": false
         }
       ]
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "arc",
+          "value": "épée",
+          "correct": false
+        },
+        {
+          "value": "couronne",
           "correct": false
         },
         {
           "value": "bougie",
           "correct": true
-        },
-        {
-          "value": "voilier",
-          "correct": false
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "замок",
-          "correct": false
-        },
-        {
-          "value": "сувій",
+          "value": "корона",
           "correct": false
         },
         {
           "value": "свічка",
           "correct": true
+        },
+        {
+          "value": "меч",
+          "correct": false
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "château",
+          "value": "arc",
+          "correct": false
+        },
+        {
+          "value": "voilier",
           "correct": false
         },
         {
           "value": "parchemin",
           "correct": true
-        },
-        {
-          "value": "bougie",
-          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "свічка",
-          "correct": false
+          "value": "сувій",
+          "correct": true
         },
         {
           "value": "замок",
           "correct": false
         },
         {
-          "value": "сувій",
-          "correct": true
+          "value": "свічка",
+          "correct": false
         }
       ]
     }

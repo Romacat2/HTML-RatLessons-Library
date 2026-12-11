@@ -1,5 +1,5 @@
 {
-  "id": "lesson_7366719705762_a16896",
+  "id": "lesson_6451407099685_db8eec",
   "title": "Nourriture 🇫🇷",
   "exercises": [
     {
@@ -8,11 +8,11 @@
       "lang": null,
       "options": [
         {
-          "value": "pain",
+          "value": "fromage",
           "correct": false
         },
         {
-          "value": "farine",
+          "value": "beurre",
           "correct": false
         },
         {
@@ -27,11 +27,11 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "яйце",
+          "value": "масло",
           "correct": false
         },
         {
-          "value": "цукор",
+          "value": "мед",
           "correct": false
         },
         {
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "sel",
-          "correct": false
-        },
-        {
-          "value": "beurre",
+          "value": "saucisse",
           "correct": false
         },
         {
           "value": "lait",
           "correct": true
+        },
+        {
+          "value": "pain",
+          "correct": false
         }
       ]
     },
@@ -69,12 +69,12 @@
           "correct": false
         },
         {
-          "value": "молоко",
-          "correct": true
+          "value": "борошно",
+          "correct": false
         },
         {
-          "value": "ковбаса",
-          "correct": false
+          "value": "молоко",
+          "correct": true
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "saucisse",
+          "value": "farine",
+          "correct": false
+        },
+        {
+          "value": "sel",
           "correct": false
         },
         {
           "value": "pain",
           "correct": true
-        },
-        {
-          "value": "miel",
-          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "lait",
-          "correct": false
-        },
-        {
-          "value": "farine",
+          "value": "sel",
           "correct": false
         },
         {
           "value": "fromage",
           "correct": true
+        },
+        {
+          "value": "beurre",
+          "correct": false
         }
       ]
     },
@@ -141,15 +141,15 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "яйце",
-          "correct": false
-        },
-        {
           "value": "сир",
           "correct": true
         },
         {
-          "value": "мед",
+          "value": "сіль",
+          "correct": false
+        },
+        {
+          "value": "яйце",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "miel",
+          "value": "pain",
+          "correct": false
+        },
+        {
+          "value": "fromage",
           "correct": false
         },
         {
           "value": "beurre",
           "correct": true
-        },
-        {
-          "value": "sucre",
-          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "мед",
+          "correct": false
+        },
+        {
+          "value": "хліб",
+          "correct": false
+        },
+        {
           "value": "масло",
           "correct": true
-        },
-        {
-          "value": "борошно",
-          "correct": false
-        },
-        {
-          "value": "сир",
-          "correct": false
         }
       ]
     },
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
+          "value": "sucre",
+          "correct": false
+        },
+        {
           "value": "œuf",
           "correct": true
         },
         {
           "value": "sel",
-          "correct": false
-        },
-        {
-          "value": "lait",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "хліб",
-          "correct": false
-        },
-        {
-          "value": "ковбаса",
+          "value": "цукор",
           "correct": false
         },
         {
           "value": "яйце",
           "correct": true
+        },
+        {
+          "value": "сир",
+          "correct": false
         }
       ]
     },
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "beurre",
+          "value": "farine",
+          "correct": false
+        },
+        {
+          "value": "pain",
           "correct": false
         },
         {
           "value": "miel",
           "correct": true
-        },
-        {
-          "value": "lait",
-          "correct": false
         }
       ]
     },
@@ -255,15 +255,15 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "сир",
-          "correct": false
-        },
-        {
           "value": "мед",
           "correct": true
         },
         {
-          "value": "борошно",
+          "value": "масло",
+          "correct": false
+        },
+        {
+          "value": "сіль",
           "correct": false
         }
       ]
@@ -274,11 +274,11 @@
       "lang": null,
       "options": [
         {
-          "value": "sel",
+          "value": "œuf",
           "correct": false
         },
         {
-          "value": "fromage",
+          "value": "miel",
           "correct": false
         },
         {
@@ -293,15 +293,15 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "масло",
+          "correct": false
+        },
+        {
           "value": "цукор",
           "correct": true
         },
         {
-          "value": "хліб",
-          "correct": false
-        },
-        {
-          "value": "яйце",
+          "value": "сир",
           "correct": false
         }
       ]
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "miel",
-          "correct": false
-        },
-        {
-          "value": "fromage",
-          "correct": false
-        },
-        {
           "value": "sel",
           "correct": true
+        },
+        {
+          "value": "sucre",
+          "correct": false
+        },
+        {
+          "value": "saucisse",
+          "correct": false
         }
       ]
     },
@@ -331,7 +331,7 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "мед",
+          "value": "цукор",
           "correct": false
         },
         {
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "pain",
-          "correct": false
-        },
-        {
-          "value": "sucre",
+          "value": "sel",
           "correct": false
         },
         {
           "value": "farine",
           "correct": true
+        },
+        {
+          "value": "fromage",
+          "correct": false
         }
       ]
     },
@@ -369,15 +369,15 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "сир",
-          "correct": false
-        },
-        {
           "value": "борошно",
           "correct": true
         },
         {
-          "value": "молоко",
+          "value": "яйце",
+          "correct": false
+        },
+        {
+          "value": "хліб",
           "correct": false
         }
       ]

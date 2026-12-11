@@ -1,5 +1,5 @@
 {
-  "id": "lesson_2607710990770_2b1651",
+  "id": "lesson_2478015248611_eda87c",
   "title": "Pratos 🇵🇹",
   "exercises": [
     {
@@ -8,7 +8,7 @@
       "lang": null,
       "options": [
         {
-          "value": "batatas fritas",
+          "value": "sanduíche",
           "correct": false
         },
         {
@@ -16,7 +16,7 @@
           "correct": true
         },
         {
-          "value": "massa",
+          "value": "salada",
           "correct": false
         }
       ]
@@ -27,7 +27,7 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "суп",
+          "value": "бутерброд",
           "correct": false
         },
         {
@@ -35,7 +35,7 @@
           "correct": true
         },
         {
-          "value": "бутерброд",
+          "value": "салат",
           "correct": false
         }
       ]
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
+          "value": "sanduíche",
+          "correct": false
+        },
+        {
           "value": "sopa",
           "correct": true
         },
         {
           "value": "panquecas",
-          "correct": false
-        },
-        {
-          "value": "massa",
           "correct": false
         }
       ]
@@ -69,11 +69,11 @@
           "correct": true
         },
         {
-          "value": "млинці",
+          "value": "суші",
           "correct": false
         },
         {
-          "value": "піца",
+          "value": "смажена картопля",
           "correct": false
         }
       ]
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
-          "value": "panquecas",
-          "correct": false
-        },
-        {
           "value": "sanduíche",
           "correct": true
         },
         {
-          "value": "salada",
+          "value": "omelete",
+          "correct": false
+        },
+        {
+          "value": "sushi",
           "correct": false
         }
       ]
@@ -103,15 +103,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "бутерброд",
-          "correct": true
-        },
-        {
           "value": "суші",
           "correct": false
         },
         {
-          "value": "піца",
+          "value": "бутерброд",
+          "correct": true
+        },
+        {
+          "value": "млинці",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "panquecas",
-          "correct": false
-        },
-        {
-          "value": "sushi",
-          "correct": false
-        },
-        {
           "value": "salada",
           "correct": true
+        },
+        {
+          "value": "omelete",
+          "correct": false
+        },
+        {
+          "value": "hambúrguer",
+          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "гамбургер",
-          "correct": false
-        },
-        {
-          "value": "бутерброд",
+          "value": "смажена картопля",
           "correct": false
         },
         {
           "value": "салат",
           "correct": true
+        },
+        {
+          "value": "гамбургер",
+          "correct": false
         }
       ]
     },
@@ -160,11 +160,11 @@
       "lang": null,
       "options": [
         {
-          "value": "omelete",
+          "value": "batatas fritas",
           "correct": false
         },
         {
-          "value": "sopa",
+          "value": "panquecas",
           "correct": false
         },
         {
@@ -179,7 +179,7 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "піца",
+          "value": "суші",
           "correct": false
         },
         {
@@ -187,7 +187,7 @@
           "correct": true
         },
         {
-          "value": "млинці",
+          "value": "піца",
           "correct": false
         }
       ]
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
-          "value": "batatas fritas",
-          "correct": false
-        },
-        {
           "value": "panquecas",
           "correct": true
         },
         {
-          "value": "hambúrguer",
+          "value": "omelete",
+          "correct": false
+        },
+        {
+          "value": "pizza",
           "correct": false
         }
       ]
@@ -217,11 +217,11 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "піца",
+          "value": "салат",
           "correct": false
         },
         {
-          "value": "омлет",
+          "value": "піца",
           "correct": false
         },
         {
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
+          "value": "salada",
+          "correct": false
+        },
+        {
           "value": "omelete",
           "correct": true
         },
         {
-          "value": "sopa",
-          "correct": false
-        },
-        {
-          "value": "hambúrguer",
+          "value": "sushi",
           "correct": false
         }
       ]
@@ -255,15 +255,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "суп",
-          "correct": false
-        },
-        {
           "value": "омлет",
           "correct": true
         },
         {
-          "value": "смажена картопля",
+          "value": "бутерброд",
+          "correct": false
+        },
+        {
+          "value": "суп",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "massa",
-          "correct": false
-        },
-        {
-          "value": "batatas fritas",
-          "correct": false
-        },
-        {
           "value": "sushi",
           "correct": true
+        },
+        {
+          "value": "pizza",
+          "correct": false
+        },
+        {
+          "value": "sanduíche",
+          "correct": false
         }
       ]
     },
@@ -293,15 +293,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "бутерброд",
-          "correct": false
-        },
-        {
           "value": "суші",
           "correct": true
         },
         {
-          "value": "млинці",
+          "value": "паста",
+          "correct": false
+        },
+        {
+          "value": "омлет",
           "correct": false
         }
       ]
@@ -312,7 +312,7 @@
       "lang": null,
       "options": [
         {
-          "value": "omelete",
+          "value": "massa",
           "correct": false
         },
         {
@@ -320,7 +320,7 @@
           "correct": true
         },
         {
-          "value": "massa",
+          "value": "omelete",
           "correct": false
         }
       ]
@@ -331,12 +331,12 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "гамбургер",
-          "correct": true
+          "value": "омлет",
+          "correct": false
         },
         {
-          "value": "суп",
-          "correct": false
+          "value": "гамбургер",
+          "correct": true
         },
         {
           "value": "піца",
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "batatas fritas",
-          "correct": true
+          "value": "pizza",
+          "correct": false
         },
         {
           "value": "massa",
           "correct": false
         },
         {
-          "value": "sanduíche",
-          "correct": false
+          "value": "batatas fritas",
+          "correct": true
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "бутерброд",
-          "correct": false
-        },
-        {
-          "value": "суп",
-          "correct": false
-        },
-        {
           "value": "смажена картопля",
           "correct": true
+        },
+        {
+          "value": "суші",
+          "correct": false
+        },
+        {
+          "value": "бутерброд",
+          "correct": false
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "id": "lesson_6188958508680_efc7c8",
+  "id": "lesson_8638074349808_4063ff",
   "title": "Ferramentas 🇵🇹",
   "exercises": [
     {
@@ -12,7 +12,7 @@
           "correct": true
         },
         {
-          "value": "berbequim",
+          "value": "prego",
           "correct": false
         },
         {
@@ -27,16 +27,16 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "hammer",
+          "correct": true
+        },
+        {
           "value": "drill",
           "correct": false
         },
         {
-          "value": "tape measure",
+          "value": "saw",
           "correct": false
-        },
-        {
-          "value": "hammer",
-          "correct": true
         }
       ]
     },
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
-          "value": "alicate",
-          "correct": false
-        },
-        {
           "value": "berbequim",
           "correct": true
         },
         {
-          "value": "fita métrica",
+          "value": "prego",
+          "correct": false
+        },
+        {
+          "value": "escada",
           "correct": false
         }
       ]
@@ -65,15 +65,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "saw",
-          "correct": false
-        },
-        {
           "value": "drill",
           "correct": true
         },
         {
-          "value": "screw",
+          "value": "nail",
+          "correct": false
+        },
+        {
+          "value": "screwdriver",
           "correct": false
         }
       ]
@@ -88,7 +88,7 @@
           "correct": false
         },
         {
-          "value": "fita métrica",
+          "value": "martelo",
           "correct": false
         },
         {
@@ -107,12 +107,12 @@
           "correct": false
         },
         {
-          "value": "screwdriver",
-          "correct": true
-        },
-        {
           "value": "tape measure",
           "correct": false
+        },
+        {
+          "value": "screwdriver",
+          "correct": true
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "escada",
-          "correct": false
-        },
-        {
-          "value": "chave de fendas",
+          "value": "martelo",
           "correct": false
         },
         {
           "value": "serra",
           "correct": true
+        },
+        {
+          "value": "chave de porcas",
+          "correct": false
         }
       ]
     },
@@ -145,11 +145,11 @@
           "correct": true
         },
         {
-          "value": "nail",
+          "value": "ladder",
           "correct": false
         },
         {
-          "value": "hammer",
+          "value": "tape measure",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "parafuso",
-          "correct": false
-        },
-        {
-          "value": "chave de fendas",
+          "value": "prego",
           "correct": false
         },
         {
           "value": "chave de porcas",
           "correct": true
+        },
+        {
+          "value": "berbequim",
+          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "pliers",
-          "correct": false
-        },
-        {
-          "value": "tape measure",
-          "correct": false
-        },
-        {
           "value": "wrench",
           "correct": true
+        },
+        {
+          "value": "ladder",
+          "correct": false
+        },
+        {
+          "value": "hammer",
+          "correct": false
         }
       ]
     },
@@ -202,7 +202,7 @@
           "correct": true
         },
         {
-          "value": "chave de porcas",
+          "value": "fita métrica",
           "correct": false
         },
         {
@@ -217,16 +217,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "pliers",
-          "correct": true
-        },
-        {
           "value": "drill",
           "correct": false
         },
         {
-          "value": "ladder",
+          "value": "saw",
           "correct": false
+        },
+        {
+          "value": "pliers",
+          "correct": true
         }
       ]
     },
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "martelo",
-          "correct": false
-        },
-        {
-          "value": "fita métrica",
-          "correct": false
-        },
-        {
           "value": "parafuso",
           "correct": true
+        },
+        {
+          "value": "serra",
+          "correct": false
+        },
+        {
+          "value": "alicate",
+          "correct": false
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "screw",
-          "correct": true
-        },
-        {
           "value": "nail",
           "correct": false
         },
         {
-          "value": "wrench",
+          "value": "drill",
           "correct": false
+        },
+        {
+          "value": "screw",
+          "correct": true
         }
       ]
     },
@@ -278,7 +278,7 @@
           "correct": false
         },
         {
-          "value": "chave de porcas",
+          "value": "escada",
           "correct": false
         },
         {
@@ -293,16 +293,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "screw",
+          "value": "nail",
+          "correct": true
+        },
+        {
+          "value": "pliers",
           "correct": false
         },
         {
           "value": "tape measure",
           "correct": false
-        },
-        {
-          "value": "nail",
-          "correct": true
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
+          "value": "parafuso",
+          "correct": false
+        },
+        {
+          "value": "chave de fendas",
+          "correct": false
+        },
+        {
           "value": "fita métrica",
           "correct": true
-        },
-        {
-          "value": "escada",
-          "correct": false
-        },
-        {
-          "value": "martelo",
-          "correct": false
         }
       ]
     },
@@ -331,15 +331,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "ladder",
-          "correct": false
-        },
-        {
           "value": "tape measure",
           "correct": true
         },
         {
-          "value": "nail",
+          "value": "screw",
+          "correct": false
+        },
+        {
+          "value": "ladder",
           "correct": false
         }
       ]
@@ -354,12 +354,12 @@
           "correct": false
         },
         {
-          "value": "chave de fendas",
-          "correct": false
-        },
-        {
           "value": "escada",
           "correct": true
+        },
+        {
+          "value": "parafuso",
+          "correct": false
         }
       ]
     },
@@ -369,15 +369,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "screw",
-          "correct": false
-        },
-        {
           "value": "ladder",
           "correct": true
         },
         {
-          "value": "saw",
+          "value": "hammer",
+          "correct": false
+        },
+        {
+          "value": "wrench",
           "correct": false
         }
       ]

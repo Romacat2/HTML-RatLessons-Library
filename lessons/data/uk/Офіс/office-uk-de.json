@@ -1,5 +1,5 @@
 {
-  "id": "lesson_7110993038903_4cf748",
+  "id": "lesson_7009375225349_bfa88c",
   "title": "Büro 🇩🇪",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Heftgerät",
+          "correct": false
+        },
+        {
           "value": "Whiteboard",
           "correct": true
         },
         {
-          "value": "Maus",
-          "correct": false
-        },
-        {
-          "value": "Computer",
+          "value": "Bürostuhl",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "папка",
+          "correct": false
+        },
+        {
+          "value": "блокноти",
+          "correct": false
+        },
+        {
           "value": "маркерна дошка",
           "correct": true
-        },
-        {
-          "value": "комп'ютер",
-          "correct": false
-        },
-        {
-          "value": "клавіатура",
-          "correct": false
         }
       ]
     },
@@ -50,11 +50,11 @@
           "correct": true
         },
         {
-          "value": "Tastatur",
+          "value": "Computer",
           "correct": false
         },
         {
-          "value": "Notizbücher",
+          "value": "Maus",
           "correct": false
         }
       ]
@@ -65,15 +65,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "комп'ютерна миша",
+          "correct": false
+        },
+        {
           "value": "офісне крісло",
           "correct": true
         },
         {
-          "value": "папка",
-          "correct": false
-        },
-        {
-          "value": "комп'ютерна миша",
+          "value": "блокноти",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Drucker",
-          "correct": false
-        },
-        {
-          "value": "Ordner",
+          "value": "Whiteboard",
           "correct": false
         },
         {
           "value": "Computer",
           "correct": true
+        },
+        {
+          "value": "Drucker",
+          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "комп'ютер",
-          "correct": true
-        },
-        {
-          "value": "скріпки",
-          "correct": false
-        },
-        {
           "value": "принтер",
           "correct": false
+        },
+        {
+          "value": "клавіатура",
+          "correct": false
+        },
+        {
+          "value": "комп'ютер",
+          "correct": true
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Whiteboard",
+          "correct": false
+        },
+        {
+          "value": "Computer",
+          "correct": false
+        },
+        {
           "value": "Tastatur",
           "correct": true
-        },
-        {
-          "value": "Ordner",
-          "correct": false
-        },
-        {
-          "value": "Maus",
-          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "клавіатура",
-          "correct": true
-        },
-        {
-          "value": "папка",
+          "value": "скріпки",
           "correct": false
         },
         {
           "value": "принтер",
           "correct": false
+        },
+        {
+          "value": "клавіатура",
+          "correct": true
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Computer",
-          "correct": false
-        },
-        {
-          "value": "Tastatur",
+          "value": "Whiteboard",
           "correct": false
         },
         {
           "value": "Maus",
           "correct": true
+        },
+        {
+          "value": "Computer",
+          "correct": false
         }
       ]
     },
@@ -183,11 +183,11 @@
           "correct": true
         },
         {
-          "value": "скріпки",
+          "value": "степлер",
           "correct": false
         },
         {
-          "value": "клавіатура",
+          "value": "блокноти",
           "correct": false
         }
       ]
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Whiteboard",
+          "correct": false
+        },
+        {
           "value": "Drucker",
           "correct": true
         },
         {
-          "value": "Bürostuhl",
-          "correct": false
-        },
-        {
-          "value": "Büroklammern",
+          "value": "Computer",
           "correct": false
         }
       ]
@@ -217,15 +217,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "маркерна дошка",
+          "correct": false
+        },
+        {
           "value": "принтер",
           "correct": true
         },
         {
-          "value": "скріпки",
-          "correct": false
-        },
-        {
-          "value": "маркерна дошка",
+          "value": "офісне крісло",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Computer",
+          "value": "Drucker",
+          "correct": false
+        },
+        {
+          "value": "Notizbücher",
           "correct": false
         },
         {
           "value": "Heftgerät",
           "correct": true
-        },
-        {
-          "value": "Büroklammern",
-          "correct": false
         }
       ]
     },
@@ -255,15 +255,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "комп'ютер",
-          "correct": false
-        },
-        {
           "value": "степлер",
           "correct": true
         },
         {
-          "value": "комп'ютерна миша",
+          "value": "папка",
+          "correct": false
+        },
+        {
+          "value": "комп'ютер",
           "correct": false
         }
       ]
@@ -274,11 +274,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Tastatur",
+          "value": "Maus",
           "correct": false
         },
         {
-          "value": "Notizbücher",
+          "value": "Computer",
           "correct": false
         },
         {
@@ -293,7 +293,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "маркерна дошка",
+          "value": "комп'ютерна миша",
           "correct": false
         },
         {
@@ -301,7 +301,7 @@
           "correct": true
         },
         {
-          "value": "блокноти",
+          "value": "степлер",
           "correct": false
         }
       ]
@@ -316,11 +316,11 @@
           "correct": true
         },
         {
-          "value": "Bürostuhl",
+          "value": "Büroklammern",
           "correct": false
         },
         {
-          "value": "Heftgerät",
+          "value": "Maus",
           "correct": false
         }
       ]
@@ -335,12 +335,12 @@
           "correct": false
         },
         {
-          "value": "степлер",
-          "correct": false
-        },
-        {
           "value": "блокноти",
           "correct": true
+        },
+        {
+          "value": "скріпки",
+          "correct": false
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Ordner",
-          "correct": true
-        },
-        {
           "value": "Büroklammern",
           "correct": false
         },
         {
-          "value": "Drucker",
+          "value": "Notizbücher",
           "correct": false
+        },
+        {
+          "value": "Ordner",
+          "correct": true
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "офісне крісло",
-          "correct": false
-        },
-        {
-          "value": "клавіатура",
+          "value": "принтер",
           "correct": false
         },
         {
           "value": "папка",
           "correct": true
+        },
+        {
+          "value": "клавіатура",
+          "correct": false
         }
       ]
     }

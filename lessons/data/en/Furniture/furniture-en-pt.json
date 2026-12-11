@@ -1,5 +1,5 @@
 {
-  "id": "lesson_9824760558176_2d9b04",
+  "id": "lesson_7860974220319_ddcb3d",
   "title": "Móveis 🇵🇹",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "almofada",
-          "correct": false
-        },
-        {
-          "value": "cadeira",
+          "value": "guarda-roupa",
           "correct": false
         },
         {
           "value": "mesa",
           "correct": true
+        },
+        {
+          "value": "tapete",
+          "correct": false
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "curtain",
+          "value": "pillow",
+          "correct": false
+        },
+        {
+          "value": "carpet",
           "correct": false
         },
         {
           "value": "table",
           "correct": true
-        },
-        {
-          "value": "sofa",
-          "correct": false
         }
       ]
     },
@@ -46,7 +46,7 @@
       "lang": null,
       "options": [
         {
-          "value": "mesa",
+          "value": "guarda-roupa",
           "correct": false
         },
         {
@@ -54,7 +54,7 @@
           "correct": true
         },
         {
-          "value": "almofada",
+          "value": "cama",
           "correct": false
         }
       ]
@@ -65,11 +65,11 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "sofa",
+          "value": "curtain",
           "correct": false
         },
         {
-          "value": "curtain",
+          "value": "sofa",
           "correct": false
         },
         {
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
+          "value": "cortina",
+          "correct": false
+        },
+        {
           "value": "cama",
           "correct": true
         },
         {
-          "value": "almofada",
-          "correct": false
-        },
-        {
-          "value": "tapete",
+          "value": "mesa",
           "correct": false
         }
       ]
@@ -111,7 +111,7 @@
           "correct": false
         },
         {
-          "value": "vase",
+          "value": "pillow",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "almofada",
-          "correct": false
-        },
-        {
-          "value": "vaso",
+          "value": "guarda-roupa",
           "correct": false
         },
         {
           "value": "sofá",
           "correct": true
+        },
+        {
+          "value": "vaso",
+          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "table",
-          "correct": false
-        },
-        {
-          "value": "pillow",
+          "value": "lamp",
           "correct": false
         },
         {
           "value": "sofa",
           "correct": true
+        },
+        {
+          "value": "wardrobe",
+          "correct": false
         }
       ]
     },
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
-          "value": "mesa",
-          "correct": false
-        },
-        {
           "value": "guarda-roupa",
           "correct": true
         },
         {
-          "value": "candeeiro",
+          "value": "almofada",
+          "correct": false
+        },
+        {
+          "value": "cama",
           "correct": false
         }
       ]
@@ -183,7 +183,7 @@
           "correct": true
         },
         {
-          "value": "carpet",
+          "value": "chair",
           "correct": false
         },
         {
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
-          "value": "cama",
-          "correct": false
-        },
-        {
           "value": "candeeiro",
           "correct": true
         },
         {
-          "value": "sofá",
+          "value": "cortina",
+          "correct": false
+        },
+        {
+          "value": "cama",
           "correct": false
         }
       ]
@@ -217,15 +217,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "wardrobe",
-          "correct": false
-        },
-        {
           "value": "lamp",
           "correct": true
         },
         {
-          "value": "vase",
+          "value": "table",
+          "correct": false
+        },
+        {
+          "value": "curtain",
           "correct": false
         }
       ]
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
+          "value": "vaso",
+          "correct": false
+        },
+        {
           "value": "almofada",
           "correct": true
         },
         {
-          "value": "guarda-roupa",
-          "correct": false
-        },
-        {
-          "value": "sofá",
+          "value": "candeeiro",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "pillow",
-          "correct": true
+          "value": "sofa",
+          "correct": false
         },
         {
           "value": "lamp",
           "correct": false
         },
         {
-          "value": "chair",
-          "correct": false
+          "value": "pillow",
+          "correct": true
         }
       ]
     },
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "almofada",
-          "correct": false
-        },
-        {
-          "value": "mesa",
-          "correct": false
-        },
-        {
           "value": "cortina",
           "correct": true
+        },
+        {
+          "value": "cama",
+          "correct": false
+        },
+        {
+          "value": "almofada",
+          "correct": false
         }
       ]
     },
@@ -293,16 +293,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "vase",
-          "correct": false
+          "value": "curtain",
+          "correct": true
         },
         {
           "value": "bed",
           "correct": false
         },
         {
-          "value": "curtain",
-          "correct": true
+          "value": "chair",
+          "correct": false
         }
       ]
     },
@@ -312,7 +312,7 @@
       "lang": null,
       "options": [
         {
-          "value": "sofá",
+          "value": "almofada",
           "correct": false
         },
         {
@@ -335,12 +335,12 @@
           "correct": false
         },
         {
-          "value": "curtain",
-          "correct": false
-        },
-        {
           "value": "carpet",
           "correct": true
+        },
+        {
+          "value": "pillow",
+          "correct": false
         }
       ]
     },
@@ -354,12 +354,12 @@
           "correct": false
         },
         {
-          "value": "cadeira",
-          "correct": false
-        },
-        {
           "value": "vaso",
           "correct": true
+        },
+        {
+          "value": "candeeiro",
+          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "bed",
+          "value": "vase",
+          "correct": true
+        },
+        {
+          "value": "sofa",
           "correct": false
         },
         {
           "value": "lamp",
           "correct": false
-        },
-        {
-          "value": "vase",
-          "correct": true
         }
       ]
     }

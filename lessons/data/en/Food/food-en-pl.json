@@ -1,5 +1,5 @@
 {
-  "id": "lesson_9750854419005_c8570b",
+  "id": "lesson_4584038351576_1dffb9",
   "title": "Jedzenie 🇵🇱",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "miód",
-          "correct": false
-        },
-        {
-          "value": "mleko",
+          "value": "chleb",
           "correct": false
         },
         {
           "value": "kiełbasa",
           "correct": true
+        },
+        {
+          "value": "mleko",
+          "correct": false
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "sugar",
+          "correct": false
+        },
+        {
+          "value": "honey",
+          "correct": false
+        },
+        {
           "value": "sausage",
           "correct": true
-        },
-        {
-          "value": "butter",
-          "correct": false
-        },
-        {
-          "value": "flour",
-          "correct": false
         }
       ]
     },
@@ -50,11 +50,11 @@
           "correct": true
         },
         {
-          "value": "sól",
+          "value": "mąka",
           "correct": false
         },
         {
-          "value": "kiełbasa",
+          "value": "jajko",
           "correct": false
         }
       ]
@@ -65,15 +65,15 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "honey",
+          "correct": false
+        },
+        {
           "value": "milk",
           "correct": true
         },
         {
-          "value": "butter",
-          "correct": false
-        },
-        {
-          "value": "salt",
+          "value": "cheese",
           "correct": false
         }
       ]
@@ -84,7 +84,7 @@
       "lang": null,
       "options": [
         {
-          "value": "cukier",
+          "value": "masło",
           "correct": false
         },
         {
@@ -103,16 +103,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "butter",
+          "value": "milk",
+          "correct": false
+        },
+        {
+          "value": "salt",
           "correct": false
         },
         {
           "value": "bread",
           "correct": true
-        },
-        {
-          "value": "flour",
-          "correct": false
         }
       ]
     },
@@ -126,11 +126,11 @@
           "correct": true
         },
         {
-          "value": "miód",
+          "value": "kiełbasa",
           "correct": false
         },
         {
-          "value": "masło",
+          "value": "mąka",
           "correct": false
         }
       ]
@@ -141,7 +141,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "honey",
+          "value": "bread",
           "correct": false
         },
         {
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "jajko",
-          "correct": false
-        },
-        {
-          "value": "mąka",
-          "correct": false
-        },
-        {
           "value": "masło",
           "correct": true
+        },
+        {
+          "value": "kiełbasa",
+          "correct": false
+        },
+        {
+          "value": "jajko",
+          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "flour",
-          "correct": false
-        },
-        {
-          "value": "milk",
+          "value": "cheese",
           "correct": false
         },
         {
           "value": "butter",
           "correct": true
+        },
+        {
+          "value": "honey",
+          "correct": false
         }
       ]
     },
@@ -198,11 +198,11 @@
       "lang": null,
       "options": [
         {
-          "value": "miód",
+          "value": "chleb",
           "correct": false
         },
         {
-          "value": "kiełbasa",
+          "value": "miód",
           "correct": false
         },
         {
@@ -217,16 +217,16 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "cheese",
+          "correct": false
+        },
+        {
+          "value": "honey",
+          "correct": false
+        },
+        {
           "value": "egg",
           "correct": true
-        },
-        {
-          "value": "salt",
-          "correct": false
-        },
-        {
-          "value": "flour",
-          "correct": false
         }
       ]
     },
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
+          "value": "cukier",
+          "correct": false
+        },
+        {
+          "value": "chleb",
+          "correct": false
+        },
+        {
           "value": "miód",
           "correct": true
-        },
-        {
-          "value": "mleko",
-          "correct": false
-        },
-        {
-          "value": "ser",
-          "correct": false
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "milk",
-          "correct": false
-        },
-        {
-          "value": "flour",
+          "value": "sausage",
           "correct": false
         },
         {
           "value": "honey",
           "correct": true
+        },
+        {
+          "value": "flour",
+          "correct": false
         }
       ]
     },
@@ -278,11 +278,11 @@
           "correct": true
         },
         {
-          "value": "miód",
+          "value": "chleb",
           "correct": false
         },
         {
-          "value": "mleko",
+          "value": "miód",
           "correct": false
         }
       ]
@@ -301,7 +301,7 @@
           "correct": false
         },
         {
-          "value": "cheese",
+          "value": "sausage",
           "correct": false
         }
       ]
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
-          "value": "kiełbasa",
-          "correct": false
-        },
-        {
           "value": "sól",
           "correct": true
         },
         {
-          "value": "mąka",
+          "value": "cukier",
+          "correct": false
+        },
+        {
+          "value": "ser",
           "correct": false
         }
       ]
@@ -331,15 +331,15 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "sausage",
+          "correct": false
+        },
+        {
           "value": "salt",
           "correct": true
         },
         {
-          "value": "cheese",
-          "correct": false
-        },
-        {
-          "value": "bread",
+          "value": "flour",
           "correct": false
         }
       ]
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "miód",
-          "correct": false
+          "value": "mąka",
+          "correct": true
         },
         {
           "value": "masło",
           "correct": false
         },
         {
-          "value": "mąka",
-          "correct": true
+          "value": "sól",
+          "correct": false
         }
       ]
     },
@@ -369,11 +369,11 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "salt",
+          "value": "egg",
           "correct": false
         },
         {
-          "value": "milk",
+          "value": "butter",
           "correct": false
         },
         {

@@ -1,5 +1,5 @@
 {
-  "id": "lesson_9467914882614_66689b",
+  "id": "lesson_7320050028490_23d7e1",
   "title": "Dania 🇵🇱",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "hamburger",
+          "value": "pizza",
+          "correct": true
+        },
+        {
+          "value": "omlet",
           "correct": false
         },
         {
           "value": "kanapka",
           "correct": false
-        },
-        {
-          "value": "pizza",
-          "correct": true
         }
       ]
     },
@@ -35,7 +35,7 @@
           "correct": true
         },
         {
-          "value": "pasta",
+          "value": "salad",
           "correct": false
         }
       ]
@@ -46,7 +46,7 @@
       "lang": null,
       "options": [
         {
-          "value": "makaron",
+          "value": "kanapka",
           "correct": false
         },
         {
@@ -54,7 +54,7 @@
           "correct": true
         },
         {
-          "value": "kanapka",
+          "value": "smażone ziemniaki",
           "correct": false
         }
       ]
@@ -65,11 +65,11 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "salad",
+          "value": "fried potatoes",
           "correct": false
         },
         {
-          "value": "pancakes",
+          "value": "pasta",
           "correct": false
         },
         {
@@ -84,7 +84,7 @@
       "lang": null,
       "options": [
         {
-          "value": "zupa",
+          "value": "smażone ziemniaki",
           "correct": false
         },
         {
@@ -92,7 +92,7 @@
           "correct": true
         },
         {
-          "value": "naleśniki",
+          "value": "omlet",
           "correct": false
         }
       ]
@@ -103,7 +103,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "sushi",
+          "value": "salad",
           "correct": false
         },
         {
@@ -111,7 +111,7 @@
           "correct": true
         },
         {
-          "value": "omelette",
+          "value": "soup",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
+          "value": "makaron",
+          "correct": false
+        },
+        {
+          "value": "zupa",
+          "correct": false
+        },
+        {
           "value": "sałatka",
           "correct": true
-        },
-        {
-          "value": "pizza",
-          "correct": false
-        },
-        {
-          "value": "sushi",
-          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "burger",
+          "value": "pancakes",
+          "correct": false
+        },
+        {
+          "value": "sandwich",
           "correct": false
         },
         {
           "value": "salad",
           "correct": true
-        },
-        {
-          "value": "sandwich",
-          "correct": false
         }
       ]
     },
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
+          "value": "kanapka",
+          "correct": false
+        },
+        {
           "value": "makaron",
           "correct": true
         },
         {
-          "value": "sałatka",
-          "correct": false
-        },
-        {
-          "value": "kanapka",
+          "value": "smażone ziemniaki",
           "correct": false
         }
       ]
@@ -179,16 +179,16 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "sandwich",
+          "correct": false
+        },
+        {
           "value": "burger",
           "correct": false
         },
         {
           "value": "pasta",
           "correct": true
-        },
-        {
-          "value": "pizza",
-          "correct": false
         }
       ]
     },
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
+          "value": "sałatka",
+          "correct": false
+        },
+        {
+          "value": "sushi",
+          "correct": false
+        },
+        {
           "value": "naleśniki",
           "correct": true
-        },
-        {
-          "value": "zupa",
-          "correct": false
-        },
-        {
-          "value": "omlet",
-          "correct": false
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "sushi",
-          "correct": false
-        },
-        {
-          "value": "salad",
+          "value": "sandwich",
           "correct": false
         },
         {
           "value": "pancakes",
           "correct": true
+        },
+        {
+          "value": "fried potatoes",
+          "correct": false
         }
       ]
     },
@@ -240,7 +240,7 @@
           "correct": false
         },
         {
-          "value": "kanapka",
+          "value": "smażone ziemniaki",
           "correct": false
         },
         {
@@ -255,16 +255,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "sandwich",
-          "correct": false
-        },
-        {
-          "value": "pizza",
+          "value": "fried potatoes",
           "correct": false
         },
         {
           "value": "omelette",
           "correct": true
+        },
+        {
+          "value": "pancakes",
+          "correct": false
         }
       ]
     },
@@ -278,12 +278,12 @@
           "correct": false
         },
         {
-          "value": "sushi",
-          "correct": true
+          "value": "naleśniki",
+          "correct": false
         },
         {
-          "value": "makaron",
-          "correct": false
+          "value": "sushi",
+          "correct": true
         }
       ]
     },
@@ -293,11 +293,11 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "pasta",
+          "value": "soup",
           "correct": false
         },
         {
-          "value": "pizza",
+          "value": "pancakes",
           "correct": false
         },
         {
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
-          "value": "kanapka",
-          "correct": false
-        },
-        {
           "value": "hamburger",
           "correct": true
         },
         {
-          "value": "sałatka",
+          "value": "omlet",
+          "correct": false
+        },
+        {
+          "value": "sushi",
           "correct": false
         }
       ]
@@ -331,15 +331,15 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "burger",
-          "correct": true
-        },
-        {
           "value": "soup",
           "correct": false
         },
         {
-          "value": "salad",
+          "value": "burger",
+          "correct": true
+        },
+        {
+          "value": "pasta",
           "correct": false
         }
       ]
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
+          "value": "smażone ziemniaki",
+          "correct": true
+        },
+        {
           "value": "omlet",
           "correct": false
         },
         {
-          "value": "naleśniki",
+          "value": "sushi",
           "correct": false
-        },
-        {
-          "value": "smażone ziemniaki",
-          "correct": true
         }
       ]
     },
@@ -369,15 +369,15 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "soup",
+          "correct": false
+        },
+        {
           "value": "fried potatoes",
           "correct": true
         },
         {
-          "value": "sandwich",
-          "correct": false
-        },
-        {
-          "value": "pancakes",
+          "value": "pasta",
           "correct": false
         }
       ]

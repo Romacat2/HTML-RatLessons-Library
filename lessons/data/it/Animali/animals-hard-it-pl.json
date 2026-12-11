@@ -1,0 +1,387 @@
+{
+  "id": "lesson_5133933824864_32d478",
+  "title": "Zwierzęta (trudne) 🇵🇱",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg/1280px-Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "nosorożec",
+          "correct": false
+        },
+        {
+          "value": "jeż",
+          "correct": false
+        },
+        {
+          "value": "wieloryb",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "wieloryb",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "tartaruga",
+          "correct": false
+        },
+        {
+          "value": "balena",
+          "correct": true
+        },
+        {
+          "value": "gufo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/081_White_rhinoceros_%28male%29_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg/1280px-081_White_rhinoceros_%28male%29_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "jeż",
+          "correct": false
+        },
+        {
+          "value": "nosorożec",
+          "correct": true
+        },
+        {
+          "value": "nietoperz",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "nosorożec",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "rinoceronte",
+          "correct": true
+        },
+        {
+          "value": "gufo",
+          "correct": false
+        },
+        {
+          "value": "polpo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Portrait_Hippopotamus_in_the_water.jpg/1280px-Portrait_Hippopotamus_in_the_water.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "nosorożec",
+          "correct": false
+        },
+        {
+          "value": "jeż",
+          "correct": false
+        },
+        {
+          "value": "hipopotam",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "hipopotam",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "ippopotamo",
+          "correct": true
+        },
+        {
+          "value": "tartaruga",
+          "correct": false
+        },
+        {
+          "value": "pipistrello",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Eichh%C3%B6rnchen_D%C3%BCsseldorf_Hofgarten_edit.jpg/1280px-Eichh%C3%B6rnchen_D%C3%BCsseldorf_Hofgarten_edit.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "wiewiórka",
+          "correct": true
+        },
+        {
+          "value": "sowa",
+          "correct": false
+        },
+        {
+          "value": "wieloryb",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "wiewiórka",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "pipistrello",
+          "correct": false
+        },
+        {
+          "value": "pinguino",
+          "correct": false
+        },
+        {
+          "value": "scoiattolo",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2008_Hedgehog_1020932.jpg/960px-2008_Hedgehog_1020932.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "nosorożec",
+          "correct": false
+        },
+        {
+          "value": "pingwin",
+          "correct": false
+        },
+        {
+          "value": "jeż",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "jeż",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "scoiattolo",
+          "correct": false
+        },
+        {
+          "value": "ippopotamo",
+          "correct": false
+        },
+        {
+          "value": "riccio",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Florida_Box_Turtle_Digon3.jpg/1280px-Florida_Box_Turtle_Digon3.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "nietoperz",
+          "correct": false
+        },
+        {
+          "value": "hipopotam",
+          "correct": false
+        },
+        {
+          "value": "żółw",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "żółw",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "balena",
+          "correct": false
+        },
+        {
+          "value": "tartaruga",
+          "correct": true
+        },
+        {
+          "value": "rinoceronte",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Octopus_Vulgaris.jpg/960px-Octopus_Vulgaris.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "żółw",
+          "correct": false
+        },
+        {
+          "value": "ośmiornica",
+          "correct": true
+        },
+        {
+          "value": "sowa",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "ośmiornica",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "pipistrello",
+          "correct": false
+        },
+        {
+          "value": "ippopotamo",
+          "correct": false
+        },
+        {
+          "value": "polpo",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/6/69/Manchot_01.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sowa",
+          "correct": false
+        },
+        {
+          "value": "żółw",
+          "correct": false
+        },
+        {
+          "value": "pingwin",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "pingwin",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "scoiattolo",
+          "correct": false
+        },
+        {
+          "value": "polpo",
+          "correct": false
+        },
+        {
+          "value": "pinguino",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Uhu-muc.jpg/960px-Uhu-muc.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "nosorożec",
+          "correct": false
+        },
+        {
+          "value": "sowa",
+          "correct": true
+        },
+        {
+          "value": "pingwin",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sowa",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "scoiattolo",
+          "correct": false
+        },
+        {
+          "value": "ippopotamo",
+          "correct": false
+        },
+        {
+          "value": "gufo",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Nyctalus_noctula.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "wiewiórka",
+          "correct": false
+        },
+        {
+          "value": "nietoperz",
+          "correct": true
+        },
+        {
+          "value": "jeż",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "nietoperz",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "ippopotamo",
+          "correct": false
+        },
+        {
+          "value": "pinguino",
+          "correct": false
+        },
+        {
+          "value": "pipistrello",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "type": "lessons"
+}

@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4549564109662_397de8",
+  "id": "lesson_3596021355675_bac20a",
   "title": "Küche 🇩🇪",
   "exercises": [
     {
@@ -8,7 +8,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Kühlschrank",
+          "value": "Messer",
           "correct": false
         },
         {
@@ -27,16 +27,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "плита",
-          "correct": false
-        },
-        {
-          "value": "ложка",
-          "correct": false
-        },
-        {
           "value": "тарілка",
           "correct": true
+        },
+        {
+          "value": "сковорідка",
+          "correct": false
+        },
+        {
+          "value": "чашка",
+          "correct": false
         }
       ]
     },
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Tasse",
-          "correct": false
-        },
-        {
           "value": "Gabel",
           "correct": true
         },
         {
-          "value": "Herd",
+          "value": "Löffel",
+          "correct": false
+        },
+        {
+          "value": "Teller",
           "correct": false
         }
       ]
@@ -65,11 +65,11 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "тарілка",
+          "value": "сковорідка",
           "correct": false
         },
         {
-          "value": "каструля",
+          "value": "ніж",
           "correct": false
         },
         {
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Teller",
+          "correct": false
+        },
+        {
           "value": "Herd",
           "correct": false
         },
         {
           "value": "Messer",
           "correct": true
-        },
-        {
-          "value": "Wasserkocher",
-          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "плита",
-          "correct": false
-        },
-        {
-          "value": "тарілка",
-          "correct": false
-        },
-        {
           "value": "ніж",
           "correct": true
+        },
+        {
+          "value": "чашка",
+          "correct": false
+        },
+        {
+          "value": "плита",
+          "correct": false
         }
       ]
     },
@@ -126,12 +126,12 @@
           "correct": false
         },
         {
-          "value": "Löffel",
-          "correct": true
+          "value": "Teller",
+          "correct": false
         },
         {
-          "value": "Gabel",
-          "correct": false
+          "value": "Löffel",
+          "correct": true
         }
       ]
     },
@@ -141,7 +141,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "чайник",
+          "value": "сковорідка",
           "correct": false
         },
         {
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Topf",
-          "correct": true
-        },
-        {
-          "value": "Herd",
+          "value": "Wasserkocher",
           "correct": false
         },
         {
           "value": "Pfanne",
           "correct": false
+        },
+        {
+          "value": "Topf",
+          "correct": true
         }
       ]
     },
@@ -183,7 +183,7 @@
           "correct": true
         },
         {
-          "value": "тарілка",
+          "value": "сковорідка",
           "correct": false
         },
         {
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Kühlschrank",
-          "correct": false
-        },
-        {
           "value": "Pfanne",
           "correct": true
         },
         {
-          "value": "Gabel",
+          "value": "Löffel",
+          "correct": false
+        },
+        {
+          "value": "Teller",
           "correct": false
         }
       ]
@@ -217,7 +217,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "тарілка",
+          "value": "каструля",
           "correct": false
         },
         {
@@ -225,7 +225,7 @@
           "correct": true
         },
         {
-          "value": "каструля",
+          "value": "виделка",
           "correct": false
         }
       ]
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Messer",
-          "correct": false
-        },
-        {
           "value": "Herd",
           "correct": true
         },
         {
-          "value": "Gabel",
+          "value": "Messer",
+          "correct": false
+        },
+        {
+          "value": "Kühlschrank",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "холодильник",
-          "correct": false
-        },
-        {
           "value": "сковорідка",
           "correct": false
         },
         {
           "value": "плита",
           "correct": true
+        },
+        {
+          "value": "ніж",
+          "correct": false
         }
       ]
     },
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Pfanne",
-          "correct": false
-        },
-        {
           "value": "Kühlschrank",
           "correct": true
         },
         {
-          "value": "Tasse",
+          "value": "Herd",
+          "correct": false
+        },
+        {
+          "value": "Topf",
           "correct": false
         }
       ]
@@ -293,7 +293,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "плита",
+          "value": "сковорідка",
           "correct": false
         },
         {
@@ -312,7 +312,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Herd",
+          "value": "Wasserkocher",
           "correct": false
         },
         {
@@ -320,7 +320,7 @@
           "correct": true
         },
         {
-          "value": "Wasserkocher",
+          "value": "Kühlschrank",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "чайник",
+          "correct": false
+        },
+        {
+          "value": "ложка",
+          "correct": false
+        },
+        {
           "value": "чашка",
           "correct": true
-        },
-        {
-          "value": "холодильник",
-          "correct": false
-        },
-        {
-          "value": "каструля",
-          "correct": false
         }
       ]
     },
@@ -354,7 +354,7 @@
           "correct": true
         },
         {
-          "value": "Teller",
+          "value": "Messer",
           "correct": false
         },
         {
@@ -369,7 +369,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "ніж",
+          "value": "тарілка",
           "correct": false
         },
         {
@@ -377,7 +377,7 @@
           "correct": true
         },
         {
-          "value": "чашка",
+          "value": "плита",
           "correct": false
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "id": "lesson_1551025656239_49e879",
+  "id": "lesson_5840335289814_b23114",
   "title": "Miasto 🇵🇱",
   "exercises": [
     {
@@ -16,7 +16,7 @@
           "correct": true
         },
         {
-          "value": "ulica",
+          "value": "park",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "вулиця",
-          "correct": false
+          "value": "міст",
+          "correct": true
         },
         {
           "value": "пішохідний перехід",
           "correct": false
         },
         {
-          "value": "міст",
-          "correct": true
+          "value": "автобусна зупинка",
+          "correct": false
         }
       ]
     },
@@ -46,11 +46,11 @@
       "lang": null,
       "options": [
         {
-          "value": "przystanek autobusowy",
+          "value": "sygnalizacja świetlna",
           "correct": false
         },
         {
-          "value": "chodnik",
+          "value": "most",
           "correct": false
         },
         {
@@ -69,12 +69,12 @@
           "correct": false
         },
         {
-          "value": "вулиця",
-          "correct": true
+          "value": "світлофор",
+          "correct": false
         },
         {
-          "value": "міст",
-          "correct": false
+          "value": "вулиця",
+          "correct": true
         }
       ]
     },
@@ -88,11 +88,11 @@
           "correct": true
         },
         {
-          "value": "ławka",
+          "value": "przystanek autobusowy",
           "correct": false
         },
         {
-          "value": "plac",
+          "value": "ulica",
           "correct": false
         }
       ]
@@ -103,11 +103,11 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "тротуар",
+          "value": "лавка",
           "correct": false
         },
         {
-          "value": "лавка",
+          "value": "тротуар",
           "correct": false
         },
         {
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "most",
+          "value": "fontanna",
+          "correct": false
+        },
+        {
+          "value": "plac",
           "correct": false
         },
         {
           "value": "ławka",
           "correct": true
-        },
-        {
-          "value": "sygnalizacja świetlna",
-          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "автобусна зупинка",
-          "correct": false
-        },
-        {
-          "value": "вулиця",
+          "value": "фонтан",
           "correct": false
         },
         {
           "value": "лавка",
           "correct": true
+        },
+        {
+          "value": "вулиця",
+          "correct": false
         }
       ]
     },
@@ -160,11 +160,11 @@
       "lang": null,
       "options": [
         {
-          "value": "most",
+          "value": "przejście dla pieszych",
           "correct": false
         },
         {
-          "value": "fontanna",
+          "value": "plac",
           "correct": false
         },
         {
@@ -179,16 +179,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "пішохідний перехід",
+          "value": "міст",
+          "correct": false
+        },
+        {
+          "value": "світлофор",
           "correct": false
         },
         {
           "value": "парк",
           "correct": true
-        },
-        {
-          "value": "площа",
-          "correct": false
         }
       ]
     },
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "przejście dla pieszych",
+          "value": "plac",
+          "correct": false
+        },
+        {
+          "value": "most",
           "correct": false
         },
         {
           "value": "fontanna",
           "correct": true
-        },
-        {
-          "value": "sygnalizacja świetlna",
-          "correct": false
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "лавка",
-          "correct": false
-        },
-        {
-          "value": "вулиця",
+          "value": "тротуар",
           "correct": false
         },
         {
           "value": "фонтан",
           "correct": true
+        },
+        {
+          "value": "автобусна зупинка",
+          "correct": false
         }
       ]
     },
@@ -240,7 +240,7 @@
           "correct": true
         },
         {
-          "value": "fontanna",
+          "value": "przystanek autobusowy",
           "correct": false
         },
         {
@@ -255,16 +255,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "міст",
-          "correct": false
-        },
-        {
-          "value": "фонтан",
-          "correct": false
-        },
-        {
           "value": "пішохідний перехід",
           "correct": true
+        },
+        {
+          "value": "площа",
+          "correct": false
+        },
+        {
+          "value": "парк",
+          "correct": false
         }
       ]
     },
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
+          "value": "sygnalizacja świetlna",
+          "correct": false
+        },
+        {
+          "value": "ulica",
+          "correct": false
+        },
+        {
           "value": "chodnik",
           "correct": true
-        },
-        {
-          "value": "przejście dla pieszych",
-          "correct": false
-        },
-        {
-          "value": "plac",
-          "correct": false
         }
       ]
     },
@@ -297,12 +297,12 @@
           "correct": false
         },
         {
-          "value": "світлофор",
-          "correct": false
-        },
-        {
           "value": "тротуар",
           "correct": true
+        },
+        {
+          "value": "фонтан",
+          "correct": false
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "sygnalizacja świetlna",
-          "correct": false
-        },
-        {
-          "value": "fontanna",
-          "correct": false
-        },
-        {
           "value": "plac",
           "correct": true
+        },
+        {
+          "value": "ulica",
+          "correct": false
+        },
+        {
+          "value": "przystanek autobusowy",
+          "correct": false
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "пішохідний перехід",
-          "correct": false
-        },
-        {
-          "value": "міст",
+          "value": "світлофор",
           "correct": false
         },
         {
           "value": "площа",
           "correct": true
+        },
+        {
+          "value": "парк",
+          "correct": false
         }
       ]
     },
@@ -350,15 +350,15 @@
       "lang": null,
       "options": [
         {
+          "value": "ławka",
+          "correct": false
+        },
+        {
           "value": "przystanek autobusowy",
           "correct": true
         },
         {
-          "value": "chodnik",
-          "correct": false
-        },
-        {
-          "value": "most",
+          "value": "plac",
           "correct": false
         }
       ]
@@ -369,15 +369,15 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "пішохідний перехід",
-          "correct": false
-        },
-        {
           "value": "автобусна зупинка",
           "correct": true
         },
         {
-          "value": "міст",
+          "value": "світлофор",
+          "correct": false
+        },
+        {
+          "value": "фонтан",
           "correct": false
         }
       ]

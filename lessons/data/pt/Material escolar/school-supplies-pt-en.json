@@ -1,5 +1,5 @@
 {
-  "id": "lesson_3978559902652_0a27fb",
+  "id": "lesson_9374838951662_92ebdf",
   "title": "School supplies 🇬🇧",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "pen",
-          "correct": false
-        },
-        {
-          "value": "scissors",
+          "value": "ruler",
           "correct": false
         },
         {
           "value": "pencil",
           "correct": true
+        },
+        {
+          "value": "crayons",
+          "correct": false
         }
       ]
     },
@@ -27,11 +27,11 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "mochila",
+          "value": "caderno",
           "correct": false
         },
         {
-          "value": "caneta",
+          "value": "tesoura",
           "correct": false
         },
         {
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "crayons",
-          "correct": false
-        },
-        {
-          "value": "backpack",
+          "value": "notebook",
           "correct": false
         },
         {
           "value": "pen",
           "correct": true
+        },
+        {
+          "value": "backpack",
+          "correct": false
         }
       ]
     },
@@ -69,11 +69,11 @@
           "correct": true
         },
         {
-          "value": "lápis de cor",
+          "value": "caderno",
           "correct": false
         },
         {
-          "value": "mochila",
+          "value": "estojo",
           "correct": false
         }
       ]
@@ -84,11 +84,11 @@
       "lang": null,
       "options": [
         {
-          "value": "pen",
+          "value": "pencil",
           "correct": false
         },
         {
-          "value": "eraser",
+          "value": "pen",
           "correct": false
         },
         {
@@ -103,16 +103,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "lápis de cor",
+          "value": "lápis",
+          "correct": false
+        },
+        {
+          "value": "régua",
           "correct": false
         },
         {
           "value": "caderno",
           "correct": true
-        },
-        {
-          "value": "estojo",
-          "correct": false
         }
       ]
     },
@@ -122,7 +122,7 @@
       "lang": null,
       "options": [
         {
-          "value": "crayons",
+          "value": "pencil case",
           "correct": false
         },
         {
@@ -130,7 +130,7 @@
           "correct": true
         },
         {
-          "value": "pencil case",
+          "value": "notebook",
           "correct": false
         }
       ]
@@ -145,11 +145,11 @@
           "correct": true
         },
         {
-          "value": "régua",
+          "value": "tesoura",
           "correct": false
         },
         {
-          "value": "mochila",
+          "value": "borracha",
           "correct": false
         }
       ]
@@ -160,11 +160,11 @@
       "lang": null,
       "options": [
         {
-          "value": "pen",
+          "value": "pencil case",
           "correct": false
         },
         {
-          "value": "pencil case",
+          "value": "ruler",
           "correct": false
         },
         {
@@ -179,16 +179,16 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "borracha",
+          "correct": false
+        },
+        {
+          "value": "régua",
+          "correct": false
+        },
+        {
           "value": "mochila",
           "correct": true
-        },
-        {
-          "value": "livro",
-          "correct": false
-        },
-        {
-          "value": "lápis",
-          "correct": false
         }
       ]
     },
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
+          "value": "backpack",
+          "correct": false
+        },
+        {
           "value": "eraser",
           "correct": true
         },
         {
-          "value": "pencil case",
-          "correct": false
-        },
-        {
-          "value": "crayons",
+          "value": "pencil",
           "correct": false
         }
       ]
@@ -221,12 +221,12 @@
           "correct": false
         },
         {
-          "value": "estojo",
-          "correct": false
-        },
-        {
           "value": "borracha",
           "correct": true
+        },
+        {
+          "value": "mochila",
+          "correct": false
         }
       ]
     },
@@ -236,11 +236,11 @@
       "lang": null,
       "options": [
         {
-          "value": "pencil case",
+          "value": "crayons",
           "correct": false
         },
         {
-          "value": "eraser",
+          "value": "scissors",
           "correct": false
         },
         {
@@ -255,16 +255,16 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "livro",
+          "correct": false
+        },
+        {
+          "value": "mochila",
+          "correct": false
+        },
+        {
           "value": "régua",
           "correct": true
-        },
-        {
-          "value": "borracha",
-          "correct": false
-        },
-        {
-          "value": "caderno",
-          "correct": false
         }
       ]
     },
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
+          "value": "pencil case",
+          "correct": false
+        },
+        {
           "value": "scissors",
           "correct": true
         },
         {
-          "value": "book",
-          "correct": false
-        },
-        {
-          "value": "eraser",
+          "value": "notebook",
           "correct": false
         }
       ]
@@ -293,7 +293,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "lápis",
+          "value": "régua",
           "correct": false
         },
         {
@@ -301,7 +301,7 @@
           "correct": true
         },
         {
-          "value": "caneta",
+          "value": "caderno",
           "correct": false
         }
       ]
@@ -320,7 +320,7 @@
           "correct": true
         },
         {
-          "value": "scissors",
+          "value": "notebook",
           "correct": false
         }
       ]
@@ -339,7 +339,7 @@
           "correct": false
         },
         {
-          "value": "mochila",
+          "value": "lápis",
           "correct": false
         }
       ]
@@ -354,11 +354,11 @@
           "correct": true
         },
         {
-          "value": "backpack",
+          "value": "ruler",
           "correct": false
         },
         {
-          "value": "ruler",
+          "value": "backpack",
           "correct": false
         }
       ]
@@ -369,16 +369,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "mochila",
+          "value": "régua",
+          "correct": false
+        },
+        {
+          "value": "caneta",
           "correct": false
         },
         {
           "value": "estojo",
           "correct": true
-        },
-        {
-          "value": "caderno",
-          "correct": false
         }
       ]
     }

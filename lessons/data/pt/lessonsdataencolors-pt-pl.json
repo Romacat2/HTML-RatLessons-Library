@@ -1,0 +1,387 @@
+{
+  "id": "lesson_2456738431133_10b17b",
+  "title": "lessons/data/pl/Kolory 🇵🇱",
+  "exercises": [
+    {
+      "question": "🔴",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "czerwony",
+          "correct": true
+        },
+        {
+          "value": "różowy",
+          "correct": false
+        },
+        {
+          "value": "żółty",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "czerwony",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "vermelho",
+          "correct": true
+        },
+        {
+          "value": "preto",
+          "correct": false
+        },
+        {
+          "value": "azul",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🟠",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "żółty",
+          "correct": false
+        },
+        {
+          "value": "zielony",
+          "correct": false
+        },
+        {
+          "value": "pomarańczowy",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "pomarańczowy",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "amarelo",
+          "correct": false
+        },
+        {
+          "value": "laranja",
+          "correct": true
+        },
+        {
+          "value": "rosa",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🟡",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "żółty",
+          "correct": true
+        },
+        {
+          "value": "pomarańczowy",
+          "correct": false
+        },
+        {
+          "value": "brązowy",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "żółty",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "marrom",
+          "correct": false
+        },
+        {
+          "value": "roxo",
+          "correct": false
+        },
+        {
+          "value": "amarelo",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "🟢",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "czarny",
+          "correct": false
+        },
+        {
+          "value": "zielony",
+          "correct": true
+        },
+        {
+          "value": "żółty",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "zielony",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "verde",
+          "correct": true
+        },
+        {
+          "value": "azul",
+          "correct": false
+        },
+        {
+          "value": "marrom",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🔵",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "czerwony",
+          "correct": false
+        },
+        {
+          "value": "fioletowy",
+          "correct": false
+        },
+        {
+          "value": "niebieski",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "niebieski",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "amarelo",
+          "correct": false
+        },
+        {
+          "value": "marrom",
+          "correct": false
+        },
+        {
+          "value": "azul",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "🟣",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "biały",
+          "correct": false
+        },
+        {
+          "value": "fioletowy",
+          "correct": true
+        },
+        {
+          "value": "czarny",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "fioletowy",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "amarelo",
+          "correct": false
+        },
+        {
+          "value": "marrom",
+          "correct": false
+        },
+        {
+          "value": "roxo",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "🟤",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "żółty",
+          "correct": false
+        },
+        {
+          "value": "czerwony",
+          "correct": false
+        },
+        {
+          "value": "brązowy",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "brązowy",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "marrom",
+          "correct": true
+        },
+        {
+          "value": "rosa",
+          "correct": false
+        },
+        {
+          "value": "preto",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "⚫",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "różowy",
+          "correct": false
+        },
+        {
+          "value": "czarny",
+          "correct": true
+        },
+        {
+          "value": "pomarańczowy",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "czarny",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "preto",
+          "correct": true
+        },
+        {
+          "value": "rosa",
+          "correct": false
+        },
+        {
+          "value": "marrom",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "⚪",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "pomarańczowy",
+          "correct": false
+        },
+        {
+          "value": "biały",
+          "correct": true
+        },
+        {
+          "value": "czerwony",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "biały",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "roxo",
+          "correct": false
+        },
+        {
+          "value": "branco",
+          "correct": true
+        },
+        {
+          "value": "verde",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🩷",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "różowy",
+          "correct": true
+        },
+        {
+          "value": "pomarańczowy",
+          "correct": false
+        },
+        {
+          "value": "żółty",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "różowy",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "rosa",
+          "correct": true
+        },
+        {
+          "value": "azul",
+          "correct": false
+        },
+        {
+          "value": "preto",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "lessons"
+}

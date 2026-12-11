@@ -1,5 +1,5 @@
 {
-  "id": "lesson_3913260600530_8f63e5",
+  "id": "lesson_9404250683432_11dbbc",
   "title": "Fournitures scolaires 🇫🇷",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
+          "value": "gomme",
+          "correct": false
+        },
+        {
           "value": "crayon",
           "correct": true
         },
         {
-          "value": "livre",
-          "correct": false
-        },
-        {
-          "value": "règle",
+          "value": "cahier",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "гумка",
-          "correct": false
-        },
-        {
-          "value": "лінійка",
-          "correct": false
-        },
-        {
           "value": "олівець",
           "correct": true
+        },
+        {
+          "value": "ручка",
+          "correct": false
+        },
+        {
+          "value": "пенал",
+          "correct": false
         }
       ]
     },
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "stylo",
-          "correct": true
-        },
-        {
-          "value": "cahier",
+          "value": "ciseaux",
           "correct": false
         },
         {
           "value": "gomme",
           "correct": false
+        },
+        {
+          "value": "stylo",
+          "correct": true
         }
       ]
     },
@@ -65,16 +65,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "гумка",
+          "value": "лінійка",
+          "correct": false
+        },
+        {
+          "value": "книга",
           "correct": false
         },
         {
           "value": "ручка",
           "correct": true
-        },
-        {
-          "value": "пенал",
-          "correct": false
         }
       ]
     },
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
-          "value": "trousse",
-          "correct": false
-        },
-        {
           "value": "cahier",
           "correct": true
         },
         {
-          "value": "crayon",
+          "value": "trousse",
+          "correct": false
+        },
+        {
+          "value": "règle",
           "correct": false
         }
       ]
@@ -103,16 +103,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "лінійка",
+          "value": "книга",
+          "correct": false
+        },
+        {
+          "value": "ножиці",
           "correct": false
         },
         {
           "value": "зошит",
           "correct": true
-        },
-        {
-          "value": "рюкзак",
-          "correct": false
         }
       ]
     },
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
-          "value": "crayon",
-          "correct": false
-        },
-        {
           "value": "livre",
           "correct": true
         },
         {
-          "value": "cahier",
+          "value": "crayon",
+          "correct": false
+        },
+        {
+          "value": "ciseaux",
           "correct": false
         }
       ]
@@ -141,16 +141,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "пенал",
-          "correct": false
-        },
-        {
-          "value": "ручка",
-          "correct": false
-        },
-        {
           "value": "книга",
           "correct": true
+        },
+        {
+          "value": "рюкзак",
+          "correct": false
+        },
+        {
+          "value": "зошит",
+          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
+          "value": "stylo",
+          "correct": false
+        },
+        {
           "value": "crayons de couleur",
           "correct": false
         },
         {
           "value": "sac à dos",
           "correct": true
-        },
-        {
-          "value": "ciseaux",
-          "correct": false
         }
       ]
     },
@@ -183,7 +183,7 @@
           "correct": true
         },
         {
-          "value": "кольорові олівці",
+          "value": "книга",
           "correct": false
         },
         {
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
-          "value": "sac à dos",
-          "correct": false
-        },
-        {
           "value": "gomme",
           "correct": true
         },
         {
-          "value": "trousse",
+          "value": "sac à dos",
+          "correct": false
+        },
+        {
+          "value": "cahier",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "зошит",
+          "value": "лінійка",
+          "correct": false
+        },
+        {
+          "value": "кольорові олівці",
           "correct": false
         },
         {
           "value": "гумка",
           "correct": true
-        },
-        {
-          "value": "книга",
-          "correct": false
         }
       ]
     },
@@ -240,11 +240,11 @@
           "correct": true
         },
         {
-          "value": "ciseaux",
+          "value": "crayons de couleur",
           "correct": false
         },
         {
-          "value": "gomme",
+          "value": "sac à dos",
           "correct": false
         }
       ]
@@ -255,7 +255,7 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "ножиці",
+          "value": "ручка",
           "correct": false
         },
         {
@@ -263,7 +263,7 @@
           "correct": true
         },
         {
-          "value": "ручка",
+          "value": "кольорові олівці",
           "correct": false
         }
       ]
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "cahier",
-          "correct": false
-        },
-        {
           "value": "ciseaux",
           "correct": true
         },
         {
-          "value": "règle",
+          "value": "trousse",
+          "correct": false
+        },
+        {
+          "value": "sac à dos",
           "correct": false
         }
       ]
@@ -293,11 +293,11 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "олівець",
+          "value": "книга",
           "correct": false
         },
         {
-          "value": "книга",
+          "value": "кольорові олівці",
           "correct": false
         },
         {
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
+          "value": "crayon",
+          "correct": false
+        },
+        {
           "value": "crayons de couleur",
           "correct": true
         },
         {
           "value": "trousse",
-          "correct": false
-        },
-        {
-          "value": "sac à dos",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "книга",
-          "correct": false
-        },
-        {
-          "value": "ножиці",
-          "correct": false
-        },
-        {
           "value": "кольорові олівці",
           "correct": true
+        },
+        {
+          "value": "ручка",
+          "correct": false
+        },
+        {
+          "value": "зошит",
+          "correct": false
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "trousse",
-          "correct": true
+          "value": "crayons de couleur",
+          "correct": false
         },
         {
           "value": "cahier",
           "correct": false
         },
         {
-          "value": "règle",
-          "correct": false
+          "value": "trousse",
+          "correct": true
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "книга",
-          "correct": false
-        },
-        {
-          "value": "кольорові олівці",
-          "correct": false
-        },
-        {
           "value": "пенал",
           "correct": true
+        },
+        {
+          "value": "рюкзак",
+          "correct": false
+        },
+        {
+          "value": "ножиці",
+          "correct": false
         }
       ]
     }

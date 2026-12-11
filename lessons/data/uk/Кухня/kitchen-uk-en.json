@@ -1,5 +1,5 @@
 {
-  "id": "lesson_3372477881025_654f8b",
+  "id": "lesson_2306683074814_a4f170",
   "title": "Kitchen 🇬🇧",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "spoon",
+          "value": "fork",
+          "correct": false
+        },
+        {
+          "value": "cup",
           "correct": false
         },
         {
           "value": "plate",
           "correct": true
-        },
-        {
-          "value": "kettle",
-          "correct": false
         }
       ]
     },
@@ -27,11 +27,11 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "каструля",
+          "value": "холодильник",
           "correct": false
         },
         {
-          "value": "плита",
+          "value": "сковорідка",
           "correct": false
         },
         {
@@ -46,11 +46,11 @@
       "lang": null,
       "options": [
         {
-          "value": "kettle",
+          "value": "stove",
           "correct": false
         },
         {
-          "value": "pan",
+          "value": "spoon",
           "correct": false
         },
         {
@@ -65,11 +65,11 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "каструля",
+          "value": "тарілка",
           "correct": false
         },
         {
-          "value": "чашка",
+          "value": "ніж",
           "correct": false
         },
         {
@@ -84,12 +84,12 @@
       "lang": null,
       "options": [
         {
-          "value": "kettle",
-          "correct": false
-        },
-        {
           "value": "knife",
           "correct": true
+        },
+        {
+          "value": "kettle",
+          "correct": false
         },
         {
           "value": "pan",
@@ -103,16 +103,16 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "каструля",
+          "correct": false
+        },
+        {
+          "value": "чашка",
+          "correct": false
+        },
+        {
           "value": "ніж",
           "correct": true
-        },
-        {
-          "value": "плита",
-          "correct": false
-        },
-        {
-          "value": "холодильник",
-          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "refrigerator",
+          "value": "pot",
+          "correct": false
+        },
+        {
+          "value": "stove",
           "correct": false
         },
         {
           "value": "spoon",
           "correct": true
-        },
-        {
-          "value": "pan",
-          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "чашка",
+          "value": "тарілка",
+          "correct": false
+        },
+        {
+          "value": "чайник",
           "correct": false
         },
         {
           "value": "ложка",
           "correct": true
-        },
-        {
-          "value": "тарілка",
-          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
+          "value": "fork",
+          "correct": false
+        },
+        {
+          "value": "spoon",
+          "correct": false
+        },
+        {
           "value": "pot",
           "correct": true
-        },
-        {
-          "value": "cup",
-          "correct": false
-        },
-        {
-          "value": "knife",
-          "correct": false
         }
       ]
     },
@@ -179,15 +179,15 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "холодильник",
+          "correct": false
+        },
+        {
           "value": "каструля",
           "correct": true
         },
         {
-          "value": "виделка",
-          "correct": false
-        },
-        {
-          "value": "ніж",
+          "value": "чайник",
           "correct": false
         }
       ]
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
-          "value": "stove",
-          "correct": false
-        },
-        {
           "value": "pan",
           "correct": true
         },
         {
-          "value": "knife",
+          "value": "fork",
+          "correct": false
+        },
+        {
+          "value": "pot",
           "correct": false
         }
       ]
@@ -217,7 +217,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "холодильник",
+          "value": "чайник",
           "correct": false
         },
         {
@@ -225,7 +225,7 @@
           "correct": true
         },
         {
-          "value": "чайник",
+          "value": "каструля",
           "correct": false
         }
       ]
@@ -236,11 +236,11 @@
       "lang": null,
       "options": [
         {
-          "value": "fork",
+          "value": "refrigerator",
           "correct": false
         },
         {
-          "value": "knife",
+          "value": "pot",
           "correct": false
         },
         {
@@ -255,7 +255,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "ніж",
+          "value": "каструля",
           "correct": false
         },
         {
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "pot",
-          "correct": false
-        },
-        {
           "value": "refrigerator",
           "correct": true
         },
         {
-          "value": "cup",
+          "value": "stove",
+          "correct": false
+        },
+        {
+          "value": "spoon",
           "correct": false
         }
       ]
@@ -293,15 +293,15 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "плита",
+          "correct": false
+        },
+        {
           "value": "холодильник",
           "correct": true
         },
         {
-          "value": "чашка",
-          "correct": false
-        },
-        {
-          "value": "каструля",
+          "value": "ніж",
           "correct": false
         }
       ]
@@ -312,11 +312,11 @@
       "lang": null,
       "options": [
         {
-          "value": "plate",
+          "value": "pot",
           "correct": false
         },
         {
-          "value": "fork",
+          "value": "stove",
           "correct": false
         },
         {
@@ -331,16 +331,16 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "тарілка",
+          "correct": false
+        },
+        {
+          "value": "ложка",
+          "correct": false
+        },
+        {
           "value": "чашка",
           "correct": true
-        },
-        {
-          "value": "сковорідка",
-          "correct": false
-        },
-        {
-          "value": "ніж",
-          "correct": false
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "pan",
-          "correct": false
-        },
-        {
-          "value": "plate",
+          "value": "refrigerator",
           "correct": false
         },
         {
           "value": "kettle",
           "correct": true
+        },
+        {
+          "value": "stove",
+          "correct": false
         }
       ]
     },
@@ -369,15 +369,15 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "виделка",
-          "correct": false
-        },
-        {
           "value": "чайник",
           "correct": true
         },
         {
-          "value": "каструля",
+          "value": "холодильник",
+          "correct": false
+        },
+        {
+          "value": "ніж",
           "correct": false
         }
       ]

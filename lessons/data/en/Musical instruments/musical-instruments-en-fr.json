@@ -1,5 +1,5 @@
 {
-  "id": "lesson_6913372974570_c1c67a",
+  "id": "lesson_4039321019455_c0fbb2",
   "title": "Instruments de musique 🇫🇷",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "flûte",
+          "value": "piano",
+          "correct": false
+        },
+        {
+          "value": "violoncelle",
           "correct": false
         },
         {
           "value": "guitare",
           "correct": true
-        },
-        {
-          "value": "saxophone",
-          "correct": false
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "harp",
-          "correct": false
-        },
-        {
           "value": "saxophone",
           "correct": false
         },
         {
           "value": "guitar",
           "correct": true
+        },
+        {
+          "value": "drum",
+          "correct": false
         }
       ]
     },
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "accordéon",
+          "value": "flûte",
+          "correct": false
+        },
+        {
+          "value": "violon",
           "correct": false
         },
         {
           "value": "piano",
           "correct": true
-        },
-        {
-          "value": "violoncelle",
-          "correct": false
         }
       ]
     },
@@ -65,16 +65,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "harp",
+          "value": "saxophone",
+          "correct": false
+        },
+        {
+          "value": "accordion",
           "correct": false
         },
         {
           "value": "piano",
           "correct": true
-        },
-        {
-          "value": "violin",
-          "correct": false
         }
       ]
     },
@@ -84,12 +84,88 @@
       "lang": null,
       "options": [
         {
-          "value": "accordéon",
+          "value": "harpe",
           "correct": false
         },
         {
           "value": "violon",
           "correct": true
+        },
+        {
+          "value": "trompette",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "violon",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "drum",
+          "correct": false
+        },
+        {
+          "value": "violin",
+          "correct": true
+        },
+        {
+          "value": "harp",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/2/2a/DrumMozartRegiment.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "trompette",
+          "correct": false
+        },
+        {
+          "value": "tambour",
+          "correct": true
+        },
+        {
+          "value": "accordéon",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "tambour",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "accordion",
+          "correct": false
+        },
+        {
+          "value": "drum",
+          "correct": true
+        },
+        {
+          "value": "flute",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/5/51/Indian_bamboo_flute.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "flûte",
+          "correct": true
+        },
+        {
+          "value": "tambour",
+          "correct": false
         },
         {
           "value": "guitare",
@@ -98,7 +174,7 @@
       ]
     },
     {
-      "question": "violon",
+      "question": "flûte",
       "audio": true,
       "lang": "fr-fr",
       "options": [
@@ -111,84 +187,8 @@
           "correct": false
         },
         {
-          "value": "violin",
-          "correct": true
-        }
-      ]
-    },
-    {
-      "question": "https://upload.wikimedia.org/wikipedia/commons/2/2a/DrumMozartRegiment.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "audio": false,
-      "lang": null,
-      "options": [
-        {
-          "value": "saxophone",
-          "correct": false
-        },
-        {
-          "value": "trompette",
-          "correct": false
-        },
-        {
-          "value": "tambour",
-          "correct": true
-        }
-      ]
-    },
-    {
-      "question": "tambour",
-      "audio": true,
-      "lang": "fr-fr",
-      "options": [
-        {
-          "value": "drum",
-          "correct": true
-        },
-        {
-          "value": "violin",
-          "correct": false
-        },
-        {
-          "value": "piano",
-          "correct": false
-        }
-      ]
-    },
-    {
-      "question": "https://upload.wikimedia.org/wikipedia/commons/5/51/Indian_bamboo_flute.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "audio": false,
-      "lang": null,
-      "options": [
-        {
-          "value": "accordéon",
-          "correct": false
-        },
-        {
-          "value": "flûte",
-          "correct": true
-        },
-        {
-          "value": "tambour",
-          "correct": false
-        }
-      ]
-    },
-    {
-      "question": "flûte",
-      "audio": true,
-      "lang": "fr-fr",
-      "options": [
-        {
           "value": "flute",
           "correct": true
-        },
-        {
-          "value": "drum",
-          "correct": false
-        },
-        {
-          "value": "harp",
-          "correct": false
         }
       ]
     },
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "accordéon",
-          "correct": false
-        },
-        {
-          "value": "violoncelle",
-          "correct": false
-        },
-        {
           "value": "trompette",
           "correct": true
+        },
+        {
+          "value": "guitare",
+          "correct": false
+        },
+        {
+          "value": "flûte",
+          "correct": false
         }
       ]
     },
@@ -217,7 +217,7 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "saxophone",
+          "value": "cello",
           "correct": false
         },
         {
@@ -236,11 +236,11 @@
       "lang": null,
       "options": [
         {
-          "value": "piano",
+          "value": "tambour",
           "correct": false
         },
         {
-          "value": "flûte",
+          "value": "trompette",
           "correct": false
         },
         {
@@ -259,11 +259,11 @@
           "correct": true
         },
         {
-          "value": "cello",
+          "value": "flute",
           "correct": false
         },
         {
-          "value": "trumpet",
+          "value": "accordion",
           "correct": false
         }
       ]
@@ -278,11 +278,11 @@
           "correct": true
         },
         {
-          "value": "accordéon",
+          "value": "flûte",
           "correct": false
         },
         {
-          "value": "guitare",
+          "value": "violon",
           "correct": false
         }
       ]
@@ -293,15 +293,15 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "trumpet",
+          "correct": false
+        },
+        {
           "value": "harp",
           "correct": true
         },
         {
           "value": "accordion",
-          "correct": false
-        },
-        {
-          "value": "saxophone",
           "correct": false
         }
       ]
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
-          "value": "harpe",
-          "correct": false
-        },
-        {
           "value": "accordéon",
           "correct": true
         },
         {
-          "value": "trompette",
+          "value": "harpe",
+          "correct": false
+        },
+        {
+          "value": "violoncelle",
           "correct": false
         }
       ]
@@ -331,15 +331,15 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "trumpet",
-          "correct": false
-        },
-        {
           "value": "accordion",
           "correct": true
         },
         {
-          "value": "flute",
+          "value": "piano",
+          "correct": false
+        },
+        {
+          "value": "cello",
           "correct": false
         }
       ]
@@ -354,11 +354,11 @@
           "correct": true
         },
         {
-          "value": "trompette",
+          "value": "guitare",
           "correct": false
         },
         {
-          "value": "tambour",
+          "value": "piano",
           "correct": false
         }
       ]
@@ -377,7 +377,7 @@
           "correct": false
         },
         {
-          "value": "trumpet",
+          "value": "guitar",
           "correct": false
         }
       ]

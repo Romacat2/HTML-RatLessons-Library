@@ -1,5 +1,5 @@
 {
-  "id": "lesson_7846675062347_3b0c85",
+  "id": "lesson_4498651371413_c9fd08",
   "title": "Meble 🇵🇱",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
-          "value": "wazon",
-          "correct": false
-        },
-        {
           "value": "stół",
           "correct": true
         },
         {
-          "value": "sofa",
+          "value": "łóżko",
+          "correct": false
+        },
+        {
+          "value": "lampa",
           "correct": false
         }
       ]
@@ -35,7 +35,7 @@
           "correct": true
         },
         {
-          "value": "sofa",
+          "value": "vase",
           "correct": false
         }
       ]
@@ -46,12 +46,12 @@
       "lang": null,
       "options": [
         {
-          "value": "zasłona",
-          "correct": false
-        },
-        {
           "value": "krzesło",
           "correct": true
+        },
+        {
+          "value": "zasłona",
+          "correct": false
         },
         {
           "value": "poduszka",
@@ -65,16 +65,16 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "table",
+          "correct": false
+        },
+        {
+          "value": "lamp",
+          "correct": false
+        },
+        {
           "value": "chair",
           "correct": true
-        },
-        {
-          "value": "bed",
-          "correct": false
-        },
-        {
-          "value": "pillow",
-          "correct": false
         }
       ]
     },
@@ -84,12 +84,12 @@
       "lang": null,
       "options": [
         {
-          "value": "łóżko",
-          "correct": true
+          "value": "krzesło",
+          "correct": false
         },
         {
-          "value": "sofa",
-          "correct": false
+          "value": "łóżko",
+          "correct": true
         },
         {
           "value": "stół",
@@ -103,11 +103,11 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "carpet",
+          "value": "curtain",
           "correct": false
         },
         {
-          "value": "sofa",
+          "value": "vase",
           "correct": false
         },
         {
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
+          "value": "łóżko",
+          "correct": false
+        },
+        {
           "value": "sofa",
           "correct": true
         },
         {
           "value": "wazon",
-          "correct": false
-        },
-        {
-          "value": "łóżko",
           "correct": false
         }
       ]
@@ -145,11 +145,11 @@
           "correct": true
         },
         {
-          "value": "pillow",
+          "value": "table",
           "correct": false
         },
         {
-          "value": "carpet",
+          "value": "chair",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "dywan",
-          "correct": false
-        },
-        {
-          "value": "poduszka",
+          "value": "wazon",
           "correct": false
         },
         {
           "value": "szafa",
           "correct": true
+        },
+        {
+          "value": "stół",
+          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "carpet",
+          "value": "sofa",
+          "correct": false
+        },
+        {
+          "value": "lamp",
           "correct": false
         },
         {
           "value": "wardrobe",
           "correct": true
-        },
-        {
-          "value": "lamp",
-          "correct": false
         }
       ]
     },
@@ -198,11 +198,11 @@
       "lang": null,
       "options": [
         {
-          "value": "łóżko",
+          "value": "krzesło",
           "correct": false
         },
         {
-          "value": "zasłona",
+          "value": "stół",
           "correct": false
         },
         {
@@ -217,11 +217,11 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "chair",
+          "value": "sofa",
           "correct": false
         },
         {
-          "value": "curtain",
+          "value": "vase",
           "correct": false
         },
         {
@@ -240,7 +240,7 @@
           "correct": true
         },
         {
-          "value": "dywan",
+          "value": "sofa",
           "correct": false
         },
         {
@@ -259,7 +259,7 @@
           "correct": false
         },
         {
-          "value": "chair",
+          "value": "sofa",
           "correct": false
         },
         {
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
+          "value": "stół",
+          "correct": false
+        },
+        {
           "value": "zasłona",
           "correct": true
         },
         {
-          "value": "sofa",
-          "correct": false
-        },
-        {
-          "value": "krzesło",
+          "value": "dywan",
           "correct": false
         }
       ]
@@ -293,11 +293,11 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "chair",
+          "value": "wardrobe",
           "correct": false
         },
         {
-          "value": "table",
+          "value": "pillow",
           "correct": false
         },
         {
@@ -312,11 +312,11 @@
       "lang": null,
       "options": [
         {
-          "value": "poduszka",
+          "value": "sofa",
           "correct": false
         },
         {
-          "value": "sofa",
+          "value": "wazon",
           "correct": false
         },
         {
@@ -331,7 +331,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "curtain",
+          "value": "wardrobe",
           "correct": false
         },
         {
@@ -350,11 +350,11 @@
       "lang": null,
       "options": [
         {
-          "value": "szafa",
+          "value": "stół",
           "correct": false
         },
         {
-          "value": "lampa",
+          "value": "poduszka",
           "correct": false
         },
         {
@@ -369,15 +369,15 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "wardrobe",
-          "correct": false
-        },
-        {
           "value": "vase",
           "correct": true
         },
         {
-          "value": "chair",
+          "value": "bed",
+          "correct": false
+        },
+        {
+          "value": "pillow",
           "correct": false
         }
       ]

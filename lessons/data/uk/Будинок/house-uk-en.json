@@ -1,5 +1,5 @@
 {
-  "id": "lesson_7657028992935_12e983",
+  "id": "lesson_2462568707922_5e5ff9",
   "title": "House 🇬🇧",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
+          "value": "floor",
+          "correct": false
+        },
+        {
           "value": "house",
           "correct": true
         },
         {
-          "value": "chimney",
-          "correct": false
-        },
-        {
-          "value": "roof",
+          "value": "door",
           "correct": false
         }
       ]
@@ -27,7 +27,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "сходи",
+          "value": "паркан",
           "correct": false
         },
         {
@@ -35,7 +35,7 @@
           "correct": true
         },
         {
-          "value": "стіна",
+          "value": "вікно",
           "correct": false
         }
       ]
@@ -50,7 +50,7 @@
           "correct": true
         },
         {
-          "value": "wall",
+          "value": "roof tile",
           "correct": false
         },
         {
@@ -65,16 +65,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "сходи",
+          "value": "будинок",
+          "correct": false
+        },
+        {
+          "value": "стіна",
           "correct": false
         },
         {
           "value": "дах",
           "correct": true
-        },
-        {
-          "value": "вікно",
-          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "stairs",
-          "correct": false
-        },
-        {
-          "value": "wall",
-          "correct": false
-        },
-        {
           "value": "window",
           "correct": true
+        },
+        {
+          "value": "door",
+          "correct": false
+        },
+        {
+          "value": "floor",
+          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "паркан",
+          "value": "підлога",
+          "correct": false
+        },
+        {
+          "value": "сходи",
           "correct": false
         },
         {
           "value": "вікно",
           "correct": true
-        },
-        {
-          "value": "підлога",
-          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "floor",
-          "correct": false
+          "value": "door",
+          "correct": true
         },
         {
           "value": "window",
           "correct": false
         },
         {
-          "value": "door",
-          "correct": true
+          "value": "chimney",
+          "correct": false
         }
       ]
     },
@@ -145,11 +145,11 @@
           "correct": true
         },
         {
-          "value": "паркан",
+          "value": "дах",
           "correct": false
         },
         {
-          "value": "сходи",
+          "value": "черепиця",
           "correct": false
         }
       ]
@@ -164,7 +164,7 @@
           "correct": false
         },
         {
-          "value": "house",
+          "value": "roof tile",
           "correct": false
         },
         {
@@ -187,7 +187,7 @@
           "correct": false
         },
         {
-          "value": "підлога",
+          "value": "паркан",
           "correct": false
         }
       ]
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
+          "value": "door",
+          "correct": false
+        },
+        {
           "value": "floor",
           "correct": true
         },
         {
           "value": "stairs",
-          "correct": false
-        },
-        {
-          "value": "door",
           "correct": false
         }
       ]
@@ -217,15 +217,15 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "сходи",
+          "correct": false
+        },
+        {
           "value": "підлога",
           "correct": true
         },
         {
-          "value": "будинок",
-          "correct": false
-        },
-        {
-          "value": "димар",
+          "value": "дах",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "door",
+          "value": "house",
+          "correct": false
+        },
+        {
+          "value": "window",
           "correct": false
         },
         {
           "value": "stairs",
           "correct": true
-        },
-        {
-          "value": "roof",
-          "correct": false
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "паркан",
-          "correct": false
-        },
-        {
-          "value": "будинок",
-          "correct": false
-        },
-        {
           "value": "сходи",
           "correct": true
+        },
+        {
+          "value": "дах",
+          "correct": false
+        },
+        {
+          "value": "паркан",
+          "correct": false
         }
       ]
     },
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "floor",
-          "correct": false
-        },
-        {
           "value": "chimney",
           "correct": true
         },
         {
-          "value": "roof tile",
+          "value": "roof",
+          "correct": false
+        },
+        {
+          "value": "floor",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "будинок",
-          "correct": false
-        },
-        {
-          "value": "черепиця",
+          "value": "сходи",
           "correct": false
         },
         {
           "value": "димар",
           "correct": true
+        },
+        {
+          "value": "двері",
+          "correct": false
         }
       ]
     },
@@ -312,11 +312,11 @@
       "lang": null,
       "options": [
         {
-          "value": "wall",
+          "value": "door",
           "correct": false
         },
         {
-          "value": "roof tile",
+          "value": "chimney",
           "correct": false
         },
         {
@@ -331,11 +331,11 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "сходи",
+          "value": "вікно",
           "correct": false
         },
         {
-          "value": "підлога",
+          "value": "дах",
           "correct": false
         },
         {
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "floor",
+          "value": "stairs",
+          "correct": false
+        },
+        {
+          "value": "chimney",
           "correct": false
         },
         {
           "value": "roof tile",
           "correct": true
-        },
-        {
-          "value": "fence",
-          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "будинок",
+          "correct": false
+        },
+        {
+          "value": "вікно",
+          "correct": false
+        },
+        {
           "value": "черепиця",
           "correct": true
-        },
-        {
-          "value": "дах",
-          "correct": false
-        },
-        {
-          "value": "стіна",
-          "correct": false
         }
       ]
     }

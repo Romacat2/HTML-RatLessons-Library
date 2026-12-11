@@ -1,5 +1,5 @@
 {
-  "id": "lesson_8398028351024_9b662b",
+  "id": "lesson_8433729832298_50ee2f",
   "title": "Clima 🇵🇹",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Neve",
-          "correct": false
-        },
-        {
-          "value": "Arco-íris",
-          "correct": false
-        },
-        {
           "value": "chuva",
           "correct": true
+        },
+        {
+          "value": "Gelo",
+          "correct": false
+        },
+        {
+          "value": "Vento",
+          "correct": false
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "Ice",
-          "correct": false
-        },
-        {
           "value": "Snow",
           "correct": false
         },
         {
           "value": "rain",
           "correct": true
+        },
+        {
+          "value": "sun",
+          "correct": false
         }
       ]
     },
@@ -46,11 +46,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Vento",
+          "value": "sol",
           "correct": false
         },
         {
-          "value": "sol",
+          "value": "Relâmpago",
           "correct": false
         },
         {
@@ -65,16 +65,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "Cloud",
-          "correct": false
-        },
-        {
-          "value": "Fog",
-          "correct": false
-        },
-        {
           "value": "Ice",
           "correct": true
+        },
+        {
+          "value": "Wind",
+          "correct": false
+        },
+        {
+          "value": "rain",
+          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
+          "value": "sol",
+          "correct": false
+        },
+        {
+          "value": "Arco-íris",
+          "correct": false
+        },
+        {
           "value": "Tempestade",
           "correct": true
-        },
-        {
-          "value": "chuva",
-          "correct": false
-        },
-        {
-          "value": "Nuvem",
-          "correct": false
         }
       ]
     },
@@ -103,15 +103,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "rain",
+          "correct": false
+        },
+        {
           "value": "Storm",
           "correct": true
         },
         {
           "value": "Wind",
-          "correct": false
-        },
-        {
-          "value": "Cloud",
           "correct": false
         }
       ]
@@ -122,7 +122,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Relâmpago",
+          "value": "Arco-íris",
           "correct": false
         },
         {
@@ -130,7 +130,7 @@
           "correct": true
         },
         {
-          "value": "Nuvem",
+          "value": "Relâmpago",
           "correct": false
         }
       ]
@@ -141,15 +141,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "sun",
-          "correct": false
-        },
-        {
           "value": "Fog",
           "correct": true
         },
         {
-          "value": "Wind",
+          "value": "Storm",
+          "correct": false
+        },
+        {
+          "value": "Ice",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Tempestade",
-          "correct": false
-        },
-        {
-          "value": "sol",
-          "correct": false
-        },
-        {
           "value": "Vento",
           "correct": true
+        },
+        {
+          "value": "Nevoeiro",
+          "correct": false
+        },
+        {
+          "value": "Arco-íris",
+          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "sun",
+          "correct": false
+        },
+        {
+          "value": "Snow",
+          "correct": false
+        },
+        {
           "value": "Wind",
           "correct": true
-        },
-        {
-          "value": "Lightning",
-          "correct": false
-        },
-        {
-          "value": "Rainbow",
-          "correct": false
         }
       ]
     },
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
-          "value": "chuva",
-          "correct": false
-        },
-        {
           "value": "Relâmpago",
           "correct": true
         },
         {
-          "value": "Arco-íris",
+          "value": "Tempestade",
+          "correct": false
+        },
+        {
+          "value": "Neve",
           "correct": false
         }
       ]
@@ -221,11 +221,11 @@
           "correct": true
         },
         {
-          "value": "Storm",
+          "value": "Fog",
           "correct": false
         },
         {
-          "value": "sun",
+          "value": "Storm",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Nuvem",
-          "correct": false
-        },
-        {
-          "value": "Neve",
+          "value": "Gelo",
           "correct": false
         },
         {
           "value": "Arco-íris",
           "correct": true
+        },
+        {
+          "value": "Neve",
+          "correct": false
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "Lightning",
+          "value": "sun",
+          "correct": false
+        },
+        {
+          "value": "Storm",
           "correct": false
         },
         {
           "value": "Rainbow",
           "correct": true
-        },
-        {
-          "value": "Storm",
-          "correct": false
         }
       ]
     },
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Nevoeiro",
-          "correct": false
-        },
-        {
-          "value": "Neve",
-          "correct": false
-        },
-        {
           "value": "Nuvem",
           "correct": true
+        },
+        {
+          "value": "chuva",
+          "correct": false
+        },
+        {
+          "value": "Arco-íris",
+          "correct": false
         }
       ]
     },
@@ -297,12 +297,12 @@
           "correct": false
         },
         {
-          "value": "Snow",
-          "correct": false
-        },
-        {
           "value": "Cloud",
           "correct": true
+        },
+        {
+          "value": "sun",
+          "correct": false
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Neve",
-          "correct": true
-        },
-        {
           "value": "Relâmpago",
           "correct": false
         },
         {
-          "value": "Gelo",
+          "value": "Nevoeiro",
           "correct": false
+        },
+        {
+          "value": "Neve",
+          "correct": true
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "Ice",
-          "correct": false
-        },
-        {
           "value": "Lightning",
           "correct": false
         },
         {
           "value": "Snow",
           "correct": true
+        },
+        {
+          "value": "Wind",
+          "correct": false
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Nuvem",
+          "correct": false
+        },
+        {
+          "value": "Arco-íris",
+          "correct": false
+        },
+        {
           "value": "sol",
           "correct": true
-        },
-        {
-          "value": "Vento",
-          "correct": false
-        },
-        {
-          "value": "Gelo",
-          "correct": false
         }
       ]
     },
@@ -369,15 +369,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "Lightning",
+          "correct": false
+        },
+        {
           "value": "sun",
           "correct": true
         },
         {
-          "value": "Fog",
-          "correct": false
-        },
-        {
-          "value": "Cloud",
+          "value": "rain",
           "correct": false
         }
       ]

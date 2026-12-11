@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4165474313273_8701c1",
+  "id": "lesson_9718163334421_2e7234",
   "title": "Ville 🇫🇷",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
+          "value": "parc",
+          "correct": false
+        },
+        {
           "value": "passage piéton",
           "correct": false
         },
         {
           "value": "pont",
           "correct": true
-        },
-        {
-          "value": "place",
-          "correct": false
         }
       ]
     },
@@ -27,15 +27,15 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "street",
+          "correct": false
+        },
+        {
           "value": "bridge",
           "correct": true
         },
         {
           "value": "bus stop",
-          "correct": false
-        },
-        {
-          "value": "traffic light",
           "correct": false
         }
       ]
@@ -46,7 +46,7 @@
       "lang": null,
       "options": [
         {
-          "value": "feu de circulation",
+          "value": "place",
           "correct": false
         },
         {
@@ -54,7 +54,7 @@
           "correct": true
         },
         {
-          "value": "trottoir",
+          "value": "parc",
           "correct": false
         }
       ]
@@ -65,11 +65,11 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "traffic light",
+          "value": "bench",
           "correct": false
         },
         {
-          "value": "fountain",
+          "value": "square",
           "correct": false
         },
         {
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "pont",
+          "value": "feu de circulation",
+          "correct": true
+        },
+        {
+          "value": "fontaine",
           "correct": false
         },
         {
           "value": "place",
           "correct": false
-        },
-        {
-          "value": "feu de circulation",
-          "correct": true
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "sidewalk",
+          "value": "square",
+          "correct": false
+        },
+        {
+          "value": "park",
           "correct": false
         },
         {
           "value": "traffic light",
           "correct": true
-        },
-        {
-          "value": "crosswalk",
-          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "rue",
-          "correct": false
-        },
-        {
-          "value": "trottoir",
-          "correct": false
-        },
-        {
           "value": "banc",
           "correct": true
+        },
+        {
+          "value": "place",
+          "correct": false
+        },
+        {
+          "value": "rue",
+          "correct": false
         }
       ]
     },
@@ -145,11 +145,11 @@
           "correct": true
         },
         {
-          "value": "bus stop",
+          "value": "traffic light",
           "correct": false
         },
         {
-          "value": "sidewalk",
+          "value": "bus stop",
           "correct": false
         }
       ]
@@ -160,12 +160,12 @@
       "lang": null,
       "options": [
         {
-          "value": "parc",
-          "correct": true
-        },
-        {
           "value": "rue",
           "correct": false
+        },
+        {
+          "value": "parc",
+          "correct": true
         },
         {
           "value": "banc",
@@ -179,16 +179,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "sidewalk",
+          "value": "square",
+          "correct": false
+        },
+        {
+          "value": "bench",
           "correct": false
         },
         {
           "value": "park",
           "correct": true
-        },
-        {
-          "value": "bridge",
-          "correct": false
         }
       ]
     },
@@ -198,7 +198,7 @@
       "lang": null,
       "options": [
         {
-          "value": "feu de circulation",
+          "value": "parc",
           "correct": false
         },
         {
@@ -217,11 +217,11 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "bridge",
+          "value": "traffic light",
           "correct": false
         },
         {
-          "value": "square",
+          "value": "crosswalk",
           "correct": false
         },
         {
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "parc",
-          "correct": false
+          "value": "passage piéton",
+          "correct": true
         },
         {
           "value": "feu de circulation",
           "correct": false
         },
         {
-          "value": "passage piéton",
-          "correct": true
+          "value": "place",
+          "correct": false
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "park",
+          "correct": false
+        },
+        {
+          "value": "square",
+          "correct": false
+        },
+        {
           "value": "crosswalk",
           "correct": true
-        },
-        {
-          "value": "fountain",
-          "correct": false
-        },
-        {
-          "value": "traffic light",
-          "correct": false
         }
       ]
     },
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
+          "value": "parc",
+          "correct": false
+        },
+        {
           "value": "trottoir",
           "correct": true
         },
         {
-          "value": "pont",
-          "correct": false
-        },
-        {
-          "value": "feu de circulation",
+          "value": "place",
           "correct": false
         }
       ]
@@ -293,7 +293,7 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "bench",
+          "value": "fountain",
           "correct": false
         },
         {
@@ -301,7 +301,7 @@
           "correct": true
         },
         {
-          "value": "bus stop",
+          "value": "traffic light",
           "correct": false
         }
       ]
@@ -316,11 +316,11 @@
           "correct": true
         },
         {
-          "value": "fontaine",
+          "value": "rue",
           "correct": false
         },
         {
-          "value": "rue",
+          "value": "arrêt de bus",
           "correct": false
         }
       ]
@@ -339,7 +339,7 @@
           "correct": true
         },
         {
-          "value": "bus stop",
+          "value": "park",
           "correct": false
         }
       ]
@@ -350,7 +350,7 @@
       "lang": null,
       "options": [
         {
-          "value": "pont",
+          "value": "rue",
           "correct": false
         },
         {
@@ -358,7 +358,7 @@
           "correct": true
         },
         {
-          "value": "place",
+          "value": "passage piéton",
           "correct": false
         }
       ]
@@ -369,11 +369,11 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "crosswalk",
+          "value": "bench",
           "correct": false
         },
         {
-          "value": "park",
+          "value": "square",
           "correct": false
         },
         {

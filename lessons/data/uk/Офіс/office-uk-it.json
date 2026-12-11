@@ -1,5 +1,5 @@
 {
-  "id": "lesson_6483948519424_5e30f9",
+  "id": "lesson_6423791456257_974b7c",
   "title": "Ufficio 🇮🇹",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "lavagna bianca",
-          "correct": true
-        },
-        {
           "value": "mouse",
           "correct": false
         },
         {
-          "value": "sedia da ufficio",
+          "value": "quaderni",
           "correct": false
+        },
+        {
+          "value": "lavagna bianca",
+          "correct": true
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "скріпки",
-          "correct": false
+          "value": "маркерна дошка",
+          "correct": true
         },
         {
           "value": "принтер",
           "correct": false
         },
         {
-          "value": "маркерна дошка",
-          "correct": true
+          "value": "офісне крісло",
+          "correct": false
         }
       ]
     },
@@ -50,7 +50,7 @@
           "correct": false
         },
         {
-          "value": "computer",
+          "value": "pinzatrice",
           "correct": false
         },
         {
@@ -65,7 +65,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "комп'ютер",
+          "value": "клавіатура",
           "correct": false
         },
         {
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
+          "value": "lavagna bianca",
+          "correct": false
+        },
+        {
+          "value": "pinzatrice",
+          "correct": false
+        },
+        {
           "value": "computer",
           "correct": true
-        },
-        {
-          "value": "tastiera",
-          "correct": false
-        },
-        {
-          "value": "mouse",
-          "correct": false
         }
       ]
     },
@@ -107,11 +107,11 @@
           "correct": true
         },
         {
-          "value": "офісне крісло",
+          "value": "клавіатура",
           "correct": false
         },
         {
-          "value": "степлер",
+          "value": "папка",
           "correct": false
         }
       ]
@@ -122,12 +122,12 @@
       "lang": null,
       "options": [
         {
-          "value": "tastiera",
-          "correct": true
+          "value": "quaderni",
+          "correct": false
         },
         {
-          "value": "pinzatrice",
-          "correct": false
+          "value": "tastiera",
+          "correct": true
         },
         {
           "value": "graffette",
@@ -141,7 +141,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "офісне крісло",
+          "value": "комп'ютерна миша",
           "correct": false
         },
         {
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
+          "value": "pinzatrice",
+          "correct": false
+        },
+        {
+          "value": "sedia da ufficio",
+          "correct": false
+        },
+        {
           "value": "mouse",
           "correct": true
-        },
-        {
-          "value": "quaderni",
-          "correct": false
-        },
-        {
-          "value": "tastiera",
-          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "маркерна дошка",
-          "correct": false
-        },
-        {
-          "value": "офісне крісло",
-          "correct": false
-        },
-        {
           "value": "комп'ютерна миша",
           "correct": true
+        },
+        {
+          "value": "степлер",
+          "correct": false
+        },
+        {
+          "value": "папка",
+          "correct": false
         }
       ]
     },
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "tastiera",
-          "correct": false
-        },
-        {
-          "value": "mouse",
-          "correct": false
-        },
-        {
           "value": "stampante",
           "correct": true
+        },
+        {
+          "value": "lavagna bianca",
+          "correct": false
+        },
+        {
+          "value": "computer",
+          "correct": false
         }
       ]
     },
@@ -217,11 +217,11 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "степлер",
+          "value": "скріпки",
           "correct": false
         },
         {
-          "value": "комп'ютерна миша",
+          "value": "офісне крісло",
           "correct": false
         },
         {
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "quaderni",
-          "correct": false
-        },
-        {
-          "value": "graffette",
-          "correct": false
-        },
-        {
           "value": "pinzatrice",
           "correct": true
+        },
+        {
+          "value": "raccoglitore",
+          "correct": false
+        },
+        {
+          "value": "lavagna bianca",
+          "correct": false
         }
       ]
     },
@@ -255,15 +255,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "скріпки",
-          "correct": false
-        },
-        {
           "value": "степлер",
           "correct": true
         },
         {
-          "value": "комп'ютерна миша",
+          "value": "папка",
+          "correct": false
+        },
+        {
+          "value": "клавіатура",
           "correct": false
         }
       ]
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
+          "value": "quaderni",
+          "correct": false
+        },
+        {
           "value": "graffette",
           "correct": true
         },
         {
-          "value": "computer",
-          "correct": false
-        },
-        {
-          "value": "stampante",
+          "value": "tastiera",
           "correct": false
         }
       ]
@@ -293,15 +293,15 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "блокноти",
+          "correct": false
+        },
+        {
           "value": "скріпки",
           "correct": true
         },
         {
-          "value": "комп'ютерна миша",
-          "correct": false
-        },
-        {
-          "value": "офісне крісло",
+          "value": "принтер",
           "correct": false
         }
       ]
@@ -312,11 +312,11 @@
       "lang": null,
       "options": [
         {
-          "value": "lavagna bianca",
+          "value": "raccoglitore",
           "correct": false
         },
         {
-          "value": "pinzatrice",
+          "value": "mouse",
           "correct": false
         },
         {
@@ -331,16 +331,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "офісне крісло",
+          "value": "папка",
+          "correct": false
+        },
+        {
+          "value": "комп'ютерна миша",
           "correct": false
         },
         {
           "value": "блокноти",
           "correct": true
-        },
-        {
-          "value": "маркерна дошка",
-          "correct": false
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "quaderni",
+          "value": "raccoglitore",
+          "correct": true
+        },
+        {
+          "value": "stampante",
           "correct": false
         },
         {
           "value": "mouse",
           "correct": false
-        },
-        {
-          "value": "raccoglitore",
-          "correct": true
         }
       ]
     },
@@ -369,7 +369,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "клавіатура",
+          "value": "комп'ютерна миша",
           "correct": false
         },
         {
@@ -377,7 +377,7 @@
           "correct": true
         },
         {
-          "value": "комп'ютерна миша",
+          "value": "скріпки",
           "correct": false
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "id": "lesson_2839584663226_1b6565",
+  "id": "lesson_6903649796479_a86290",
   "title": "Piante 🇮🇹",
   "exercises": [
     {
@@ -12,12 +12,12 @@
           "correct": false
         },
         {
-          "value": "radice",
-          "correct": false
-        },
-        {
           "value": "albero",
           "correct": true
+        },
+        {
+          "value": "foresta",
+          "correct": false
         }
       ]
     },
@@ -27,12 +27,12 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "tree",
-          "correct": true
+          "value": "bush",
+          "correct": false
         },
         {
-          "value": "flower",
-          "correct": false
+          "value": "tree",
+          "correct": true
         },
         {
           "value": "root",
@@ -46,11 +46,11 @@
       "lang": null,
       "options": [
         {
-          "value": "foresta",
+          "value": "cespuglio",
           "correct": false
         },
         {
-          "value": "radice",
+          "value": "foglia",
           "correct": false
         },
         {
@@ -65,15 +65,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "flower",
-          "correct": true
-        },
-        {
           "value": "root",
           "correct": false
         },
         {
-          "value": "branch",
+          "value": "flower",
+          "correct": true
+        },
+        {
+          "value": "tree",
           "correct": false
         }
       ]
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
-          "value": "foresta",
-          "correct": false
-        },
-        {
           "value": "erba",
           "correct": true
         },
         {
-          "value": "radice",
+          "value": "ramo",
+          "correct": false
+        },
+        {
+          "value": "albero",
           "correct": false
         }
       ]
@@ -103,7 +103,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "flower",
+          "value": "root",
           "correct": false
         },
         {
@@ -111,7 +111,7 @@
           "correct": true
         },
         {
-          "value": "tree",
+          "value": "branch",
           "correct": false
         }
       ]
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
-          "value": "erba",
-          "correct": false
-        },
-        {
           "value": "foglia",
           "correct": true
         },
         {
-          "value": "fungo",
+          "value": "ramo",
+          "correct": false
+        },
+        {
+          "value": "fiore",
           "correct": false
         }
       ]
@@ -145,11 +145,11 @@
           "correct": true
         },
         {
-          "value": "bush",
+          "value": "tree",
           "correct": false
         },
         {
-          "value": "flower",
+          "value": "bush",
           "correct": false
         }
       ]
@@ -164,11 +164,11 @@
           "correct": true
         },
         {
-          "value": "erba",
+          "value": "ramo",
           "correct": false
         },
         {
-          "value": "foglia",
+          "value": "cespuglio",
           "correct": false
         }
       ]
@@ -179,15 +179,15 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "grass",
+          "correct": false
+        },
+        {
           "value": "mushroom",
           "correct": true
         },
         {
-          "value": "seed",
-          "correct": false
-        },
-        {
-          "value": "tree",
+          "value": "branch",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
+          "value": "albero",
+          "correct": false
+        },
+        {
+          "value": "fungo",
+          "correct": false
+        },
+        {
           "value": "cespuglio",
           "correct": true
-        },
-        {
-          "value": "ramo",
-          "correct": false
-        },
-        {
-          "value": "foglia",
-          "correct": false
         }
       ]
     },
@@ -217,15 +217,15 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "mushroom",
+          "correct": false
+        },
+        {
           "value": "bush",
           "correct": true
         },
         {
-          "value": "branch",
-          "correct": false
-        },
-        {
-          "value": "leaf",
+          "value": "root",
           "correct": false
         }
       ]
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
-          "value": "ramo",
-          "correct": false
-        },
-        {
           "value": "radice",
           "correct": true
         },
         {
-          "value": "foglia",
+          "value": "cespuglio",
+          "correct": false
+        },
+        {
+          "value": "fiore",
           "correct": false
         }
       ]
@@ -263,7 +263,7 @@
           "correct": false
         },
         {
-          "value": "tree",
+          "value": "flower",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "fungo",
+          "value": "fiore",
+          "correct": false
+        },
+        {
+          "value": "radice",
           "correct": false
         },
         {
           "value": "seme",
           "correct": true
-        },
-        {
-          "value": "fiore",
-          "correct": false
         }
       ]
     },
@@ -293,11 +293,11 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "branch",
+          "value": "flower",
           "correct": false
         },
         {
-          "value": "tree",
+          "value": "grass",
           "correct": false
         },
         {
@@ -316,11 +316,11 @@
           "correct": true
         },
         {
-          "value": "albero",
+          "value": "erba",
           "correct": false
         },
         {
-          "value": "radice",
+          "value": "seme",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "branch",
+          "correct": true
+        },
+        {
           "value": "flower",
           "correct": false
         },
         {
-          "value": "tree",
+          "value": "root",
           "correct": false
-        },
-        {
-          "value": "branch",
-          "correct": true
         }
       ]
     },
@@ -350,15 +350,15 @@
       "lang": null,
       "options": [
         {
-          "value": "fiore",
-          "correct": false
-        },
-        {
           "value": "foresta",
           "correct": true
         },
         {
           "value": "albero",
+          "correct": false
+        },
+        {
+          "value": "fungo",
           "correct": false
         }
       ]
@@ -369,15 +369,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "flower",
-          "correct": false
-        },
-        {
           "value": "forest",
           "correct": true
         },
         {
-          "value": "root",
+          "value": "leaf",
+          "correct": false
+        },
+        {
+          "value": "flower",
           "correct": false
         }
       ]

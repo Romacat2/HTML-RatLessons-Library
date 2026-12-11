@@ -1,0 +1,155 @@
+{
+  "native_langs": ["uk", "en", "de", "fr", "es", "it", "pl", "pt"],
+  "folders": {
+    "en": "lessons/data/en/Colors",
+    "uk": "lessons/data/uk/Кольори",
+    "de": "lessons/data/de/Farben",
+    "fr": "lessons/data/fr/Couleurs",
+    "es": "lessons/data/es/Colores",
+    "it": "lessons/data/it/Colori",
+    "pl": "lessons/data/pl/Kolory",
+    "pt": "lessons/data/pt/Cores"
+  },
+  "titles": {
+    "en": "Colors",
+    "uk": "Кольори",
+    "de": "Farben",
+    "fr": "Couleurs",
+    "es": "Colores",
+    "it": "Colori",
+    "pl": "Kolory",
+    "pt": "Cores"
+  },
+  "words": [
+    {
+      "emoji": "🔴",
+      "translations": {
+        "uk": "червоний",
+        "en": "red",
+        "de": "rot",
+        "fr": "rouge",
+        "es": "rojo",
+        "it": "rosso",
+        "pl": "czerwony",
+        "pt": "vermelho"
+      }
+    },
+    {
+      "emoji": "🟠",
+      "translations": {
+        "uk": "помаранчевий",
+        "en": "orange",
+        "de": "orange",
+        "fr": "orange",
+        "es": "naranja",
+        "it": "arancione",
+        "pl": "pomarańczowy",
+        "pt": "laranja"
+      }
+    },
+    {
+      "emoji": "🟡",
+      "translations": {
+        "uk": "жовтий",
+        "en": "yellow",
+        "de": "gelb",
+        "fr": "jaune",
+        "es": "amarillo",
+        "it": "giallo",
+        "pl": "żółty",
+        "pt": "amarelo"
+      }
+    },
+    {
+      "emoji": "🟢",
+      "translations": {
+        "uk": "зелений",
+        "en": "green",
+        "de": "grün",
+        "fr": "vert",
+        "es": "verde",
+        "it": "verde",
+        "pl": "zielony",
+        "pt": "verde"
+      }
+    },
+    {
+      "emoji": "🔵",
+      "translations": {
+        "uk": "синій",
+        "en": "blue",
+        "de": "blau",
+        "fr": "bleu",
+        "es": "azul",
+        "it": "blu",
+        "pl": "niebieski",
+        "pt": "azul"
+      }
+    },
+    {
+      "emoji": "🟣",
+      "translations": {
+        "uk": "фіолетовий",
+        "en": "purple",
+        "de": "lila",
+        "fr": "violet",
+        "es": "morado",
+        "it": "viola",
+        "pl": "fioletowy",
+        "pt": "roxo"
+      }
+    },
+    {
+      "emoji": "🟤",
+      "translations": {
+        "uk": "коричневий",
+        "en": "brown",
+        "de": "braun",
+        "fr": "marron",
+        "es": "marrón",
+        "it": "marrone",
+        "pl": "brązowy",
+        "pt": "marrom"
+      }
+    },
+    {
+      "emoji": "⚫",
+      "translations": {
+        "uk": "чорний",
+        "en": "black",
+        "de": "schwarz",
+        "fr": "noir",
+        "es": "negro",
+        "it": "nero",
+        "pl": "czarny",
+        "pt": "preto"
+      }
+    },
+    {
+      "emoji": "⚪",
+      "translations": {
+        "uk": "білий",
+        "en": "white",
+        "de": "weiß",
+        "fr": "blanc",
+        "es": "blanco",
+        "it": "bianco",
+        "pl": "biały",
+        "pt": "branco"
+      }
+    },
+    {
+      "emoji": "🩷",
+      "translations": {
+        "uk": "рожевий",
+        "en": "pink",
+        "de": "rosa",
+        "fr": "rose",
+        "es": "rosa",
+        "it": "rosa",
+        "pl": "różowy",
+        "pt": "rosa"
+      }
+    }
+  ]
+}

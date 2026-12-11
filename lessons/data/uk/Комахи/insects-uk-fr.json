@@ -1,5 +1,5 @@
 {
-  "id": "lesson_5984885839640_5aa81f",
+  "id": "lesson_2853115794554_1c2696",
   "title": "Insectes 🇫🇷",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "fourmi",
-          "correct": false
-        },
-        {
-          "value": "libellule",
-          "correct": false
-        },
-        {
           "value": "abeille",
           "correct": true
+        },
+        {
+          "value": "scarabée",
+          "correct": false
+        },
+        {
+          "value": "araignée",
+          "correct": false
         }
       ]
     },
@@ -35,7 +35,7 @@
           "correct": false
         },
         {
-          "value": "мурашка",
+          "value": "бабка",
           "correct": false
         }
       ]
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
+          "value": "libellule",
+          "correct": false
+        },
+        {
           "value": "papillon",
           "correct": true
         },
         {
-          "value": "sauterelle",
-          "correct": false
-        },
-        {
-          "value": "mouche",
+          "value": "moustique",
           "correct": false
         }
       ]
@@ -65,15 +65,15 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "муха",
+          "correct": false
+        },
+        {
           "value": "метелик",
           "correct": true
         },
         {
-          "value": "мурашка",
-          "correct": false
-        },
-        {
-          "value": "муха",
+          "value": "комар",
           "correct": false
         }
       ]
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
-          "value": "coccinelle",
-          "correct": false
-        },
-        {
           "value": "fourmi",
           "correct": true
         },
         {
-          "value": "libellule",
+          "value": "mouche",
+          "correct": false
+        },
+        {
+          "value": "sauterelle",
           "correct": false
         }
       ]
@@ -103,16 +103,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "бабка",
-          "correct": false
-        },
-        {
           "value": "павук",
           "correct": false
         },
         {
           "value": "мурашка",
           "correct": true
+        },
+        {
+          "value": "сонечко",
+          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "moustique",
-          "correct": false
-        },
-        {
-          "value": "sauterelle",
+          "value": "papillon",
           "correct": false
         },
         {
           "value": "araignée",
           "correct": true
+        },
+        {
+          "value": "moustique",
+          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "павук",
-          "correct": true
-        },
-        {
-          "value": "коник-стрибунець",
+          "value": "бджола",
           "correct": false
         },
         {
           "value": "сонечко",
           "correct": false
+        },
+        {
+          "value": "павук",
+          "correct": true
         }
       ]
     },
@@ -160,7 +160,7 @@
       "lang": null,
       "options": [
         {
-          "value": "mouche",
+          "value": "araignée",
           "correct": false
         },
         {
@@ -168,7 +168,7 @@
           "correct": true
         },
         {
-          "value": "abeille",
+          "value": "moustique",
           "correct": false
         }
       ]
@@ -179,7 +179,7 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "коник-стрибунець",
+          "value": "метелик",
           "correct": false
         },
         {
@@ -187,7 +187,7 @@
           "correct": true
         },
         {
-          "value": "метелик",
+          "value": "жук",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "libellule",
-          "correct": false
-        },
-        {
           "value": "scarabée",
           "correct": false
         },
         {
           "value": "mouche",
           "correct": true
+        },
+        {
+          "value": "coccinelle",
+          "correct": false
         }
       ]
     },
@@ -221,11 +221,11 @@
           "correct": true
         },
         {
-          "value": "жук",
+          "value": "бджола",
           "correct": false
         },
         {
-          "value": "коник-стрибунець",
+          "value": "жук",
           "correct": false
         }
       ]
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
-          "value": "papillon",
-          "correct": false
-        },
-        {
           "value": "moustique",
           "correct": true
         },
         {
           "value": "fourmi",
+          "correct": false
+        },
+        {
+          "value": "mouche",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "комар",
-          "correct": true
+          "value": "жук",
+          "correct": false
         },
         {
           "value": "муха",
           "correct": false
         },
         {
-          "value": "метелик",
-          "correct": false
+          "value": "комар",
+          "correct": true
         }
       ]
     },
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
+          "value": "scarabée",
+          "correct": true
+        },
+        {
           "value": "libellule",
           "correct": false
         },
         {
-          "value": "sauterelle",
+          "value": "moustique",
           "correct": false
-        },
-        {
-          "value": "scarabée",
-          "correct": true
         }
       ]
     },
@@ -297,7 +297,7 @@
           "correct": false
         },
         {
-          "value": "муха",
+          "value": "бджола",
           "correct": false
         },
         {
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "libellule",
-          "correct": true
-        },
-        {
-          "value": "fourmi",
+          "value": "abeille",
           "correct": false
         },
         {
           "value": "coccinelle",
           "correct": false
+        },
+        {
+          "value": "libellule",
+          "correct": true
         }
       ]
     },
@@ -331,15 +331,15 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "муха",
-          "correct": false
-        },
-        {
           "value": "бабка",
           "correct": true
         },
         {
-          "value": "бджола",
+          "value": "павук",
+          "correct": false
+        },
+        {
+          "value": "мурашка",
           "correct": false
         }
       ]
@@ -350,15 +350,15 @@
       "lang": null,
       "options": [
         {
-          "value": "sauterelle",
-          "correct": true
-        },
-        {
           "value": "libellule",
           "correct": false
         },
         {
-          "value": "araignée",
+          "value": "sauterelle",
+          "correct": true
+        },
+        {
+          "value": "mouche",
           "correct": false
         }
       ]

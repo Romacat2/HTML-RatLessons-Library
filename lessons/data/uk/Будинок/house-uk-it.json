@@ -1,5 +1,5 @@
 {
-  "id": "lesson_5998285363412_cea057",
+  "id": "lesson_4326333797601_948753",
   "title": "Casa 🇮🇹",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
-          "value": "pavimento",
-          "correct": false
-        },
-        {
           "value": "casa",
           "correct": true
         },
         {
-          "value": "finestra",
+          "value": "muro",
+          "correct": false
+        },
+        {
+          "value": "pavimento",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "підлога",
+          "value": "паркан",
+          "correct": false
+        },
+        {
+          "value": "димар",
           "correct": false
         },
         {
           "value": "будинок",
           "correct": true
-        },
-        {
-          "value": "вікно",
-          "correct": false
         }
       ]
     },
@@ -50,7 +50,7 @@
           "correct": true
         },
         {
-          "value": "finestra",
+          "value": "recinzione",
           "correct": false
         },
         {
@@ -65,15 +65,15 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "двері",
+          "correct": false
+        },
+        {
           "value": "дах",
           "correct": true
         },
         {
-          "value": "черепиця",
-          "correct": false
-        },
-        {
-          "value": "двері",
+          "value": "паркан",
           "correct": false
         }
       ]
@@ -84,11 +84,11 @@
       "lang": null,
       "options": [
         {
-          "value": "casa",
+          "value": "tegola",
           "correct": false
         },
         {
-          "value": "tegola",
+          "value": "casa",
           "correct": false
         },
         {
@@ -103,16 +103,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "вікно",
-          "correct": true
-        },
-        {
-          "value": "двері",
+          "value": "сходи",
           "correct": false
         },
         {
           "value": "димар",
           "correct": false
+        },
+        {
+          "value": "вікно",
+          "correct": true
         }
       ]
     },
@@ -122,7 +122,7 @@
       "lang": null,
       "options": [
         {
-          "value": "finestra",
+          "value": "scale",
           "correct": false
         },
         {
@@ -130,7 +130,7 @@
           "correct": true
         },
         {
-          "value": "pavimento",
+          "value": "finestra",
           "correct": false
         }
       ]
@@ -141,16 +141,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "вікно",
-          "correct": false
-        },
-        {
-          "value": "підлога",
+          "value": "стіна",
           "correct": false
         },
         {
           "value": "двері",
           "correct": true
+        },
+        {
+          "value": "черепиця",
+          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "pavimento",
+          "value": "tegola",
+          "correct": false
+        },
+        {
+          "value": "finestra",
           "correct": false
         },
         {
           "value": "muro",
           "correct": true
-        },
-        {
-          "value": "recinzione",
-          "correct": false
         }
       ]
     },
@@ -179,7 +179,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "сходи",
+          "value": "будинок",
           "correct": false
         },
         {
@@ -187,7 +187,7 @@
           "correct": true
         },
         {
-          "value": "двері",
+          "value": "паркан",
           "correct": false
         }
       ]
@@ -202,12 +202,12 @@
           "correct": false
         },
         {
-          "value": "muro",
-          "correct": false
-        },
-        {
           "value": "pavimento",
           "correct": true
+        },
+        {
+          "value": "tegola",
+          "correct": false
         }
       ]
     },
@@ -217,15 +217,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "будинок",
-          "correct": false
-        },
-        {
           "value": "підлога",
           "correct": true
         },
         {
-          "value": "сходи",
+          "value": "дах",
+          "correct": false
+        },
+        {
+          "value": "димар",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "scale",
-          "correct": true
+          "value": "casa",
+          "correct": false
         },
         {
           "value": "tegola",
           "correct": false
         },
         {
-          "value": "pavimento",
-          "correct": false
+          "value": "scale",
+          "correct": true
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "будинок",
-          "correct": false
-        },
-        {
-          "value": "двері",
+          "value": "черепиця",
           "correct": false
         },
         {
           "value": "сходи",
           "correct": true
+        },
+        {
+          "value": "дах",
+          "correct": false
         }
       ]
     },
@@ -278,7 +278,7 @@
           "correct": true
         },
         {
-          "value": "tegola",
+          "value": "tetto",
           "correct": false
         },
         {
@@ -293,16 +293,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "паркан",
+          "value": "дах",
+          "correct": false
+        },
+        {
+          "value": "будинок",
           "correct": false
         },
         {
           "value": "димар",
           "correct": true
-        },
-        {
-          "value": "підлога",
-          "correct": false
         }
       ]
     },
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
-          "value": "recinzione",
-          "correct": true
-        },
-        {
           "value": "tegola",
           "correct": false
         },
         {
-          "value": "scale",
+          "value": "recinzione",
+          "correct": true
+        },
+        {
+          "value": "tetto",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "двері",
+          "value": "черепиця",
+          "correct": false
+        },
+        {
+          "value": "дах",
           "correct": false
         },
         {
           "value": "паркан",
           "correct": true
-        },
-        {
-          "value": "черепиця",
-          "correct": false
         }
       ]
     },
@@ -350,11 +350,11 @@
       "lang": null,
       "options": [
         {
-          "value": "pavimento",
+          "value": "casa",
           "correct": false
         },
         {
-          "value": "muro",
+          "value": "tetto",
           "correct": false
         },
         {
@@ -369,7 +369,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "дах",
+          "value": "сходи",
           "correct": false
         },
         {
@@ -377,7 +377,7 @@
           "correct": true
         },
         {
-          "value": "будинок",
+          "value": "вікно",
           "correct": false
         }
       ]

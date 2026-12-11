@@ -1,5 +1,5 @@
 {
-  "id": "lesson_3921302746238_e9da74",
+  "id": "lesson_1038121499322_10b42b",
   "title": "Instrumentos musicais 🇵🇹",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "acordeão",
-          "correct": false
-        },
-        {
-          "value": "flauta",
+          "value": "piano",
           "correct": false
         },
         {
           "value": "guitarra",
           "correct": true
+        },
+        {
+          "value": "flauta",
+          "correct": false
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "harp",
-          "correct": false
-        },
-        {
-          "value": "drum",
+          "value": "cello",
           "correct": false
         },
         {
           "value": "guitar",
           "correct": true
+        },
+        {
+          "value": "harp",
+          "correct": false
         }
       ]
     },
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
+          "value": "violino",
+          "correct": false
+        },
+        {
+          "value": "acordeão",
+          "correct": false
+        },
+        {
           "value": "piano",
           "correct": true
-        },
-        {
-          "value": "flauta",
-          "correct": false
-        },
-        {
-          "value": "guitarra",
-          "correct": false
         }
       ]
     },
@@ -65,11 +65,11 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "saxophone",
+          "value": "flute",
           "correct": false
         },
         {
-          "value": "harp",
+          "value": "trumpet",
           "correct": false
         },
         {
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
+          "value": "guitarra",
+          "correct": false
+        },
+        {
           "value": "violino",
           "correct": true
         },
         {
-          "value": "trompete",
-          "correct": false
-        },
-        {
-          "value": "harpa",
+          "value": "acordeão",
           "correct": false
         }
       ]
@@ -107,11 +107,11 @@
           "correct": true
         },
         {
-          "value": "accordion",
+          "value": "harp",
           "correct": false
         },
         {
-          "value": "guitar",
+          "value": "accordion",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "tambor",
-          "correct": true
-        },
-        {
-          "value": "harpa",
-          "correct": false
-        },
-        {
           "value": "violoncelo",
           "correct": false
+        },
+        {
+          "value": "trompete",
+          "correct": false
+        },
+        {
+          "value": "tambor",
+          "correct": true
         }
       ]
     },
@@ -141,7 +141,7 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "cello",
+          "value": "saxophone",
           "correct": false
         },
         {
@@ -149,7 +149,7 @@
           "correct": true
         },
         {
-          "value": "guitar",
+          "value": "trumpet",
           "correct": false
         }
       ]
@@ -160,7 +160,7 @@
       "lang": null,
       "options": [
         {
-          "value": "violoncelo",
+          "value": "saxofone",
           "correct": false
         },
         {
@@ -168,7 +168,7 @@
           "correct": true
         },
         {
-          "value": "saxofone",
+          "value": "guitarra",
           "correct": false
         }
       ]
@@ -179,16 +179,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "cello",
+          "value": "guitar",
+          "correct": false
+        },
+        {
+          "value": "accordion",
           "correct": false
         },
         {
           "value": "flute",
           "correct": true
-        },
-        {
-          "value": "violin",
-          "correct": false
         }
       ]
     },
@@ -202,11 +202,11 @@
           "correct": true
         },
         {
-          "value": "acordeão",
+          "value": "tambor",
           "correct": false
         },
         {
-          "value": "flauta",
+          "value": "saxofone",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "guitar",
+          "correct": false
+        },
+        {
+          "value": "drum",
+          "correct": false
+        },
+        {
           "value": "trumpet",
           "correct": true
-        },
-        {
-          "value": "violin",
-          "correct": false
-        },
-        {
-          "value": "harp",
-          "correct": false
         }
       ]
     },
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "saxofone",
-          "correct": true
-        },
-        {
-          "value": "trompete",
+          "value": "tambor",
           "correct": false
         },
         {
           "value": "acordeão",
           "correct": false
+        },
+        {
+          "value": "saxofone",
+          "correct": true
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "drum",
-          "correct": false
-        },
-        {
           "value": "accordion",
           "correct": false
         },
         {
           "value": "saxophone",
           "correct": true
+        },
+        {
+          "value": "harp",
+          "correct": false
         }
       ]
     },
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "guitarra",
-          "correct": false
-        },
-        {
-          "value": "acordeão",
+          "value": "violino",
           "correct": false
         },
         {
           "value": "harpa",
           "correct": true
+        },
+        {
+          "value": "guitarra",
+          "correct": false
         }
       ]
     },
@@ -293,16 +293,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "piano",
+          "value": "harp",
+          "correct": true
+        },
+        {
+          "value": "trumpet",
           "correct": false
         },
         {
           "value": "flute",
           "correct": false
-        },
-        {
-          "value": "harp",
-          "correct": true
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
+          "value": "harpa",
+          "correct": false
+        },
+        {
+          "value": "flauta",
+          "correct": false
+        },
+        {
           "value": "acordeão",
           "correct": true
-        },
-        {
-          "value": "guitarra",
-          "correct": false
-        },
-        {
-          "value": "trompete",
-          "correct": false
         }
       ]
     },
@@ -331,15 +331,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "trumpet",
+          "correct": false
+        },
+        {
           "value": "accordion",
           "correct": true
         },
         {
           "value": "piano",
-          "correct": false
-        },
-        {
-          "value": "harp",
           "correct": false
         }
       ]
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
+          "value": "tambor",
+          "correct": false
+        },
+        {
+          "value": "saxofone",
+          "correct": false
+        },
+        {
           "value": "violoncelo",
           "correct": true
-        },
-        {
-          "value": "violino",
-          "correct": false
-        },
-        {
-          "value": "acordeão",
-          "correct": false
         }
       ]
     },
@@ -369,15 +369,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "harp",
+          "correct": false
+        },
+        {
           "value": "cello",
           "correct": true
         },
         {
           "value": "saxophone",
-          "correct": false
-        },
-        {
-          "value": "drum",
           "correct": false
         }
       ]

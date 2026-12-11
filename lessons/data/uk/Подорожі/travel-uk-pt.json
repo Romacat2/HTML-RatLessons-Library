@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4565686847238_5474dc",
+  "id": "lesson_7660457000963_de1fd2",
   "title": "Viagens 🇵🇹",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "bilhete",
+          "value": "bússola",
+          "correct": false
+        },
+        {
+          "value": "posto fronteiriço",
           "correct": false
         },
         {
           "value": "mala",
           "correct": true
-        },
-        {
-          "value": "posto fronteiriço",
-          "correct": false
         }
       ]
     },
@@ -27,15 +27,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "аеропорт",
-          "correct": false
-        },
-        {
           "value": "валіза",
           "correct": true
         },
         {
-          "value": "компас",
+          "value": "квиток",
+          "correct": false
+        },
+        {
+          "value": "рюкзак",
           "correct": false
         }
       ]
@@ -50,11 +50,11 @@
           "correct": true
         },
         {
-          "value": "aeroporto",
+          "value": "mochila",
           "correct": false
         },
         {
-          "value": "hotel",
+          "value": "aeroporto",
           "correct": false
         }
       ]
@@ -65,16 +65,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "готель",
+          "value": "карта",
+          "correct": false
+        },
+        {
+          "value": "валіза",
           "correct": false
         },
         {
           "value": "паспорти",
           "correct": true
-        },
-        {
-          "value": "квиток",
-          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "visto",
-          "correct": true
+          "value": "hotel",
+          "correct": false
         },
         {
           "value": "mochila",
           "correct": false
         },
         {
-          "value": "bilhete",
-          "correct": false
+          "value": "visto",
+          "correct": true
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "компас",
-          "correct": false
-        },
-        {
-          "value": "аеропорт",
+          "value": "готель",
           "correct": false
         },
         {
           "value": "віза",
           "correct": true
+        },
+        {
+          "value": "аеропорт",
+          "correct": false
         }
       ]
     },
@@ -122,7 +122,45 @@
       "lang": null,
       "options": [
         {
+          "value": "mochila",
+          "correct": false
+        },
+        {
+          "value": "visto",
+          "correct": false
+        },
+        {
           "value": "posto fronteiriço",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "posto fronteiriço",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "компас",
+          "correct": false
+        },
+        {
+          "value": "пункт пропуску",
+          "correct": true
+        },
+        {
+          "value": "квиток",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Waverley_Route_ticket_1970s.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "bilhete",
           "correct": true
         },
         {
@@ -136,54 +174,16 @@
       ]
     },
     {
-      "question": "posto fronteiriço",
-      "audio": true,
-      "lang": "pt-pt",
-      "options": [
-        {
-          "value": "аеропорт",
-          "correct": false
-        },
-        {
-          "value": "компас",
-          "correct": false
-        },
-        {
-          "value": "пункт пропуску",
-          "correct": true
-        }
-      ]
-    },
-    {
-      "question": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Waverley_Route_ticket_1970s.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "audio": false,
-      "lang": null,
-      "options": [
-        {
-          "value": "bússola",
-          "correct": false
-        },
-        {
-          "value": "passaportes",
-          "correct": false
-        },
-        {
-          "value": "bilhete",
-          "correct": true
-        }
-      ]
-    },
-    {
       "question": "bilhete",
       "audio": true,
       "lang": "pt-pt",
       "options": [
         {
-          "value": "карта",
+          "value": "компас",
           "correct": false
         },
         {
-          "value": "готель",
+          "value": "валіза",
           "correct": false
         },
         {
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "mala",
+          "value": "bússola",
+          "correct": false
+        },
+        {
+          "value": "visto",
           "correct": false
         },
         {
           "value": "mapa",
           "correct": true
-        },
-        {
-          "value": "bússola",
-          "correct": false
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "готель",
-          "correct": false
-        },
-        {
-          "value": "рюкзак",
-          "correct": false
-        },
-        {
           "value": "карта",
           "correct": true
+        },
+        {
+          "value": "валіза",
+          "correct": false
+        },
+        {
+          "value": "аеропорт",
+          "correct": false
         }
       ]
     },
@@ -236,7 +236,7 @@
       "lang": null,
       "options": [
         {
-          "value": "bilhete",
+          "value": "bússola",
           "correct": false
         },
         {
@@ -244,7 +244,7 @@
           "correct": true
         },
         {
-          "value": "posto fronteiriço",
+          "value": "bilhete",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "валіза",
+          "value": "квиток",
+          "correct": false
+        },
+        {
+          "value": "аеропорт",
           "correct": false
         },
         {
           "value": "рюкзак",
           "correct": true
-        },
-        {
-          "value": "карта",
-          "correct": false
         }
       ]
     },
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "posto fronteiriço",
-          "correct": false
+          "value": "hotel",
+          "correct": true
         },
         {
           "value": "mapa",
           "correct": false
         },
         {
-          "value": "hotel",
-          "correct": true
+          "value": "mala",
+          "correct": false
         }
       ]
     },
@@ -293,16 +293,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "валіза",
+          "value": "рюкзак",
+          "correct": false
+        },
+        {
+          "value": "квиток",
           "correct": false
         },
         {
           "value": "готель",
           "correct": true
-        },
-        {
-          "value": "карта",
-          "correct": false
         }
       ]
     },
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
-          "value": "passaportes",
-          "correct": false
-        },
-        {
           "value": "aeroporto",
           "correct": true
         },
         {
-          "value": "bússola",
+          "value": "hotel",
+          "correct": false
+        },
+        {
+          "value": "mala",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "аеропорт",
-          "correct": true
-        },
-        {
           "value": "паспорти",
           "correct": false
         },
         {
-          "value": "карта",
+          "value": "квиток",
           "correct": false
+        },
+        {
+          "value": "аеропорт",
+          "correct": true
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "posto fronteiriço",
+          "value": "bússola",
+          "correct": true
+        },
+        {
+          "value": "aeroporto",
           "correct": false
         },
         {
           "value": "passaportes",
           "correct": false
-        },
-        {
-          "value": "bússola",
-          "correct": true
         }
       ]
     },
@@ -373,11 +373,11 @@
           "correct": true
         },
         {
-          "value": "паспорти",
+          "value": "віза",
           "correct": false
         },
         {
-          "value": "квиток",
+          "value": "пункт пропуску",
           "correct": false
         }
       ]

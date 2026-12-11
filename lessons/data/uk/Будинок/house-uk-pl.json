@@ -1,5 +1,5 @@
 {
-  "id": "lesson_8661191245794_ac5e33",
+  "id": "lesson_6880991430595_f53406",
   "title": "Dom 🇵🇱",
   "exercises": [
     {
@@ -8,11 +8,11 @@
       "lang": null,
       "options": [
         {
-          "value": "komin",
+          "value": "dach",
           "correct": false
         },
         {
-          "value": "dachówka",
+          "value": "ściana",
           "correct": false
         },
         {
@@ -31,7 +31,7 @@
           "correct": false
         },
         {
-          "value": "підлога",
+          "value": "двері",
           "correct": false
         },
         {
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
-          "value": "dach",
-          "correct": true
-        },
-        {
           "value": "okno",
           "correct": false
         },
         {
-          "value": "dom",
+          "value": "dach",
+          "correct": true
+        },
+        {
+          "value": "ściana",
           "correct": false
         }
       ]
@@ -65,15 +65,15 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "двері",
-          "correct": false
-        },
-        {
           "value": "дах",
           "correct": true
         },
         {
-          "value": "димар",
+          "value": "черепиця",
+          "correct": false
+        },
+        {
+          "value": "вікно",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "podłoga",
-          "correct": false
-        },
-        {
-          "value": "drzwi",
-          "correct": false
-        },
-        {
           "value": "okno",
           "correct": true
+        },
+        {
+          "value": "komin",
+          "correct": false
+        },
+        {
+          "value": "schody",
+          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "дах",
-          "correct": false
-        },
-        {
-          "value": "сходи",
-          "correct": false
-        },
-        {
           "value": "вікно",
           "correct": true
+        },
+        {
+          "value": "димар",
+          "correct": false
+        },
+        {
+          "value": "черепиця",
+          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "drzwi",
-          "correct": true
-        },
-        {
           "value": "ściana",
           "correct": false
         },
         {
-          "value": "okno",
+          "value": "ogrodzenie",
           "correct": false
+        },
+        {
+          "value": "drzwi",
+          "correct": true
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "дах",
-          "correct": false
-        },
-        {
-          "value": "стіна",
-          "correct": false
-        },
-        {
           "value": "двері",
           "correct": true
+        },
+        {
+          "value": "паркан",
+          "correct": false
+        },
+        {
+          "value": "димар",
+          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "schody",
-          "correct": false
-        },
-        {
-          "value": "komin",
-          "correct": false
-        },
-        {
           "value": "ściana",
           "correct": true
+        },
+        {
+          "value": "ogrodzenie",
+          "correct": false
+        },
+        {
+          "value": "dachówka",
+          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "димар",
-          "correct": false
-        },
-        {
-          "value": "сходи",
+          "value": "будинок",
           "correct": false
         },
         {
           "value": "стіна",
           "correct": true
+        },
+        {
+          "value": "димар",
+          "correct": false
         }
       ]
     },
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
+          "value": "dom",
+          "correct": false
+        },
+        {
           "value": "podłoga",
           "correct": true
         },
         {
-          "value": "ogrodzenie",
-          "correct": false
-        },
-        {
-          "value": "dom",
+          "value": "dach",
           "correct": false
         }
       ]
@@ -217,7 +217,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "димар",
+          "value": "дах",
           "correct": false
         },
         {
@@ -225,7 +225,7 @@
           "correct": true
         },
         {
-          "value": "сходи",
+          "value": "паркан",
           "correct": false
         }
       ]
@@ -240,11 +240,11 @@
           "correct": true
         },
         {
-          "value": "dom",
+          "value": "komin",
           "correct": false
         },
         {
-          "value": "okno",
+          "value": "ściana",
           "correct": false
         }
       ]
@@ -255,15 +255,15 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "вікно",
+          "correct": false
+        },
+        {
           "value": "сходи",
           "correct": true
         },
         {
-          "value": "черепиця",
-          "correct": false
-        },
-        {
-          "value": "вікно",
+          "value": "паркан",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "komin",
-          "correct": true
-        },
-        {
-          "value": "schody",
+          "value": "okno",
           "correct": false
         },
         {
           "value": "dach",
           "correct": false
+        },
+        {
+          "value": "komin",
+          "correct": true
         }
       ]
     },
@@ -293,16 +293,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "вікно",
-          "correct": false
-        },
-        {
-          "value": "черепиця",
+          "value": "паркан",
           "correct": false
         },
         {
           "value": "димар",
           "correct": true
+        },
+        {
+          "value": "вікно",
+          "correct": false
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "drzwi",
-          "correct": false
-        },
-        {
-          "value": "komin",
-          "correct": false
-        },
-        {
           "value": "ogrodzenie",
           "correct": true
+        },
+        {
+          "value": "podłoga",
+          "correct": false
+        },
+        {
+          "value": "dach",
+          "correct": false
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "сходи",
-          "correct": false
-        },
-        {
-          "value": "вікно",
+          "value": "двері",
           "correct": false
         },
         {
           "value": "паркан",
           "correct": true
+        },
+        {
+          "value": "дах",
+          "correct": false
         }
       ]
     },
@@ -350,11 +350,11 @@
       "lang": null,
       "options": [
         {
-          "value": "ściana",
+          "value": "schody",
           "correct": false
         },
         {
-          "value": "schody",
+          "value": "dom",
           "correct": false
         },
         {
@@ -369,15 +369,15 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "двері",
-          "correct": false
-        },
-        {
           "value": "черепиця",
           "correct": true
         },
         {
-          "value": "вікно",
+          "value": "підлога",
+          "correct": false
+        },
+        {
+          "value": "двері",
           "correct": false
         }
       ]

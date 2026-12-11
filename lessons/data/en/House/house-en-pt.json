@@ -1,5 +1,5 @@
 {
-  "id": "lesson_8126186643089_1bfbc7",
+  "id": "lesson_5096441894284_201cbc",
   "title": "Casa 🇵🇹",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "parede",
-          "correct": false
+          "value": "casa",
+          "correct": true
         },
         {
           "value": "chaminé",
           "correct": false
         },
         {
-          "value": "casa",
-          "correct": true
+          "value": "chão",
+          "correct": false
         }
       ]
     },
@@ -27,7 +27,7 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "stairs",
+          "value": "floor",
           "correct": false
         },
         {
@@ -35,7 +35,7 @@
           "correct": true
         },
         {
-          "value": "wall",
+          "value": "window",
           "correct": false
         }
       ]
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
-          "value": "parede",
-          "correct": false
-        },
-        {
           "value": "telhado",
           "correct": true
         },
         {
-          "value": "chaminé",
+          "value": "escadas",
+          "correct": false
+        },
+        {
+          "value": "janela",
           "correct": false
         }
       ]
@@ -65,16 +65,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "door",
+          "value": "wall",
+          "correct": false
+        },
+        {
+          "value": "window",
           "correct": false
         },
         {
           "value": "roof",
           "correct": true
-        },
-        {
-          "value": "wall",
-          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "janela",
-          "correct": true
+          "value": "chaminé",
+          "correct": false
         },
         {
           "value": "casa",
           "correct": false
         },
         {
-          "value": "parede",
-          "correct": false
+          "value": "janela",
+          "correct": true
         }
       ]
     },
@@ -107,11 +107,11 @@
           "correct": true
         },
         {
-          "value": "roof tile",
+          "value": "chimney",
           "correct": false
         },
         {
-          "value": "roof",
+          "value": "door",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "vedação",
+          "value": "chaminé",
+          "correct": false
+        },
+        {
+          "value": "telhado",
           "correct": false
         },
         {
           "value": "porta",
           "correct": true
-        },
-        {
-          "value": "escadas",
-          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "fence",
+          "value": "roof tile",
+          "correct": false
+        },
+        {
+          "value": "stairs",
           "correct": false
         },
         {
           "value": "door",
           "correct": true
-        },
-        {
-          "value": "stairs",
-          "correct": false
         }
       ]
     },
@@ -168,7 +168,7 @@
           "correct": true
         },
         {
-          "value": "escadas",
+          "value": "chão",
           "correct": false
         }
       ]
@@ -179,15 +179,15 @@
       "lang": "pt-pt",
       "options": [
         {
+          "value": "roof",
+          "correct": false
+        },
+        {
           "value": "wall",
           "correct": true
         },
         {
           "value": "fence",
-          "correct": false
-        },
-        {
-          "value": "roof",
           "correct": false
         }
       ]
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
-          "value": "chaminé",
-          "correct": false
-        },
-        {
           "value": "chão",
           "correct": true
         },
         {
-          "value": "porta",
+          "value": "vedação",
+          "correct": false
+        },
+        {
+          "value": "telhado",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "door",
-          "correct": false
-        },
-        {
-          "value": "fence",
-          "correct": false
-        },
-        {
           "value": "floor",
           "correct": true
+        },
+        {
+          "value": "house",
+          "correct": false
+        },
+        {
+          "value": "roof",
+          "correct": false
         }
       ]
     },
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
-          "value": "porta",
-          "correct": false
-        },
-        {
           "value": "escadas",
           "correct": true
         },
         {
-          "value": "chão",
+          "value": "telha",
+          "correct": false
+        },
+        {
+          "value": "telhado",
           "correct": false
         }
       ]
@@ -255,7 +255,7 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "door",
+          "value": "house",
           "correct": false
         },
         {
@@ -263,7 +263,7 @@
           "correct": true
         },
         {
-          "value": "roof tile",
+          "value": "floor",
           "correct": false
         }
       ]
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "telhado",
-          "correct": false
-        },
-        {
           "value": "chaminé",
           "correct": true
         },
         {
-          "value": "parede",
+          "value": "casa",
+          "correct": false
+        },
+        {
+          "value": "porta",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "floor",
-          "correct": false
-        },
-        {
           "value": "fence",
           "correct": false
         },
         {
           "value": "chimney",
           "correct": true
+        },
+        {
+          "value": "floor",
+          "correct": false
         }
       ]
     },
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "janela",
+          "value": "chaminé",
+          "correct": false
+        },
+        {
+          "value": "chão",
           "correct": false
         },
         {
           "value": "vedação",
           "correct": true
-        },
-        {
-          "value": "chaminé",
-          "correct": false
         }
       ]
     },
@@ -331,15 +331,15 @@
       "lang": "pt-pt",
       "options": [
         {
-          "value": "window",
-          "correct": false
-        },
-        {
           "value": "fence",
           "correct": true
         },
         {
-          "value": "roof",
+          "value": "stairs",
+          "correct": false
+        },
+        {
+          "value": "roof tile",
           "correct": false
         }
       ]
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
+          "value": "vedação",
+          "correct": false
+        },
+        {
+          "value": "janela",
+          "correct": false
+        },
+        {
           "value": "telha",
           "correct": true
-        },
-        {
-          "value": "chaminé",
-          "correct": false
-        },
-        {
-          "value": "chão",
-          "correct": false
         }
       ]
     },
@@ -373,7 +373,7 @@
           "correct": false
         },
         {
-          "value": "door",
+          "value": "floor",
           "correct": false
         },
         {

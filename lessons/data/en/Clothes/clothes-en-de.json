@@ -1,5 +1,5 @@
 {
-  "id": "lesson_7028112750188_dbf0e8",
+  "id": "lesson_7084677542365_f38340",
   "title": "Kleidung 🇩🇪",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Handschuhe",
-          "correct": false
-        },
-        {
-          "value": "Rock",
-          "correct": false
-        },
-        {
           "value": "Hemd",
           "correct": true
+        },
+        {
+          "value": "Hose",
+          "correct": false
+        },
+        {
+          "value": "Hut",
+          "correct": false
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "skirt",
-          "correct": false
-        },
-        {
-          "value": "socks",
+          "value": "jacket",
           "correct": false
         },
         {
           "value": "shirt",
           "correct": true
+        },
+        {
+          "value": "shoes",
+          "correct": false
         }
       ]
     },
@@ -46,7 +46,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Hut",
+          "value": "Handschuhe",
           "correct": false
         },
         {
@@ -54,7 +54,7 @@
           "correct": true
         },
         {
-          "value": "Hemd",
+          "value": "Rock",
           "correct": false
         }
       ]
@@ -65,16 +65,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "skirt",
+          "value": "trousers",
+          "correct": true
+        },
+        {
+          "value": "jacket",
           "correct": false
         },
         {
           "value": "shoes",
           "correct": false
-        },
-        {
-          "value": "trousers",
-          "correct": true
         }
       ]
     },
@@ -88,7 +88,7 @@
           "correct": true
         },
         {
-          "value": "Hut",
+          "value": "Hose",
           "correct": false
         },
         {
@@ -103,16 +103,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "gloves",
+          "correct": false
+        },
+        {
+          "value": "shoes",
+          "correct": false
+        },
+        {
           "value": "dress",
           "correct": true
-        },
-        {
-          "value": "hat",
-          "correct": false
-        },
-        {
-          "value": "jacket",
-          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Hut",
+          "value": "Socken",
+          "correct": false
+        },
+        {
+          "value": "Hose",
           "correct": false
         },
         {
           "value": "Schuhe",
           "correct": true
-        },
-        {
-          "value": "Jacke",
-          "correct": false
         }
       ]
     },
@@ -141,7 +141,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "skirt",
+          "value": "trousers",
           "correct": false
         },
         {
@@ -149,7 +149,7 @@
           "correct": true
         },
         {
-          "value": "gloves",
+          "value": "shirt",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Kleid",
+          "value": "Rock",
+          "correct": false
+        },
+        {
+          "value": "Hose",
           "correct": false
         },
         {
           "value": "Hut",
           "correct": true
-        },
-        {
-          "value": "Schal",
-          "correct": false
         }
       ]
     },
@@ -179,7 +179,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "socks",
+          "value": "shirt",
           "correct": false
         },
         {
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Hut",
+          "correct": false
+        },
+        {
           "value": "Jacke",
           "correct": true
         },
         {
-          "value": "Hemd",
-          "correct": false
-        },
-        {
-          "value": "Handschuhe",
+          "value": "Hose",
           "correct": false
         }
       ]
@@ -217,15 +217,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "shirt",
+          "correct": false
+        },
+        {
           "value": "jacket",
           "correct": true
         },
         {
-          "value": "dress",
-          "correct": false
-        },
-        {
-          "value": "shirt",
+          "value": "skirt",
           "correct": false
         }
       ]
@@ -240,11 +240,11 @@
           "correct": true
         },
         {
-          "value": "Hut",
+          "value": "Hose",
           "correct": false
         },
         {
-          "value": "Hose",
+          "value": "Schal",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "dress",
+          "correct": false
+        },
+        {
+          "value": "gloves",
+          "correct": false
+        },
+        {
           "value": "socks",
           "correct": true
-        },
-        {
-          "value": "shoes",
-          "correct": false
-        },
-        {
-          "value": "shirt",
-          "correct": false
         }
       ]
     },
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Hemd",
+          "correct": false
+        },
+        {
           "value": "Handschuhe",
           "correct": true
         },
         {
-          "value": "Rock",
-          "correct": false
-        },
-        {
-          "value": "Jacke",
+          "value": "Hut",
           "correct": false
         }
       ]
@@ -293,21 +293,59 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "skirt",
-          "correct": false
-        },
-        {
           "value": "gloves",
           "correct": true
         },
         {
-          "value": "trousers",
+          "value": "socks",
+          "correct": false
+        },
+        {
+          "value": "shirt",
           "correct": false
         }
       ]
     },
     {
       "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Seascarf.jpg/500px-Seascarf.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Socken",
+          "correct": false
+        },
+        {
+          "value": "Schal",
+          "correct": true
+        },
+        {
+          "value": "Hose",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Schal",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "gloves",
+          "correct": false
+        },
+        {
+          "value": "jacket",
+          "correct": false
+        },
+        {
+          "value": "scarf",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Sp%C3%B3dnica_%28ty%C5%82%29._%C5%BBywiec%3B_PME_2887.jpg/960px-Sp%C3%B3dnica_%28ty%C5%82%29._%C5%BBywiec%3B_PME_2887.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "audio": false,
       "lang": null,
       "options": [
@@ -320,46 +358,8 @@
           "correct": false
         },
         {
-          "value": "Schal",
-          "correct": true
-        }
-      ]
-    },
-    {
-      "question": "Schal",
-      "audio": true,
-      "lang": "de-de",
-      "options": [
-        {
-          "value": "scarf",
-          "correct": true
-        },
-        {
-          "value": "shoes",
-          "correct": false
-        },
-        {
-          "value": "gloves",
-          "correct": false
-        }
-      ]
-    },
-    {
-      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Sp%C3%B3dnica_%28ty%C5%82%29._%C5%BBywiec%3B_PME_2887.jpg/960px-Sp%C3%B3dnica_%28ty%C5%82%29._%C5%BBywiec%3B_PME_2887.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "audio": false,
-      "lang": null,
-      "options": [
-        {
-          "value": "Hose",
-          "correct": false
-        },
-        {
           "value": "Rock",
           "correct": true
-        },
-        {
-          "value": "Hut",
-          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "gloves",
-          "correct": false
-        },
-        {
-          "value": "shirt",
-          "correct": false
-        },
-        {
           "value": "skirt",
           "correct": true
+        },
+        {
+          "value": "hat",
+          "correct": false
+        },
+        {
+          "value": "dress",
+          "correct": false
         }
       ]
     }

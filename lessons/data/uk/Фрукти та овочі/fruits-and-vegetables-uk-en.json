@@ -1,5 +1,5 @@
 {
-  "id": "lesson_8489991131538_913dd9",
+  "id": "lesson_9671012704851_170849",
   "title": "Fruits and vegetables 🇬🇧",
   "exercises": [
     {
@@ -12,12 +12,12 @@
           "correct": false
         },
         {
-          "value": "broccoli",
-          "correct": true
+          "value": "asparagus",
+          "correct": false
         },
         {
-          "value": "pomegranate",
-          "correct": false
+          "value": "broccoli",
+          "correct": true
         }
       ]
     },
@@ -31,7 +31,7 @@
           "correct": false
         },
         {
-          "value": "ківі",
+          "value": "папая",
           "correct": false
         },
         {
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
+          "value": "cauliflower",
+          "correct": false
+        },
+        {
           "value": "avocado",
           "correct": true
         },
         {
-          "value": "asparagus",
-          "correct": false
-        },
-        {
-          "value": "kiwi",
+          "value": "pomegranate",
           "correct": false
         }
       ]
@@ -65,16 +65,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "авокадо",
-          "correct": true
-        },
-        {
           "value": "спаржа",
           "correct": false
         },
         {
-          "value": "гранат",
+          "value": "броколі",
           "correct": false
+        },
+        {
+          "value": "авокадо",
+          "correct": true
         }
       ]
     },
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
+          "value": "kiwi",
+          "correct": false
+        },
+        {
           "value": "artichoke",
           "correct": true
         },
         {
-          "value": "broccoli",
-          "correct": false
-        },
-        {
-          "value": "cauliflower",
+          "value": "avocado",
           "correct": false
         }
       ]
@@ -103,7 +103,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "гранат",
+          "value": "броколі",
           "correct": false
         },
         {
@@ -126,11 +126,11 @@
           "correct": true
         },
         {
-          "value": "broccoli",
+          "value": "kiwi",
           "correct": false
         },
         {
-          "value": "pomegranate",
+          "value": "avocado",
           "correct": false
         }
       ]
@@ -145,7 +145,7 @@
           "correct": true
         },
         {
-          "value": "броколі",
+          "value": "гранат",
           "correct": false
         },
         {
@@ -160,12 +160,12 @@
       "lang": null,
       "options": [
         {
-          "value": "eggplant",
-          "correct": true
+          "value": "pumpkin",
+          "correct": false
         },
         {
-          "value": "kiwi",
-          "correct": false
+          "value": "eggplant",
+          "correct": true
         },
         {
           "value": "asparagus",
@@ -179,16 +179,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "броколі",
-          "correct": false
+          "value": "баклажан",
+          "correct": true
         },
         {
           "value": "ківі",
           "correct": false
         },
         {
-          "value": "баклажан",
-          "correct": true
+          "value": "авокадо",
+          "correct": false
         }
       ]
     },
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "artichoke",
-          "correct": false
-        },
-        {
-          "value": "pumpkin",
-          "correct": false
-        },
-        {
           "value": "papaya",
           "correct": true
+        },
+        {
+          "value": "pomegranate",
+          "correct": false
+        },
+        {
+          "value": "cauliflower",
+          "correct": false
         }
       ]
     },
@@ -217,7 +217,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "спаржа",
+          "value": "ківі",
           "correct": false
         },
         {
@@ -225,7 +225,7 @@
           "correct": true
         },
         {
-          "value": "артишок",
+          "value": "гранат",
           "correct": false
         }
       ]
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "pumpkin",
+          "value": "asparagus",
+          "correct": false
+        },
+        {
+          "value": "kiwi",
           "correct": false
         },
         {
           "value": "pomegranate",
           "correct": true
-        },
-        {
-          "value": "kiwi",
-          "correct": false
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "авокадо",
+          "correct": false
+        },
+        {
+          "value": "артишок",
+          "correct": false
+        },
+        {
           "value": "гранат",
           "correct": true
-        },
-        {
-          "value": "баклажан",
-          "correct": false
-        },
-        {
-          "value": "спаржа",
-          "correct": false
         }
       ]
     },
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "kiwi",
-          "correct": true
+          "value": "cauliflower",
+          "correct": false
         },
         {
           "value": "pomegranate",
           "correct": false
         },
         {
-          "value": "eggplant",
-          "correct": false
+          "value": "kiwi",
+          "correct": true
         }
       ]
     },
@@ -293,7 +293,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "баклажан",
+          "value": "гарбуз",
           "correct": false
         },
         {
@@ -301,7 +301,7 @@
           "correct": true
         },
         {
-          "value": "папая",
+          "value": "спаржа",
           "correct": false
         }
       ]
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "avocado",
+          "value": "pomegranate",
+          "correct": false
+        },
+        {
+          "value": "broccoli",
           "correct": false
         },
         {
           "value": "asparagus",
           "correct": true
-        },
-        {
-          "value": "kiwi",
-          "correct": false
         }
       ]
     },
@@ -331,16 +331,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "папая",
+          "value": "броколі",
+          "correct": false
+        },
+        {
+          "value": "баклажан",
           "correct": false
         },
         {
           "value": "спаржа",
           "correct": true
-        },
-        {
-          "value": "артишок",
-          "correct": false
         }
       ]
     },
@@ -350,7 +350,7 @@
       "lang": null,
       "options": [
         {
-          "value": "eggplant",
+          "value": "pumpkin",
           "correct": false
         },
         {
@@ -369,11 +369,11 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "баклажан",
+          "value": "гарбуз",
           "correct": false
         },
         {
-          "value": "артишок",
+          "value": "баклажан",
           "correct": false
         },
         {

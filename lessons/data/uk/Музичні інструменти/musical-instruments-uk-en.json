@@ -1,5 +1,5 @@
 {
-  "id": "lesson_7901616937754_bc7bc2",
+  "id": "lesson_8022292883534_6bd4e9",
   "title": "Musical instruments 🇬🇧",
   "exercises": [
     {
@@ -8,7 +8,7 @@
       "lang": null,
       "options": [
         {
-          "value": "accordion",
+          "value": "drum",
           "correct": false
         },
         {
@@ -16,7 +16,7 @@
           "correct": true
         },
         {
-          "value": "trumpet",
+          "value": "violin",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "флейта",
-          "correct": false
-        },
-        {
-          "value": "барабан",
-          "correct": false
-        },
-        {
           "value": "гітара",
           "correct": true
+        },
+        {
+          "value": "акордеон",
+          "correct": false
+        },
+        {
+          "value": "піаніно",
+          "correct": false
         }
       ]
     },
@@ -46,11 +46,11 @@
       "lang": null,
       "options": [
         {
-          "value": "cello",
+          "value": "harp",
           "correct": false
         },
         {
-          "value": "accordion",
+          "value": "guitar",
           "correct": false
         },
         {
@@ -65,7 +65,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "віолончель",
+          "value": "саксофон",
           "correct": false
         },
         {
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
-          "value": "accordion",
-          "correct": false
-        },
-        {
           "value": "violin",
           "correct": true
         },
         {
-          "value": "harp",
+          "value": "guitar",
+          "correct": false
+        },
+        {
+          "value": "drum",
           "correct": false
         }
       ]
@@ -103,16 +103,16 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "барабан",
+          "correct": false
+        },
+        {
+          "value": "віолончель",
+          "correct": false
+        },
+        {
           "value": "скрипка",
           "correct": true
-        },
-        {
-          "value": "труба",
-          "correct": false
-        },
-        {
-          "value": "піаніно",
-          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "piano",
-          "correct": false
-        },
-        {
-          "value": "harp",
+          "value": "trumpet",
           "correct": false
         },
         {
           "value": "drum",
           "correct": true
+        },
+        {
+          "value": "flute",
+          "correct": false
         }
       ]
     },
@@ -141,15 +141,15 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "флейта",
-          "correct": false
-        },
-        {
           "value": "барабан",
           "correct": true
         },
         {
-          "value": "скрипка",
+          "value": "саксофон",
+          "correct": false
+        },
+        {
+          "value": "флейта",
           "correct": false
         }
       ]
@@ -164,11 +164,11 @@
           "correct": true
         },
         {
-          "value": "guitar",
+          "value": "harp",
           "correct": false
         },
         {
-          "value": "cello",
+          "value": "guitar",
           "correct": false
         }
       ]
@@ -179,11 +179,11 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "барабан",
+          "value": "арфа",
           "correct": false
         },
         {
-          "value": "акордеон",
+          "value": "віолончель",
           "correct": false
         },
         {
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
+          "value": "trumpet",
+          "correct": true
+        },
+        {
           "value": "harp",
           "correct": false
         },
         {
-          "value": "accordion",
+          "value": "cello",
           "correct": false
-        },
-        {
-          "value": "trumpet",
-          "correct": true
         }
       ]
     },
@@ -217,7 +217,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "гітара",
+          "value": "піаніно",
           "correct": false
         },
         {
@@ -225,7 +225,7 @@
           "correct": true
         },
         {
-          "value": "піаніно",
+          "value": "арфа",
           "correct": false
         }
       ]
@@ -244,7 +244,7 @@
           "correct": true
         },
         {
-          "value": "harp",
+          "value": "piano",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "флейта",
+          "value": "арфа",
+          "correct": false
+        },
+        {
+          "value": "піаніно",
           "correct": false
         },
         {
           "value": "саксофон",
           "correct": true
-        },
-        {
-          "value": "скрипка",
-          "correct": false
         }
       ]
     },
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
+          "value": "flute",
+          "correct": false
+        },
+        {
           "value": "harp",
           "correct": true
         },
         {
-          "value": "violin",
-          "correct": false
-        },
-        {
-          "value": "trumpet",
+          "value": "piano",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "саксофон",
+          "correct": false
+        },
+        {
           "value": "скрипка",
           "correct": false
         },
         {
           "value": "арфа",
           "correct": true
-        },
-        {
-          "value": "барабан",
-          "correct": false
         }
       ]
     },
@@ -312,11 +312,11 @@
       "lang": null,
       "options": [
         {
-          "value": "guitar",
+          "value": "piano",
           "correct": false
         },
         {
-          "value": "saxophone",
+          "value": "guitar",
           "correct": false
         },
         {
@@ -335,11 +335,11 @@
           "correct": true
         },
         {
-          "value": "барабан",
+          "value": "гітара",
           "correct": false
         },
         {
-          "value": "піаніно",
+          "value": "скрипка",
           "correct": false
         }
       ]
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "harp",
+          "value": "piano",
+          "correct": false
+        },
+        {
+          "value": "trumpet",
           "correct": false
         },
         {
           "value": "cello",
           "correct": true
-        },
-        {
-          "value": "saxophone",
-          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "арфа",
-          "correct": false
-        },
-        {
-          "value": "скрипка",
-          "correct": false
-        },
-        {
           "value": "віолончель",
           "correct": true
+        },
+        {
+          "value": "саксофон",
+          "correct": false
+        },
+        {
+          "value": "флейта",
+          "correct": false
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "id": "lesson_3518398725135_9cfb49",
+  "id": "lesson_4722312803475_80d960",
   "title": "Werkzeuge 🇩🇪",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Hammer",
-          "correct": true
+          "value": "Bohrmaschine",
+          "correct": false
         },
         {
           "value": "Leiter",
           "correct": false
         },
         {
-          "value": "Schraube",
-          "correct": false
+          "value": "Hammer",
+          "correct": true
         }
       ]
     },
@@ -27,7 +27,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "drill",
+          "value": "ladder",
           "correct": false
         },
         {
@@ -35,7 +35,7 @@
           "correct": true
         },
         {
-          "value": "tape measure",
+          "value": "screwdriver",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Bohrmaschine",
+          "correct": true
+        },
+        {
           "value": "Zange",
           "correct": false
         },
         {
           "value": "Schraubendreher",
           "correct": false
-        },
-        {
-          "value": "Bohrmaschine",
-          "correct": true
         }
       ]
     },
@@ -69,12 +69,12 @@
           "correct": false
         },
         {
-          "value": "drill",
-          "correct": true
+          "value": "pliers",
+          "correct": false
         },
         {
-          "value": "tape measure",
-          "correct": false
+          "value": "drill",
+          "correct": true
         }
       ]
     },
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Maßband",
-          "correct": false
-        },
-        {
           "value": "Schraubendreher",
           "correct": true
         },
         {
-          "value": "Zange",
+          "value": "Maßband",
+          "correct": false
+        },
+        {
+          "value": "Hammer",
           "correct": false
         }
       ]
@@ -103,15 +103,15 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "wrench",
+          "correct": false
+        },
+        {
           "value": "screwdriver",
           "correct": true
         },
         {
-          "value": "pliers",
-          "correct": false
-        },
-        {
-          "value": "screw",
+          "value": "saw",
           "correct": false
         }
       ]
@@ -122,11 +122,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Leiter",
+          "value": "Zange",
           "correct": false
         },
         {
-          "value": "Hammer",
+          "value": "Maßband",
           "correct": false
         },
         {
@@ -141,15 +141,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "ladder",
-          "correct": false
-        },
-        {
           "value": "saw",
           "correct": true
         },
         {
-          "value": "nail",
+          "value": "ladder",
+          "correct": false
+        },
+        {
+          "value": "hammer",
           "correct": false
         }
       ]
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Leiter",
-          "correct": false
-        },
-        {
           "value": "Schraubenschlüssel",
           "correct": true
         },
         {
-          "value": "Hammer",
+          "value": "Schraube",
+          "correct": false
+        },
+        {
+          "value": "Maßband",
           "correct": false
         }
       ]
@@ -179,15 +179,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "drill",
-          "correct": false
-        },
-        {
           "value": "wrench",
           "correct": true
         },
         {
-          "value": "screw",
+          "value": "saw",
+          "correct": false
+        },
+        {
+          "value": "drill",
           "correct": false
         }
       ]
@@ -198,11 +198,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Maßband",
+          "value": "Schraubenschlüssel",
           "correct": false
         },
         {
-          "value": "Schraube",
+          "value": "Hammer",
           "correct": false
         },
         {
@@ -221,7 +221,7 @@
           "correct": false
         },
         {
-          "value": "ladder",
+          "value": "screwdriver",
           "correct": false
         },
         {
@@ -240,11 +240,11 @@
           "correct": true
         },
         {
-          "value": "Hammer",
+          "value": "Bohrmaschine",
           "correct": false
         },
         {
-          "value": "Schraubenschlüssel",
+          "value": "Säge",
           "correct": false
         }
       ]
@@ -255,7 +255,83 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "wrench",
+          "correct": false
+        },
+        {
+          "value": "screwdriver",
+          "correct": false
+        },
+        {
           "value": "screw",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Clou_127.jpg/1280px-Clou_127.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Hammer",
+          "correct": false
+        },
+        {
+          "value": "Nagel",
+          "correct": true
+        },
+        {
+          "value": "Bohrmaschine",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Nagel",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "screw",
+          "correct": false
+        },
+        {
+          "value": "nail",
+          "correct": true
+        },
+        {
+          "value": "wrench",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Tape_measure_colored.jpeg/1280px-Tape_measure_colored.jpeg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Maßband",
+          "correct": true
+        },
+        {
+          "value": "Bohrmaschine",
+          "correct": false
+        },
+        {
+          "value": "Nagel",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Maßband",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "tape measure",
           "correct": true
         },
         {
@@ -269,97 +345,21 @@
       ]
     },
     {
-      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Clou_127.jpg/1280px-Clou_127.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "audio": false,
-      "lang": null,
-      "options": [
-        {
-          "value": "Nagel",
-          "correct": true
-        },
-        {
-          "value": "Hammer",
-          "correct": false
-        },
-        {
-          "value": "Schraubenschlüssel",
-          "correct": false
-        }
-      ]
-    },
-    {
-      "question": "Nagel",
-      "audio": true,
-      "lang": "de-de",
-      "options": [
-        {
-          "value": "nail",
-          "correct": true
-        },
-        {
-          "value": "hammer",
-          "correct": false
-        },
-        {
-          "value": "tape measure",
-          "correct": false
-        }
-      ]
-    },
-    {
-      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Tape_measure_colored.jpeg/1280px-Tape_measure_colored.jpeg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "audio": false,
-      "lang": null,
-      "options": [
-        {
-          "value": "Säge",
-          "correct": false
-        },
-        {
-          "value": "Maßband",
-          "correct": true
-        },
-        {
-          "value": "Schraubenschlüssel",
-          "correct": false
-        }
-      ]
-    },
-    {
-      "question": "Maßband",
-      "audio": true,
-      "lang": "de-de",
-      "options": [
-        {
-          "value": "hammer",
-          "correct": false
-        },
-        {
-          "value": "tape measure",
-          "correct": true
-        },
-        {
-          "value": "ladder",
-          "correct": false
-        }
-      ]
-    },
-    {
       "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Berlin_-_Kaiser-Wilhelm-Nationaldenkmal_-_Gew%C3%B6lbe_6.jpg/960px-Berlin_-_Kaiser-Wilhelm-Nationaldenkmal_-_Gew%C3%B6lbe_6.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "audio": false,
       "lang": null,
       "options": [
         {
-          "value": "Nagel",
-          "correct": false
-        },
-        {
-          "value": "Schraubenschlüssel",
+          "value": "Zange",
           "correct": false
         },
         {
           "value": "Leiter",
           "correct": true
+        },
+        {
+          "value": "Schraube",
+          "correct": false
         }
       ]
     },
@@ -369,15 +369,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "tape measure",
-          "correct": false
-        },
-        {
           "value": "ladder",
           "correct": true
         },
         {
-          "value": "screwdriver",
+          "value": "saw",
+          "correct": false
+        },
+        {
+          "value": "pliers",
           "correct": false
         }
       ]

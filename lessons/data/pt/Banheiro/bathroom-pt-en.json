@@ -1,5 +1,5 @@
 {
-  "id": "lesson_3822972916304_644036",
+  "id": "lesson_8606075404390_b4d532",
   "title": "Bathroom 🇬🇧",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "toothbrush",
+          "value": "sink",
+          "correct": false
+        },
+        {
+          "value": "toilet",
           "correct": false
         },
         {
           "value": "toilet paper",
           "correct": true
-        },
-        {
-          "value": "soap",
-          "correct": false
         }
       ]
     },
@@ -27,15 +27,15 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "banheira",
-          "correct": false
-        },
-        {
           "value": "papel higiénico",
           "correct": true
         },
         {
-          "value": "pente",
+          "value": "sabão",
+          "correct": false
+        },
+        {
+          "value": "banheira",
           "correct": false
         }
       ]
@@ -50,11 +50,11 @@
           "correct": true
         },
         {
-          "value": "toilet paper",
+          "value": "toothbrush",
           "correct": false
         },
         {
-          "value": "shower",
+          "value": "bathtub",
           "correct": false
         }
       ]
@@ -69,12 +69,12 @@
           "correct": false
         },
         {
-          "value": "pente",
-          "correct": false
-        },
-        {
           "value": "toalha",
           "correct": true
+        },
+        {
+          "value": "sabão",
+          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "toothbrush",
+          "value": "soap",
+          "correct": true
+        },
+        {
+          "value": "towel",
           "correct": false
         },
         {
           "value": "shower",
           "correct": false
-        },
-        {
-          "value": "soap",
-          "correct": true
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "champô",
+          "value": "escova de dentes",
+          "correct": false
+        },
+        {
+          "value": "lavatório",
           "correct": false
         },
         {
           "value": "sabão",
           "correct": true
-        },
-        {
-          "value": "chuveiro",
-          "correct": false
         }
       ]
     },
@@ -126,11 +126,11 @@
           "correct": true
         },
         {
-          "value": "soap",
+          "value": "comb",
           "correct": false
         },
         {
-          "value": "toilet",
+          "value": "toilet paper",
           "correct": false
         }
       ]
@@ -141,7 +141,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "toalha",
+          "value": "sanita",
           "correct": false
         },
         {
@@ -149,7 +149,7 @@
           "correct": true
         },
         {
-          "value": "pente",
+          "value": "papel higiénico",
           "correct": false
         }
       ]
@@ -160,15 +160,15 @@
       "lang": null,
       "options": [
         {
+          "value": "soap",
+          "correct": false
+        },
+        {
           "value": "sink",
           "correct": true
         },
         {
-          "value": "comb",
-          "correct": false
-        },
-        {
-          "value": "bathtub",
+          "value": "toilet",
           "correct": false
         }
       ]
@@ -179,15 +179,15 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "banheira",
+          "correct": false
+        },
+        {
           "value": "lavatório",
           "correct": true
         },
         {
-          "value": "pente",
-          "correct": false
-        },
-        {
-          "value": "toalha",
+          "value": "sanita",
           "correct": false
         }
       ]
@@ -202,11 +202,11 @@
           "correct": true
         },
         {
-          "value": "shampoo",
+          "value": "toilet",
           "correct": false
         },
         {
-          "value": "toilet",
+          "value": "shower",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "escova de dentes",
-          "correct": false
-        },
-        {
-          "value": "chuveiro",
+          "value": "sanita",
           "correct": false
         },
         {
           "value": "banheira",
           "correct": true
+        },
+        {
+          "value": "toalha",
+          "correct": false
         }
       ]
     },
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "toilet",
-          "correct": false
-        },
-        {
-          "value": "soap",
+          "value": "shampoo",
           "correct": false
         },
         {
           "value": "shower",
           "correct": true
+        },
+        {
+          "value": "towel",
+          "correct": false
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "papel higiénico",
-          "correct": false
-        },
-        {
-          "value": "pente",
+          "value": "sanita",
           "correct": false
         },
         {
           "value": "chuveiro",
           "correct": true
+        },
+        {
+          "value": "papel higiénico",
+          "correct": false
         }
       ]
     },
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "bathtub",
-          "correct": false
-        },
-        {
           "value": "toilet",
           "correct": true
         },
         {
           "value": "towel",
+          "correct": false
+        },
+        {
+          "value": "shower",
           "correct": false
         }
       ]
@@ -293,15 +293,15 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "pente",
+          "correct": false
+        },
+        {
           "value": "sanita",
           "correct": true
         },
         {
-          "value": "champô",
-          "correct": false
-        },
-        {
-          "value": "toalha",
+          "value": "chuveiro",
           "correct": false
         }
       ]
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
+          "value": "toothbrush",
+          "correct": false
+        },
+        {
+          "value": "towel",
+          "correct": false
+        },
+        {
           "value": "shampoo",
           "correct": true
-        },
-        {
-          "value": "comb",
-          "correct": false
-        },
-        {
-          "value": "toilet paper",
-          "correct": false
         }
       ]
     },
@@ -331,15 +331,15 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "lavatório",
+          "correct": false
+        },
+        {
           "value": "champô",
           "correct": true
         },
         {
-          "value": "banheira",
-          "correct": false
-        },
-        {
-          "value": "papel higiénico",
+          "value": "pente",
           "correct": false
         }
       ]
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "shampoo",
-          "correct": false
-        },
-        {
-          "value": "shower",
-          "correct": false
-        },
-        {
           "value": "comb",
           "correct": true
+        },
+        {
+          "value": "towel",
+          "correct": false
+        },
+        {
+          "value": "soap",
+          "correct": false
         }
       ]
     },
@@ -369,12 +369,12 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "pente",
-          "correct": true
+          "value": "chuveiro",
+          "correct": false
         },
         {
-          "value": "sabão",
-          "correct": false
+          "value": "pente",
+          "correct": true
         },
         {
           "value": "banheira",

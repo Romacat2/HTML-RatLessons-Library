@@ -1,5 +1,5 @@
 {
-  "id": "lesson_3913027741521_626328",
+  "id": "lesson_8285060619704_f7c1c2",
   "title": "Dishes 🇬🇧",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
+          "value": "pancakes",
+          "correct": false
+        },
+        {
           "value": "pizza",
           "correct": true
         },
         {
           "value": "pasta",
-          "correct": false
-        },
-        {
-          "value": "salad",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "sushi",
-          "correct": false
-        },
-        {
-          "value": "panquecas",
-          "correct": false
-        },
-        {
           "value": "pizza",
           "correct": true
+        },
+        {
+          "value": "batatas fritas",
+          "correct": false
+        },
+        {
+          "value": "sanduíche",
+          "correct": false
         }
       ]
     },
@@ -46,7 +46,7 @@
       "lang": null,
       "options": [
         {
-          "value": "burger",
+          "value": "fried potatoes",
           "correct": false
         },
         {
@@ -54,7 +54,7 @@
           "correct": true
         },
         {
-          "value": "pancakes",
+          "value": "sandwich",
           "correct": false
         }
       ]
@@ -69,11 +69,11 @@
           "correct": true
         },
         {
-          "value": "massa",
+          "value": "panquecas",
           "correct": false
         },
         {
-          "value": "salada",
+          "value": "sanduíche",
           "correct": false
         }
       ]
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
-          "value": "omelette",
-          "correct": false
-        },
-        {
           "value": "sandwich",
           "correct": true
         },
         {
-          "value": "pancakes",
+          "value": "burger",
+          "correct": false
+        },
+        {
+          "value": "soup",
           "correct": false
         }
       ]
@@ -103,16 +103,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "pizza",
-          "correct": false
-        },
-        {
           "value": "sopa",
           "correct": false
         },
         {
           "value": "sanduíche",
           "correct": true
+        },
+        {
+          "value": "hambúrguer",
+          "correct": false
         }
       ]
     },
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
+          "value": "soup",
+          "correct": false
+        },
+        {
           "value": "salad",
           "correct": true
         },
         {
-          "value": "pasta",
-          "correct": false
-        },
-        {
-          "value": "fried potatoes",
+          "value": "sandwich",
           "correct": false
         }
       ]
@@ -141,15 +141,15 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "massa",
+          "correct": false
+        },
+        {
           "value": "salada",
           "correct": true
         },
         {
           "value": "omelete",
-          "correct": false
-        },
-        {
-          "value": "panquecas",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "soup",
-          "correct": false
+          "value": "pasta",
+          "correct": true
         },
         {
           "value": "sushi",
           "correct": false
         },
         {
-          "value": "pasta",
-          "correct": true
+          "value": "burger",
+          "correct": false
         }
       ]
     },
@@ -179,7 +179,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "batatas fritas",
+          "value": "panquecas",
           "correct": false
         },
         {
@@ -187,7 +187,7 @@
           "correct": true
         },
         {
-          "value": "sanduíche",
+          "value": "omelete",
           "correct": false
         }
       ]
@@ -198,11 +198,11 @@
       "lang": null,
       "options": [
         {
-          "value": "fried potatoes",
+          "value": "sandwich",
           "correct": false
         },
         {
-          "value": "pasta",
+          "value": "omelette",
           "correct": false
         },
         {
@@ -221,11 +221,11 @@
           "correct": true
         },
         {
-          "value": "sopa",
+          "value": "massa",
           "correct": false
         },
         {
-          "value": "pizza",
+          "value": "salada",
           "correct": false
         }
       ]
@@ -236,11 +236,11 @@
       "lang": null,
       "options": [
         {
-          "value": "pizza",
+          "value": "salad",
           "correct": false
         },
         {
-          "value": "pancakes",
+          "value": "soup",
           "correct": false
         },
         {
@@ -255,15 +255,15 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "sanduíche",
+          "correct": false
+        },
+        {
           "value": "omelete",
           "correct": true
         },
         {
-          "value": "hambúrguer",
-          "correct": false
-        },
-        {
-          "value": "massa",
+          "value": "salada",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "sushi",
-          "correct": true
-        },
-        {
           "value": "salad",
           "correct": false
         },
         {
-          "value": "omelette",
+          "value": "burger",
           "correct": false
+        },
+        {
+          "value": "sushi",
+          "correct": true
         }
       ]
     },
@@ -293,12 +293,12 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "sanduíche",
-          "correct": false
-        },
-        {
           "value": "sushi",
           "correct": true
+        },
+        {
+          "value": "batatas fritas",
+          "correct": false
         },
         {
           "value": "panquecas",
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
-          "value": "sandwich",
-          "correct": false
-        },
-        {
           "value": "burger",
           "correct": true
         },
         {
-          "value": "pizza",
+          "value": "sandwich",
+          "correct": false
+        },
+        {
+          "value": "pasta",
           "correct": false
         }
       ]
@@ -331,12 +331,12 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "hambúrguer",
-          "correct": true
+          "value": "sanduíche",
+          "correct": false
         },
         {
-          "value": "massa",
-          "correct": false
+          "value": "hambúrguer",
+          "correct": true
         },
         {
           "value": "pizza",
@@ -350,7 +350,7 @@
       "lang": null,
       "options": [
         {
-          "value": "omelette",
+          "value": "pizza",
           "correct": false
         },
         {
@@ -358,7 +358,7 @@
           "correct": true
         },
         {
-          "value": "sandwich",
+          "value": "pasta",
           "correct": false
         }
       ]
@@ -373,12 +373,12 @@
           "correct": false
         },
         {
-          "value": "sanduíche",
-          "correct": false
-        },
-        {
           "value": "batatas fritas",
           "correct": true
+        },
+        {
+          "value": "omelete",
+          "correct": false
         }
       ]
     }

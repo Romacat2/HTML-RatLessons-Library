@@ -1,5 +1,5 @@
 {
-  "id": "lesson_9852213829369_d79c63",
+  "id": "lesson_5121141655300_95da87",
   "title": "Geografia 🇮🇹",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "isola",
+          "value": "costa",
+          "correct": false
+        },
+        {
+          "value": "lago",
           "correct": false
         },
         {
           "value": "montagna",
           "correct": true
-        },
-        {
-          "value": "vulcano",
-          "correct": false
         }
       ]
     },
@@ -35,7 +35,7 @@
           "correct": true
         },
         {
-          "value": "водоспад",
+          "value": "море",
           "correct": false
         }
       ]
@@ -46,15 +46,15 @@
       "lang": null,
       "options": [
         {
-          "value": "isola",
-          "correct": false
-        },
-        {
           "value": "fiume",
           "correct": true
         },
         {
-          "value": "mare",
+          "value": "lago",
+          "correct": false
+        },
+        {
+          "value": "isola",
           "correct": false
         }
       ]
@@ -65,15 +65,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "пустеля",
-          "correct": false
-        },
-        {
           "value": "річка",
           "correct": true
         },
         {
-          "value": "вулкан",
+          "value": "острів",
+          "correct": false
+        },
+        {
+          "value": "водоспад",
           "correct": false
         }
       ]
@@ -88,11 +88,11 @@
           "correct": true
         },
         {
-          "value": "deserto",
+          "value": "fiume",
           "correct": false
         },
         {
-          "value": "montagna",
+          "value": "vulcano",
           "correct": false
         }
       ]
@@ -107,11 +107,11 @@
           "correct": true
         },
         {
-          "value": "пустеля",
+          "value": "узбережжя",
           "correct": false
         },
         {
-          "value": "річка",
+          "value": "вулкан",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
+          "value": "costa",
+          "correct": false
+        },
+        {
           "value": "vulcano",
           "correct": false
         },
         {
           "value": "mare",
           "correct": true
-        },
-        {
-          "value": "valle",
-          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "озеро",
+          "value": "гора",
+          "correct": false
+        },
+        {
+          "value": "долина",
           "correct": false
         },
         {
           "value": "море",
           "correct": true
-        },
-        {
-          "value": "пустеля",
-          "correct": false
         }
       ]
     },
@@ -160,11 +160,11 @@
       "lang": null,
       "options": [
         {
-          "value": "montagna",
+          "value": "costa",
           "correct": false
         },
         {
-          "value": "deserto",
+          "value": "cascata",
           "correct": false
         },
         {
@@ -179,7 +179,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "вулкан",
+          "value": "узбережжя",
           "correct": false
         },
         {
@@ -187,7 +187,7 @@
           "correct": true
         },
         {
-          "value": "річка",
+          "value": "гора",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "valle",
-          "correct": false
-        },
-        {
-          "value": "lago",
+          "value": "isola",
           "correct": false
         },
         {
           "value": "deserto",
           "correct": true
+        },
+        {
+          "value": "mare",
+          "correct": false
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "узбережжя",
+          "value": "річка",
+          "correct": false
+        },
+        {
+          "value": "долина",
           "correct": false
         },
         {
           "value": "пустеля",
           "correct": true
-        },
-        {
-          "value": "гора",
-          "correct": false
         }
       ]
     },
@@ -236,7 +236,7 @@
       "lang": null,
       "options": [
         {
-          "value": "vulcano",
+          "value": "deserto",
           "correct": false
         },
         {
@@ -259,12 +259,12 @@
           "correct": false
         },
         {
-          "value": "долина",
-          "correct": true
+          "value": "пустеля",
+          "correct": false
         },
         {
-          "value": "водоспад",
-          "correct": false
+          "value": "долина",
+          "correct": true
         }
       ]
     },
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "valle",
-          "correct": false
-        },
-        {
           "value": "vulcano",
           "correct": true
         },
         {
-          "value": "mare",
+          "value": "costa",
+          "correct": false
+        },
+        {
+          "value": "valle",
           "correct": false
         }
       ]
@@ -293,15 +293,15 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "море",
-          "correct": false
-        },
-        {
           "value": "вулкан",
           "correct": true
         },
         {
-          "value": "пустеля",
+          "value": "річка",
+          "correct": false
+        },
+        {
+          "value": "долина",
           "correct": false
         }
       ]
@@ -312,7 +312,7 @@
       "lang": null,
       "options": [
         {
-          "value": "fiume",
+          "value": "valle",
           "correct": false
         },
         {
@@ -320,7 +320,7 @@
           "correct": true
         },
         {
-          "value": "costa",
+          "value": "fiume",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "острів",
-          "correct": false
-        },
-        {
-          "value": "озеро",
+          "value": "море",
           "correct": false
         },
         {
           "value": "водоспад",
           "correct": true
+        },
+        {
+          "value": "річка",
+          "correct": false
         }
       ]
     },
@@ -350,11 +350,11 @@
       "lang": null,
       "options": [
         {
-          "value": "fiume",
+          "value": "isola",
           "correct": false
         },
         {
-          "value": "vulcano",
+          "value": "fiume",
           "correct": false
         },
         {
@@ -369,16 +369,16 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "водоспад",
+          "correct": false
+        },
+        {
+          "value": "пустеля",
+          "correct": false
+        },
+        {
           "value": "узбережжя",
           "correct": true
-        },
-        {
-          "value": "вулкан",
-          "correct": false
-        },
-        {
-          "value": "гора",
-          "correct": false
         }
       ]
     }

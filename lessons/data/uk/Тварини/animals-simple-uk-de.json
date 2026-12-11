@@ -1,5 +1,5 @@
 {
-  "id": "lesson_6133495162541_230de0",
+  "id": "lesson_3875431346959_3ce3a4",
   "title": "Tiere (einfach) 🇩🇪",
   "exercises": [
     {
@@ -8,11 +8,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Kaninchen",
+          "value": "Ente",
           "correct": false
         },
         {
-          "value": "Ente",
+          "value": "Huhn",
           "correct": false
         },
         {
@@ -27,16 +27,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "коза",
-          "correct": false
-        },
-        {
-          "value": "свиня",
+          "value": "кінь",
           "correct": false
         },
         {
           "value": "кіт",
           "correct": true
+        },
+        {
+          "value": "свиня",
+          "correct": false
         }
       ]
     },
@@ -46,7 +46,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Kaninchen",
+          "value": "Ziege",
           "correct": false
         },
         {
@@ -54,7 +54,7 @@
           "correct": true
         },
         {
-          "value": "Schwein",
+          "value": "Kaninchen",
           "correct": false
         }
       ]
@@ -65,16 +65,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "собака",
-          "correct": true
-        },
-        {
-          "value": "вівця",
-          "correct": false
-        },
-        {
           "value": "коза",
           "correct": false
+        },
+        {
+          "value": "качка",
+          "correct": false
+        },
+        {
+          "value": "собака",
+          "correct": true
         }
       ]
     },
@@ -84,15 +84,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Ente",
-          "correct": false
-        },
-        {
           "value": "Schwein",
           "correct": true
         },
         {
-          "value": "Pferd",
+          "value": "Kaninchen",
+          "correct": false
+        },
+        {
+          "value": "Ente",
           "correct": false
         }
       ]
@@ -103,11 +103,11 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "собака",
+          "value": "кіт",
           "correct": false
         },
         {
-          "value": "коза",
+          "value": "кролик",
           "correct": false
         },
         {
@@ -126,12 +126,12 @@
           "correct": false
         },
         {
-          "value": "Pferd",
-          "correct": true
-        },
-        {
           "value": "Hund",
           "correct": false
+        },
+        {
+          "value": "Pferd",
+          "correct": true
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "качка",
+          "value": "свиня",
+          "correct": false
+        },
+        {
+          "value": "кролик",
           "correct": false
         },
         {
           "value": "кінь",
           "correct": true
-        },
-        {
-          "value": "курка",
-          "correct": false
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Kaninchen",
-          "correct": false
-        },
-        {
-          "value": "Ziege",
-          "correct": false
-        },
-        {
           "value": "Kuh",
           "correct": true
+        },
+        {
+          "value": "Hund",
+          "correct": false
+        },
+        {
+          "value": "Schwein",
+          "correct": false
         }
       ]
     },
@@ -179,16 +179,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "вівця",
+          "correct": false
+        },
+        {
+          "value": "собака",
+          "correct": false
+        },
+        {
           "value": "корова",
           "correct": true
-        },
-        {
-          "value": "коза",
-          "correct": false
-        },
-        {
-          "value": "кролик",
-          "correct": false
         }
       ]
     },
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
+          "value": "Kuh",
+          "correct": false
+        },
+        {
           "value": "Schaf",
           "correct": true
         },
         {
-          "value": "Ziege",
-          "correct": false
-        },
-        {
-          "value": "Pferd",
+          "value": "Kaninchen",
           "correct": false
         }
       ]
@@ -221,11 +221,11 @@
           "correct": true
         },
         {
-          "value": "корова",
+          "value": "коза",
           "correct": false
         },
         {
-          "value": "кінь",
+          "value": "курка",
           "correct": false
         }
       ]
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Ziege",
-          "correct": true
-        },
-        {
           "value": "Ente",
           "correct": false
         },
         {
-          "value": "Kuh",
+          "value": "Ziege",
+          "correct": true
+        },
+        {
+          "value": "Hund",
           "correct": false
         }
       ]
@@ -255,15 +255,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "свиня",
-          "correct": false
-        },
-        {
           "value": "коза",
           "correct": true
         },
         {
-          "value": "собака",
+          "value": "кіт",
+          "correct": false
+        },
+        {
+          "value": "свиня",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Hund",
+          "correct": false
+        },
+        {
+          "value": "Schaf",
+          "correct": false
+        },
+        {
           "value": "Huhn",
           "correct": true
-        },
-        {
-          "value": "Katze",
-          "correct": false
-        },
-        {
-          "value": "Kuh",
-          "correct": false
         }
       ]
     },
@@ -297,11 +297,11 @@
           "correct": true
         },
         {
-          "value": "свиня",
+          "value": "кінь",
           "correct": false
         },
         {
-          "value": "кіт",
+          "value": "вівця",
           "correct": false
         }
       ]
@@ -312,7 +312,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Schaf",
+          "value": "Ziege",
           "correct": false
         },
         {
@@ -331,16 +331,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "кінь",
-          "correct": false
-        },
-        {
-          "value": "кролик",
+          "value": "кіт",
           "correct": false
         },
         {
           "value": "качка",
           "correct": true
+        },
+        {
+          "value": "собака",
+          "correct": false
         }
       ]
     },
@@ -350,7 +350,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Schwein",
+          "value": "Ente",
           "correct": false
         },
         {
@@ -358,7 +358,7 @@
           "correct": true
         },
         {
-          "value": "Kuh",
+          "value": "Ziege",
           "correct": false
         }
       ]
@@ -369,16 +369,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "кіт",
+          "correct": false
+        },
+        {
+          "value": "корова",
+          "correct": false
+        },
+        {
           "value": "кролик",
           "correct": true
-        },
-        {
-          "value": "курка",
-          "correct": false
-        },
-        {
-          "value": "свиня",
-          "correct": false
         }
       ]
     }

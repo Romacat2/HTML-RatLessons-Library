@@ -1,0 +1,387 @@
+{
+  "id": "lesson_8173879224208_a12b0b",
+  "title": "Essen 🇩🇪",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Wiener_Wuerstchen_%28fcm%29.jpg/960px-Wiener_Wuerstchen_%28fcm%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Butter",
+          "correct": false
+        },
+        {
+          "value": "Ei",
+          "correct": false
+        },
+        {
+          "value": "Wurst",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Wurst",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "kiełbasa",
+          "correct": true
+        },
+        {
+          "value": "sól",
+          "correct": false
+        },
+        {
+          "value": "ser",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Glass_of_Milk_%2833657535532%29.jpg/960px-Glass_of_Milk_%2833657535532%29.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Mehl",
+          "correct": false
+        },
+        {
+          "value": "Milch",
+          "correct": true
+        },
+        {
+          "value": "Butter",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Milch",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "chleb",
+          "correct": false
+        },
+        {
+          "value": "mąka",
+          "correct": false
+        },
+        {
+          "value": "mleko",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Assorted_bread.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Brot",
+          "correct": true
+        },
+        {
+          "value": "Salz",
+          "correct": false
+        },
+        {
+          "value": "Mehl",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Brot",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "chleb",
+          "correct": true
+        },
+        {
+          "value": "sól",
+          "correct": false
+        },
+        {
+          "value": "kiełbasa",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Emmentaler.jpg/500px-Emmentaler.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Mehl",
+          "correct": false
+        },
+        {
+          "value": "Brot",
+          "correct": false
+        },
+        {
+          "value": "Käse",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Käse",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "kiełbasa",
+          "correct": false
+        },
+        {
+          "value": "mąka",
+          "correct": false
+        },
+        {
+          "value": "ser",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Maslo_002.jpg/500px-Maslo_002.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Butter",
+          "correct": true
+        },
+        {
+          "value": "Käse",
+          "correct": false
+        },
+        {
+          "value": "Mehl",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Butter",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "jajko",
+          "correct": false
+        },
+        {
+          "value": "masło",
+          "correct": true
+        },
+        {
+          "value": "ser",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Eggs-5486.JPG/500px-Eggs-5486.JPG?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Wurst",
+          "correct": false
+        },
+        {
+          "value": "Ei",
+          "correct": true
+        },
+        {
+          "value": "Mehl",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Ei",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "mąka",
+          "correct": false
+        },
+        {
+          "value": "masło",
+          "correct": false
+        },
+        {
+          "value": "jajko",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/MielCristalizada.jpg/500px-MielCristalizada.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Butter",
+          "correct": false
+        },
+        {
+          "value": "Honig",
+          "correct": true
+        },
+        {
+          "value": "Salz",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Honig",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "sól",
+          "correct": false
+        },
+        {
+          "value": "miód",
+          "correct": true
+        },
+        {
+          "value": "mąka",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sugar-01.jpg/960px-Sugar-01.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Zucker",
+          "correct": true
+        },
+        {
+          "value": "Brot",
+          "correct": false
+        },
+        {
+          "value": "Ei",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Zucker",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "cukier",
+          "correct": true
+        },
+        {
+          "value": "chleb",
+          "correct": false
+        },
+        {
+          "value": "kiełbasa",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Salt_-_grinding_1.jpg/960px-Salt_-_grinding_1.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Zucker",
+          "correct": false
+        },
+        {
+          "value": "Ei",
+          "correct": false
+        },
+        {
+          "value": "Salz",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Salz",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "mleko",
+          "correct": false
+        },
+        {
+          "value": "chleb",
+          "correct": false
+        },
+        {
+          "value": "sól",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/All-Purpose_Flour_%284107895947%29.jpg/1280px-All-Purpose_Flour_%284107895947%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Milch",
+          "correct": false
+        },
+        {
+          "value": "Mehl",
+          "correct": true
+        },
+        {
+          "value": "Ei",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Mehl",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "chleb",
+          "correct": false
+        },
+        {
+          "value": "mąka",
+          "correct": true
+        },
+        {
+          "value": "mleko",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "lessons"
+}

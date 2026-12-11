@@ -1,5 +1,5 @@
 {
-  "id": "lesson_9101225552301_f3e5c7",
+  "id": "lesson_2131947557376_5f461b",
   "title": "Cocina 🇪🇸",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
+          "value": "hervidor",
+          "correct": false
+        },
+        {
+          "value": "olla",
+          "correct": false
+        },
+        {
           "value": "plato",
           "correct": true
-        },
-        {
-          "value": "taza",
-          "correct": false
-        },
-        {
-          "value": "sartén",
-          "correct": false
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "виделка",
-          "correct": false
-        },
-        {
-          "value": "ніж",
-          "correct": false
-        },
-        {
           "value": "тарілка",
           "correct": true
+        },
+        {
+          "value": "чашка",
+          "correct": false
+        },
+        {
+          "value": "каструля",
+          "correct": false
         }
       ]
     },
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "refrigerador",
-          "correct": false
-        },
-        {
-          "value": "sartén",
-          "correct": false
-        },
-        {
           "value": "tenedor",
           "correct": true
+        },
+        {
+          "value": "hervidor",
+          "correct": false
+        },
+        {
+          "value": "cocina",
+          "correct": false
         }
       ]
     },
@@ -65,16 +65,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "чайник",
-          "correct": false
-        },
-        {
-          "value": "тарілка",
+          "value": "чашка",
           "correct": false
         },
         {
           "value": "виделка",
           "correct": true
+        },
+        {
+          "value": "ложка",
+          "correct": false
         }
       ]
     },
@@ -84,7 +84,7 @@
       "lang": null,
       "options": [
         {
-          "value": "cuchara",
+          "value": "hervidor",
           "correct": false
         },
         {
@@ -92,7 +92,7 @@
           "correct": true
         },
         {
-          "value": "hervidor",
+          "value": "taza",
           "correct": false
         }
       ]
@@ -103,16 +103,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "ніж",
-          "correct": true
-        },
-        {
-          "value": "тарілка",
+          "value": "чашка",
           "correct": false
         },
         {
           "value": "каструля",
           "correct": false
+        },
+        {
+          "value": "ніж",
+          "correct": true
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "taza",
-          "correct": false
-        },
-        {
-          "value": "cuchillo",
-          "correct": false
-        },
-        {
           "value": "cuchara",
           "correct": true
+        },
+        {
+          "value": "hervidor",
+          "correct": false
+        },
+        {
+          "value": "tenedor",
+          "correct": false
         }
       ]
     },
@@ -141,16 +141,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "ніж",
-          "correct": false
+          "value": "ложка",
+          "correct": true
         },
         {
           "value": "плита",
           "correct": false
         },
         {
-          "value": "ложка",
-          "correct": true
+          "value": "чайник",
+          "correct": false
         }
       ]
     },
@@ -160,7 +160,7 @@
       "lang": null,
       "options": [
         {
-          "value": "cocina",
+          "value": "cuchara",
           "correct": false
         },
         {
@@ -168,7 +168,7 @@
           "correct": true
         },
         {
-          "value": "sartén",
+          "value": "cuchillo",
           "correct": false
         }
       ]
@@ -179,16 +179,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "холодильник",
-          "correct": false
-        },
-        {
-          "value": "сковорідка",
+          "value": "плита",
           "correct": false
         },
         {
           "value": "каструля",
           "correct": true
+        },
+        {
+          "value": "чайник",
+          "correct": false
         }
       ]
     },
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "sartén",
-          "correct": true
+          "value": "hervidor",
+          "correct": false
         },
         {
           "value": "tenedor",
           "correct": false
         },
         {
-          "value": "hervidor",
-          "correct": false
+          "value": "sartén",
+          "correct": true
         }
       ]
     },
@@ -217,16 +217,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "чайник",
+          "value": "ложка",
+          "correct": false
+        },
+        {
+          "value": "каструля",
           "correct": false
         },
         {
           "value": "сковорідка",
           "correct": true
-        },
-        {
-          "value": "чашка",
-          "correct": false
         }
       ]
     },
@@ -240,12 +240,12 @@
           "correct": false
         },
         {
-          "value": "cuchillo",
-          "correct": false
-        },
-        {
           "value": "cocina",
           "correct": true
+        },
+        {
+          "value": "sartén",
+          "correct": false
         }
       ]
     },
@@ -255,16 +255,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "ложка",
-          "correct": false
-        },
-        {
-          "value": "тарілка",
-          "correct": false
-        },
-        {
           "value": "плита",
           "correct": true
+        },
+        {
+          "value": "чашка",
+          "correct": false
+        },
+        {
+          "value": "сковорідка",
+          "correct": false
         }
       ]
     },
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "cocina",
-          "correct": false
-        },
-        {
           "value": "refrigerador",
           "correct": true
         },
         {
-          "value": "taza",
+          "value": "hervidor",
+          "correct": false
+        },
+        {
+          "value": "tenedor",
           "correct": false
         }
       ]
@@ -293,16 +293,16 @@
       "lang": "es-es",
       "options": [
         {
-          "value": "каструля",
-          "correct": false
-        },
-        {
-          "value": "ложка",
-          "correct": false
-        },
-        {
           "value": "холодильник",
           "correct": true
+        },
+        {
+          "value": "виделка",
+          "correct": false
+        },
+        {
+          "value": "ніж",
+          "correct": false
         }
       ]
     },
@@ -312,7 +312,7 @@
       "lang": null,
       "options": [
         {
-          "value": "hervidor",
+          "value": "tenedor",
           "correct": false
         },
         {
@@ -320,7 +320,7 @@
           "correct": true
         },
         {
-          "value": "sartén",
+          "value": "cuchara",
           "correct": false
         }
       ]
@@ -331,15 +331,15 @@
       "lang": "es-es",
       "options": [
         {
+          "value": "ложка",
+          "correct": false
+        },
+        {
           "value": "чашка",
           "correct": true
         },
         {
-          "value": "каструля",
-          "correct": false
-        },
-        {
-          "value": "ложка",
+          "value": "сковорідка",
           "correct": false
         }
       ]
@@ -350,7 +350,7 @@
       "lang": null,
       "options": [
         {
-          "value": "taza",
+          "value": "cuchara",
           "correct": false
         },
         {
@@ -373,12 +373,12 @@
           "correct": false
         },
         {
-          "value": "ніж",
-          "correct": false
-        },
-        {
           "value": "чайник",
           "correct": true
+        },
+        {
+          "value": "виделка",
+          "correct": false
         }
       ]
     }

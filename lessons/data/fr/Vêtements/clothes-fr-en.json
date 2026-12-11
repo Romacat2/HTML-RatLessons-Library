@@ -1,5 +1,5 @@
 {
-  "id": "lesson_5991899947483_c1f341",
+  "id": "lesson_3276499315036_56c14f",
   "title": "Clothes 🇬🇧",
   "exercises": [
     {
@@ -16,7 +16,7 @@
           "correct": true
         },
         {
-          "value": "dress",
+          "value": "gloves",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "jupe",
+          "value": "veste",
+          "correct": false
+        },
+        {
+          "value": "écharpe",
           "correct": false
         },
         {
           "value": "chemise",
           "correct": true
-        },
-        {
-          "value": "chaussettes",
-          "correct": false
         }
       ]
     },
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "skirt",
+          "value": "trousers",
+          "correct": true
+        },
+        {
+          "value": "shoes",
           "correct": false
         },
         {
           "value": "socks",
           "correct": false
-        },
-        {
-          "value": "trousers",
-          "correct": true
         }
       ]
     },
@@ -65,16 +65,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "gants",
-          "correct": false
-        },
-        {
-          "value": "chapeau",
-          "correct": false
-        },
-        {
           "value": "pantalon",
           "correct": true
+        },
+        {
+          "value": "robe",
+          "correct": false
+        },
+        {
+          "value": "écharpe",
+          "correct": false
         }
       ]
     },
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "hat",
-          "correct": false
-        },
-        {
-          "value": "shoes",
-          "correct": false
-        },
-        {
           "value": "dress",
           "correct": true
+        },
+        {
+          "value": "skirt",
+          "correct": false
+        },
+        {
+          "value": "socks",
+          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "écharpe",
+          "correct": false
+        },
+        {
+          "value": "chemise",
+          "correct": false
+        },
+        {
           "value": "robe",
           "correct": true
-        },
-        {
-          "value": "gants",
-          "correct": false
-        },
-        {
-          "value": "jupe",
-          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "dress",
-          "correct": false
-        },
-        {
-          "value": "hat",
-          "correct": false
-        },
-        {
           "value": "shoes",
           "correct": true
+        },
+        {
+          "value": "gloves",
+          "correct": false
+        },
+        {
+          "value": "socks",
+          "correct": false
         }
       ]
     },
@@ -145,12 +145,12 @@
           "correct": false
         },
         {
-          "value": "chaussures",
-          "correct": true
-        },
-        {
           "value": "veste",
           "correct": false
+        },
+        {
+          "value": "chaussures",
+          "correct": true
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
+          "value": "shirt",
+          "correct": false
+        },
+        {
+          "value": "gloves",
+          "correct": false
+        },
+        {
           "value": "hat",
           "correct": true
-        },
-        {
-          "value": "shoes",
-          "correct": false
-        },
-        {
-          "value": "skirt",
-          "correct": false
         }
       ]
     },
@@ -179,15 +179,15 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "jupe",
-          "correct": false
-        },
-        {
           "value": "chapeau",
           "correct": true
         },
         {
-          "value": "gants",
+          "value": "chaussettes",
+          "correct": false
+        },
+        {
+          "value": "veste",
           "correct": false
         }
       ]
@@ -198,12 +198,12 @@
       "lang": null,
       "options": [
         {
-          "value": "jacket",
-          "correct": true
+          "value": "dress",
+          "correct": false
         },
         {
-          "value": "trousers",
-          "correct": false
+          "value": "jacket",
+          "correct": true
         },
         {
           "value": "gloves",
@@ -217,11 +217,11 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "écharpe",
+          "value": "robe",
           "correct": false
         },
         {
-          "value": "chapeau",
+          "value": "chaussures",
           "correct": false
         },
         {
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
-          "value": "hat",
-          "correct": false
-        },
-        {
           "value": "socks",
           "correct": true
         },
         {
           "value": "trousers",
+          "correct": false
+        },
+        {
+          "value": "scarf",
           "correct": false
         }
       ]
@@ -255,15 +255,15 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "gants",
+          "correct": false
+        },
+        {
           "value": "chaussettes",
           "correct": true
         },
         {
-          "value": "chaussures",
-          "correct": false
-        },
-        {
-          "value": "écharpe",
+          "value": "jupe",
           "correct": false
         }
       ]
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "skirt",
-          "correct": false
-        },
-        {
           "value": "gloves",
           "correct": true
         },
         {
-          "value": "jacket",
+          "value": "shirt",
+          "correct": false
+        },
+        {
+          "value": "skirt",
           "correct": false
         }
       ]
@@ -293,15 +293,15 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "chaussures",
-          "correct": false
-        },
-        {
           "value": "gants",
           "correct": true
         },
         {
-          "value": "robe",
+          "value": "chapeau",
+          "correct": false
+        },
+        {
+          "value": "chaussures",
           "correct": false
         }
       ]
@@ -316,7 +316,7 @@
           "correct": false
         },
         {
-          "value": "shoes",
+          "value": "gloves",
           "correct": false
         },
         {
@@ -331,15 +331,15 @@
       "lang": "en-us",
       "options": [
         {
+          "value": "pantalon",
+          "correct": false
+        },
+        {
           "value": "écharpe",
           "correct": true
         },
         {
-          "value": "chaussettes",
-          "correct": false
-        },
-        {
-          "value": "chaussures",
+          "value": "jupe",
           "correct": false
         }
       ]
@@ -350,11 +350,11 @@
       "lang": null,
       "options": [
         {
-          "value": "dress",
+          "value": "trousers",
           "correct": false
         },
         {
-          "value": "shoes",
+          "value": "shirt",
           "correct": false
         },
         {
@@ -369,15 +369,15 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "jupe",
-          "correct": true
-        },
-        {
           "value": "chapeau",
           "correct": false
         },
         {
-          "value": "pantalon",
+          "value": "jupe",
+          "correct": true
+        },
+        {
+          "value": "robe",
           "correct": false
         }
       ]

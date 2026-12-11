@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4312880389944_700175",
+  "id": "lesson_5270021083972_25cef2",
   "title": "City 🇬🇧",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
-          "value": "square",
-          "correct": false
-        },
-        {
-          "value": "bus stop",
+          "value": "traffic light",
           "correct": false
         },
         {
           "value": "bridge",
           "correct": true
+        },
+        {
+          "value": "sidewalk",
+          "correct": false
         }
       ]
     },
@@ -31,11 +31,11 @@
           "correct": true
         },
         {
-          "value": "parada de autobús",
+          "value": "acera",
           "correct": false
         },
         {
-          "value": "banco",
+          "value": "calle",
           "correct": false
         }
       ]
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
-          "value": "traffic light",
-          "correct": false
-        },
-        {
-          "value": "fountain",
-          "correct": false
-        },
-        {
           "value": "street",
           "correct": true
+        },
+        {
+          "value": "park",
+          "correct": false
+        },
+        {
+          "value": "bridge",
+          "correct": false
         }
       ]
     },
@@ -69,11 +69,11 @@
           "correct": true
         },
         {
-          "value": "banco",
+          "value": "acera",
           "correct": false
         },
         {
-          "value": "plaza",
+          "value": "fuente",
           "correct": false
         }
       ]
@@ -84,11 +84,11 @@
       "lang": null,
       "options": [
         {
-          "value": "sidewalk",
+          "value": "crosswalk",
           "correct": false
         },
         {
-          "value": "fountain",
+          "value": "bus stop",
           "correct": false
         },
         {
@@ -103,16 +103,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "puente",
-          "correct": false
-        },
-        {
-          "value": "paso de peatones",
-          "correct": false
-        },
-        {
           "value": "semáforo",
           "correct": true
+        },
+        {
+          "value": "acera",
+          "correct": false
+        },
+        {
+          "value": "calle",
+          "correct": false
         }
       ]
     },
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
-          "value": "sidewalk",
-          "correct": false
-        },
-        {
           "value": "bench",
           "correct": true
         },
         {
           "value": "street",
+          "correct": false
+        },
+        {
+          "value": "bus stop",
           "correct": false
         }
       ]
@@ -141,16 +141,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "parada de autobús",
+          "value": "banco",
+          "correct": true
+        },
+        {
+          "value": "semáforo",
           "correct": false
         },
         {
           "value": "fuente",
           "correct": false
-        },
-        {
-          "value": "banco",
-          "correct": true
         }
       ]
     },
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "park",
-          "correct": true
+          "value": "street",
+          "correct": false
         },
         {
           "value": "fountain",
           "correct": false
         },
         {
-          "value": "traffic light",
-          "correct": false
+          "value": "park",
+          "correct": true
         }
       ]
     },
@@ -183,11 +183,11 @@
           "correct": true
         },
         {
-          "value": "parada de autobús",
+          "value": "calle",
           "correct": false
         },
         {
-          "value": "puente",
+          "value": "acera",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "bench",
+          "value": "bus stop",
+          "correct": false
+        },
+        {
+          "value": "park",
           "correct": false
         },
         {
           "value": "fountain",
           "correct": true
-        },
-        {
-          "value": "park",
-          "correct": false
         }
       ]
     },
@@ -217,7 +217,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "plaza",
+          "value": "parada de autobús",
           "correct": false
         },
         {
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "street",
-          "correct": false
-        },
-        {
-          "value": "sidewalk",
+          "value": "bench",
           "correct": false
         },
         {
           "value": "crosswalk",
           "correct": true
+        },
+        {
+          "value": "traffic light",
+          "correct": false
         }
       ]
     },
@@ -263,7 +263,7 @@
           "correct": false
         },
         {
-          "value": "plaza",
+          "value": "parque",
           "correct": false
         }
       ]
@@ -274,7 +274,7 @@
       "lang": null,
       "options": [
         {
-          "value": "park",
+          "value": "bridge",
           "correct": false
         },
         {
@@ -297,12 +297,12 @@
           "correct": false
         },
         {
-          "value": "acera",
-          "correct": true
+          "value": "paso de peatones",
+          "correct": false
         },
         {
-          "value": "fuente",
-          "correct": false
+          "value": "acera",
+          "correct": true
         }
       ]
     },
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
+          "value": "sidewalk",
+          "correct": false
+        },
+        {
           "value": "square",
           "correct": true
         },
         {
-          "value": "park",
-          "correct": false
-        },
-        {
-          "value": "sidewalk",
+          "value": "bridge",
           "correct": false
         }
       ]
@@ -331,16 +331,16 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "parque",
-          "correct": false
-        },
-        {
-          "value": "calle",
-          "correct": false
-        },
-        {
           "value": "plaza",
           "correct": true
+        },
+        {
+          "value": "semáforo",
+          "correct": false
+        },
+        {
+          "value": "acera",
+          "correct": false
         }
       ]
     },
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "square",
-          "correct": false
-        },
-        {
           "value": "park",
           "correct": false
         },
         {
           "value": "bus stop",
           "correct": true
+        },
+        {
+          "value": "sidewalk",
+          "correct": false
         }
       ]
     },
@@ -369,7 +369,7 @@
       "lang": "en-us",
       "options": [
         {
-          "value": "paso de peatones",
+          "value": "parque",
           "correct": false
         },
         {
@@ -377,7 +377,7 @@
           "correct": true
         },
         {
-          "value": "plaza",
+          "value": "acera",
           "correct": false
         }
       ]

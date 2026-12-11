@@ -1,5 +1,5 @@
 {
-  "id": "lesson_5135493343416_33d29d",
+  "id": "lesson_8402350760567_ba8561",
   "title": "Antike Bauwerke 🇩🇪",
   "exercises": [
     {
@@ -16,7 +16,7 @@
           "correct": true
         },
         {
-          "value": "Bogen",
+          "value": "Aquädukt",
           "correct": false
         }
       ]
@@ -27,7 +27,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "arch",
+          "value": "obelisk",
           "correct": false
         },
         {
@@ -35,7 +35,7 @@
           "correct": true
         },
         {
-          "value": "windmills",
+          "value": "arch",
           "correct": false
         }
       ]
@@ -50,11 +50,11 @@
           "correct": true
         },
         {
-          "value": "Aquädukt",
+          "value": "Festung",
           "correct": false
         },
         {
-          "value": "Tempel",
+          "value": "Arena",
           "correct": false
         }
       ]
@@ -65,16 +65,16 @@
       "lang": "de-de",
       "options": [
         {
+          "value": "aqueduct",
+          "correct": false
+        },
+        {
+          "value": "church",
+          "correct": false
+        },
+        {
           "value": "pyramids",
           "correct": true
-        },
-        {
-          "value": "obelisk",
-          "correct": false
-        },
-        {
-          "value": "castle",
-          "correct": false
         }
       ]
     },
@@ -84,11 +84,11 @@
       "lang": null,
       "options": [
         {
-          "value": "Kirche",
+          "value": "Windmühlen",
           "correct": false
         },
         {
-          "value": "Festung",
+          "value": "Aquädukt",
           "correct": false
         },
         {
@@ -107,11 +107,11 @@
           "correct": true
         },
         {
-          "value": "arch",
+          "value": "pyramids",
           "correct": false
         },
         {
-          "value": "church",
+          "value": "arch",
           "correct": false
         }
       ]
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Bogen",
-          "correct": false
-        },
-        {
           "value": "Festung",
           "correct": false
         },
         {
           "value": "Schloss",
           "correct": true
+        },
+        {
+          "value": "Windmühlen",
+          "correct": false
         }
       ]
     },
@@ -141,7 +141,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "arena",
+          "value": "arch",
           "correct": false
         },
         {
@@ -160,7 +160,7 @@
       "lang": null,
       "options": [
         {
-          "value": "Pyramiden",
+          "value": "Obelisk",
           "correct": false
         },
         {
@@ -168,7 +168,7 @@
           "correct": true
         },
         {
-          "value": "Tempel",
+          "value": "Aquädukt",
           "correct": false
         }
       ]
@@ -179,11 +179,11 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "aqueduct",
+          "value": "obelisk",
           "correct": false
         },
         {
-          "value": "castle",
+          "value": "church",
           "correct": false
         },
         {
@@ -202,7 +202,7 @@
           "correct": false
         },
         {
-          "value": "Festung",
+          "value": "Arena",
           "correct": false
         },
         {
@@ -217,16 +217,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "aqueduct",
-          "correct": true
+          "value": "temple",
+          "correct": false
         },
         {
           "value": "arch",
           "correct": false
         },
         {
-          "value": "arena",
-          "correct": false
+          "value": "aqueduct",
+          "correct": true
         }
       ]
     },
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Arena",
+          "correct": false
+        },
+        {
+          "value": "Festung",
+          "correct": false
+        },
+        {
           "value": "Obelisk",
           "correct": true
-        },
-        {
-          "value": "Tempel",
-          "correct": false
-        },
-        {
-          "value": "Kirche",
-          "correct": false
         }
       ]
     },
@@ -255,7 +255,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "windmills",
+          "value": "aqueduct",
           "correct": false
         },
         {
@@ -263,7 +263,7 @@
           "correct": true
         },
         {
-          "value": "aqueduct",
+          "value": "windmills",
           "correct": false
         }
       ]
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "Kirche",
-          "correct": false
-        },
-        {
           "value": "Bogen",
           "correct": true
         },
         {
-          "value": "Aquädukt",
+          "value": "Schloss",
+          "correct": false
+        },
+        {
+          "value": "Tempel",
           "correct": false
         }
       ]
@@ -293,15 +293,15 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "pyramids",
-          "correct": false
-        },
-        {
           "value": "arch",
           "correct": true
         },
         {
-          "value": "temple",
+          "value": "pyramids",
+          "correct": false
+        },
+        {
+          "value": "fortress",
           "correct": false
         }
       ]
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "Festung",
-          "correct": false
-        },
-        {
           "value": "Pyramiden",
           "correct": false
         },
         {
           "value": "Windmühlen",
           "correct": true
+        },
+        {
+          "value": "Schloss",
+          "correct": false
         }
       ]
     },
@@ -331,7 +331,7 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "arch",
+          "value": "aqueduct",
           "correct": false
         },
         {
@@ -339,7 +339,7 @@
           "correct": true
         },
         {
-          "value": "aqueduct",
+          "value": "arch",
           "correct": false
         }
       ]
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
+          "value": "Arena",
+          "correct": false
+        },
+        {
+          "value": "Tempel",
+          "correct": false
+        },
+        {
           "value": "Kirche",
           "correct": true
-        },
-        {
-          "value": "Windmühlen",
-          "correct": false
-        },
-        {
-          "value": "Aquädukt",
-          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "de-de",
       "options": [
         {
-          "value": "arena",
-          "correct": false
-        },
-        {
-          "value": "arch",
+          "value": "temple",
           "correct": false
         },
         {
           "value": "church",
           "correct": true
+        },
+        {
+          "value": "arch",
+          "correct": false
         }
       ]
     }

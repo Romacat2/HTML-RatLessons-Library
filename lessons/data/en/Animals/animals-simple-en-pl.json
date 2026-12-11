@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4320763000836_65d2e0",
+  "id": "lesson_2305681709036_ba4c1f",
   "title": "Zwierzęta (łatwe) 🇵🇱",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
+          "value": "koza",
+          "correct": false
+        },
+        {
           "value": "kot",
           "correct": true
         },
         {
-          "value": "królik",
-          "correct": false
-        },
-        {
-          "value": "koń",
+          "value": "pies",
           "correct": false
         }
       ]
@@ -27,16 +27,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "cat",
-          "correct": true
-        },
-        {
           "value": "chicken",
           "correct": false
         },
         {
           "value": "pig",
           "correct": false
+        },
+        {
+          "value": "cat",
+          "correct": true
         }
       ]
     },
@@ -50,11 +50,11 @@
           "correct": true
         },
         {
-          "value": "koza",
+          "value": "krowa",
           "correct": false
         },
         {
-          "value": "królik",
+          "value": "koza",
           "correct": false
         }
       ]
@@ -65,16 +65,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "duck",
+          "value": "cat",
+          "correct": false
+        },
+        {
+          "value": "pig",
           "correct": false
         },
         {
           "value": "dog",
           "correct": true
-        },
-        {
-          "value": "horse",
-          "correct": false
         }
       ]
     },
@@ -84,12 +84,12 @@
       "lang": null,
       "options": [
         {
-          "value": "koza",
-          "correct": false
-        },
-        {
           "value": "świnia",
           "correct": true
+        },
+        {
+          "value": "kaczka",
+          "correct": false
         },
         {
           "value": "kura",
@@ -107,12 +107,12 @@
           "correct": false
         },
         {
-          "value": "dog",
-          "correct": false
-        },
-        {
           "value": "pig",
           "correct": true
+        },
+        {
+          "value": "rabbit",
+          "correct": false
         }
       ]
     },
@@ -122,16 +122,16 @@
       "lang": null,
       "options": [
         {
-          "value": "owca",
-          "correct": false
-        },
-        {
-          "value": "królik",
-          "correct": false
-        },
-        {
           "value": "koń",
           "correct": true
+        },
+        {
+          "value": "kura",
+          "correct": false
+        },
+        {
+          "value": "koza",
+          "correct": false
         }
       ]
     },
@@ -141,11 +141,11 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "cow",
+          "value": "duck",
           "correct": false
         },
         {
-          "value": "duck",
+          "value": "cow",
           "correct": false
         },
         {
@@ -160,7 +160,7 @@
       "lang": null,
       "options": [
         {
-          "value": "królik",
+          "value": "koń",
           "correct": false
         },
         {
@@ -168,7 +168,7 @@
           "correct": true
         },
         {
-          "value": "koza",
+          "value": "kot",
           "correct": false
         }
       ]
@@ -183,11 +183,11 @@
           "correct": true
         },
         {
-          "value": "horse",
+          "value": "dog",
           "correct": false
         },
         {
-          "value": "rabbit",
+          "value": "chicken",
           "correct": false
         }
       ]
@@ -198,15 +198,15 @@
       "lang": null,
       "options": [
         {
+          "value": "kaczka",
+          "correct": false
+        },
+        {
           "value": "owca",
           "correct": true
         },
         {
           "value": "pies",
-          "correct": false
-        },
-        {
-          "value": "świnia",
           "correct": false
         }
       ]
@@ -217,16 +217,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "cat",
+          "value": "rabbit",
+          "correct": false
+        },
+        {
+          "value": "chicken",
           "correct": false
         },
         {
           "value": "sheep",
           "correct": true
-        },
-        {
-          "value": "duck",
-          "correct": false
         }
       ]
     },
@@ -236,15 +236,15 @@
       "lang": null,
       "options": [
         {
-          "value": "koń",
-          "correct": false
-        },
-        {
           "value": "koza",
           "correct": true
         },
         {
-          "value": "kaczka",
+          "value": "kura",
+          "correct": false
+        },
+        {
+          "value": "koń",
           "correct": false
         }
       ]
@@ -255,15 +255,15 @@
       "lang": "pl-pl",
       "options": [
         {
+          "value": "chicken",
+          "correct": false
+        },
+        {
           "value": "goat",
           "correct": true
         },
         {
-          "value": "pig",
-          "correct": false
-        },
-        {
-          "value": "cow",
+          "value": "duck",
           "correct": false
         }
       ]
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "kura",
-          "correct": true
-        },
-        {
           "value": "kot",
           "correct": false
         },
         {
-          "value": "krowa",
+          "value": "kura",
+          "correct": true
+        },
+        {
+          "value": "kaczka",
           "correct": false
         }
       ]
@@ -293,12 +293,12 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "cat",
-          "correct": false
-        },
-        {
           "value": "chicken",
           "correct": true
+        },
+        {
+          "value": "cat",
+          "correct": false
         },
         {
           "value": "goat",
@@ -312,7 +312,7 @@
       "lang": null,
       "options": [
         {
-          "value": "koza",
+          "value": "świnia",
           "correct": false
         },
         {
@@ -320,7 +320,7 @@
           "correct": true
         },
         {
-          "value": "kura",
+          "value": "owca",
           "correct": false
         }
       ]
@@ -331,7 +331,7 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "sheep",
+          "value": "cat",
           "correct": false
         },
         {
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "kot",
-          "correct": false
-        },
-        {
-          "value": "owca",
+          "value": "koza",
           "correct": false
         },
         {
           "value": "królik",
           "correct": true
+        },
+        {
+          "value": "owca",
+          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "pl-pl",
       "options": [
         {
-          "value": "rabbit",
-          "correct": true
-        },
-        {
-          "value": "dog",
+          "value": "cow",
           "correct": false
         },
         {
           "value": "sheep",
           "correct": false
+        },
+        {
+          "value": "rabbit",
+          "correct": true
         }
       ]
     }

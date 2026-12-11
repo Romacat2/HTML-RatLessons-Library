@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4081148781085_f7bada",
+  "id": "lesson_4902035787362_55fd59",
   "title": "Abbigliamento 🇮🇹",
   "exercises": [
     {
@@ -8,16 +8,16 @@
       "lang": null,
       "options": [
         {
+          "value": "vestito",
+          "correct": false
+        },
+        {
+          "value": "cappello",
+          "correct": false
+        },
+        {
           "value": "camicia",
           "correct": true
-        },
-        {
-          "value": "scarpe",
-          "correct": false
-        },
-        {
-          "value": "guanti",
-          "correct": false
         }
       ]
     },
@@ -27,16 +27,16 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "спідниця",
+          "correct": false
+        },
+        {
+          "value": "куртка",
+          "correct": false
+        },
+        {
           "value": "сорочка",
           "correct": true
-        },
-        {
-          "value": "штани",
-          "correct": false
-        },
-        {
-          "value": "капелюх",
-          "correct": false
         }
       ]
     },
@@ -46,16 +46,16 @@
       "lang": null,
       "options": [
         {
+          "value": "calzini",
+          "correct": false
+        },
+        {
+          "value": "vestito",
+          "correct": false
+        },
+        {
           "value": "pantaloni",
           "correct": true
-        },
-        {
-          "value": "cappello",
-          "correct": false
-        },
-        {
-          "value": "gonna",
-          "correct": false
         }
       ]
     },
@@ -65,15 +65,15 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "куртка",
+          "correct": false
+        },
+        {
           "value": "штани",
           "correct": true
         },
         {
-          "value": "рукавички",
-          "correct": false
-        },
-        {
-          "value": "шкарпетки",
+          "value": "капелюх",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
-          "value": "sciarpa",
-          "correct": false
-        },
-        {
-          "value": "scarpe",
-          "correct": false
-        },
-        {
           "value": "vestito",
           "correct": true
+        },
+        {
+          "value": "camicia",
+          "correct": false
+        },
+        {
+          "value": "sciarpa",
+          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "шкарпетки",
-          "correct": false
-        },
-        {
-          "value": "спідниця",
-          "correct": false
-        },
-        {
           "value": "сукня",
           "correct": true
+        },
+        {
+          "value": "шарф",
+          "correct": false
+        },
+        {
+          "value": "сорочка",
+          "correct": false
         }
       ]
     },
@@ -126,11 +126,11 @@
           "correct": true
         },
         {
-          "value": "cappello",
+          "value": "giacca",
           "correct": false
         },
         {
-          "value": "gonna",
+          "value": "camicia",
           "correct": false
         }
       ]
@@ -141,7 +141,7 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "шарф",
+          "value": "сукня",
           "correct": false
         },
         {
@@ -149,7 +149,7 @@
           "correct": true
         },
         {
-          "value": "рукавички",
+          "value": "спідниця",
           "correct": false
         }
       ]
@@ -160,16 +160,16 @@
       "lang": null,
       "options": [
         {
-          "value": "guanti",
-          "correct": false
-        },
-        {
-          "value": "pantaloni",
+          "value": "sciarpa",
           "correct": false
         },
         {
           "value": "cappello",
           "correct": true
+        },
+        {
+          "value": "scarpe",
+          "correct": false
         }
       ]
     },
@@ -183,12 +183,12 @@
           "correct": false
         },
         {
-          "value": "капелюх",
-          "correct": true
+          "value": "сукня",
+          "correct": false
         },
         {
-          "value": "шкарпетки",
-          "correct": false
+          "value": "капелюх",
+          "correct": true
         }
       ]
     },
@@ -198,11 +198,11 @@
       "lang": null,
       "options": [
         {
-          "value": "pantaloni",
+          "value": "camicia",
           "correct": false
         },
         {
-          "value": "camicia",
+          "value": "cappello",
           "correct": false
         },
         {
@@ -217,16 +217,16 @@
       "lang": "it-it",
       "options": [
         {
-          "value": "куртка",
-          "correct": true
-        },
-        {
-          "value": "рукавички",
+          "value": "сорочка",
           "correct": false
         },
         {
           "value": "сукня",
           "correct": false
+        },
+        {
+          "value": "куртка",
+          "correct": true
         }
       ]
     },
@@ -236,16 +236,16 @@
       "lang": null,
       "options": [
         {
-          "value": "vestito",
-          "correct": false
-        },
-        {
-          "value": "pantaloni",
+          "value": "guanti",
           "correct": false
         },
         {
           "value": "calzini",
           "correct": true
+        },
+        {
+          "value": "cappello",
+          "correct": false
         }
       ]
     },
@@ -259,11 +259,11 @@
           "correct": true
         },
         {
-          "value": "сукня",
+          "value": "капелюх",
           "correct": false
         },
         {
-          "value": "рукавички",
+          "value": "шарф",
           "correct": false
         }
       ]
@@ -274,16 +274,16 @@
       "lang": null,
       "options": [
         {
-          "value": "scarpe",
+          "value": "guanti",
+          "correct": true
+        },
+        {
+          "value": "vestito",
           "correct": false
         },
         {
           "value": "gonna",
           "correct": false
-        },
-        {
-          "value": "guanti",
-          "correct": true
         }
       ]
     },
@@ -293,16 +293,16 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "взуття",
+          "correct": false
+        },
+        {
+          "value": "шарф",
+          "correct": false
+        },
+        {
           "value": "рукавички",
           "correct": true
-        },
-        {
-          "value": "куртка",
-          "correct": false
-        },
-        {
-          "value": "капелюх",
-          "correct": false
         }
       ]
     },
@@ -312,15 +312,15 @@
       "lang": null,
       "options": [
         {
-          "value": "camicia",
-          "correct": false
-        },
-        {
           "value": "sciarpa",
           "correct": true
         },
         {
           "value": "cappello",
+          "correct": false
+        },
+        {
+          "value": "gonna",
           "correct": false
         }
       ]
@@ -331,15 +331,15 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "штани",
+          "correct": false
+        },
+        {
           "value": "шарф",
           "correct": true
         },
         {
-          "value": "куртка",
-          "correct": false
-        },
-        {
-          "value": "рукавички",
+          "value": "сукня",
           "correct": false
         }
       ]
@@ -350,16 +350,16 @@
       "lang": null,
       "options": [
         {
-          "value": "calzini",
-          "correct": false
-        },
-        {
           "value": "giacca",
           "correct": false
         },
         {
           "value": "gonna",
           "correct": true
+        },
+        {
+          "value": "calzini",
+          "correct": false
         }
       ]
     },
@@ -369,16 +369,16 @@
       "lang": "it-it",
       "options": [
         {
+          "value": "спідниця",
+          "correct": true
+        },
+        {
           "value": "капелюх",
           "correct": false
         },
         {
-          "value": "взуття",
+          "value": "куртка",
           "correct": false
-        },
-        {
-          "value": "спідниця",
-          "correct": true
         }
       ]
     }

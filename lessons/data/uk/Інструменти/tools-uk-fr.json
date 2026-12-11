@@ -1,5 +1,5 @@
 {
-  "id": "lesson_4446986656633_efb511",
+  "id": "lesson_7686791266073_b6dca4",
   "title": "Outils 🇫🇷",
   "exercises": [
     {
@@ -8,15 +8,15 @@
       "lang": null,
       "options": [
         {
-          "value": "mètre ruban",
-          "correct": false
-        },
-        {
           "value": "marteau",
           "correct": true
         },
         {
-          "value": "pinces",
+          "value": "vis",
+          "correct": false
+        },
+        {
+          "value": "scie",
           "correct": false
         }
       ]
@@ -27,15 +27,15 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "дриль",
-          "correct": false
-        },
-        {
           "value": "молоток",
           "correct": true
         },
         {
-          "value": "рулетка",
+          "value": "пасатижі",
+          "correct": false
+        },
+        {
+          "value": "викрутка",
           "correct": false
         }
       ]
@@ -46,11 +46,11 @@
       "lang": null,
       "options": [
         {
-          "value": "pinces",
+          "value": "échelle",
           "correct": false
         },
         {
-          "value": "vis",
+          "value": "clou",
           "correct": false
         },
         {
@@ -73,7 +73,7 @@
           "correct": true
         },
         {
-          "value": "цвях",
+          "value": "гайковий ключ",
           "correct": false
         }
       ]
@@ -84,16 +84,16 @@
       "lang": null,
       "options": [
         {
+          "value": "mètre ruban",
+          "correct": false
+        },
+        {
+          "value": "clou",
+          "correct": false
+        },
+        {
           "value": "tournevis",
           "correct": true
-        },
-        {
-          "value": "vis",
-          "correct": false
-        },
-        {
-          "value": "clé",
-          "correct": false
         }
       ]
     },
@@ -103,16 +103,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "дриль",
-          "correct": false
-        },
-        {
-          "value": "цвях",
+          "value": "пасатижі",
           "correct": false
         },
         {
           "value": "викрутка",
           "correct": true
+        },
+        {
+          "value": "дриль",
+          "correct": false
         }
       ]
     },
@@ -122,15 +122,15 @@
       "lang": null,
       "options": [
         {
+          "value": "marteau",
+          "correct": false
+        },
+        {
           "value": "scie",
           "correct": true
         },
         {
-          "value": "clé",
-          "correct": false
-        },
-        {
-          "value": "vis",
+          "value": "perceuse",
           "correct": false
         }
       ]
@@ -141,16 +141,16 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "дриль",
+          "correct": false
+        },
+        {
+          "value": "пасатижі",
+          "correct": false
+        },
+        {
           "value": "пилка",
           "correct": true
-        },
-        {
-          "value": "молоток",
-          "correct": false
-        },
-        {
-          "value": "гвинт",
-          "correct": false
         }
       ]
     },
@@ -160,7 +160,7 @@
       "lang": null,
       "options": [
         {
-          "value": "mètre ruban",
+          "value": "clou",
           "correct": false
         },
         {
@@ -168,7 +168,7 @@
           "correct": true
         },
         {
-          "value": "pinces",
+          "value": "marteau",
           "correct": false
         }
       ]
@@ -179,7 +179,7 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "пасатижі",
+          "value": "гвинт",
           "correct": false
         },
         {
@@ -187,7 +187,7 @@
           "correct": true
         },
         {
-          "value": "цвях",
+          "value": "пасатижі",
           "correct": false
         }
       ]
@@ -198,16 +198,16 @@
       "lang": null,
       "options": [
         {
-          "value": "mètre ruban",
-          "correct": false
-        },
-        {
-          "value": "tournevis",
+          "value": "marteau",
           "correct": false
         },
         {
           "value": "pinces",
           "correct": true
+        },
+        {
+          "value": "clé",
+          "correct": false
         }
       ]
     },
@@ -221,11 +221,11 @@
           "correct": true
         },
         {
-          "value": "гвинт",
+          "value": "драбина",
           "correct": false
         },
         {
-          "value": "гайковий ключ",
+          "value": "викрутка",
           "correct": false
         }
       ]
@@ -255,16 +255,16 @@
       "lang": "fr-fr",
       "options": [
         {
+          "value": "цвях",
+          "correct": false
+        },
+        {
+          "value": "пилка",
+          "correct": false
+        },
+        {
           "value": "гвинт",
           "correct": true
-        },
-        {
-          "value": "молоток",
-          "correct": false
-        },
-        {
-          "value": "драбина",
-          "correct": false
         }
       ]
     },
@@ -274,15 +274,15 @@
       "lang": null,
       "options": [
         {
-          "value": "scie",
-          "correct": false
-        },
-        {
           "value": "clou",
           "correct": true
         },
         {
-          "value": "perceuse",
+          "value": "échelle",
+          "correct": false
+        },
+        {
+          "value": "clé",
           "correct": false
         }
       ]
@@ -293,7 +293,7 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "драбина",
+          "value": "гайковий ключ",
           "correct": false
         },
         {
@@ -301,7 +301,7 @@
           "correct": true
         },
         {
-          "value": "дриль",
+          "value": "викрутка",
           "correct": false
         }
       ]
@@ -312,16 +312,16 @@
       "lang": null,
       "options": [
         {
-          "value": "vis",
+          "value": "mètre ruban",
+          "correct": true
+        },
+        {
+          "value": "échelle",
           "correct": false
         },
         {
           "value": "tournevis",
           "correct": false
-        },
-        {
-          "value": "mètre ruban",
-          "correct": true
         }
       ]
     },
@@ -335,11 +335,11 @@
           "correct": true
         },
         {
-          "value": "гвинт",
+          "value": "гайковий ключ",
           "correct": false
         },
         {
-          "value": "пилка",
+          "value": "молоток",
           "correct": false
         }
       ]
@@ -350,7 +350,7 @@
       "lang": null,
       "options": [
         {
-          "value": "tournevis",
+          "value": "perceuse",
           "correct": false
         },
         {
@@ -369,16 +369,16 @@
       "lang": "fr-fr",
       "options": [
         {
-          "value": "драбина",
-          "correct": true
-        },
-        {
-          "value": "молоток",
+          "value": "пасатижі",
           "correct": false
         },
         {
           "value": "гайковий ключ",
           "correct": false
+        },
+        {
+          "value": "драбина",
+          "correct": true
         }
       ]
     }
