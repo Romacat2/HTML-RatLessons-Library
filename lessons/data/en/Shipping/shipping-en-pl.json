@@ -1,0 +1,387 @@
+{
+  "id": "lesson_9531931204711_f32190",
+  "title": "Żegluga 🇵🇱",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Containership.JPG/960px-Containership.JPG",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "kontenerowiec",
+          "correct": true
+        },
+        {
+          "value": "kontener",
+          "correct": false
+        },
+        {
+          "value": "tankowiec",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "kontenerowiec",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "port",
+          "correct": false
+        },
+        {
+          "value": "lifeboat",
+          "correct": false
+        },
+        {
+          "value": "container ship",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/7/75/Supertanker_AbQaiq.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "tankowiec",
+          "correct": true
+        },
+        {
+          "value": "szalupa ratunkowa",
+          "correct": false
+        },
+        {
+          "value": "port",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "tankowiec",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "port",
+          "correct": false
+        },
+        {
+          "value": "cove",
+          "correct": false
+        },
+        {
+          "value": "tanker",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Oasis_of_the_Seas.jpg/960px-Oasis_of_the_Seas.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "kontenerowiec",
+          "correct": false
+        },
+        {
+          "value": "statek wycieczkowy",
+          "correct": true
+        },
+        {
+          "value": "śruba okrętowa",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "statek wycieczkowy",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "propeller",
+          "correct": false
+        },
+        {
+          "value": "lifeboat",
+          "correct": false
+        },
+        {
+          "value": "cruise liner",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/WOONA.JPG/960px-WOONA.JPG",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "szalupa ratunkowa",
+          "correct": false
+        },
+        {
+          "value": "port",
+          "correct": false
+        },
+        {
+          "value": "holownik",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "holownik",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "port",
+          "correct": false
+        },
+        {
+          "value": "tugboat",
+          "correct": true
+        },
+        {
+          "value": "propeller",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Kotwica_SS_Pozna%C5%84.JPG/960px-Kotwica_SS_Pozna%C5%84.JPG",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "statek wycieczkowy",
+          "correct": false
+        },
+        {
+          "value": "kotwica",
+          "correct": true
+        },
+        {
+          "value": "śruba okrętowa",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "kotwica",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "lifeboat",
+          "correct": false
+        },
+        {
+          "value": "port",
+          "correct": false
+        },
+        {
+          "value": "anchor",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/9/91/Lifeboat-drill.JPG",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "tankowiec",
+          "correct": false
+        },
+        {
+          "value": "szalupa ratunkowa",
+          "correct": true
+        },
+        {
+          "value": "śruba okrętowa",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "szalupa ratunkowa",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "cruise liner",
+          "correct": false
+        },
+        {
+          "value": "container ship",
+          "correct": false
+        },
+        {
+          "value": "lifeboat",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Verstellpropeller_eines_Hurtigrutenschiffes.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "szalupa ratunkowa",
+          "correct": false
+        },
+        {
+          "value": "śruba okrętowa",
+          "correct": true
+        },
+        {
+          "value": "kontenerowiec",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "śruba okrętowa",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "container",
+          "correct": false
+        },
+        {
+          "value": "anchor",
+          "correct": false
+        },
+        {
+          "value": "propeller",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/McWay_cove_1.jpg/1280px-McWay_cove_1.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "kontenerowiec",
+          "correct": false
+        },
+        {
+          "value": "zatoczka",
+          "correct": true
+        },
+        {
+          "value": "port",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "zatoczka",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "container ship",
+          "correct": false
+        },
+        {
+          "value": "tugboat",
+          "correct": false
+        },
+        {
+          "value": "cove",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/HP_L4329.JPG/1280px-HP_L4329.JPG",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "kontenerowiec",
+          "correct": false
+        },
+        {
+          "value": "port",
+          "correct": true
+        },
+        {
+          "value": "statek wycieczkowy",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "port",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "port",
+          "correct": true
+        },
+        {
+          "value": "cove",
+          "correct": false
+        },
+        {
+          "value": "container ship",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Container_%E3%80%90_22G1_%E3%80%91_WTPU_010097%281%29---No%2C1_%E3%80%90_Pictures_taken_in_Japan_%E3%80%91.jpg/1280px-Container_%E3%80%90_22G1_%E3%80%91_WTPU_010097%281%29---No%2C1_%E3%80%90_Pictures_taken_in_Japan_%E3%80%91.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "zatoczka",
+          "correct": false
+        },
+        {
+          "value": "kontener",
+          "correct": true
+        },
+        {
+          "value": "tankowiec",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "kontener",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "lifeboat",
+          "correct": false
+        },
+        {
+          "value": "container",
+          "correct": true
+        },
+        {
+          "value": "tugboat",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "lessons"
+}

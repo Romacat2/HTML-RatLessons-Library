@@ -1,0 +1,185 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "lessons/data/de/Landmaschinen",
+    "en": "lessons/data/en/Agricultural machinery",
+    "es": "lessons/data/es/Maquinaria agrícola",
+    "fr": "lessons/data/fr/Machines agricoles",
+    "it": "lessons/data/it/Macchine agricole",
+    "pl": "lessons/data/pl/Maszyny rolnicze",
+    "pt": "lessons/data/pt/Máquinas agrícolas",
+    "uk": "lessons/data/uk/Сільськогосподарська техніка"
+  },
+  "titles": {
+    "de": "Landmaschinen",
+    "en": "Agricultural machinery",
+    "es": "Maquinaria agrícola",
+    "fr": "Machines agricoles",
+    "it": "Macchine agricole",
+    "pl": "Maszyny rolnicze",
+    "pt": "Máquinas agrícolas",
+    "uk": "Сільськогосподарська техніка"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Zetor_Crystal.jpg/1280px-Zetor_Crystal.jpg",
+      "photo_description": "Zetor Crystal",
+      "author": "Fruitman cz",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Traktor",
+        "en": "tractor",
+        "es": "tractor",
+        "fr": "tracteur",
+        "it": "trattore",
+        "pl": "ciągnik rolniczy",
+        "pt": "trator",
+        "uk": "трактор"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Claas_Lexion_770.jpg/1280px-Claas_Lexion_770.jpg",
+      "photo_description": "Claas Lexion 770",
+      "author": "FrankBothe",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Mähdrescher",
+        "en": "combine harvester",
+        "es": "cosechadora",
+        "fr": "moissonneuse-batteuse",
+        "it": "mietitrebbia",
+        "pl": "kombajn zbożowy",
+        "pt": "colheitadeira",
+        "uk": "комбайн"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/New_Holland_Ford_8670_with_plough.jpg/1920px-New_Holland_Ford_8670_with_plough.jpg",
+      "photo_description": "New Holland Ford 8670 with plough",
+      "author": "Armin Vogel",
+      "license": "CC BY 2.0",
+      "translations": {
+        "de": "Pflug",
+        "en": "plough",
+        "es": "arado",
+        "fr": "charrue",
+        "it": "aratro",
+        "pl": "pług",
+        "pt": "arado",
+        "uk": "плуг"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Sowing_machine_Nordsten.jpg",
+      "photo_description": "Sowing machine Nordsten",
+      "author": "Mahlum",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Sämaschine",
+        "en": "seed drill",
+        "es": "sembradora",
+        "fr": "semoir",
+        "it": "seminatrice",
+        "pl": "siewnik",
+        "pt": "semeadora",
+        "uk": "сівалка"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Scheibenegge.jpg/1280px-Scheibenegge.jpg",
+      "photo_description": "Scheibenegge",
+      "author": "MarkusHagenlocher",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Scheibenegge",
+        "en": "disc harrow",
+        "es": "grada de discos",
+        "fr": "herse à disques",
+        "it": "erpice a dischi",
+        "pl": "brona talerzowa",
+        "pt": "grade de discos",
+        "uk": "борона"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Fendt_714_Vario_with_a_Claas-baler.jpg/1280px-Fendt_714_Vario_with_a_Claas-baler.jpg",
+      "photo_description": "Fendt 714 Vario with a Claas baler",
+      "author": "High Contrast",
+      "license": "CC BY 3.0 de",
+      "translations": {
+        "de": "Ballenpresse",
+        "en": "baler",
+        "es": "empacadora",
+        "fr": "presse à balles",
+        "it": "imballatrice",
+        "pl": "prasa belującа",
+        "pt": "enfardadeira",
+        "uk": "прес-підбирач"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Irrigational_sprinkler.jpg/1280px-Irrigational_sprinkler.jpg",
+      "photo_description": "Irrigational sprinkler",
+      "author": "Muhammad Mahdi Karim",
+      "license": "GFDL 1.2",
+      "translations": {
+        "de": "Beregnungsanlage",
+        "en": "sprinkler irrigator",
+        "es": "aspersor de riego",
+        "fr": "asperseur d'irrigation",
+        "it": "irrigatore",
+        "pl": "deszczownia",
+        "pt": "irrigador aspersor",
+        "uk": "обприскувач"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Feldhaecksler-Mais.jpg/960px-Feldhaecksler-Mais.jpg",
+      "photo_description": "Feldhäcksler Mais",
+      "author": "Roman Gridin",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Feldhäcksler",
+        "en": "forage harvester",
+        "es": "cosechadora de forraje",
+        "fr": "ensileuse",
+        "it": "falciatrinciacaricatrice",
+        "pl": "sieczkarnia polowa",
+        "pt": "ensiladeira",
+        "uk": "силосозбиральний комбайн"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Grimme_SE_260_trailed_2-row_potato_harvester_%2819773079959%29.jpg/1920px-Grimme_SE_260_trailed_2-row_potato_harvester_%2819773079959%29.jpg",
+      "photo_description": "Grimme SE 260 trailed 2-row potato harvester",
+      "author": "Grimme Group",
+      "license": "CC BY 2.0",
+      "translations": {
+        "de": "Kartoffelroder",
+        "en": "potato harvester",
+        "es": "cosechadora de patatas",
+        "fr": "arracheuse de pommes de terre",
+        "it": "raccoglipatate",
+        "pl": "kopaczka do ziemniaków",
+        "pt": "colheitadeira de batata",
+        "uk": "картоплекопач"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/GrainElevatorValierMT.jpg/1920px-GrainElevatorValierMT.jpg",
+      "photo_description": "Grain Elevator, Valier, MT",
+      "author": "Travellers & Tinkers",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Getreidesilo",
+        "en": "grain elevator",
+        "es": "elevador de granos",
+        "fr": "silo à grains",
+        "it": "elevatore di grano",
+        "pl": "elewator zbożowy",
+        "pt": "elevador de grãos",
+        "uk": "елеватор"
+      }
+    }
+  ]
+}

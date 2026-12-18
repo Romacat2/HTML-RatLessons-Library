@@ -1,0 +1,185 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "lessons/data/de/Luftfahrt",
+    "en": "lessons/data/en/Aviation",
+    "es": "lessons/data/es/Aviación",
+    "fr": "lessons/data/fr/Aviation",
+    "it": "lessons/data/it/Aviazione",
+    "pl": "lessons/data/pl/Lotnictwo",
+    "pt": "lessons/data/pt/Aviação",
+    "uk": "lessons/data/uk/Авіація"
+  },
+  "titles": {
+    "de": "Luftfahrt",
+    "en": "Aviation",
+    "es": "Aviación",
+    "fr": "Aviation",
+    "it": "Aviazione",
+    "pl": "Lotnictwo",
+    "pt": "Aviação",
+    "uk": "Авіація"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Airbus_A320-200_Airbus_Industries_%28AIB%29_%22House_colors%22_F-WWBA_-_MSN_001_%2810276181983%29.jpg/1280px-Airbus_A320-200_Airbus_Industries_%28AIB%29_%22House_colors%22_F-WWBA_-_MSN_001_%2810276181983%29.jpg",
+      "photo_description": "Airbus A320-200, House colors",
+      "author": "Laurent ERRERA",
+      "license": "CC BY-SA 2.0",
+      "translations": {
+        "de": "Passagierflugzeug",
+        "en": "passenger aircraft",
+        "es": "avión de pasajeros",
+        "fr": "avion de ligne",
+        "it": "aereo passeggeri",
+        "pl": "samolot pasażerski",
+        "pt": "avião de passageiros",
+        "uk": "пасажирський літак"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/An-225_Mriya.jpg/1280px-An-225_Mriya.jpg",
+      "photo_description": "An-225 Mriya",
+      "author": "Dmitry A. Mottl",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Frachtflugzeug",
+        "en": "cargo aircraft",
+        "es": "avión de carga",
+        "fr": "avion-cargo",
+        "it": "aereo cargo",
+        "pl": "samolot towarowy",
+        "pt": "avião de carga",
+        "uk": "вантажний літак"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/LAPD_Bell_206_Jetranger.jpg/1280px-LAPD_Bell_206_Jetranger.jpg",
+      "photo_description": "LAPD Bell 206 Jetranger",
+      "author": "Mfield",
+      "license": "CC BY 2.5",
+      "translations": {
+        "de": "Hubschrauber",
+        "en": "helicopter",
+        "es": "helicóptero",
+        "fr": "hélicoptère",
+        "it": "elicottero",
+        "pl": "helikopter",
+        "pt": "helicóptero",
+        "uk": "вертоліт"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Air_Traffic_Control_Tower_-_geograph.org.uk_-_689086.jpg",
+      "photo_description": "Air Traffic Control Tower",
+      "author": "Martyn Davies",
+      "license": "CC BY-SA 2.0",
+      "translations": {
+        "de": "Kontrollturm",
+        "en": "air traffic control tower",
+        "es": "torre de control",
+        "fr": "tour de contrôle",
+        "it": "torre di controllo",
+        "pl": "wieża kontroli lotów",
+        "pt": "torre de controle",
+        "uk": "диспетчерська вежа"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D0%BE%D0%B2_%D0%90%D0%BD-225_19530503763%2C_%D0%9A%D0%B8%D0%B5%D0%B2_-_%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D0%BE%D0%B2_%28%D0%93%D0%BE%D1%81%D1%82%D0%BE%D0%BC%D0%B5%D0%BB%D1%8C%29_RP3391.jpg",
+      "photo_description": "Антонов Ан-225, Київ - Антонов (Гостомель)",
+      "author": "Pavel Adzhigildaev",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Fahrwerk",
+        "en": "landing gear",
+        "es": "tren de aterrizaje",
+        "fr": "train d'atterrissage",
+        "it": "carrello di atterraggio",
+        "pl": "podwozie",
+        "pt": "trem de pouso",
+        "uk": "шасі"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Avionprat-reactor.jpg",
+      "photo_description": "Avionprat-reactor",
+      "author": "Delatorre",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Flugzeugturbine",
+        "en": "jet engine",
+        "es": "turborreactor",
+        "fr": "réacteur",
+        "it": "turbina aeronautica",
+        "pl": "silnik odrzutowy",
+        "pt": "turbina a jato",
+        "uk": "турбіна"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Airport_Passenger_Boarding_Bridge.jpg",
+      "photo_description": "Airport Passenger Boarding Bridge",
+      "author": "Aerofans",
+      "license": "GFDL 1.2",
+      "translations": {
+        "de": "Fluggastbrücke",
+        "en": "boarding bridge",
+        "es": "pasarela de embarque",
+        "fr": "passerelle d'embarquement",
+        "it": "passerella d'imbarco",
+        "pl": "rękaw pasażerski",
+        "pt": "ponte de embarque",
+        "uk": "трап"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Airbus_Hangar.JPG/1920px-Airbus_Hangar.JPG",
+      "photo_description": "Airbus Hangar",
+      "author": "C Mercieca",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Flugzeughangar",
+        "en": "hangar",
+        "es": "hangar",
+        "fr": "hangar",
+        "it": "hangar",
+        "pl": "hangar",
+        "pt": "hangar",
+        "uk": "ангар"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/McDonnell_Douglas_MD-11_KLM_-_Royal_Dutch_Airlines%2C_AMS_Amsterdam_%28Schiphol%29%2C_Netherlands_PP1151411211.jpg/500px-McDonnell_Douglas_MD-11_KLM_-_Royal_Dutch_Airlines%2C_AMS_Amsterdam_%28Schiphol%29%2C_Netherlands_PP1151411211.jpg",
+      "photo_description": "McDonnell Douglas MD-11, KLM, AMS Amsterdam (Schiphol)",
+      "author": "Unknown",
+      "license": "GFDL 1.2",
+      "translations": {
+        "de": "Start- und Landebahn",
+        "en": "runway",
+        "es": "pista de aterrizaje",
+        "fr": "piste d'atterrissage",
+        "it": "pista di decollo",
+        "pl": "pas startowy",
+        "pt": "pista de decolagem",
+        "uk": "злітно-посадкова смуга"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Dg800.jpg",
+      "photo_description": "DG-800",
+      "author": "DG Flugzeugbau",
+      "license": "Attribution",
+      "translations": {
+        "de": "Segelflugzeug",
+        "en": "glider",
+        "es": "planeador",
+        "fr": "planeur",
+        "it": "aliante",
+        "pl": "szybowiec",
+        "pt": "planador",
+        "uk": "планер"
+      }
+    }
+  ]
+}

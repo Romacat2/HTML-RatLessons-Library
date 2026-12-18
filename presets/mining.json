@@ -1,0 +1,185 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "lessons/data/de/Bergbau",
+    "en": "lessons/data/en/Mining",
+    "es": "lessons/data/es/Minería",
+    "fr": "lessons/data/fr/Exploitation minière",
+    "it": "lessons/data/it/Attività mineraria",
+    "pl": "lessons/data/pl/Górnictwo",
+    "pt": "lessons/data/pt/Mineração",
+    "uk": "lessons/data/uk/Гірнича справа"
+  },
+  "titles": {
+    "de": "Bergbau",
+    "en": "Mining",
+    "es": "Minería",
+    "fr": "Exploitation minière",
+    "it": "Attività mineraria",
+    "pl": "Górnictwo",
+    "pt": "Mineração",
+    "uk": "Гірнича справа"
+  },
+  "words": [
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Kalgoorlie_open_cast_mine.jpg",
+      "photo_description": "Kalgoorlie open cast mine",
+      "author": "Stephen Codrington",
+      "license": "CC BY 2.5",
+      "translations": {
+        "de": "Tagebau",
+        "en": "open-pit mine",
+        "es": "mina a cielo abierto",
+        "fr": "mine à ciel ouvert",
+        "it": "miniera a cielo aperto",
+        "pl": "kopalnia odkrywkowa",
+        "pt": "mina a céu aberto",
+        "uk": "кар'єр"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Bagger_im_Hochschnitt_im_Tagebau.jpg/1280px-Bagger_im_Hochschnitt_im_Tagebau.jpg",
+      "photo_description": "Bagger im Hochschnitt im Tagebau",
+      "author": "Smokeyharry",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Tagebaubagger",
+        "en": "mining excavator",
+        "es": "excavadora minera",
+        "fr": "excavatrice minière",
+        "it": "escavatore minerario",
+        "pl": "koparka wielonaczyniowa",
+        "pt": "escavadeira de mineração",
+        "uk": "кар'єрний екскаватор"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Mina_de_Chuquicamata%2C_Calama%2C_Chile%2C_2016-02-01%2C_DD_115.JPG/1280px-Mina_de_Chuquicamata%2C_Calama%2C_Chile%2C_2016-02-01%2C_DD_115.JPG",
+      "photo_description": "Mina de Chuquicamata, Calama, Chile",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Muldenkipper (Bergbau)",
+        "en": "mining dump truck",
+        "es": "camión minero",
+        "fr": "camion minier",
+        "it": "autocarro minerario",
+        "pl": "wywrotka górnicza",
+        "pt": "caminhão de mineração",
+        "uk": "кар'єрний самоскид"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Georgia_Tschiatura_Mangan_03.jpg",
+      "photo_description": "Georgia Tschiatura Mangan",
+      "author": "Sven Teschke, Büdingen",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Bergwerk",
+        "en": "mine",
+        "es": "mina",
+        "fr": "mine",
+        "it": "miniera",
+        "pl": "kopalnia",
+        "pt": "mina",
+        "uk": "шахта"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/BAUER_BG_36_-_Drilling_Rig_new_price_2007_995000euros_pic3.JPG/960px-BAUER_BG_36_-_Drilling_Rig_new_price_2007_995000euros_pic3.JPG",
+      "photo_description": "BAUER BG 36 - Drilling Rig",
+      "author": "AlfvanBeem",
+      "license": "CC0",
+      "translations": {
+        "de": "Bohranlage",
+        "en": "drilling rig",
+        "es": "equipo de perforación",
+        "fr": "foreuse",
+        "it": "impianto di perforazione",
+        "pl": "wiertnica",
+        "pt": "sonda de perfuração",
+        "uk": "бурова установка"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Psilomelane-167850.jpg",
+      "photo_description": "Psilomelane",
+      "author": "Rob Lavinsky",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Erz",
+        "en": "ore",
+        "es": "mineral (mena)",
+        "fr": "minerai",
+        "it": "minerale grezzo",
+        "pl": "ruda",
+        "pt": "minério",
+        "uk": "руда"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Kalklinbanan-Granhammar.jpg/960px-Kalklinbanan-Granhammar.jpg",
+      "photo_description": "Kalklinbanan-Granhammar",
+      "author": "Arvid3D",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Seilbahn (Bergbau)",
+        "en": "aerial tramway",
+        "es": "teleférico de mina",
+        "fr": "téléphérique minier",
+        "it": "teleferica mineraria",
+        "pl": "kolej linowa (górnicza)",
+        "pt": "teleférico de mineração",
+        "uk": "канатна дорога"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/%281%29_vagoneta.jpg/1280px-%281%29_vagoneta.jpg",
+      "photo_description": "Vagoneta",
+      "author": "Mining Museum for the Basque Country in Gallarta",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Grubenwagen",
+        "en": "mine cart",
+        "es": "vagoneta minera",
+        "fr": "wagonnet de mine",
+        "it": "vagonetto minerario",
+        "pl": "wagonik kopalniany",
+        "pt": "vagoneta de mina",
+        "uk": "вагонетка"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Pickaxe.jpg/960px-Pickaxe.jpg",
+      "photo_description": "Pickaxe",
+      "author": "Hyena",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Spitzhacke",
+        "en": "pickaxe",
+        "es": "pico (herramienta)",
+        "fr": "pioche",
+        "it": "piccone",
+        "pl": "kilof",
+        "pt": "picareta",
+        "uk": "кайло"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%D0%A3%D0%B4%D0%B8%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE_%D1%81%D0%B2%D0%B5%D1%82%D0%BB%D1%8B%D0%B9_%D1%82%D0%B5%D1%80%D1%80%D0%B8%D0%BA%D0%BE%D0%BD_-_panoramio.jpg/1280px-%D0%A3%D0%B4%D0%B8%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE_%D1%81%D0%B2%D0%B5%D1%82%D0%BB%D1%8B%D0%B9_%D1%82%D0%B5%D1%80%D1%80%D0%B8%D0%BA%D0%BE%D0%BD_-_panoramio.jpg",
+      "photo_description": "Удивительно светлый террикон",
+      "author": "Валерий Дед",
+      "license": "CC BY 3.0",
+      "translations": {
+        "de": "Bergehalde",
+        "en": "mine tip (slag heap)",
+        "es": "escombrera",
+        "fr": "terril",
+        "it": "discarica mineraria",
+        "pl": "hałda",
+        "pt": "escombreira",
+        "uk": "терикон"
+      }
+    }
+  ]
+}

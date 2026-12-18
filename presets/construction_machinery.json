@@ -1,0 +1,185 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "lessons/data/de/Baumaschinen",
+    "en": "lessons/data/en/Construction machinery",
+    "es": "lessons/data/es/Maquinaria de construcción",
+    "fr": "lessons/data/fr/Engins de chantier",
+    "it": "lessons/data/it/Macchine da cantiere",
+    "pl": "lessons/data/pl/Maszyny budowlane",
+    "pt": "lessons/data/pt/Máquinas de construção",
+    "uk": "lessons/data/uk/Будівельна техніка"
+  },
+  "titles": {
+    "de": "Baumaschinen",
+    "en": "Construction machinery",
+    "es": "Maquinaria de construcción",
+    "fr": "Engins de chantier",
+    "it": "Macchine da cantiere",
+    "pl": "Maszyny budowlane",
+    "pt": "Máquinas de construção",
+    "uk": "Будівельна техніка"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Excavator_Postiguet_Beach_2.jpg/1280px-Excavator_Postiguet_Beach_2.jpg",
+      "photo_description": "Excavator Postiguet Beach",
+      "author": "kallerna",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Bagger",
+        "en": "excavator",
+        "es": "excavadora",
+        "fr": "excavatrice",
+        "it": "escavatore",
+        "pl": "koparka",
+        "pt": "escavadeira",
+        "uk": "екскаватор"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Tower_Crane.JPG/960px-Tower_Crane.JPG",
+      "photo_description": "Tower Crane",
+      "author": "Kristoferb",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Turmdrehkran",
+        "en": "tower crane",
+        "es": "grúa torre",
+        "fr": "grue à tour",
+        "it": "gru a torre",
+        "pl": "żuraw wieżowy",
+        "pt": "grua torre",
+        "uk": "баштовий кран"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Terex-Demag_Telescopic_all_terrain_crane_AC_700.JPG/960px-Terex-Demag_Telescopic_all_terrain_crane_AC_700.JPG",
+      "photo_description": "Terex-Demag Telescopic all terrain crane AC 700",
+      "author": "AlfvanBeem",
+      "license": "CC0",
+      "translations": {
+        "de": "Autokran",
+        "en": "mobile crane",
+        "es": "grúa móvil",
+        "fr": "grue mobile",
+        "it": "autogru",
+        "pl": "żuraw samochodowy",
+        "pt": "grua móvel",
+        "uk": "автокран"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Sennebogen-6130.jpg/500px-Sennebogen-6130.jpg",
+      "photo_description": "Sennebogen 6130",
+      "author": "Störfix",
+      "license": "CC BY-SA 3.0 de",
+      "translations": {
+        "de": "Raupenkran",
+        "en": "crawler crane",
+        "es": "grúa de orugas",
+        "fr": "grue sur chenilles",
+        "it": "gru cingolata",
+        "pl": "żuraw gąsienicowy",
+        "pt": "grua de esteiras",
+        "uk": "гусеничний кран"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/2017-03-29_Truck_Spotting_%40_The_Bp_Garage_on_the_A17_A59_Direction_Moerdijk-Holland_-_A._Jansen.jpg/1280px-2017-03-29_Truck_Spotting_%40_The_Bp_Garage_on_the_A17_A59_Direction_Moerdijk-Holland_-_A._Jansen.jpg",
+      "photo_description": "Truck Spotting at the Bp Garage on the A17/A59, Moerdijk",
+      "author": "Rab, Driver of P300NJB",
+      "license": "CC BY 2.0",
+      "translations": {
+        "de": "Betonmischer",
+        "en": "concrete mixer",
+        "es": "hormigonera",
+        "fr": "bétonnière",
+        "it": "betoniera",
+        "pl": "betoniarka",
+        "pt": "betoneira",
+        "uk": "бетономішалка"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Liebherr_722_Planierraupe_1.JPG/960px-Liebherr_722_Planierraupe_1.JPG",
+      "photo_description": "Liebherr 722 Planierraupe",
+      "author": "Btr",
+      "license": "CC BY-SA 2.5",
+      "translations": {
+        "de": "Planierraupe",
+        "en": "bulldozer",
+        "es": "bulldozer",
+        "fr": "bulldozer",
+        "it": "bulldozer",
+        "pl": "spycharka",
+        "pt": "trator de esteiras",
+        "uk": "бульдозер"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Actros_4141_Mercedes_4_axle._Spielvogel.jpg/1280px-Actros_4141_Mercedes_4_axle._Spielvogel.jpg",
+      "photo_description": "Actros 4141 Mercedes 4-axle",
+      "author": "Spielvogel",
+      "license": "CC0",
+      "translations": {
+        "de": "Muldenkipper",
+        "en": "dump truck",
+        "es": "volquete",
+        "fr": "camion-benne",
+        "it": "autocarro ribaltabile",
+        "pl": "wywrotka",
+        "pt": "caminhão basculante",
+        "uk": "самоскид"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ch%C3%A2tignac_16_Travaux_LGV_Compacteur_2013.jpg/1280px-Ch%C3%A2tignac_16_Travaux_LGV_Compacteur_2013.jpg",
+      "photo_description": "Châtignac 16 Travaux LGV Compacteur",
+      "author": "JLPC",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Straßenwalze",
+        "en": "road roller",
+        "es": "rodillo compactador",
+        "fr": "rouleau compresseur",
+        "it": "rullo compressore",
+        "pl": "walec drogowy",
+        "pt": "rolo compactador",
+        "uk": "каток"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Heftruck.JPG/500px-Heftruck.JPG",
+      "photo_description": "Heftruck",
+      "author": "Vitaly Volkov",
+      "license": "CC BY 2.5",
+      "translations": {
+        "de": "Gabelstapler",
+        "en": "forklift loader",
+        "es": "cargadora",
+        "fr": "chargeuse",
+        "it": "caricatore",
+        "pl": "ładowarka",
+        "pt": "carregadeira",
+        "uk": "навантажувач"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/BG160TA-3_Wohngebiet2.jpg/960px-BG160TA-3_Wohngebiet2.jpg",
+      "photo_description": "BG160TA-3 Wohngebiet",
+      "author": "N2ff5ts",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Grader",
+        "en": "grader",
+        "es": "motoniveladora",
+        "fr": "niveleuse",
+        "it": "livellatrice",
+        "pl": "równiarka",
+        "pt": "motoniveladora",
+        "uk": "грейдер"
+      }
+    }
+  ]
+}
