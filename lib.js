@@ -4,6 +4,36 @@
 // репозиторієм і не повинна залежати від коду іншого репо.
 
 const LibraryShared = (() => {
+  // ---- Dev-режим для скріншотів ------------------------------------
+  // Вмикається командою в консолі браузера: LibraryShared.enableDevPreview()
+  // Діє лише до перезавантаження сторінки (живе в пам'яті, не в
+  // localStorage) — саме так, як і задумано для одноразової зйомки
+  // скріншотів. Коли увімкнено, папки в сітці не показуються як
+  // іконки 📁: замість кожної папки рендериться картка ОДНОГО
+  // випадкового уроку з неї (шукаємо рекурсивно вглиб, якщо в
+  // папці самі лише підпапки), а клік по картці одразу відкриває
+  // цей урок, а не заходить всередину папки.
+  let devPreviewEnabled = false;
+
+  function enableDevPreview() {
+    devPreviewEnabled = true;
+    console.log(
+      "[LibraryShared] Dev-режим прев'ю увімкнено до перезавантаження сторінки. " +
+        "Папки тепер показують випадковий урок замість себе.",
+    );
+    document.dispatchEvent(new Event("library:devpreview-changed"));
+  }
+
+  function disableDevPreview() {
+    devPreviewEnabled = false;
+    console.log("[LibraryShared] Dev-режим прев'ю вимкнено.");
+    document.dispatchEvent(new Event("library:devpreview-changed"));
+  }
+
+  function isDevPreviewEnabled() {
+    return devPreviewEnabled;
+  }
+
   // Повний менеджер навігації по папках бібліотеки.
   // rootBaseDir — спільний корінь без мови ("data").
   // Інші опції ті самі, що й у renderLibraryGrid (gridEl, emptyEl,
@@ -15,6 +45,7 @@ const LibraryShared = (() => {
     emptyEl,
     renderPreview,
     onError,
+    onOpenLesson,
   }) {
     function getPathFromUrl() {
       const params = new URLSearchParams(location.search);
@@ -40,17 +71,23 @@ const LibraryShared = (() => {
         emptyEl,
         renderPreview,
         onError,
+        devPreview: devPreviewEnabled,
         onOpenFolder: (folderName) => {
           const next = [...segments, folderName];
           const url = `${location.pathname}?path=${encodeURIComponent(next.join("/"))}`;
           history.pushState({ path: next }, "", url);
           renderCurrent();
         },
+        onOpenLesson,
       });
       document.dispatchEvent(new Event("library:pathchange"));
     }
 
     window.addEventListener("popstate", renderCurrent);
+    // Якщо dev-режим вмикають/вимикають консоллю вже після першого
+    // рендеру — перемальовуємо поточну сторінку, щоб ефект був видно
+    // одразу, без ручного F5 (хоча сам дебаг-флаг і так не переживе F5).
+    document.addEventListener("library:devpreview-changed", renderCurrent);
 
     return { renderCurrent, getPathFromUrl };
   }
@@ -215,6 +252,41 @@ const LibraryShared = (() => {
     return { lessons: lessons.filter(Boolean), folders };
   }
 
+  // Для dev-прев'ю: заходить у папку folderName (відносно dirPath) і
+  // намагається знайти там один випадковий урок. Якщо в папці є
+  // уроки — обирає випадковий з них. Якщо уроків немає, а є лише
+  // підпапки — занурюється в випадкову підпапку (рекурсивно, з
+  // обмеженням глибини, щоб не зациклитись на порожній гілці).
+  // Повертає { lesson, path } або null, якщо нічого знайти не вдалось
+  // (наприклад, папка порожня на всіх рівнях).
+  async function pickRandomLessonFromFolder(dirPath, folderName, depth = 0) {
+    if (depth > 6) return null; // запобіжник від аномально глибокої/кільцевої структури
+    const childPath = `${dirPath}/${encodeURIComponent(folderName)}`;
+    let entries;
+    try {
+      entries = await loadLessons(childPath);
+    } catch {
+      return null;
+    }
+    if (entries.lessons.length > 0) {
+      const lesson =
+        entries.lessons[Math.floor(Math.random() * entries.lessons.length)];
+      return { lesson, path: childPath };
+    }
+    if (entries.folders.length > 0) {
+      const shuffled = [...entries.folders].sort(() => Math.random() - 0.5);
+      for (const nextFolder of shuffled) {
+        const found = await pickRandomLessonFromFolder(
+          childPath,
+          nextFolder,
+          depth + 1,
+        );
+        if (found) return found;
+      }
+    }
+    return null;
+  }
+
   // Перемальовує сітку карток уроків у gridEl для поточної мови.
   // Викликається і при першому завантаженні сторінки, і повторно —
   // щоразу, коли I18N.onChange() повідомляє про зміну мови.
@@ -222,6 +294,18 @@ const LibraryShared = (() => {
   // baseDir — спільний корінь даних ("data"), саме той, що й
   // передається в loadLessons(). renderPreview(lesson) повертає
   // innerHTML прев'ю-блоку картки (своя для lessons/ і spelling/).
+  //
+  // devPreview: якщо true (вмикається LibraryShared.enableDevPreview()
+  // в консолі, діє до перезавантаження сторінки) — кожна папка
+  // замінюється карткою одного випадкового уроку з неї, і клік по
+  // такій картці одразу відкриває урок (через onOpenLesson), а не
+  // заходить у папку. Призначено для зйомки скріншотів бібліотеки,
+  // коли треба відразу бачити живий контент, а не список іконок 📁.
+  //
+  // onOpenLesson(lesson): викликається при кліку на картку
+  // dev-прев'ю замість звичної навігації в папку. Якщо не передано —
+  // dev-картка просто веде себе як звичайна картка уроку (показує
+  // кнопки "поділитись"/"завантажити", нікуди не "заходить").
   //
   // Повертає проміс, який виконується після завершення перемальовки
   // (зручно, якщо виклику потрібно знати, що рендер закінчився).
@@ -232,6 +316,8 @@ const LibraryShared = (() => {
     renderPreview,
     onError,
     onOpenFolder,
+    devPreview = false,
+    onOpenLesson,
   }) {
     gridEl.innerHTML = "";
     emptyEl.style.display = "none";
@@ -242,9 +328,39 @@ const LibraryShared = (() => {
         emptyEl.style.display = "block";
         return;
       }
-      folders.forEach((folderName) => {
-        gridEl.appendChild(renderFolderCard(folderName, onOpenFolder));
-      });
+
+      if (devPreview && folders.length > 0) {
+        // Dev-режим: замість карток-папок одразу показуємо випадковий
+        // урок із кожної. Запити йдуть паралельно — для зйомки
+        // скріншотів швидкість важливіша за ощадливість запитів.
+        const previews = await Promise.all(
+          folders.map((folderName) =>
+            pickRandomLessonFromFolder(dirPath, folderName),
+          ),
+        );
+        folders.forEach((folderName, i) => {
+          const found = previews[i];
+          if (found) {
+            gridEl.appendChild(
+              renderLessonCard(found.lesson, renderPreview, {
+                devBadgeLabel: folderName,
+                onClick: onOpenLesson
+                  ? () => onOpenLesson(found.lesson)
+                  : undefined,
+              }),
+            );
+          } else {
+            // Порожня папка навіть у dev-режимі — показуємо її як є,
+            // щоб не ховати мовчки проблему з даними.
+            gridEl.appendChild(renderFolderCard(folderName, onOpenFolder));
+          }
+        });
+      } else {
+        folders.forEach((folderName) => {
+          gridEl.appendChild(renderFolderCard(folderName, onOpenFolder));
+        });
+      }
+
       lessons.forEach((lesson) => {
         gridEl.appendChild(renderLessonCard(lesson, renderPreview));
       });
@@ -273,7 +389,16 @@ const LibraryShared = (() => {
 
   // Будує одну картку уроку. renderPreview(lesson) повертає innerHTML
   // прев'ю-блоку (картинка або заглушка) — різне для lessons/spelling.
-  function renderLessonCard(lesson, renderPreview) {
+  //
+  // extra.devBadgeLabel: якщо задано — на картці малюється невеликий
+  // бейдж з назвою папки, з якої взято цей випадковий урок (корисно
+  // під час самої зйомки скрінів, щоб бачити що є що; на звичайному
+  // скріншоті для Google Play цей бейдж можна приховати/прибрати
+  // через CSS .lesson-card-dev-badge, якщо він буде заважати).
+  // extra.onClick: якщо задано — клік по картці (поза кнопками дій)
+  // викликає цей колбек замість звичної поведінки картки уроку.
+  function renderLessonCard(lesson, renderPreview, extra = {}) {
+    const { devBadgeLabel, onClick } = extra;
     const card = document.createElement("div");
     card.className = "lesson-card";
 
@@ -281,6 +406,7 @@ const LibraryShared = (() => {
     const fileName = `lesson-${slugifyTitle(lesson.title)}.json`;
 
     card.innerHTML = `
+      ${devBadgeLabel ? `<div class="lesson-card-dev-badge">📁 ${escapeHtml(devBadgeLabel)}</div>` : ""}
       ${previewHtml}
       <div class="lesson-card-body">
         <div class="lesson-card-title">${escapeHtml(lesson.title || tr("library.card.untitled"))}</div>
@@ -295,6 +421,7 @@ const LibraryShared = (() => {
       .querySelector('[data-action="file"]')
       .addEventListener("click", (e) => {
         e.preventDefault();
+        e.stopPropagation();
         downloadLessonFile(lesson, fileName);
       });
 
@@ -302,8 +429,14 @@ const LibraryShared = (() => {
       .querySelector('[data-action="link"]')
       .addEventListener("click", async (e) => {
         e.preventDefault();
+        e.stopPropagation();
         await shareLessonLink(lesson);
       });
+
+    if (onClick) {
+      card.classList.add("lesson-card-clickable");
+      card.addEventListener("click", onClick);
+    }
 
     return card;
   }
@@ -409,5 +542,8 @@ const LibraryShared = (() => {
     escapeHtml,
     isInApp,
     setupBackButton,
+    enableDevPreview,
+    disableDevPreview,
+    isDevPreviewEnabled,
   };
 })();
