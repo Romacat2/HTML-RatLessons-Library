@@ -1,6 +1,6 @@
-// Спільна логіка бібліотеки уроків (lessons/ і spelling/).
-// Дублює невелику частину LessonsStore з основного застосунку
-// (encodeLessonForUrl, isImage) навмисно — бібліотека є окремим
+// Спільна логіка бібліотеки уроків (tests/ і spelling/).
+// Дублює невелику частину TestsStore з основного застосунку
+// (encodeTestForUrl, isImage) навмисно — бібліотека є окремим
 // репозиторієм і не повинна залежати від коду іншого репо.
 
 const LibraryShared = (() => {
@@ -45,7 +45,7 @@ const LibraryShared = (() => {
     emptyEl,
     renderPreview,
     onError,
-    onOpenLesson,
+    onOpenTest,
   }) {
     function getPathFromUrl() {
       const params = new URLSearchParams(location.search);
@@ -78,7 +78,7 @@ const LibraryShared = (() => {
           history.pushState({ path: next }, "", url);
           renderCurrent();
         },
-        onOpenLesson,
+        onOpenTest,
       });
       document.dispatchEvent(new Event("library:pathchange"));
     }
@@ -160,8 +160,8 @@ const LibraryShared = (() => {
       .replace(/=+$/, "");
   }
 
-  async function encodeLessonForUrl(lessonWithType) {
-    const json = JSON.stringify(lessonWithType);
+  async function encodeTestForUrl(testWithType) {
+    const json = JSON.stringify(testWithType);
     const bytes = new TextEncoder().encode(json);
     if (typeof CompressionStream === "function") {
       try {
@@ -178,11 +178,11 @@ const LibraryShared = (() => {
   }
 
   // Детермінований вибір прев'ю-картинки уроку: перша вправа з
-  // question-URL картинки (lessons), або null для spelling (там
+  // question-URL картинки (tests), або null для spelling (там
   // картинок немає за дизайном - картка показує олівець-заглушку).
-  function pickPreviewImage(lesson) {
-    if (!Array.isArray(lesson.exercises)) return null;
-    const withImage = lesson.exercises.find((ex) => isImage(ex.question));
+  function pickPreviewImage(test) {
+    if (!Array.isArray(test.exercises)) return null;
+    const withImage = test.exercises.find((ex) => isImage(ex.question));
     return withImage ? withImage.question : null;
   }
 
@@ -222,9 +222,9 @@ const LibraryShared = (() => {
 
   // Завантажує manifest.json поточної директорії і ділить вміст
   // на уроки (файли) та підпапки (записи без розширення).
-  // Повертає { lessons: [...], folders: [...] } — folders це просто
+  // Повертає { tests: [...], folders: [...] } — folders це просто
   // масив рядків-назв (вони ж імена директорій + відображувані назви).
-  async function loadLessons(dirPath) {
+  async function loadTests(dirPath) {
     const manifestRes = await fetch(`${dirPath}/manifest.json`);
     if (!manifestRes.ok) {
       throw new Error(
@@ -236,7 +236,7 @@ const LibraryShared = (() => {
     const fileNames = entries.filter((name) => !isFolderEntry(name));
     const folders = entries.filter(isFolderEntry);
 
-    const lessons = await Promise.all(
+    const tests = await Promise.all(
       fileNames.map(async (name) => {
         try {
           const res = await fetch(`${dirPath}/${name}`);
@@ -249,7 +249,7 @@ const LibraryShared = (() => {
         }
       }),
     );
-    return { lessons: lessons.filter(Boolean), folders };
+    return { tests: tests.filter(Boolean), folders };
   }
 
   // Для dev-прев'ю: заходить у папку folderName (відносно dirPath) і
@@ -257,26 +257,26 @@ const LibraryShared = (() => {
   // уроки — обирає випадковий з них. Якщо уроків немає, а є лише
   // підпапки — занурюється в випадкову підпапку (рекурсивно, з
   // обмеженням глибини, щоб не зациклитись на порожній гілці).
-  // Повертає { lesson, path } або null, якщо нічого знайти не вдалось
+  // Повертає { test, path } або null, якщо нічого знайти не вдалось
   // (наприклад, папка порожня на всіх рівнях).
-  async function pickRandomLessonFromFolder(dirPath, folderName, depth = 0) {
+  async function pickRandomTestFromFolder(dirPath, folderName, depth = 0) {
     if (depth > 6) return null; // запобіжник від аномально глибокої/кільцевої структури
     const childPath = `${dirPath}/${encodeURIComponent(folderName)}`;
     let entries;
     try {
-      entries = await loadLessons(childPath);
+      entries = await loadTests(childPath);
     } catch {
       return null;
     }
-    if (entries.lessons.length > 0) {
-      const lesson =
-        entries.lessons[Math.floor(Math.random() * entries.lessons.length)];
-      return { lesson, path: childPath };
+    if (entries.tests.length > 0) {
+      const test =
+        entries.tests[Math.floor(Math.random() * entries.tests.length)];
+      return { test, path: childPath };
     }
     if (entries.folders.length > 0) {
       const shuffled = [...entries.folders].sort(() => Math.random() - 0.5);
       for (const nextFolder of shuffled) {
-        const found = await pickRandomLessonFromFolder(
+        const found = await pickRandomTestFromFolder(
           childPath,
           nextFolder,
           depth + 1,
@@ -292,17 +292,17 @@ const LibraryShared = (() => {
   // щоразу, коли I18N.onChange() повідомляє про зміну мови.
   //
   // baseDir — спільний корінь даних ("data"), саме той, що й
-  // передається в loadLessons(). renderPreview(lesson) повертає
-  // innerHTML прев'ю-блоку картки (своя для lessons/ і spelling/).
+  // передається в loadTests(). renderPreview(test) повертає
+  // innerHTML прев'ю-блоку картки (своя для tests/ і spelling/).
   //
   // devPreview: якщо true (вмикається LibraryShared.enableDevPreview()
   // в консолі, діє до перезавантаження сторінки) — кожна папка
   // замінюється карткою одного випадкового уроку з неї, і клік по
-  // такій картці одразу відкриває урок (через onOpenLesson), а не
+  // такій картці одразу відкриває урок (через onOpenTest), а не
   // заходить у папку. Призначено для зйомки скріншотів бібліотеки,
   // коли треба відразу бачити живий контент, а не список іконок 📁.
   //
-  // onOpenLesson(lesson): викликається при кліку на картку
+  // onOpenTest(test): викликається при кліку на картку
   // dev-прев'ю замість звичної навігації в папку. Якщо не передано —
   // dev-картка просто веде себе як звичайна картка уроку (показує
   // кнопки "поділитись"/"завантажити", нікуди не "заходить").
@@ -317,14 +317,14 @@ const LibraryShared = (() => {
     onError,
     onOpenFolder,
     devPreview = false,
-    onOpenLesson,
+    onOpenTest,
   }) {
     gridEl.innerHTML = "";
     emptyEl.style.display = "none";
 
     try {
-      const { lessons, folders } = await loadLessons(dirPath);
-      if (lessons.length === 0 && folders.length === 0) {
+      const { tests, folders } = await loadTests(dirPath);
+      if (tests.length === 0 && folders.length === 0) {
         emptyEl.style.display = "block";
         return;
       }
@@ -335,18 +335,16 @@ const LibraryShared = (() => {
         // скріншотів швидкість важливіша за ощадливість запитів.
         const previews = await Promise.all(
           folders.map((folderName) =>
-            pickRandomLessonFromFolder(dirPath, folderName),
+            pickRandomTestFromFolder(dirPath, folderName),
           ),
         );
         folders.forEach((folderName, i) => {
           const found = previews[i];
           if (found) {
             gridEl.appendChild(
-              renderLessonCard(found.lesson, renderPreview, {
+              renderTestCard(found.test, renderPreview, {
                 devBadgeLabel: folderName,
-                onClick: onOpenLesson
-                  ? () => onOpenLesson(found.lesson)
-                  : undefined,
+                onClick: onOpenTest ? () => onOpenTest(found.test) : undefined,
               }),
             );
           } else {
@@ -361,15 +359,15 @@ const LibraryShared = (() => {
         });
       }
 
-      lessons.forEach((lesson) => {
-        gridEl.appendChild(renderLessonCard(lesson, renderPreview));
+      tests.forEach((test) => {
+        gridEl.appendChild(renderTestCard(test, renderPreview));
       });
     } catch (err) {
       console.warn("Не вдалося завантажити бібліотеку уроків:", err);
       if (typeof onError === "function") {
         onError(err);
       } else {
-        emptyEl.textContent = tr("library.lessons.loadError");
+        emptyEl.textContent = tr("library.tests.loadError");
         emptyEl.style.display = "block";
       }
     }
@@ -387,30 +385,30 @@ const LibraryShared = (() => {
     });
   }
 
-  // Будує одну картку уроку. renderPreview(lesson) повертає innerHTML
-  // прев'ю-блоку (картинка або заглушка) — різне для lessons/spelling.
+  // Будує одну картку уроку. renderPreview(test) повертає innerHTML
+  // прев'ю-блоку (картинка або заглушка) — різне для tests/spelling.
   //
   // extra.devBadgeLabel: якщо задано — на картці малюється невеликий
   // бейдж з назвою папки, з якої взято цей випадковий урок (корисно
   // під час самої зйомки скрінів, щоб бачити що є що; на звичайному
   // скріншоті для Google Play цей бейдж можна приховати/прибрати
-  // через CSS .lesson-card-dev-badge, якщо він буде заважати).
+  // через CSS .test-card-dev-badge, якщо він буде заважати).
   // extra.onClick: якщо задано — клік по картці (поза кнопками дій)
   // викликає цей колбек замість звичної поведінки картки уроку.
-  function renderLessonCard(lesson, renderPreview, extra = {}) {
+  function renderTestCard(test, renderPreview, extra = {}) {
     const { devBadgeLabel, onClick } = extra;
     const card = document.createElement("div");
-    card.className = "lesson-card";
+    card.className = "test-card";
 
-    const previewHtml = renderPreview(lesson);
-    const fileName = `lesson-${slugifyTitle(lesson.title)}.json`;
+    const previewHtml = renderPreview(test);
+    const fileName = `test-${slugifyTitle(test.title)}.json`;
 
     card.innerHTML = `
-      ${devBadgeLabel ? `<div class="lesson-card-dev-badge">📁 ${escapeHtml(devBadgeLabel)}</div>` : ""}
+      ${devBadgeLabel ? `<div class="test-card-dev-badge">📁 ${escapeHtml(devBadgeLabel)}</div>` : ""}
       ${previewHtml}
-      <div class="lesson-card-body">
-        <div class="lesson-card-title">${escapeHtml(lesson.title || tr("library.card.untitled"))}</div>
-        <div class="lesson-card-actions">
+      <div class="test-card-body">
+        <div class="test-card-title">${escapeHtml(test.title || tr("library.card.untitled"))}</div>
+        <div class="test-card-actions">
           <a href="#" class="csharp-btn" style="background:#4caf50" data-action="link">🔗 ${tr("library.card.asLink")}</a>
           <a href="#" class="csharp-btn" style="background:#607d8b" data-action="file">${tr("library.card.asFile")}</a>
         </div>
@@ -422,7 +420,7 @@ const LibraryShared = (() => {
       .addEventListener("click", (e) => {
         e.preventDefault();
         e.stopPropagation();
-        downloadLessonFile(lesson, fileName);
+        downloadTestFile(test, fileName);
       });
 
     card
@@ -430,11 +428,11 @@ const LibraryShared = (() => {
       .addEventListener("click", async (e) => {
         e.preventDefault();
         e.stopPropagation();
-        await shareLessonLink(lesson);
+        await shareTestLink(test);
       });
 
     if (onClick) {
-      card.classList.add("lesson-card-clickable");
+      card.classList.add("test-card-clickable");
       card.addEventListener("click", onClick);
     }
 
@@ -443,19 +441,19 @@ const LibraryShared = (() => {
 
   function renderFolderCard(folderName, onOpenFolder) {
     const card = document.createElement("div");
-    card.className = "lesson-card folder-card";
+    card.className = "test-card folder-card";
     card.innerHTML = `
-      <div class="lesson-card-preview-fallback">📁</div>
-      <div class="lesson-card-body">
-        <div class="lesson-card-title">${escapeHtml(folderName)}</div>
+      <div class="test-card-preview-fallback">📁</div>
+      <div class="test-card-body">
+        <div class="test-card-title">${escapeHtml(folderName)}</div>
       </div>
     `;
     card.addEventListener("click", () => onOpenFolder(folderName));
     return card;
   }
 
-  function downloadLessonFile(lesson, fileName) {
-    const { __file, ...clean } = lesson;
+  function downloadTestFile(test, fileName) {
+    const { __file, ...clean } = test;
     const json = JSON.stringify(clean, null, 2);
     const blob = new Blob([json], { type: "application/json" });
     const url = URL.createObjectURL(blob);
@@ -466,9 +464,9 @@ const LibraryShared = (() => {
     URL.revokeObjectURL(url);
   }
 
-  async function shareLessonLink(lesson) {
-    const { __file, id, ...rest } = lesson;
-    const encoded = await encodeLessonForUrl(rest);
+  async function shareTestLink(test) {
+    const { __file, id, ...rest } = test;
+    const encoded = await encodeTestForUrl(rest);
     const shareUrl = `ratlessons://import?data=${encoded}`;
 
     const link = document.createElement("a");
@@ -479,7 +477,7 @@ const LibraryShared = (() => {
     link.remove();
 
     setTimeout(() => {
-      showShareFallback(shareUrl, lesson.title);
+      showShareFallback(shareUrl, test.title);
     }, 700);
   }
 
@@ -489,7 +487,7 @@ const LibraryShared = (() => {
     box.innerHTML = `
           <p class="share-link-hint">${tr("library.card.shareFallbackHint")}</p>
           <div class="share-link-text">${escapeHtml(shareUrl)}</div>
-          <div class="lesson-card-actions">
+          <div class="test-card-actions">
               <a href="#" class="csharp-btn" style="background:#4caf50" id="fallbackCopyBtn">${tr("library.card.copy")}</a>
               ${navigator.share ? `<a href="#" class="csharp-btn" style="background:#009688" id="fallbackShareBtn">${tr("library.card.share")}</a>` : ""}
           </div>
@@ -532,8 +530,8 @@ const LibraryShared = (() => {
   return {
     isImage,
     pickPreviewImage,
-    loadLessons,
-    renderLessonCard,
+    loadTests,
+    renderTestCard,
     renderFolderCard,
     renderLibraryGrid,
     watchLanguageChanges,

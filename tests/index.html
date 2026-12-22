@@ -3,7 +3,7 @@
 	<head>
 		<meta charset="UTF-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<title data-i18n="library.lessons.title">Уроки — Бібліотека Roma's Rat Games</title>
+		<title data-i18n="library.tests.title">Уроки — Бібліотека Roma's Rat Games</title>
 		<link rel="icon" href="icons/favicon.png">
 		<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 		<link rel="stylesheet" href="../style.css">
@@ -34,18 +34,18 @@
 	</head>
 	<body>
 		<nav>
-			<a href="../index.html" id="backBtn" class="csharp-btn" style="background:#888" data-i18n="library.lessons.backHome">← Бібліотека</a>
+			<a href="../index.html" id="backBtn" class="csharp-btn" style="background:#888" data-i18n="library.tests.backHome">← Бібліотека</a>
 			<app-nav></app-nav>
 		</nav>
 		<div class="main-content">
 			<div class="hero">
-				<h1 class="page-title" data-i18n="library.lessons.pageTitle">🖼️ Уроки</h1>
-				<p class="hero-text" style="opacity: 0.7; font-weight: 400;" data-i18n="library.lessons.subtitle">
+				<h1 class="page-title" data-i18n="library.tests.pageTitle">🖼️ Уроки</h1>
+				<p class="hero-text" style="opacity: 0.7; font-weight: 400;" data-i18n="library.tests.subtitle">
 					Готові набори флешкарток з картинками. Імпортуй у застосунок файлом або посиланням.
 				</p>
 
 				<div class="library-grid" id="libraryGrid"></div>
-				<p class="library-empty" id="libraryEmpty" style="display:none;" data-i18n="library.lessons.empty">
+				<p class="library-empty" id="libraryEmpty" style="display:none;" data-i18n="library.tests.empty">
 					Поки що тут порожньо — завітай пізніше.
 				</p>
 			</div>
@@ -72,7 +72,7 @@
 				emptyEl,
 				renderPreview,
 				onError: () => {
-					emptyEl.textContent = I18N.t("library.lessons.loadError");
+					emptyEl.textContent = I18N.t("library.tests.loadError");
 					emptyEl.style.display = "block";
 				},
 			};
@@ -81,10 +81,10 @@
 
 			LibraryShared.setupBackButton(
 				"#backBtn",
-				"library.lessons.backToApp",
+				"library.tests.backToApp",
 				browser.getPathFromUrl,
 				() => history.back(),
-				"library.lessons.pageTitle",
+				"library.tests.pageTitle",
 			);
 
 			browser.renderCurrent();

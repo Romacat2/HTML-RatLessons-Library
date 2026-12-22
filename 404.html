@@ -6,7 +6,12 @@
 		<title data-i18n="library.404.title">404 — Roma's Rat Games - RatLessons</title>
 		<link rel="icon" href="icons/favicon.png">
 		<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-		<link rel="stylesheet" href="style.css">
+		<script>
+			var base = location.hostname.endsWith("github.io") ? "/HTML-RatLessons-Library/" : "./";
+		</script>
+		<script>
+			document.write('<link rel="stylesheet" href="' + base + 'style.css">');
+		</script>
 		<meta name="theme-color" content="#121212">
 		<script src="locales/uk.js"></script>
 		<script src="locales/fr.js"></script>

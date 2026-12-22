@@ -6,23 +6,24 @@ window.I18N_DICT_ES = {
   "library.index.pageTitle": "Biblioteca de lecciones",
   "library.index.subtitle":
     "Elige una lección ya hecha y añádela a la aplicación, como archivo o como enlace.",
-  "library.index.game.lessons.name": "Lecciones",
-  "library.index.game.lessons.desc": "Tarjetas con imágenes",
+  "library.index.game.tests.name": "Pruebas",
+  "library.index.game.tests.desc": "Tarjetas con imágenes",
   "library.index.game.spelling.name": "Completa la letra",
   "library.index.game.spelling.desc": "Ortografía, palabras para completar",
 
   // --- lessons/index.html ---
-  "library.lessons.title": "Lecciones — Biblioteca de Roma's Rat Games",
-  "library.lessons.backHome": "← Biblioteca",
-  "library.lessons.backToApp": "Volver a la aplicación",
-  "library.lessons.pageTitle": "🖼️ Lecciones",
-  "library.lessons.subtitle":
+  "library.tests.title": "Pruebas — Biblioteca de Roma's Rat Games",
+  "library.tests.backHome": "← Biblioteca",
+  "library.tests.backToApp": "Volver a la aplicación",
+  "library.tests.pageTitle": "🖼️ Pruebas",
+  "library.tests.subtitle":
     "Conjuntos de tarjetas con imágenes ya preparados. Impórtalos a la aplicación como archivo o como enlace.",
-  "library.lessons.empty": "Todavía no hay nada aquí — vuelve más tarde.",
-  "library.lessons.loadError": "No se pudo cargar la lista de lecciones.",
+  "library.tests.empty": "Todavía no hay nada aquí — vuelve más tarde.",
+  "library.tests.loadError": "No se pudo cargar la lista de pruebas.",
 
   // --- spelling/index.html ---
-  "library.spelling.title": "Completa la letra — Biblioteca de Roma's Rat Games",
+  "library.spelling.title":
+    "Completa la letra — Biblioteca de Roma's Rat Games",
   "library.spelling.backHome": "← Biblioteca",
   "library.spelling.backToApp": "Volver a la aplicación",
   "library.spelling.pageTitle": "✏️ Completa la letra",
@@ -54,7 +55,8 @@ window.I18N_DICT_ES = {
   "library.privacy.title": "Política de privacidad — Roma's Rat Games",
   "library.privacy.heroText": "🐀 Roma's Rat Games",
   "library.privacy.pageTitle": "Política de privacidad",
-  "library.privacy.lastUpdated": "Última actualización: 23 de noviembre de 2026",
+  "library.privacy.lastUpdated":
+    "Última actualización: 23 de noviembre de 2026",
   "library.privacy.intro":
     "RatLessons está diseñado pensando en la privacidad, especialmente porque lo usan niños.",
   "library.privacy.collect.heading": "Datos que recopilamos",
@@ -79,7 +81,8 @@ window.I18N_DICT_ES = {
   "library.attribution.title": "Créditos de las imágenes — Roma's Rat Games",
   "library.attribution.pageTitle": "Créditos de las imágenes",
   "library.attribution.heroText": "🐀 Roma's Rat Games",
-  "library.attribution.lastUpdated": "Última actualización: 3 de diciembre de 2026",
+  "library.attribution.lastUpdated":
+    "Última actualización: 3 de diciembre de 2026",
   "library.attribution.intro":
     "RatLessons utiliza fotografías de Wikimedia Commons para ilustrar las palabras de sus lecciones. A continuación se muestra una lista de estas imágenes con el autor y la licencia de cada una, agrupadas por tema de lección. Las entradas se dan en inglés, ya que así es como aparecen los créditos en las páginas de los propios archivos.",
 };

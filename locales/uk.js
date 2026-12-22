@@ -6,20 +6,20 @@ window.I18N_DICT_UK = {
   "library.index.pageTitle": "Бібліотека уроків",
   "library.index.subtitle":
     "Обирай готовий урок і додавай його у застосунок — файлом або посиланням.",
-  "library.index.game.lessons.name": "Уроки",
-  "library.index.game.lessons.desc": "Флешкартки з картинками",
+  "library.index.game.tests.name": "Тести",
+  "library.index.game.tests.desc": "Флешкартки з картинками",
   "library.index.game.spelling.name": "Встав літеру",
   "library.index.game.spelling.desc": "Орфографія, слова з пропусками",
 
   // --- lessons/index.html ---
-  "library.lessons.title": "Уроки — Бібліотека Roma's Rat Games",
-  "library.lessons.backHome": "← Бібліотека",
-  "library.lessons.backToApp": "В Додаток",
-  "library.lessons.pageTitle": "🖼️ Уроки",
-  "library.lessons.subtitle":
+  "library.tests.title": "Тести — Бібліотека Roma's Rat Games",
+  "library.tests.backHome": "← Бібліотека",
+  "library.tests.backToApp": "В Додаток",
+  "library.tests.pageTitle": "🖼️ Тести",
+  "library.tests.subtitle":
     "Готові набори флешкарток з картинками. Імпортуй у застосунок файлом або посиланням.",
-  "library.lessons.empty": "Поки що тут порожньо — завітай пізніше.",
-  "library.lessons.loadError": "Не вдалося завантажити список уроків.",
+  "library.tests.empty": "Поки що тут порожньо — завітай пізніше.",
+  "library.tests.loadError": "Не вдалося завантажити список тестів.",
 
   // --- spelling/index.html ---
   "library.spelling.title": "Встав літеру — Бібліотека Roma's Rat Games",
@@ -29,7 +29,7 @@ window.I18N_DICT_UK = {
   "library.spelling.subtitle":
     "Готові набори слів для вправ на орфографію. Імпортуй у застосунок файлом або посиланням.",
   "library.spelling.empty": "Поки що тут порожньо — завітай пізніше.",
-  "library.spelling.loadError": "Не вдалося завантажити список уроків.",
+  "library.spelling.loadError": "Не вдалося завантажити список тестів.",
 
   // --- 404.html ---
   "library.404.title": "404 — Roma's Rat Games - RatLessons",

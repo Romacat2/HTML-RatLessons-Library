@@ -126,7 +126,7 @@ app-nav nav {
     padding: 0.5rem 0 2rem;
 }
 
-.lesson-card {
+.test-card {
     display: flex;
     flex-direction: column;
     border-radius: 16px;
@@ -135,7 +135,7 @@ app-nav nav {
     overflow: hidden;
 }
 
-.lesson-card-preview {
+.test-card-preview {
     width: 100%;
     height: 140px;
     object-fit: cover;
@@ -143,7 +143,7 @@ app-nav nav {
     background: color-mix(in srgb, var(--text) 10%, transparent);
 }
 
-.lesson-card-preview-fallback {
+.test-card-preview-fallback {
     width: 100%;
     height: 140px;
     display: flex;
@@ -153,26 +153,26 @@ app-nav nav {
     background: color-mix(in srgb, var(--text) 10%, transparent);
 }
 
-.lesson-card-body {
+.test-card-body {
     padding: 0.9rem 1rem 1rem;
     display: flex;
     flex-direction: column;
     gap: 0.8rem;
 }
 
-.lesson-card-title {
+.test-card-title {
     font-size: 1.05rem;
     font-weight: 600;
     text-align: center;
 }
 
-.lesson-card-actions {
+.test-card-actions {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 0.6rem;
 }
 
-.lesson-card-actions .csharp-btn {
+.test-card-actions .csharp-btn {
     padding: 0.55rem 0.5rem;
     text-align: center;
     font-size: 0.85rem;
@@ -270,11 +270,11 @@ app-nav nav {
     overflow-y: auto;
 }
 
-.share-link-box .lesson-card-actions {
+.share-link-box .test-card-actions {
     gap: 0.6rem;
 }
 
-.share-link-box .lesson-card-actions:has(.csharp-btn:only-child) {
+.share-link-box .test-card-actions:has(.csharp-btn:only-child) {
     grid-template-columns: 1fr;
 }
 

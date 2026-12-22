@@ -6,23 +6,24 @@ window.I18N_DICT_FR = {
   "library.index.pageTitle": "Bibliothèque de leçons",
   "library.index.subtitle":
     "Choisissez une leçon prête à l'emploi et ajoutez-la à l'application — sous forme de fichier ou de lien.",
-  "library.index.game.lessons.name": "Leçons",
-  "library.index.game.lessons.desc": "Cartes-images",
+  "library.index.game.tests.name": "Tests",
+  "library.index.game.tests.desc": "Cartes-images",
   "library.index.game.spelling.name": "Complète la lettre",
   "library.index.game.spelling.desc": "Orthographe, mots à compléter",
 
   // --- lessons/index.html ---
-  "library.lessons.title": "Leçons — Bibliothèque Roma's Rat Games",
-  "library.lessons.backHome": "← Bibliothèque",
-  "library.lessons.backToApp": "Retour à l'application",
-  "library.lessons.pageTitle": "🖼️ Leçons",
-  "library.lessons.subtitle":
+  "library.tests.title": "Tests — Bibliothèque Roma's Rat Games",
+  "library.tests.backHome": "← Bibliothèque",
+  "library.tests.backToApp": "Retour à l'application",
+  "library.tests.pageTitle": "🖼️ Tests",
+  "library.tests.subtitle":
     "Ensembles de cartes-images prêts à l'emploi. Importez-les dans l'application sous forme de fichier ou de lien.",
-  "library.lessons.empty": "Rien ici pour l'instant — revenez plus tard.",
-  "library.lessons.loadError": "Impossible de charger la liste des leçons.",
+  "library.tests.empty": "Rien ici pour l'instant — revenez plus tard.",
+  "library.tests.loadError": "Impossible de charger la liste des tests.",
 
   // --- spelling/index.html ---
-  "library.spelling.title": "Complète la lettre — Bibliothèque Roma's Rat Games",
+  "library.spelling.title":
+    "Complète la lettre — Bibliothèque Roma's Rat Games",
   "library.spelling.backHome": "← Bibliothèque",
   "library.spelling.backToApp": "Retour à l'application",
   "library.spelling.pageTitle": "✏️ Complète la lettre",

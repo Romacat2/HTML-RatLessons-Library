@@ -6,20 +6,20 @@ window.I18N_DICT_PL = {
   "library.index.pageTitle": "Biblioteka lekcji",
   "library.index.subtitle":
     "Wybierz gotową lekcję i dodaj ją do aplikacji — jako plik lub link.",
-  "library.index.game.lessons.name": "Lekcje",
-  "library.index.game.lessons.desc": "Fiszki z obrazkami",
+  "library.index.game.tests.name": "Testy",
+  "library.index.game.tests.desc": "Fiszki z obrazkami",
   "library.index.game.spelling.name": "Uzupełnij literę",
   "library.index.game.spelling.desc": "Ortografia, słowa do uzupełnienia",
 
   // --- lessons/index.html ---
-  "library.lessons.title": "Lekcje — Biblioteka Roma's Rat Games",
-  "library.lessons.backHome": "← Biblioteka",
-  "library.lessons.backToApp": "Powrót do aplikacji",
-  "library.lessons.pageTitle": "🖼️ Lekcje",
-  "library.lessons.subtitle":
+  "library.tests.title": "Testy — Biblioteka Roma's Rat Games",
+  "library.tests.backHome": "← Biblioteka",
+  "library.tests.backToApp": "Powrót do aplikacji",
+  "library.tests.pageTitle": "🖼️ Testy",
+  "library.tests.subtitle":
     "Gotowe zestawy fiszek z obrazkami. Zaimportuj je do aplikacji jako plik lub link.",
-  "library.lessons.empty": "Jeszcze nic tu nie ma — zajrzyj później.",
-  "library.lessons.loadError": "Nie udało się wczytać listy lekcji.",
+  "library.tests.empty": "Jeszcze nic tu nie ma — zajrzyj później.",
+  "library.tests.loadError": "Nie udało się wczytać listy testów.",
 
   // --- spelling/index.html ---
   "library.spelling.title": "Uzupełnij literę — Biblioteka Roma's Rat Games",
@@ -70,7 +70,7 @@ window.I18N_DICT_PL = {
     "RatLessons jest przeznaczone do użytku przez dzieci, zwykle z treścią tworzoną przez rodzica lub opiekuna. Ponieważ aplikacja nie zbiera żadnych danych osobowych, nie zbiera świadomie informacji osobowych od dzieci, zgodnie z COPPA i podobnymi przepisami.",
   "library.privacy.changes.heading": "Zmiany w niniejszej polityce",
   "library.privacy.changes.body":
-    'Jeśli ta polityka ulegnie zmianie, zaktualizowana wersja zostanie opublikowana w tym samym miejscu z nową datą „Ostatniej aktualizacji”.',
+    "Jeśli ta polityka ulegnie zmianie, zaktualizowana wersja zostanie opublikowana w tym samym miejscu z nową datą „Ostatniej aktualizacji”.",
   "library.privacy.contact.heading": "Kontakt",
   "library.privacy.contact.body":
     'W razie pytań dotyczących tej polityki skontaktuj się: <a href="mailto:romablackrat@ukr.net">romablackrat@ukr.net</a>',

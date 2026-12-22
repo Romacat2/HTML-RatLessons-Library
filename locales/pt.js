@@ -6,20 +6,20 @@ window.I18N_DICT_PT = {
   "library.index.pageTitle": "Biblioteca de lições",
   "library.index.subtitle":
     "Escolha uma lição pronta e adicione-a à aplicação — como ficheiro ou como link.",
-  "library.index.game.lessons.name": "Lições",
-  "library.index.game.lessons.desc": "Cartões com imagens",
+  "library.index.game.tests.name": "Testes",
+  "library.index.game.tests.desc": "Cartões com imagens",
   "library.index.game.spelling.name": "Completa a letra",
   "library.index.game.spelling.desc": "Ortografia, palavras para completar",
 
   // --- lessons/index.html ---
-  "library.lessons.title": "Lições — Biblioteca Roma's Rat Games",
-  "library.lessons.backHome": "← Biblioteca",
-  "library.lessons.backToApp": "Voltar à aplicação",
-  "library.lessons.pageTitle": "🖼️ Lições",
-  "library.lessons.subtitle":
+  "library.tests.title": "Testes — Biblioteca Roma's Rat Games",
+  "library.tests.backHome": "← Biblioteca",
+  "library.tests.backToApp": "Voltar à aplicação",
+  "library.tests.title": "Testes — Biblioteca Roma's Rat Games",
+  "library.tests.subtitle":
     "Conjuntos de cartões com imagens já prontos. Importe-os para a aplicação como ficheiro ou como link.",
-  "library.lessons.empty": "Ainda não há nada aqui — volte mais tarde.",
-  "library.lessons.loadError": "Não foi possível carregar a lista de lições.",
+  "library.tests.empty": "Ainda não há nada aqui — volte mais tarde.",
+  "library.tests.loadError": "Não foi possível carregar a lista de testes.",
 
   // --- spelling/index.html ---
   "library.spelling.title": "Completa a letra — Biblioteca Roma's Rat Games",
@@ -79,7 +79,8 @@ window.I18N_DICT_PT = {
   "library.attribution.title": "Créditos das imagens — Roma's Rat Games",
   "library.attribution.pageTitle": "Créditos das imagens",
   "library.attribution.heroText": "🐀 Roma's Rat Games",
-  "library.attribution.lastUpdated": "Última atualização: 3 de dezembro de 2026",
+  "library.attribution.lastUpdated":
+    "Última atualização: 3 de dezembro de 2026",
   "library.attribution.intro":
     "O RatLessons utiliza fotografias do Wikimedia Commons para ilustrar as palavras nas suas lições. Abaixo está uma lista destas imagens com o autor e a licença de cada uma, agrupadas por tema de lição. As entradas são apresentadas em inglês, pois é assim que os créditos são indicados nas próprias páginas dos ficheiros.",
 };

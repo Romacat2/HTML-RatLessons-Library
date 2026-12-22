@@ -6,20 +6,20 @@ window.I18N_DICT_DE = {
   "library.index.pageTitle": "Lektionsbibliothek",
   "library.index.subtitle":
     "Wähle eine fertige Lektion und füge sie der App hinzu — als Datei oder Link.",
-  "library.index.game.lessons.name": "Lektionen",
-  "library.index.game.lessons.desc": "Bilder-Lernkarten",
+  "library.index.game.tests.name": "Tests",
+  "library.index.game.tests.desc": "Bilder-Lernkarten",
   "library.index.game.spelling.name": "Buchstabe einsetzen",
   "library.index.game.spelling.desc": "Rechtschreibung, Lückentexte",
 
-  // --- lessons/index.html ---
-  "library.lessons.title": "Lektionen — Roma's Rat Games Bibliothek",
-  "library.lessons.backHome": "← Bibliothek",
-  "library.lessons.backToApp": "Zur App",
-  "library.lessons.pageTitle": "🖼️ Lektionen",
-  "library.lessons.subtitle":
+  // --- tests/index.html ---
+  "library.tests.title": "Tests — Roma's Rat Games Bibliothek",
+  "library.tests.backHome": "← Bibliothek",
+  "library.tests.backToApp": "Zur App",
+  "library.tests.pageTitle": "🖼️ Tests",
+  "library.tests.subtitle":
     "Fertige Sets mit Bilder-Lernkarten. Importiere sie in die App als Datei oder Link.",
-  "library.lessons.empty": "Hier ist noch nichts — schau später wieder vorbei.",
-  "library.lessons.loadError": "Die Lektionsliste konnte nicht geladen werden.",
+  "library.tests.empty": "Hier ist noch nichts — schau später wieder vorbei.",
+  "library.tests.loadError": "Die Testliste konnte nicht geladen werden.",
 
   // --- spelling/index.html ---
   "library.spelling.title": "Buchstabe einsetzen — Roma's Rat Games Bibliothek",

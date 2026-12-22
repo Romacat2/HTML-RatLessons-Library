@@ -6,20 +6,20 @@ window.I18N_DICT_IT = {
   "library.index.pageTitle": "Libreria di lezioni",
   "library.index.subtitle":
     "Scegli una lezione già pronta e aggiungila all'app — come file o come link.",
-  "library.index.game.lessons.name": "Lezioni",
-  "library.index.game.lessons.desc": "Carte illustrate",
+  "library.index.game.tests.name": "Test",
+  "library.index.game.tests.desc": "Carte illustrate",
   "library.index.game.spelling.name": "Completa la lettera",
   "library.index.game.spelling.desc": "Ortografia, parole da completare",
 
   // --- lessons/index.html ---
-  "library.lessons.title": "Lezioni — Libreria Roma's Rat Games",
-  "library.lessons.backHome": "← Libreria",
-  "library.lessons.backToApp": "Torna all'app",
-  "library.lessons.pageTitle": "🖼️ Lezioni",
-  "library.lessons.subtitle":
+  "library.tests.title": "Test — Libreria Roma's Rat Games",
+  "library.tests.backHome": "← Libreria",
+  "library.tests.backToApp": "Torna all'app",
+  "library.tests.pageTitle": "🖼️ Test",
+  "library.tests.subtitle":
     "Set di carte illustrate già pronti. Importali nell'app come file o come link.",
-  "library.lessons.empty": "Ancora niente qui — torna più tardi.",
-  "library.lessons.loadError": "Impossibile caricare l'elenco delle lezioni.",
+  "library.tests.empty": "Ancora niente qui — torna più tardi.",
+  "library.tests.loadError": "Impossibile caricare l'elenco dei test.",
 
   // --- spelling/index.html ---
   "library.spelling.title": "Completa la lettera — Libreria Roma's Rat Games",

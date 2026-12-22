@@ -6,20 +6,20 @@ window.I18N_DICT_EN = {
   "library.index.pageTitle": "Lesson Library",
   "library.index.subtitle":
     "Pick a ready-made lesson and add it to the app — as a file or a link.",
-  "library.index.game.lessons.name": "Lessons",
-  "library.index.game.lessons.desc": "Picture flashcards",
+  "library.index.game.tests.name": "Tests",
+  "library.index.game.tests.desc": "Picture flashcards",
   "library.index.game.spelling.name": "Fill the Letter",
   "library.index.game.spelling.desc": "Spelling, fill-in-the-blank words",
 
-  // --- lessons/index.html ---
-  "library.lessons.title": "Lessons — Roma's Rat Games Library",
-  "library.lessons.backHome": "← Library",
-  "library.lessons.backToApp": "Back to App",
-  "library.lessons.pageTitle": "🖼️ Lessons",
-  "library.lessons.subtitle":
+  // --- tests/index.html ---
+  "library.tests.title": "Tests — Roma's Rat Games Library",
+  "library.tests.backHome": "← Library",
+  "library.tests.backToApp": "Back to App",
+  "library.tests.pageTitle": "🖼️ Tests",
+  "library.tests.subtitle":
     "Ready-made picture flashcard sets. Import them into the app as a file or a link.",
-  "library.lessons.empty": "Nothing here yet — check back later.",
-  "library.lessons.loadError": "Couldn't load the lesson list.",
+  "library.tests.empty": "Nothing here yet — check back later.",
+  "library.tests.loadError": "Couldn't load the test list.",
 
   // --- spelling/index.html ---
   "library.spelling.title": "Fill the Letter — Roma's Rat Games Library",
@@ -81,5 +81,5 @@ window.I18N_DICT_EN = {
   "library.attribution.heroText": "🐀 Roma's Rat Games",
   "library.attribution.lastUpdated": "Last updated: December 3, 2026",
   "library.attribution.intro":
-    "RatLessons uses photographs from Wikimedia Commons to illustrate the words in its lessons. Below is a list of these images with the author and license for each, grouped by lesson topic. Entries are given in English, since that is how attribution is listed on the files' own pages.",
+    "RatLessons uses photographs from Wikimedia Commons to illustrate the words in its tests. Below is a list of these images with the author and license for each, grouped by lesson topic. Entries are given in English, since that is how attribution is listed on the files' own pages.",
 };
