@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Luftfahrt",
-    "en": "lessons/data/en/Aviation",
-    "es": "lessons/data/es/Aviación",
-    "fr": "lessons/data/fr/Aviation",
-    "it": "lessons/data/it/Aviazione",
-    "pl": "lessons/data/pl/Lotnictwo",
-    "pt": "lessons/data/pt/Aviação",
-    "uk": "lessons/data/uk/Авіація"
+    "de": "tests/data/de/Luftfahrt",
+    "en": "tests/data/en/Aviation",
+    "es": "tests/data/es/Aviación",
+    "fr": "tests/data/fr/Aviation",
+    "it": "tests/data/it/Aviazione",
+    "pl": "tests/data/pl/Lotnictwo",
+    "pt": "tests/data/pt/Aviação",
+    "uk": "tests/data/uk/Авіація"
   },
   "titles": {
     "de": "Luftfahrt",

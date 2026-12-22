@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Bergbau",
-    "en": "lessons/data/en/Mining",
-    "es": "lessons/data/es/Minería",
-    "fr": "lessons/data/fr/Exploitation minière",
-    "it": "lessons/data/it/Attività mineraria",
-    "pl": "lessons/data/pl/Górnictwo",
-    "pt": "lessons/data/pt/Mineração",
-    "uk": "lessons/data/uk/Гірнича справа"
+    "de": "tests/data/de/Bergbau",
+    "en": "tests/data/en/Mining",
+    "es": "tests/data/es/Minería",
+    "fr": "tests/data/fr/Exploitation minière",
+    "it": "tests/data/it/Attività mineraria",
+    "pl": "tests/data/pl/Górnictwo",
+    "pt": "tests/data/pt/Mineração",
+    "uk": "tests/data/uk/Гірнича справа"
   },
   "titles": {
     "de": "Bergbau",

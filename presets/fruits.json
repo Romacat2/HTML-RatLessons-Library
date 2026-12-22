@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Früchte",
-    "en": "lessons/data/en/Fruits",
-    "es": "lessons/data/es/Frutas",
-    "fr": "lessons/data/fr/Fruits",
-    "it": "lessons/data/it/Frutta",
-    "pl": "lessons/data/pl/Owoce",
-    "pt": "lessons/data/pt/Frutas",
-    "uk": "lessons/data/uk/Фрукти"
+    "de": "tests/data/de/Früchte",
+    "en": "tests/data/en/Fruits",
+    "es": "tests/data/es/Frutas",
+    "fr": "tests/data/fr/Fruits",
+    "it": "tests/data/it/Frutta",
+    "pl": "tests/data/pl/Owoce",
+    "pt": "tests/data/pt/Frutas",
+    "uk": "tests/data/uk/Фрукти"
   },
   "titles": {
     "de": "Früchte",

@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Architektur",
-    "en": "lessons/data/en/Architecture",
-    "es": "lessons/data/es/Arquitectura",
-    "fr": "lessons/data/fr/Architecture",
-    "it": "lessons/data/it/Architettura",
-    "pl": "lessons/data/pl/Architektura",
-    "pt": "lessons/data/pt/Arquitetura",
-    "uk": "lessons/data/uk/Архітектура"
+    "de": "tests/data/de/Architektur",
+    "en": "tests/data/en/Architecture",
+    "es": "tests/data/es/Arquitectura",
+    "fr": "tests/data/fr/Architecture",
+    "it": "tests/data/it/Architettura",
+    "pl": "tests/data/pl/Architektura",
+    "pt": "tests/data/pt/Arquitetura",
+    "uk": "tests/data/uk/Архітектура"
   },
   "titles": {
     "de": "Architektur",

@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Geschichte",
-    "en": "lessons/data/en/History",
-    "es": "lessons/data/es/Historia",
-    "fr": "lessons/data/fr/Histoire",
-    "it": "lessons/data/it/Storia",
-    "pl": "lessons/data/pl/Historia",
-    "pt": "lessons/data/pt/História",
-    "uk": "lessons/data/uk/Історія"
+    "de": "tests/data/de/Geschichte",
+    "en": "tests/data/en/History",
+    "es": "tests/data/es/Historia",
+    "fr": "tests/data/fr/Histoire",
+    "it": "tests/data/it/Storia",
+    "pl": "tests/data/pl/Historia",
+    "pt": "tests/data/pt/História",
+    "uk": "tests/data/uk/Історія"
   },
   "titles": {
     "de": "Geschichte",

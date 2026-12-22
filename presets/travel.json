@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Reisen",
-    "en": "lessons/data/en/Travel",
-    "es": "lessons/data/es/Viajes",
-    "fr": "lessons/data/fr/Voyage",
-    "it": "lessons/data/it/Viaggi",
-    "pl": "lessons/data/pl/Podróże",
-    "pt": "lessons/data/pt/Viagens",
-    "uk": "lessons/data/uk/Подорожі"
+    "de": "tests/data/de/Reisen",
+    "en": "tests/data/en/Travel",
+    "es": "tests/data/es/Viajes",
+    "fr": "tests/data/fr/Voyage",
+    "it": "tests/data/it/Viaggi",
+    "pl": "tests/data/pl/Podróże",
+    "pt": "tests/data/pt/Viagens",
+    "uk": "tests/data/uk/Подорожі"
   },
   "titles": {
     "de": "Reisen",

@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Möbel",
-    "en": "lessons/data/en/Furniture",
-    "es": "lessons/data/es/Muebles",
-    "fr": "lessons/data/fr/Meubles",
-    "it": "lessons/data/it/Mobili",
-    "pl": "lessons/data/pl/Meble",
-    "pt": "lessons/data/pt/Móveis",
-    "uk": "lessons/data/uk/Меблі"
+    "de": "tests/data/de/Möbel",
+    "en": "tests/data/en/Furniture",
+    "es": "tests/data/es/Muebles",
+    "fr": "tests/data/fr/Meubles",
+    "it": "tests/data/it/Mobili",
+    "pl": "tests/data/pl/Meble",
+    "pt": "tests/data/pt/Móveis",
+    "uk": "tests/data/uk/Меблі"
   },
   "titles": {
     "de": "Möbel",

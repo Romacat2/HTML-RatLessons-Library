@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Essen",
-    "en": "lessons/data/en/Food",
-    "es": "lessons/data/es/Comida",
-    "fr": "lessons/data/fr/Nourriture",
-    "it": "lessons/data/it/Cibo",
-    "pl": "lessons/data/pl/Jedzenie",
-    "pt": "lessons/data/pt/Comida",
-    "uk": "lessons/data/uk/Їжа"
+    "de": "tests/data/de/Essen",
+    "en": "tests/data/en/Food",
+    "es": "tests/data/es/Comida",
+    "fr": "tests/data/fr/Nourriture",
+    "it": "tests/data/it/Cibo",
+    "pl": "tests/data/pl/Jedzenie",
+    "pt": "tests/data/pt/Comida",
+    "uk": "tests/data/uk/Їжа"
   },
   "titles": {
     "de": "Essen",

@@ -3,6 +3,8 @@ window.I18N_DICT_IT = {
   // --- index.html (library, home) ---
   "library.index.title": "Libreria di lezioni — Roma's Rat Games",
   "library.index.heroText": "🐀 Roma's Rat Games",
+  "library.backHome": "← Libreria",
+  "library.backToApp": "Torna all'app",
   "library.index.pageTitle": "Libreria di lezioni",
   "library.index.subtitle":
     "Scegli una lezione già pronta e aggiungila all'app — come file o come link.",
@@ -11,10 +13,8 @@ window.I18N_DICT_IT = {
   "library.index.game.spelling.name": "Completa la lettera",
   "library.index.game.spelling.desc": "Ortografia, parole da completare",
 
-  // --- lessons/index.html ---
+  // --- tests/index.html ---
   "library.tests.title": "Test — Libreria Roma's Rat Games",
-  "library.tests.backHome": "← Libreria",
-  "library.tests.backToApp": "Torna all'app",
   "library.tests.pageTitle": "🖼️ Test",
   "library.tests.subtitle":
     "Set di carte illustrate già pronti. Importali nell'app come file o come link.",

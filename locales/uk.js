@@ -3,6 +3,8 @@ window.I18N_DICT_UK = {
   // --- index.html (бібліотека, головна) ---
   "library.index.title": "Бібліотека уроків — Roma's Rat Games",
   "library.index.heroText": "🐀 Roma's Rat Games",
+  "library.backHome": "← Бібліотека",
+  "library.backToApp": "В Додаток",
   "library.index.pageTitle": "Бібліотека уроків",
   "library.index.subtitle":
     "Обирай готовий урок і додавай його у застосунок — файлом або посиланням.",
@@ -11,10 +13,8 @@ window.I18N_DICT_UK = {
   "library.index.game.spelling.name": "Встав літеру",
   "library.index.game.spelling.desc": "Орфографія, слова з пропусками",
 
-  // --- lessons/index.html ---
+  // --- tests/index.html ---
   "library.tests.title": "Тести — Бібліотека Roma's Rat Games",
-  "library.tests.backHome": "← Бібліотека",
-  "library.tests.backToApp": "В Додаток",
   "library.tests.pageTitle": "🖼️ Тести",
   "library.tests.subtitle":
     "Готові набори флешкарток з картинками. Імпортуй у застосунок файлом або посиланням.",

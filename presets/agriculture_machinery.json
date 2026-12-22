@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Landmaschinen",
-    "en": "lessons/data/en/Agricultural machinery",
-    "es": "lessons/data/es/Maquinaria agrícola",
-    "fr": "lessons/data/fr/Machines agricoles",
-    "it": "lessons/data/it/Macchine agricole",
-    "pl": "lessons/data/pl/Maszyny rolnicze",
-    "pt": "lessons/data/pt/Máquinas agrícolas",
-    "uk": "lessons/data/uk/Сільськогосподарська техніка"
+    "de": "tests/data/de/Landmaschinen",
+    "en": "tests/data/en/Agricultural machinery",
+    "es": "tests/data/es/Maquinaria agrícola",
+    "fr": "tests/data/fr/Machines agricoles",
+    "it": "tests/data/it/Macchine agricole",
+    "pl": "tests/data/pl/Maszyny rolnicze",
+    "pt": "tests/data/pt/Máquinas agrícolas",
+    "uk": "tests/data/uk/Сільськогосподарська техніка"
   },
   "titles": {
     "de": "Landmaschinen",

@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Schifffahrt",
-    "en": "lessons/data/en/Shipping",
-    "es": "lessons/data/es/Transporte marítimo",
-    "fr": "lessons/data/fr/Navigation maritime",
-    "it": "lessons/data/it/Navigazione",
-    "pl": "lessons/data/pl/Żegluga",
-    "pt": "lessons/data/pt/Navegação",
-    "uk": "lessons/data/uk/Судноплавство"
+    "de": "tests/data/de/Schifffahrt",
+    "en": "tests/data/en/Shipping",
+    "es": "tests/data/es/Transporte marítimo",
+    "fr": "tests/data/fr/Navigation maritime",
+    "it": "tests/data/it/Navigazione",
+    "pl": "tests/data/pl/Żegluga",
+    "pt": "tests/data/pt/Navegação",
+    "uk": "tests/data/uk/Судноплавство"
   },
   "titles": {
     "de": "Schifffahrt",

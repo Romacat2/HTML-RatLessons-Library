@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Insekten",
-    "en": "lessons/data/en/Insects",
-    "es": "lessons/data/es/Insectos",
-    "fr": "lessons/data/fr/Insectes",
-    "it": "lessons/data/it/Insetti",
-    "pl": "lessons/data/pl/Owady",
-    "pt": "lessons/data/pt/Insetos",
-    "uk": "lessons/data/uk/Комахи"
+    "de": "tests/data/de/Insekten",
+    "en": "tests/data/en/Insects",
+    "es": "tests/data/es/Insectos",
+    "fr": "tests/data/fr/Insectes",
+    "it": "tests/data/it/Insetti",
+    "pl": "tests/data/pl/Owady",
+    "pt": "tests/data/pt/Insetos",
+    "uk": "tests/data/uk/Комахи"
   },
   "titles": {
     "de": "Insekten",

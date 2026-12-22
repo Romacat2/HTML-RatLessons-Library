@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Gerichte",
-    "en": "lessons/data/en/Dishes",
-    "es": "lessons/data/es/Platos",
-    "fr": "lessons/data/fr/Plats",
-    "it": "lessons/data/it/Piatti",
-    "pl": "lessons/data/pl/Dania",
-    "pt": "lessons/data/pt/Pratos",
-    "uk": "lessons/data/uk/Страви"
+    "de": "tests/data/de/Gerichte",
+    "en": "tests/data/en/Dishes",
+    "es": "tests/data/es/Platos",
+    "fr": "tests/data/fr/Plats",
+    "it": "tests/data/it/Piatti",
+    "pl": "tests/data/pl/Dania",
+    "pt": "tests/data/pt/Pratos",
+    "uk": "tests/data/uk/Страви"
   },
   "titles": {
     "de": "Gerichte",

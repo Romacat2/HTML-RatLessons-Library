@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Baumaschinen",
-    "en": "lessons/data/en/Construction machinery",
-    "es": "lessons/data/es/Maquinaria de construcción",
-    "fr": "lessons/data/fr/Engins de chantier",
-    "it": "lessons/data/it/Macchine da cantiere",
-    "pl": "lessons/data/pl/Maszyny budowlane",
-    "pt": "lessons/data/pt/Máquinas de construção",
-    "uk": "lessons/data/uk/Будівельна техніка"
+    "de": "tests/data/de/Baumaschinen",
+    "en": "tests/data/en/Construction machinery",
+    "es": "tests/data/es/Maquinaria de construcción",
+    "fr": "tests/data/fr/Engins de chantier",
+    "it": "tests/data/it/Macchine da cantiere",
+    "pl": "tests/data/pl/Maszyny budowlane",
+    "pt": "tests/data/pt/Máquinas de construção",
+    "uk": "tests/data/uk/Будівельна техніка"
   },
   "titles": {
     "de": "Baumaschinen",

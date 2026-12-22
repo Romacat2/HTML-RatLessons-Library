@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Obst und Gemüse",
-    "en": "lessons/data/en/Fruits and vegetables",
-    "es": "lessons/data/es/Frutas y verduras",
-    "fr": "lessons/data/fr/Fruits et légumes",
-    "it": "lessons/data/it/Frutta e verdura",
-    "pl": "lessons/data/pl/Owoce i warzywa",
-    "pt": "lessons/data/pt/Frutas e legumes",
-    "uk": "lessons/data/uk/Фрукти та овочі"
+    "de": "tests/data/de/Obst und Gemüse",
+    "en": "tests/data/en/Fruits and vegetables",
+    "es": "tests/data/es/Frutas y verduras",
+    "fr": "tests/data/fr/Fruits et légumes",
+    "it": "tests/data/it/Frutta e verdura",
+    "pl": "tests/data/pl/Owoce i warzywa",
+    "pt": "tests/data/pt/Frutas e legumes",
+    "uk": "tests/data/uk/Фрукти та овочі"
   },
   "titles": {
     "de": "Obst und Gemüse",

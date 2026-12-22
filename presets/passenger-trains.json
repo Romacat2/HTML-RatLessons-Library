@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Personenzüge",
-    "en": "lessons/data/en/Passenger trains",
-    "es": "lessons/data/es/Trenes de pasajeros",
-    "fr": "lessons/data/fr/Trains de voyageurs",
-    "it": "lessons/data/it/Treni passeggeri",
-    "pl": "lessons/data/pl/Pociągi pasażerskie",
-    "pt": "lessons/data/pt/Comboios de passageiros",
-    "uk": "lessons/data/uk/Потяги пасажирські"
+    "de": "tests/data/de/Personenzüge",
+    "en": "tests/data/en/Passenger trains",
+    "es": "tests/data/es/Trenes de pasajeros",
+    "fr": "tests/data/fr/Trains de voyageurs",
+    "it": "tests/data/it/Treni passeggeri",
+    "pl": "tests/data/pl/Pociągi pasażerskie",
+    "pt": "tests/data/pt/Comboios de passageiros",
+    "uk": "tests/data/uk/Потяги пасажирські"
   },
   "titles": {
     "de": "Personenzüge",

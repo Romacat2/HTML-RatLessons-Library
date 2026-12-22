@@ -1,14 +1,14 @@
 {
   "native_langs": ["uk", "en", "de", "fr", "es", "it", "pl", "pt"],
   "folders": {
-    "en": "lessons/data/en/Colors",
-    "uk": "lessons/data/uk/Кольори",
-    "de": "lessons/data/de/Farben",
-    "fr": "lessons/data/fr/Couleurs",
-    "es": "lessons/data/es/Colores",
-    "it": "lessons/data/it/Colori",
-    "pl": "lessons/data/pl/Kolory",
-    "pt": "lessons/data/pt/Cores"
+    "en": "tests/data/en/Colors",
+    "uk": "tests/data/uk/Кольори",
+    "de": "tests/data/de/Farben",
+    "fr": "tests/data/fr/Couleurs",
+    "es": "tests/data/es/Colores",
+    "it": "tests/data/it/Colori",
+    "pl": "tests/data/pl/Kolory",
+    "pt": "tests/data/pt/Cores"
   },
   "titles": {
     "en": "Colors",

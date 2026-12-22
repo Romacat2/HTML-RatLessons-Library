@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Verkehrsmittel",
-    "en": "lessons/data/en/Transport",
-    "es": "lessons/data/es/Transporte",
-    "fr": "lessons/data/fr/Transports",
-    "it": "lessons/data/it/Trasporti",
-    "pl": "lessons/data/pl/Transport",
-    "pt": "lessons/data/pt/Transportes",
-    "uk": "lessons/data/uk/Транспорт"
+    "de": "tests/data/de/Verkehrsmittel",
+    "en": "tests/data/en/Transport",
+    "es": "tests/data/es/Transporte",
+    "fr": "tests/data/fr/Transports",
+    "it": "tests/data/it/Trasporti",
+    "pl": "tests/data/pl/Transport",
+    "pt": "tests/data/pt/Transportes",
+    "uk": "tests/data/uk/Транспорт"
   },
   "titles": {
     "de": "Verkehrsmittel",

@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Wetter",
-    "en": "lessons/data/en/Weather",
-    "es": "lessons/data/es/Clima",
-    "fr": "lessons/data/fr/Météo",
-    "it": "lessons/data/it/Meteo",
-    "pl": "lessons/data/pl/Pogoda",
-    "pt": "lessons/data/pt/Clima",
-    "uk": "lessons/data/uk/Погода"
+    "de": "tests/data/de/Wetter",
+    "en": "tests/data/en/Weather",
+    "es": "tests/data/es/Clima",
+    "fr": "tests/data/fr/Météo",
+    "it": "tests/data/it/Meteo",
+    "pl": "tests/data/pl/Pogoda",
+    "pt": "tests/data/pt/Clima",
+    "uk": "tests/data/uk/Погода"
   },
   "titles": {
     "de": "Wetter",

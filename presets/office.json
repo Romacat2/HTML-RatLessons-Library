@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Büro",
-    "en": "lessons/data/en/Office",
-    "es": "lessons/data/es/Oficina",
-    "fr": "lessons/data/fr/Bureau",
-    "it": "lessons/data/it/Ufficio",
-    "pl": "lessons/data/pl/Biuro",
-    "pt": "lessons/data/pt/Escritório",
-    "uk": "lessons/data/uk/Офіс"
+    "de": "tests/data/de/Büro",
+    "en": "tests/data/en/Office",
+    "es": "tests/data/es/Oficina",
+    "fr": "tests/data/fr/Bureau",
+    "it": "tests/data/it/Ufficio",
+    "pl": "tests/data/pl/Biuro",
+    "pt": "tests/data/pt/Escritório",
+    "uk": "tests/data/uk/Офіс"
   },
   "titles": {
     "de": "Büro",

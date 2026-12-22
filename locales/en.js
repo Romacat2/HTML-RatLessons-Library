@@ -4,6 +4,8 @@ window.I18N_DICT_EN = {
   "library.index.title": "Lesson Library — Roma's Rat Games",
   "library.index.heroText": "🐀 Roma's Rat Games",
   "library.index.pageTitle": "Lesson Library",
+  "library.backHome": "← Library",
+  "library.backToApp": "Back to App",
   "library.index.subtitle":
     "Pick a ready-made lesson and add it to the app — as a file or a link.",
   "library.index.game.tests.name": "Tests",
@@ -13,8 +15,6 @@ window.I18N_DICT_EN = {
 
   // --- tests/index.html ---
   "library.tests.title": "Tests — Roma's Rat Games Library",
-  "library.tests.backHome": "← Library",
-  "library.tests.backToApp": "Back to App",
   "library.tests.pageTitle": "🖼️ Tests",
   "library.tests.subtitle":
     "Ready-made picture flashcard sets. Import them into the app as a file or a link.",

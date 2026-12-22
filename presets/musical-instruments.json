@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Musikinstrumente",
-    "en": "lessons/data/en/Musical instruments",
-    "es": "lessons/data/es/Instrumentos musicales",
-    "fr": "lessons/data/fr/Instruments de musique",
-    "it": "lessons/data/it/Strumenti musicali",
-    "pl": "lessons/data/pl/Instrumenty muzyczne",
-    "pt": "lessons/data/pt/Instrumentos musicais",
-    "uk": "lessons/data/uk/Музичні інструменти"
+    "de": "tests/data/de/Musikinstrumente",
+    "en": "tests/data/en/Musical instruments",
+    "es": "tests/data/es/Instrumentos musicales",
+    "fr": "tests/data/fr/Instruments de musique",
+    "it": "tests/data/it/Strumenti musicali",
+    "pl": "tests/data/pl/Instrumenty muzyczne",
+    "pt": "tests/data/pt/Instrumentos musicais",
+    "uk": "tests/data/uk/Музичні інструменти"
   },
   "titles": {
     "de": "Musikinstrumente",

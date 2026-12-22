@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Tiere",
-    "en": "lessons/data/en/Animals",
-    "es": "lessons/data/es/Animales",
-    "fr": "lessons/data/fr/Animaux",
-    "it": "lessons/data/it/Animali",
-    "pl": "lessons/data/pl/Zwierzęta",
-    "pt": "lessons/data/pt/Animais",
-    "uk": "lessons/data/uk/Тварини"
+    "de": "tests/data/de/Tiere",
+    "en": "tests/data/en/Animals",
+    "es": "tests/data/es/Animales",
+    "fr": "tests/data/fr/Animaux",
+    "it": "tests/data/it/Animali",
+    "pl": "tests/data/pl/Zwierzęta",
+    "pt": "tests/data/pt/Animais",
+    "uk": "tests/data/uk/Тварини"
   },
   "titles": {
     "de": "Tiere (einfach)",

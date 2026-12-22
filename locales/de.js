@@ -4,6 +4,8 @@ window.I18N_DICT_DE = {
   "library.index.title": "Lektionsbibliothek — Roma's Rat Games",
   "library.index.heroText": "🐀 Roma's Rat Games",
   "library.index.pageTitle": "Lektionsbibliothek",
+  "library.backHome": "← Bibliothek",
+  "library.backToApp": "Zur App",
   "library.index.subtitle":
     "Wähle eine fertige Lektion und füge sie der App hinzu — als Datei oder Link.",
   "library.index.game.tests.name": "Tests",
@@ -13,8 +15,7 @@ window.I18N_DICT_DE = {
 
   // --- tests/index.html ---
   "library.tests.title": "Tests — Roma's Rat Games Bibliothek",
-  "library.tests.backHome": "← Bibliothek",
-  "library.tests.backToApp": "Zur App",
+
   "library.tests.pageTitle": "🖼️ Tests",
   "library.tests.subtitle":
     "Fertige Sets mit Bilder-Lernkarten. Importiere sie in die App als Datei oder Link.",

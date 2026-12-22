@@ -2,11 +2,11 @@
 """
 Майстер створення уроків для RatLessons.
 
-Інтерактивний запуск:  python3 lesson_wizard.py
-Пакетний запуск:       python3 lesson_wizard.py --from-file lesson.json
-                       (або просто python3 lesson_wizard.py і ввести шлях,
+Інтерактивний запуск:  python3 test_wizard.py
+Пакетний запуск:       python3 test_wizard.py --from-file lesson.json
+                       (або просто python3 test_wizard.py і ввести шлях,
                         коли скрипт запитає "Пакетний файл чи вручну?")
-Пакетний запуск (папка): python3 lesson_wizard.py --from-folder lessons_in/
+Пакетний запуск (папка): python3 test_wizard.py --from-folder lessons_in/
                        (бере кожен *.json у папці і обробляє його так само,
                         як --from-file; файл з помилкою не зупиняє решту)
 
@@ -30,7 +30,7 @@
 JSON-файлу замість інтерактивних питань -- зручно для переробки старих
 уроків чи масового створення нових, коли дані вже десь підготовані
 (наприклад, згенеровані іншою програмою чи мною самим у текстовому
-редакторі). Дивіться example_lesson_input.json поряд із цим скриптом --
+редакторі). Дивіться example_test_input.json поряд із цим скриптом --
 то приклад такого файлу з описом усіх полів.
 
 Скрипт лежить у корені проєкту, поряд з attribution.html.
@@ -114,7 +114,7 @@ def slugify(name: str) -> str:
     return s
 
 
-def lesson_title_with_flag(title: str, learn_lang: str) -> str:
+def test_title_with_flag(title: str, learn_lang: str) -> str:
     """Додає до назви уроку (title) прапор мови, яку ВИВЧАЮТЬ, через
     пробіл після тексту. Якщо прапора для цієї мови немає в
     LANGUAGE_FLAGS -- повертає назву без змін."""
@@ -251,8 +251,8 @@ class WordEntry:
 # --------------------------------------------------------------------------
 
 
-def build_lesson_json(
-    lesson_id_title: str,
+def build_test_json(
+    test_id_title: str,
     words: list,
     learn_lang: str,
     native_lang: str,
@@ -322,13 +322,13 @@ def build_lesson_json(
             }
         )
 
-    lesson_id = f"lesson_{random.randint(10**12, 10**13 - 1)}_{os.urandom(3).hex()}"
+    test_id = f"test_{random.randint(10**12, 10**13 - 1)}_{os.urandom(3).hex()}"
 
     return {
-        "id": lesson_id,
-        "title": lesson_title_with_flag(lesson_id_title, learn_lang),
+        "id": test_id,
+        "title": test_title_with_flag(test_id_title, learn_lang),
         "exercises": exercises,
-        "type": "lessons",
+        "type": "tests",
     }
 
 
@@ -337,7 +337,7 @@ def build_lesson_json(
 # --------------------------------------------------------------------------
 
 
-def write_lesson_file(folder: str, filename: str, data: dict):
+def write_test_file(folder: str, filename: str, data: dict):
     os.makedirs(folder, exist_ok=True)
     path = os.path.join(folder, filename)
     with open(path, "w", encoding="utf-8") as f:
@@ -364,13 +364,13 @@ def update_manifest(folder: str, filename: str):
 
 def update_parent_manifests(base_folder: str, leaf_folder: str):
     """Реєструє кожну проміжну папку теми у manifest.json її батьківської
-    папки, від base_folder (lessons/data/{мова}, не чіпається) до
+    папки, від base_folder (tests/data/{мова}, не чіпається) до
     leaf_folder (папка, де реально лежать файли уроків) включно.
 
-    Приклад: base_folder="lessons/data/uk",
-             leaf_folder="lessons/data/uk/Тварини/Саванна"
-    -> у lessons/data/uk/manifest.json з'явиться "Тварини" (якщо нема),
-       у lessons/data/uk/Тварини/manifest.json з'явиться "Саванна" (якщо нема).
+    Приклад: base_folder="tests/data/uk",
+             leaf_folder="tests/data/uk/Тварини/Саванна"
+    -> у tests/data/uk/manifest.json з'явиться "Тварини" (якщо нема),
+       у tests/data/uk/Тварини/manifest.json з'явиться "Саванна" (якщо нема).
     Якщо leaf_folder == base_folder (тема лежить прямо в мовній папці без
     вкладеності) -- робити нічого, оновлювати нема що.
     Імена папок у manifest.json не дублюються.
@@ -562,7 +562,7 @@ class LessonInputError(Exception):
     """Помилка валідації пакетного (--from-file) вхідного файлу."""
 
 
-def generate_lesson_files(
+def generate_test_files(
     native_langs: list,
     titles: dict,
     words: list,
@@ -583,7 +583,7 @@ def generate_lesson_files(
                      ключ -- РІДНА мова (та, для якої призначений урок),
                      бо папка визначається саме рідною мовою учня. Якщо
                      мови немає в словнику, береться дефолт
-                     "lessons/data/{native_lang_code}". В інтерактивному
+                     "tests/data/{native_lang_code}". В інтерактивному
                      режимі (interactive=True) відсутня папка означає, що
                      скрипт запитає її в користувача; у пакетному режимі
                      (False) завжди використовується дефолт без питань.
@@ -603,16 +603,16 @@ def generate_lesson_files(
             if learn == native:
                 continue
             print(f"\n[{LANGUAGE_NAMES[learn]} -> рідна {LANGUAGE_NAMES[native]}]")
-            lesson_title = titles.get(learn, titles["en"])
-            lesson_data = build_lesson_json(
-                lesson_title, words, learn_lang=learn, native_lang=native
+            test_title = titles.get(learn, titles["en"])
+            test_data = build_test_json(
+                test_title, words, learn_lang=learn, native_lang=native
             )
 
             # Ім'я файлу: {тема}-{рідна}-{вчать}.json -- спочатку РІДНА
             # мова, потім та, яку вчать. Папка -- за рідною мовою (бо
             # урок призначений саме для носіїв цієї мови).
             filename = f"{topic_slug}-{native}-{learn}.json"
-            default_folder = f"lessons/data/{native}"
+            default_folder = f"tests/data/{native}"
 
             if native in folders:
                 folder = folders[native]
@@ -628,11 +628,11 @@ def generate_lesson_files(
             if not os.path.isabs(folder):
                 folder = os.path.join(project_root, folder)
 
-            write_lesson_file(folder, filename, lesson_data)
+            write_test_file(folder, filename, test_data)
             update_manifest(folder, filename)
 
             # Якщо тема лежить у вкладеній папці (напр.
-            # lessons/data/uk/Тварини/Саванна), реєструємо кожен рівень
+            # tests/data/uk/Тварини/Саванна), реєструємо кожен рівень
             # вкладеності у manifest.json його батьківської папки, щоб не
             # доводилось дописувати це вручну.
             base_folder = os.path.join(project_root, "lessons", "data", native)
@@ -720,7 +720,7 @@ def run_interactive():
             )
         )
 
-    generate_lesson_files(
+    generate_test_files(
         native_langs,
         titles,
         words,
@@ -742,7 +742,7 @@ def _require(d: dict, key: str, context: str):
     return d[key]
 
 
-def load_lesson_input(path: str):
+def load_test_input(path: str):
     """Читає та валідує пакетний JSON-файл. Повертає (native_langs, titles,
     words, folders) або кидає LessonInputError з описом проблеми.
 
@@ -866,7 +866,7 @@ def run_from_file(path: str, exit_on_error: bool = True):
     print("=" * 60)
 
     try:
-        native_langs, titles, words, folders = load_lesson_input(path)
+        native_langs, titles, words, folders = load_test_input(path)
     except LessonInputError as e:
         print(f"\nПомилка у вхідному файлі: {e}", file=sys.stderr)
         if exit_on_error:
@@ -885,7 +885,7 @@ def run_from_file(path: str, exit_on_error: bool = True):
     project_root = os.path.dirname(os.path.abspath(__file__))
     attribution_path = os.path.join(project_root, "attribution.html")
 
-    generate_lesson_files(
+    generate_test_files(
         native_langs,
         titles,
         words,
@@ -964,7 +964,7 @@ def main():
         "--from-file",
         metavar="PATH",
         help="Шлях до JSON-файлу з готовими даними уроку (пакетний режим, "
-        "без інтерактивних питань). Див. example_lesson_input.json.",
+        "без інтерактивних питань). Див. example_test_input.json.",
     )
     parser.add_argument(
         "--from-folder",

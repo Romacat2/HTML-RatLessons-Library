@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Badezimmer",
-    "en": "lessons/data/en/Bathroom",
-    "es": "lessons/data/es/Baño",
-    "fr": "lessons/data/fr/Salle de bain",
-    "it": "lessons/data/it/Bagno",
-    "pl": "lessons/data/pl/Łazienka",
-    "pt": "lessons/data/pt/Banheiro",
-    "uk": "lessons/data/uk/Ванна кімната"
+    "de": "tests/data/de/Badezimmer",
+    "en": "tests/data/en/Bathroom",
+    "es": "tests/data/es/Baño",
+    "fr": "tests/data/fr/Salle de bain",
+    "it": "tests/data/it/Bagno",
+    "pl": "tests/data/pl/Łazienka",
+    "pt": "tests/data/pt/Banheiro",
+    "uk": "tests/data/uk/Ванна кімната"
   },
   "titles": {
     "de": "Badezimmer",

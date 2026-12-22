@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Haus",
-    "en": "lessons/data/en/House",
-    "es": "lessons/data/es/Casa",
-    "fr": "lessons/data/fr/Maison",
-    "it": "lessons/data/it/Casa",
-    "pl": "lessons/data/pl/Dom",
-    "pt": "lessons/data/pt/Casa",
-    "uk": "lessons/data/uk/Будинок"
+    "de": "tests/data/de/Haus",
+    "en": "tests/data/en/House",
+    "es": "tests/data/es/Casa",
+    "fr": "tests/data/fr/Maison",
+    "it": "tests/data/it/Casa",
+    "pl": "tests/data/pl/Dom",
+    "pt": "tests/data/pt/Casa",
+    "uk": "tests/data/uk/Будинок"
   },
   "titles": {
     "de": "Haus",

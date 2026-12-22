@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Werkzeuge",
-    "en": "lessons/data/en/Tools",
-    "es": "lessons/data/es/Herramientas",
-    "fr": "lessons/data/fr/Outils",
-    "it": "lessons/data/it/Attrezzi",
-    "pl": "lessons/data/pl/Narzędzia",
-    "pt": "lessons/data/pt/Ferramentas",
-    "uk": "lessons/data/uk/Інструменти"
+    "de": "tests/data/de/Werkzeuge",
+    "en": "tests/data/en/Tools",
+    "es": "tests/data/es/Herramientas",
+    "fr": "tests/data/fr/Outils",
+    "it": "tests/data/it/Attrezzi",
+    "pl": "tests/data/pl/Narzędzia",
+    "pt": "tests/data/pt/Ferramentas",
+    "uk": "tests/data/uk/Інструменти"
   },
   "titles": {
     "de": "Werkzeuge",

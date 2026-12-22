@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Geografie",
-    "en": "lessons/data/en/Geography",
-    "es": "lessons/data/es/Geografía",
-    "fr": "lessons/data/fr/Géographie",
-    "it": "lessons/data/it/Geografia",
-    "pl": "lessons/data/pl/Geografia",
-    "pt": "lessons/data/pt/Geografia",
-    "uk": "lessons/data/uk/Географія"
+    "de": "tests/data/de/Geografie",
+    "en": "tests/data/en/Geography",
+    "es": "tests/data/es/Geografía",
+    "fr": "tests/data/fr/Géographie",
+    "it": "tests/data/it/Geografia",
+    "pl": "tests/data/pl/Geografia",
+    "pt": "tests/data/pt/Geografia",
+    "uk": "tests/data/uk/Географія"
   },
   "titles": {
     "de": "Geografie",

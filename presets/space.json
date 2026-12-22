@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Weltraum",
-    "en": "lessons/data/en/Space",
-    "es": "lessons/data/es/Espacio",
-    "fr": "lessons/data/fr/Espace",
-    "it": "lessons/data/it/Spazio",
-    "pl": "lessons/data/pl/Kosmos",
-    "pt": "lessons/data/pt/Espaço",
-    "uk": "lessons/data/uk/Космос"
+    "de": "tests/data/de/Weltraum",
+    "en": "tests/data/en/Space",
+    "es": "tests/data/es/Espacio",
+    "fr": "tests/data/fr/Espace",
+    "it": "tests/data/it/Spazio",
+    "pl": "tests/data/pl/Kosmos",
+    "pt": "tests/data/pt/Espaço",
+    "uk": "tests/data/uk/Космос"
   },
   "titles": {
     "de": "Weltraum",

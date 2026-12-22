@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Kleidung",
-    "en": "lessons/data/en/Clothes",
-    "es": "lessons/data/es/Ropa",
-    "fr": "lessons/data/fr/Vêtements",
-    "it": "lessons/data/it/Abbigliamento",
-    "pl": "lessons/data/pl/Ubrania",
-    "pt": "lessons/data/pt/Roupas",
-    "uk": "lessons/data/uk/Одяг"
+    "de": "tests/data/de/Kleidung",
+    "en": "tests/data/en/Clothes",
+    "es": "tests/data/es/Ropa",
+    "fr": "tests/data/fr/Vêtements",
+    "it": "tests/data/it/Abbigliamento",
+    "pl": "tests/data/pl/Ubrania",
+    "pt": "tests/data/pt/Roupas",
+    "uk": "tests/data/uk/Одяг"
   },
   "titles": {
     "de": "Kleidung",

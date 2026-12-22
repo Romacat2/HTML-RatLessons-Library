@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Güterzüge",
-    "en": "lessons/data/en/Freight trains",
-    "es": "lessons/data/es/Trenes de carga",
-    "fr": "lessons/data/fr/Trains de marchandises",
-    "it": "lessons/data/it/Treni merci",
-    "pl": "lessons/data/pl/Pociągi towarowe",
-    "pt": "lessons/data/pt/Comboios de carga",
-    "uk": "lessons/data/uk/Потяги вантажні"
+    "de": "tests/data/de/Güterzüge",
+    "en": "tests/data/en/Freight trains",
+    "es": "tests/data/es/Trenes de carga",
+    "fr": "tests/data/fr/Trains de marchandises",
+    "it": "tests/data/it/Treni merci",
+    "pl": "tests/data/pl/Pociągi towarowe",
+    "pt": "tests/data/pt/Comboios de carga",
+    "uk": "tests/data/uk/Потяги вантажні"
   },
   "titles": {
     "de": "Güterzüge",

@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Stadt",
-    "en": "lessons/data/en/City",
-    "es": "lessons/data/es/Ciudad",
-    "fr": "lessons/data/fr/Ville",
-    "it": "lessons/data/it/Città",
-    "pl": "lessons/data/pl/Miasto",
-    "pt": "lessons/data/pt/Cidade",
-    "uk": "lessons/data/uk/Місто"
+    "de": "tests/data/de/Stadt",
+    "en": "tests/data/en/City",
+    "es": "tests/data/es/Ciudad",
+    "fr": "tests/data/fr/Ville",
+    "it": "tests/data/it/Città",
+    "pl": "tests/data/pl/Miasto",
+    "pt": "tests/data/pt/Cidade",
+    "uk": "tests/data/uk/Місто"
   },
   "titles": {
     "de": "Stadt",

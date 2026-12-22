@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Pflanzen",
-    "en": "lessons/data/en/Plants",
-    "es": "lessons/data/es/Plantas",
-    "fr": "lessons/data/fr/Plantes",
-    "it": "lessons/data/it/Piante",
-    "pl": "lessons/data/pl/Rośliny",
-    "pt": "lessons/data/pt/Plantas",
-    "uk": "lessons/data/uk/Рослини"
+    "de": "tests/data/de/Pflanzen",
+    "en": "tests/data/en/Plants",
+    "es": "tests/data/es/Plantas",
+    "fr": "tests/data/fr/Plantes",
+    "it": "tests/data/it/Piante",
+    "pl": "tests/data/pl/Rośliny",
+    "pt": "tests/data/pt/Plantas",
+    "uk": "tests/data/uk/Рослини"
   },
   "titles": {
     "de": "Pflanzen",

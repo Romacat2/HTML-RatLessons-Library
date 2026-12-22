@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Küche",
-    "en": "lessons/data/en/Kitchen",
-    "es": "lessons/data/es/Cocina",
-    "fr": "lessons/data/fr/Cuisine",
-    "it": "lessons/data/it/Cucina",
-    "pl": "lessons/data/pl/Kuchnia",
-    "pt": "lessons/data/pt/Cozinha",
-    "uk": "lessons/data/uk/Кухня"
+    "de": "tests/data/de/Küche",
+    "en": "tests/data/en/Kitchen",
+    "es": "tests/data/es/Cocina",
+    "fr": "tests/data/fr/Cuisine",
+    "it": "tests/data/it/Cucina",
+    "pl": "tests/data/pl/Kuchnia",
+    "pt": "tests/data/pt/Cozinha",
+    "uk": "tests/data/uk/Кухня"
   },
   "titles": {
     "de": "Küche",

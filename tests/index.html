@@ -34,7 +34,7 @@
 	</head>
 	<body>
 		<nav>
-			<a href="../index.html" id="backBtn" class="csharp-btn" style="background:#888" data-i18n="library.tests.backHome">← Бібліотека</a>
+			<a href="../index.html" id="backBtn" class="csharp-btn" style="background:#888" data-i18n="library.backHome">← Бібліотека</a>
 			<app-nav></app-nav>
 		</nav>
 		<div class="main-content">
@@ -81,7 +81,7 @@
 
 			LibraryShared.setupBackButton(
 				"#backBtn",
-				"library.tests.backToApp",
+				"library.backToApp",
 				browser.getPathFromUrl,
 				() => history.back(),
 				"library.tests.pageTitle",

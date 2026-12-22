@@ -1,14 +1,14 @@
 {
   "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
   "folders": {
-    "de": "lessons/data/de/Sport",
-    "en": "lessons/data/en/Sport",
-    "es": "lessons/data/es/Deportes",
-    "fr": "lessons/data/fr/Sport",
-    "it": "lessons/data/it/Sport",
-    "pl": "lessons/data/pl/Sport",
-    "pt": "lessons/data/pt/Desporto",
-    "uk": "lessons/data/uk/Спорт"
+    "de": "tests/data/de/Sport",
+    "en": "tests/data/en/Sport",
+    "es": "tests/data/es/Deportes",
+    "fr": "tests/data/fr/Sport",
+    "it": "tests/data/it/Sport",
+    "pl": "tests/data/pl/Sport",
+    "pt": "tests/data/pt/Desporto",
+    "uk": "tests/data/uk/Спорт"
   },
   "titles": {
     "de": "Sport",
