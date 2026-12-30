@@ -1,0 +1,151 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "tests/data/de/Emotionen",
+    "en": "tests/data/en/Emotions",
+    "es": "tests/data/es/Emociones",
+    "fr": "tests/data/fr/Émotions",
+    "it": "tests/data/it/Emozioni",
+    "pl": "tests/data/pl/Emocje",
+    "pt": "tests/data/pt/Emoções",
+    "uk": "tests/data/uk/Емоції"
+  },
+  "titles": {
+    "de": "Emotionen",
+    "en": "Emotions",
+    "es": "Emociones",
+    "fr": "Émotions",
+    "it": "Emozioni",
+    "pl": "Emocje",
+    "pt": "Emoções",
+    "uk": "Емоції"
+  },
+  "words": [
+    {
+      "emoji": "😊",
+      "translations": {
+        "de": "glücklich",
+        "en": "happy",
+        "es": "feliz",
+        "fr": "heureux",
+        "it": "felice",
+        "pl": "szczęśliwy",
+        "pt": "feliz",
+        "uk": "щасливий"
+      }
+    },
+    {
+      "emoji": "😢",
+      "translations": {
+        "de": "traurig",
+        "en": "sad",
+        "es": "triste",
+        "fr": "triste",
+        "it": "triste",
+        "pl": "smutny",
+        "pt": "triste",
+        "uk": "сумний"
+      }
+    },
+    {
+      "emoji": "😠",
+      "translations": {
+        "de": "wütend",
+        "en": "angry",
+        "es": "enfadado",
+        "fr": "en colère",
+        "it": "arrabbiato",
+        "pl": "zły",
+        "pt": "zangado",
+        "uk": "злий"
+      }
+    },
+    {
+      "emoji": "😨",
+      "translations": {
+        "de": "ängstlich",
+        "en": "scared",
+        "es": "asustado",
+        "fr": "effrayé",
+        "it": "spaventato",
+        "pl": "przestraszony",
+        "pt": "assustado",
+        "uk": "наляканий"
+      }
+    },
+    {
+      "emoji": "😲",
+      "translations": {
+        "de": "überrascht",
+        "en": "surprised",
+        "es": "sorprendido",
+        "fr": "surpris",
+        "it": "sorpreso",
+        "pl": "zaskoczony",
+        "pt": "surpreso",
+        "uk": "здивований"
+      }
+    },
+    {
+      "emoji": "🥱",
+      "translations": {
+        "de": "gelangweilt",
+        "en": "bored",
+        "es": "aburrido",
+        "fr": "ennuyé",
+        "it": "annoiato",
+        "pl": "znudzony",
+        "pt": "entediado",
+        "uk": "знуджений"
+      }
+    },
+    {
+      "translations": {
+        "de": "verwirrt",
+        "en": "confused",
+        "es": "confundido",
+        "fr": "confus",
+        "it": "confuso",
+        "pl": "zdezorientowany",
+        "pt": "confuso",
+        "uk": "збентежений"
+      }
+    },
+    {
+      "translations": {
+        "de": "ruhig",
+        "en": "calm",
+        "es": "tranquilo",
+        "fr": "calme",
+        "it": "calmo",
+        "pl": "spokojny",
+        "pt": "calmo",
+        "uk": "спокійний"
+      }
+    },
+    {
+      "translations": {
+        "de": "eifersüchtig",
+        "en": "jealous",
+        "es": "celoso",
+        "fr": "jaloux",
+        "it": "geloso",
+        "pl": "zazdrosny",
+        "pt": "ciumento",
+        "uk": "ревнивий"
+      }
+    },
+    {
+      "translations": {
+        "de": "stolz",
+        "en": "proud",
+        "es": "orgulloso",
+        "fr": "fier",
+        "it": "orgoglioso",
+        "pl": "dumny",
+        "pt": "orgulhoso",
+        "uk": "гордий"
+      }
+    }
+  ]
+}

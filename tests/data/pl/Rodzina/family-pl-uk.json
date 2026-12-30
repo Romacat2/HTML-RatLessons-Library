@@ -1,0 +1,463 @@
+{
+  "id": "test_9908877126636_415590",
+  "title": "Родина 🇺🇦",
+  "exercises": [
+    {
+      "question": "matka",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "дружина",
+          "correct": false
+        },
+        {
+          "value": "дочка",
+          "correct": false
+        },
+        {
+          "value": "мати",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "мати",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "wujek",
+          "correct": false
+        },
+        {
+          "value": "matka",
+          "correct": true
+        },
+        {
+          "value": "syn",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "ojciec",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "батько",
+          "correct": true
+        },
+        {
+          "value": "дідусь",
+          "correct": false
+        },
+        {
+          "value": "дочка",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "батько",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "dziadek",
+          "correct": false
+        },
+        {
+          "value": "babcia",
+          "correct": false
+        },
+        {
+          "value": "ojciec",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "син",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "syn",
+          "correct": true
+        },
+        {
+          "value": "matka",
+          "correct": false
+        },
+        {
+          "value": "babcia",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "син",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "syn",
+          "correct": true
+        },
+        {
+          "value": "dziadek",
+          "correct": false
+        },
+        {
+          "value": "wujek",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "дочка",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ojciec",
+          "correct": false
+        },
+        {
+          "value": "wujek",
+          "correct": false
+        },
+        {
+          "value": "córka",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "дочка",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "siostra",
+          "correct": false
+        },
+        {
+          "value": "syn",
+          "correct": false
+        },
+        {
+          "value": "córka",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "брат",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "brat",
+          "correct": true
+        },
+        {
+          "value": "córka",
+          "correct": false
+        },
+        {
+          "value": "babcia",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "брат",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "brat",
+          "correct": true
+        },
+        {
+          "value": "dziadek",
+          "correct": false
+        },
+        {
+          "value": "babcia",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "сестра",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "córka",
+          "correct": false
+        },
+        {
+          "value": "mąż",
+          "correct": false
+        },
+        {
+          "value": "siostra",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "сестра",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "babcia",
+          "correct": false
+        },
+        {
+          "value": "ciocia",
+          "correct": false
+        },
+        {
+          "value": "siostra",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "бабуся",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "mąż",
+          "correct": false
+        },
+        {
+          "value": "babcia",
+          "correct": true
+        },
+        {
+          "value": "dziadek",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "бабуся",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "babcia",
+          "correct": true
+        },
+        {
+          "value": "siostra",
+          "correct": false
+        },
+        {
+          "value": "żona",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "dziadek",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "дідусь",
+          "correct": true
+        },
+        {
+          "value": "дружина",
+          "correct": false
+        },
+        {
+          "value": "брат",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "дідусь",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "syn",
+          "correct": false
+        },
+        {
+          "value": "brat",
+          "correct": false
+        },
+        {
+          "value": "dziadek",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "тітка",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "żona",
+          "correct": false
+        },
+        {
+          "value": "córka",
+          "correct": false
+        },
+        {
+          "value": "ciocia",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "тітка",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "siostra",
+          "correct": false
+        },
+        {
+          "value": "dziadek",
+          "correct": false
+        },
+        {
+          "value": "ciocia",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "дядько",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "babcia",
+          "correct": false
+        },
+        {
+          "value": "córka",
+          "correct": false
+        },
+        {
+          "value": "wujek",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "дядько",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "siostra",
+          "correct": false
+        },
+        {
+          "value": "dziadek",
+          "correct": false
+        },
+        {
+          "value": "wujek",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "żona",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "мати",
+          "correct": false
+        },
+        {
+          "value": "дружина",
+          "correct": true
+        },
+        {
+          "value": "дідусь",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "дружина",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "żona",
+          "correct": true
+        },
+        {
+          "value": "dziadek",
+          "correct": false
+        },
+        {
+          "value": "córka",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "чоловік",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "wujek",
+          "correct": false
+        },
+        {
+          "value": "mąż",
+          "correct": true
+        },
+        {
+          "value": "siostra",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "чоловік",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "babcia",
+          "correct": false
+        },
+        {
+          "value": "mąż",
+          "correct": true
+        },
+        {
+          "value": "ciocia",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

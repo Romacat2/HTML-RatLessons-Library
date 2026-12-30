@@ -1,0 +1,387 @@
+{
+  "id": "test_7829045652624_ffcfc9",
+  "title": "Tratti caratteriali 🇮🇹",
+  "exercises": [
+    {
+      "question": "amichevole",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "дружелюбний",
+          "correct": true
+        },
+        {
+          "value": "лінивий",
+          "correct": false
+        },
+        {
+          "value": "допитливий",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "amichevole",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "дружелюбний",
+          "correct": true
+        },
+        {
+          "value": "надійний",
+          "correct": false
+        },
+        {
+          "value": "допитливий",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "чесний",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "generoso",
+          "correct": false
+        },
+        {
+          "value": "coraggioso",
+          "correct": false
+        },
+        {
+          "value": "onesto",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "onesto",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "терплячий",
+          "correct": false
+        },
+        {
+          "value": "чесний",
+          "correct": true
+        },
+        {
+          "value": "сором'язливий",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "paziente",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "терплячий",
+          "correct": true
+        },
+        {
+          "value": "сміливий",
+          "correct": false
+        },
+        {
+          "value": "впертий",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "paziente",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "сміливий",
+          "correct": false
+        },
+        {
+          "value": "терплячий",
+          "correct": true
+        },
+        {
+          "value": "дружелюбний",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "coraggioso",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "сміливий",
+          "correct": true
+        },
+        {
+          "value": "впертий",
+          "correct": false
+        },
+        {
+          "value": "надійний",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "coraggioso",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "сміливий",
+          "correct": true
+        },
+        {
+          "value": "сором'язливий",
+          "correct": false
+        },
+        {
+          "value": "дружелюбний",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "generoso",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "щедрий",
+          "correct": true
+        },
+        {
+          "value": "терплячий",
+          "correct": false
+        },
+        {
+          "value": "чесний",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "generoso",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "лінивий",
+          "correct": false
+        },
+        {
+          "value": "сором'язливий",
+          "correct": false
+        },
+        {
+          "value": "щедрий",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "лінивий",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "onesto",
+          "correct": false
+        },
+        {
+          "value": "coraggioso",
+          "correct": false
+        },
+        {
+          "value": "pigro",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "pigro",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "сміливий",
+          "correct": false
+        },
+        {
+          "value": "терплячий",
+          "correct": false
+        },
+        {
+          "value": "лінивий",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "сором'язливий",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "timido",
+          "correct": true
+        },
+        {
+          "value": "onesto",
+          "correct": false
+        },
+        {
+          "value": "testardo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "timido",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "сміливий",
+          "correct": false
+        },
+        {
+          "value": "лінивий",
+          "correct": false
+        },
+        {
+          "value": "сором'язливий",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "curioso",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "допитливий",
+          "correct": true
+        },
+        {
+          "value": "лінивий",
+          "correct": false
+        },
+        {
+          "value": "терплячий",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "curioso",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "надійний",
+          "correct": false
+        },
+        {
+          "value": "сміливий",
+          "correct": false
+        },
+        {
+          "value": "допитливий",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "testardo",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "надійний",
+          "correct": false
+        },
+        {
+          "value": "впертий",
+          "correct": true
+        },
+        {
+          "value": "терплячий",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "testardo",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "лінивий",
+          "correct": false
+        },
+        {
+          "value": "впертий",
+          "correct": true
+        },
+        {
+          "value": "чесний",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "надійний",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "timido",
+          "correct": false
+        },
+        {
+          "value": "affidabile",
+          "correct": true
+        },
+        {
+          "value": "onesto",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "affidabile",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "допитливий",
+          "correct": false
+        },
+        {
+          "value": "надійний",
+          "correct": true
+        },
+        {
+          "value": "дружелюбний",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

@@ -1,0 +1,387 @@
+{
+  "id": "test_5423340567409_964705",
+  "title": "Émotions 🇫🇷",
+  "exercises": [
+    {
+      "question": "😊",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "confus",
+          "correct": false
+        },
+        {
+          "value": "heureux",
+          "correct": true
+        },
+        {
+          "value": "triste",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "heureux",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "spaventato",
+          "correct": false
+        },
+        {
+          "value": "felice",
+          "correct": true
+        },
+        {
+          "value": "calmo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "😢",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "jaloux",
+          "correct": false
+        },
+        {
+          "value": "heureux",
+          "correct": false
+        },
+        {
+          "value": "triste",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "triste",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "geloso",
+          "correct": false
+        },
+        {
+          "value": "arrabbiato",
+          "correct": false
+        },
+        {
+          "value": "triste",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "😠",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "en colère",
+          "correct": true
+        },
+        {
+          "value": "confus",
+          "correct": false
+        },
+        {
+          "value": "triste",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "en colère",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "arrabbiato",
+          "correct": true
+        },
+        {
+          "value": "geloso",
+          "correct": false
+        },
+        {
+          "value": "calmo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "😨",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "en colère",
+          "correct": false
+        },
+        {
+          "value": "heureux",
+          "correct": false
+        },
+        {
+          "value": "effrayé",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "effrayé",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "spaventato",
+          "correct": true
+        },
+        {
+          "value": "felice",
+          "correct": false
+        },
+        {
+          "value": "confuso",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "😲",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "triste",
+          "correct": false
+        },
+        {
+          "value": "confus",
+          "correct": false
+        },
+        {
+          "value": "surpris",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "surpris",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "felice",
+          "correct": false
+        },
+        {
+          "value": "sorpreso",
+          "correct": true
+        },
+        {
+          "value": "geloso",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🥱",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "effrayé",
+          "correct": false
+        },
+        {
+          "value": "surpris",
+          "correct": false
+        },
+        {
+          "value": "ennuyé",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "ennuyé",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "orgoglioso",
+          "correct": false
+        },
+        {
+          "value": "annoiato",
+          "correct": true
+        },
+        {
+          "value": "felice",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "confus",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "confuso",
+          "correct": true
+        },
+        {
+          "value": "calmo",
+          "correct": false
+        },
+        {
+          "value": "geloso",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "confus",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "confuso",
+          "correct": true
+        },
+        {
+          "value": "geloso",
+          "correct": false
+        },
+        {
+          "value": "calmo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "calmo",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "surpris",
+          "correct": false
+        },
+        {
+          "value": "calme",
+          "correct": true
+        },
+        {
+          "value": "triste",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "calme",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "orgoglioso",
+          "correct": false
+        },
+        {
+          "value": "triste",
+          "correct": false
+        },
+        {
+          "value": "calmo",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "geloso",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "effrayé",
+          "correct": false
+        },
+        {
+          "value": "calme",
+          "correct": false
+        },
+        {
+          "value": "jaloux",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "jaloux",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "calmo",
+          "correct": false
+        },
+        {
+          "value": "geloso",
+          "correct": true
+        },
+        {
+          "value": "confuso",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "fier",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "annoiato",
+          "correct": false
+        },
+        {
+          "value": "orgoglioso",
+          "correct": true
+        },
+        {
+          "value": "calmo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "fier",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "geloso",
+          "correct": false
+        },
+        {
+          "value": "orgoglioso",
+          "correct": true
+        },
+        {
+          "value": "annoiato",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

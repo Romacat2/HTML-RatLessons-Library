@@ -1,0 +1,387 @@
+{
+  "id": "test_6247178541150_7de2e4",
+  "title": "Emotions 🇬🇧",
+  "exercises": [
+    {
+      "question": "😊",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "bored",
+          "correct": false
+        },
+        {
+          "value": "calm",
+          "correct": false
+        },
+        {
+          "value": "happy",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "happy",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "wütend",
+          "correct": false
+        },
+        {
+          "value": "ängstlich",
+          "correct": false
+        },
+        {
+          "value": "glücklich",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "😢",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sad",
+          "correct": true
+        },
+        {
+          "value": "bored",
+          "correct": false
+        },
+        {
+          "value": "calm",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sad",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "traurig",
+          "correct": true
+        },
+        {
+          "value": "ruhig",
+          "correct": false
+        },
+        {
+          "value": "glücklich",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "😠",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "bored",
+          "correct": false
+        },
+        {
+          "value": "surprised",
+          "correct": false
+        },
+        {
+          "value": "angry",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "angry",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "ängstlich",
+          "correct": false
+        },
+        {
+          "value": "wütend",
+          "correct": true
+        },
+        {
+          "value": "traurig",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "😨",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "scared",
+          "correct": true
+        },
+        {
+          "value": "proud",
+          "correct": false
+        },
+        {
+          "value": "confused",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "scared",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "glücklich",
+          "correct": false
+        },
+        {
+          "value": "ängstlich",
+          "correct": true
+        },
+        {
+          "value": "überrascht",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "😲",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "angry",
+          "correct": false
+        },
+        {
+          "value": "proud",
+          "correct": false
+        },
+        {
+          "value": "surprised",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "surprised",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "ruhig",
+          "correct": false
+        },
+        {
+          "value": "überrascht",
+          "correct": true
+        },
+        {
+          "value": "eifersüchtig",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🥱",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "bored",
+          "correct": true
+        },
+        {
+          "value": "proud",
+          "correct": false
+        },
+        {
+          "value": "confused",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "bored",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "verwirrt",
+          "correct": false
+        },
+        {
+          "value": "ruhig",
+          "correct": false
+        },
+        {
+          "value": "gelangweilt",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "confused",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "stolz",
+          "correct": false
+        },
+        {
+          "value": "verwirrt",
+          "correct": true
+        },
+        {
+          "value": "gelangweilt",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "confused",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "ängstlich",
+          "correct": false
+        },
+        {
+          "value": "stolz",
+          "correct": false
+        },
+        {
+          "value": "verwirrt",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "ruhig",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "surprised",
+          "correct": false
+        },
+        {
+          "value": "scared",
+          "correct": false
+        },
+        {
+          "value": "calm",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "calm",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "eifersüchtig",
+          "correct": false
+        },
+        {
+          "value": "traurig",
+          "correct": false
+        },
+        {
+          "value": "ruhig",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "jealous",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "eifersüchtig",
+          "correct": true
+        },
+        {
+          "value": "ruhig",
+          "correct": false
+        },
+        {
+          "value": "überrascht",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "jealous",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "wütend",
+          "correct": false
+        },
+        {
+          "value": "eifersüchtig",
+          "correct": true
+        },
+        {
+          "value": "traurig",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "proud",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ängstlich",
+          "correct": false
+        },
+        {
+          "value": "traurig",
+          "correct": false
+        },
+        {
+          "value": "stolz",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "proud",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "stolz",
+          "correct": true
+        },
+        {
+          "value": "glücklich",
+          "correct": false
+        },
+        {
+          "value": "traurig",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

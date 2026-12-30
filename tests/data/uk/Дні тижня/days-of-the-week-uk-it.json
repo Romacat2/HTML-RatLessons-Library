@@ -1,0 +1,273 @@
+{
+  "id": "test_4864709242333_9b65fc",
+  "title": "Giorni della settimana 🇮🇹",
+  "exercises": [
+    {
+      "question": "понеділок",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "martedì",
+          "correct": false
+        },
+        {
+          "value": "lunedì",
+          "correct": true
+        },
+        {
+          "value": "sabato",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "lunedì",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "п'ятниця",
+          "correct": false
+        },
+        {
+          "value": "четвер",
+          "correct": false
+        },
+        {
+          "value": "понеділок",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "martedì",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "вівторок",
+          "correct": true
+        },
+        {
+          "value": "понеділок",
+          "correct": false
+        },
+        {
+          "value": "субота",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "martedì",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "понеділок",
+          "correct": false
+        },
+        {
+          "value": "вівторок",
+          "correct": true
+        },
+        {
+          "value": "п'ятниця",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "середа",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "venerdì",
+          "correct": false
+        },
+        {
+          "value": "mercoledì",
+          "correct": true
+        },
+        {
+          "value": "giovedì",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "mercoledì",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "вівторок",
+          "correct": false
+        },
+        {
+          "value": "середа",
+          "correct": true
+        },
+        {
+          "value": "неділя",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "четвер",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "giovedì",
+          "correct": true
+        },
+        {
+          "value": "mercoledì",
+          "correct": false
+        },
+        {
+          "value": "sabato",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "giovedì",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "четвер",
+          "correct": true
+        },
+        {
+          "value": "середа",
+          "correct": false
+        },
+        {
+          "value": "вівторок",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "venerdì",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "п'ятниця",
+          "correct": true
+        },
+        {
+          "value": "неділя",
+          "correct": false
+        },
+        {
+          "value": "середа",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "venerdì",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "п'ятниця",
+          "correct": true
+        },
+        {
+          "value": "вівторок",
+          "correct": false
+        },
+        {
+          "value": "четвер",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sabato",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "субота",
+          "correct": true
+        },
+        {
+          "value": "четвер",
+          "correct": false
+        },
+        {
+          "value": "неділя",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sabato",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "п'ятниця",
+          "correct": false
+        },
+        {
+          "value": "неділя",
+          "correct": false
+        },
+        {
+          "value": "субота",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "неділя",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "martedì",
+          "correct": false
+        },
+        {
+          "value": "domenica",
+          "correct": true
+        },
+        {
+          "value": "sabato",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "domenica",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "неділя",
+          "correct": true
+        },
+        {
+          "value": "п'ятниця",
+          "correct": false
+        },
+        {
+          "value": "понеділок",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

@@ -1,0 +1,463 @@
+{
+  "id": "test_8471109142547_ec1e91",
+  "title": "Famille 🇫🇷",
+  "exercises": [
+    {
+      "question": "мати",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "grand-mère",
+          "correct": false
+        },
+        {
+          "value": "mère",
+          "correct": true
+        },
+        {
+          "value": "mari",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "mère",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "мати",
+          "correct": true
+        },
+        {
+          "value": "батько",
+          "correct": false
+        },
+        {
+          "value": "дочка",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "père",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "дочка",
+          "correct": false
+        },
+        {
+          "value": "батько",
+          "correct": true
+        },
+        {
+          "value": "брат",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "père",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "син",
+          "correct": false
+        },
+        {
+          "value": "бабуся",
+          "correct": false
+        },
+        {
+          "value": "батько",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "fils",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "дядько",
+          "correct": false
+        },
+        {
+          "value": "син",
+          "correct": true
+        },
+        {
+          "value": "сестра",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "fils",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "брат",
+          "correct": false
+        },
+        {
+          "value": "тітка",
+          "correct": false
+        },
+        {
+          "value": "син",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "дочка",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "fille",
+          "correct": true
+        },
+        {
+          "value": "frère",
+          "correct": false
+        },
+        {
+          "value": "mari",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "fille",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "дідусь",
+          "correct": false
+        },
+        {
+          "value": "дочка",
+          "correct": true
+        },
+        {
+          "value": "мати",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "frère",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "батько",
+          "correct": false
+        },
+        {
+          "value": "брат",
+          "correct": true
+        },
+        {
+          "value": "дочка",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "frère",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "сестра",
+          "correct": false
+        },
+        {
+          "value": "брат",
+          "correct": true
+        },
+        {
+          "value": "батько",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "сестра",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sœur",
+          "correct": true
+        },
+        {
+          "value": "mari",
+          "correct": false
+        },
+        {
+          "value": "grand-mère",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sœur",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "дідусь",
+          "correct": false
+        },
+        {
+          "value": "сестра",
+          "correct": true
+        },
+        {
+          "value": "дядько",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "бабуся",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "grand-père",
+          "correct": false
+        },
+        {
+          "value": "mari",
+          "correct": false
+        },
+        {
+          "value": "grand-mère",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "grand-mère",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "бабуся",
+          "correct": true
+        },
+        {
+          "value": "тітка",
+          "correct": false
+        },
+        {
+          "value": "чоловік",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "дідусь",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "oncle",
+          "correct": false
+        },
+        {
+          "value": "grand-père",
+          "correct": true
+        },
+        {
+          "value": "père",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "grand-père",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "дружина",
+          "correct": false
+        },
+        {
+          "value": "чоловік",
+          "correct": false
+        },
+        {
+          "value": "дідусь",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "tante",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "тітка",
+          "correct": true
+        },
+        {
+          "value": "сестра",
+          "correct": false
+        },
+        {
+          "value": "мати",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "tante",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "дідусь",
+          "correct": false
+        },
+        {
+          "value": "тітка",
+          "correct": true
+        },
+        {
+          "value": "дружина",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "oncle",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "дядько",
+          "correct": true
+        },
+        {
+          "value": "син",
+          "correct": false
+        },
+        {
+          "value": "чоловік",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "oncle",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "дружина",
+          "correct": false
+        },
+        {
+          "value": "сестра",
+          "correct": false
+        },
+        {
+          "value": "дядько",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "épouse",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "дружина",
+          "correct": true
+        },
+        {
+          "value": "мати",
+          "correct": false
+        },
+        {
+          "value": "тітка",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "épouse",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "тітка",
+          "correct": false
+        },
+        {
+          "value": "син",
+          "correct": false
+        },
+        {
+          "value": "дружина",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "mari",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "бабуся",
+          "correct": false
+        },
+        {
+          "value": "брат",
+          "correct": false
+        },
+        {
+          "value": "чоловік",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "mari",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "бабуся",
+          "correct": false
+        },
+        {
+          "value": "чоловік",
+          "correct": true
+        },
+        {
+          "value": "дядько",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

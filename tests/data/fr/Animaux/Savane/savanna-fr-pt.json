@@ -1,0 +1,387 @@
+{
+  "id": "test_1549379043473_92b3e0",
+  "title": "Savana 🇵🇹",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg/1280px-020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "girafa",
+          "correct": false
+        },
+        {
+          "value": "leão",
+          "correct": true
+        },
+        {
+          "value": "rinoceronte",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "leão",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "hippopotame",
+          "correct": false
+        },
+        {
+          "value": "rhinocéros",
+          "correct": false
+        },
+        {
+          "value": "lion",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg/1280px-178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "rinoceronte",
+          "correct": false
+        },
+        {
+          "value": "elefante",
+          "correct": true
+        },
+        {
+          "value": "zebra",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "elefante",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "rhinocéros",
+          "correct": false
+        },
+        {
+          "value": "hippopotame",
+          "correct": false
+        },
+        {
+          "value": "éléphant",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Rothschild%27s_giraffe_%28Giraffa_camelopardalis_rothschildi%29_-_Murchison_Falls_National_Park.jpg/1280px-Rothschild%27s_giraffe_%28Giraffa_camelopardalis_rothschildi%29_-_Murchison_Falls_National_Park.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "hipopótamo",
+          "correct": false
+        },
+        {
+          "value": "rinoceronte",
+          "correct": false
+        },
+        {
+          "value": "girafa",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "girafa",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "autruche",
+          "correct": false
+        },
+        {
+          "value": "rhinocéros",
+          "correct": false
+        },
+        {
+          "value": "girafe",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/7/74/Grevy%27s_Zebra_Stallion.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "avestruz",
+          "correct": false
+        },
+        {
+          "value": "hiena",
+          "correct": false
+        },
+        {
+          "value": "zebra",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "zebra",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "gnou",
+          "correct": false
+        },
+        {
+          "value": "zèbre",
+          "correct": true
+        },
+        {
+          "value": "guépard",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/081_White_rhinoceros_%28male%29_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg/1280px-081_White_rhinoceros_%28male%29_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "elefante",
+          "correct": false
+        },
+        {
+          "value": "leão",
+          "correct": false
+        },
+        {
+          "value": "rinoceronte",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "rinoceronte",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "éléphant",
+          "correct": false
+        },
+        {
+          "value": "rhinocéros",
+          "correct": true
+        },
+        {
+          "value": "lion",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Portrait_Hippopotamus_in_the_water.jpg/1280px-Portrait_Hippopotamus_in_the_water.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "hipopótamo",
+          "correct": true
+        },
+        {
+          "value": "elefante",
+          "correct": false
+        },
+        {
+          "value": "guepardo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "hipopótamo",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "autruche",
+          "correct": false
+        },
+        {
+          "value": "hyène",
+          "correct": false
+        },
+        {
+          "value": "hippopotame",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Male_cheetah_facing_left_in_South_Africa.jpg/1280px-Male_cheetah_facing_left_in_South_Africa.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "hipopótamo",
+          "correct": false
+        },
+        {
+          "value": "guepardo",
+          "correct": true
+        },
+        {
+          "value": "elefante",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "guepardo",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "autruche",
+          "correct": false
+        },
+        {
+          "value": "guépard",
+          "correct": true
+        },
+        {
+          "value": "éléphant",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Spotted_hyena_%28Crocuta_crocuta%29.jpg/1920px-Spotted_hyena_%28Crocuta_crocuta%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "avestruz",
+          "correct": false
+        },
+        {
+          "value": "gnu",
+          "correct": false
+        },
+        {
+          "value": "hiena",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "hiena",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "autruche",
+          "correct": false
+        },
+        {
+          "value": "hyène",
+          "correct": true
+        },
+        {
+          "value": "éléphant",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Blue_Wildebeest%2C_Ngorongoro.jpg/1280px-Blue_Wildebeest%2C_Ngorongoro.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "gnu",
+          "correct": true
+        },
+        {
+          "value": "guepardo",
+          "correct": false
+        },
+        {
+          "value": "avestruz",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "gnu",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "girafe",
+          "correct": false
+        },
+        {
+          "value": "éléphant",
+          "correct": false
+        },
+        {
+          "value": "gnou",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Struthio_camelus_in_Serengeti_crop.jpg/960px-Struthio_camelus_in_Serengeti_crop.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "leão",
+          "correct": false
+        },
+        {
+          "value": "girafa",
+          "correct": false
+        },
+        {
+          "value": "avestruz",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "avestruz",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "autruche",
+          "correct": true
+        },
+        {
+          "value": "zèbre",
+          "correct": false
+        },
+        {
+          "value": "éléphant",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

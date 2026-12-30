@@ -1,0 +1,387 @@
+{
+  "id": "test_6224828620202_5f637f",
+  "title": "Professions 🇬🇧",
+  "exercises": [
+    {
+      "question": "🧑‍⚕️",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "teacher",
+          "correct": false
+        },
+        {
+          "value": "doctor",
+          "correct": true
+        },
+        {
+          "value": "accountant",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "doctor",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "agriculteur",
+          "correct": false
+        },
+        {
+          "value": "comptable",
+          "correct": false
+        },
+        {
+          "value": "médecin",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "👩‍🏫",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "pilot",
+          "correct": false
+        },
+        {
+          "value": "teacher",
+          "correct": true
+        },
+        {
+          "value": "police officer",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "teacher",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "cuisinier",
+          "correct": false
+        },
+        {
+          "value": "enseignante",
+          "correct": true
+        },
+        {
+          "value": "pompier",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "👮",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "doctor",
+          "correct": false
+        },
+        {
+          "value": "police officer",
+          "correct": true
+        },
+        {
+          "value": "pilot",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "police officer",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "policier",
+          "correct": true
+        },
+        {
+          "value": "médecin",
+          "correct": false
+        },
+        {
+          "value": "enseignante",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "firefighter",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "pilote",
+          "correct": false
+        },
+        {
+          "value": "comptable",
+          "correct": false
+        },
+        {
+          "value": "pompier",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "firefighter",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "pilote",
+          "correct": false
+        },
+        {
+          "value": "cuisinier",
+          "correct": false
+        },
+        {
+          "value": "pompier",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "👨‍🍳",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "farmer",
+          "correct": false
+        },
+        {
+          "value": "cook",
+          "correct": true
+        },
+        {
+          "value": "firefighter",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "cook",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "médecin",
+          "correct": false
+        },
+        {
+          "value": "cuisinier",
+          "correct": true
+        },
+        {
+          "value": "pilote",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "👨‍🌾",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "engineer",
+          "correct": false
+        },
+        {
+          "value": "firefighter",
+          "correct": false
+        },
+        {
+          "value": "farmer",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "farmer",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "ingénieur",
+          "correct": false
+        },
+        {
+          "value": "agriculteur",
+          "correct": true
+        },
+        {
+          "value": "policier",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "pilot",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "pilote",
+          "correct": true
+        },
+        {
+          "value": "cuisinier",
+          "correct": false
+        },
+        {
+          "value": "enseignante",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "pilot",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "pilote",
+          "correct": true
+        },
+        {
+          "value": "pompier",
+          "correct": false
+        },
+        {
+          "value": "policier",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "lawyer",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "comptable",
+          "correct": false
+        },
+        {
+          "value": "pilote",
+          "correct": false
+        },
+        {
+          "value": "avocat",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "lawyer",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "médecin",
+          "correct": false
+        },
+        {
+          "value": "avocat",
+          "correct": true
+        },
+        {
+          "value": "ingénieur",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "ingénieur",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "engineer",
+          "correct": true
+        },
+        {
+          "value": "farmer",
+          "correct": false
+        },
+        {
+          "value": "police officer",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "engineer",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "ingénieur",
+          "correct": true
+        },
+        {
+          "value": "médecin",
+          "correct": false
+        },
+        {
+          "value": "pompier",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "accountant",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "pompier",
+          "correct": false
+        },
+        {
+          "value": "agriculteur",
+          "correct": false
+        },
+        {
+          "value": "comptable",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "accountant",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "pompier",
+          "correct": false
+        },
+        {
+          "value": "comptable",
+          "correct": true
+        },
+        {
+          "value": "agriculteur",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

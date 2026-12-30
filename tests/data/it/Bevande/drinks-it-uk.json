@@ -1,0 +1,387 @@
+{
+  "id": "test_1242810310467_342fd9",
+  "title": "Напої 🇺🇦",
+  "exercises": [
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Glass_Half_Full_bw_1.JPG",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "вода",
+          "correct": true
+        },
+        {
+          "value": "компот",
+          "correct": false
+        },
+        {
+          "value": "молоко",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "вода",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "acqua",
+          "correct": true
+        },
+        {
+          "value": "caffè",
+          "correct": false
+        },
+        {
+          "value": "composta di frutta",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Wiki_stammtisch_stuttgart_2007_02_15_11.jpg/960px-Wiki_stammtisch_stuttgart_2007_02_15_11.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "кава",
+          "correct": true
+        },
+        {
+          "value": "смузі",
+          "correct": false
+        },
+        {
+          "value": "молоко",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "кава",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "succo",
+          "correct": false
+        },
+        {
+          "value": "caffè",
+          "correct": true
+        },
+        {
+          "value": "cioccolata calda",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/9/92/Cup_of_tea_isolated_on_white_background_-_Petr_Kratochvil.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "смузі",
+          "correct": false
+        },
+        {
+          "value": "компот",
+          "correct": false
+        },
+        {
+          "value": "чай",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "чай",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "tè",
+          "correct": true
+        },
+        {
+          "value": "limonata",
+          "correct": false
+        },
+        {
+          "value": "succo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/4/42/Milk_-_olly_claxton.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "гаряче какао",
+          "correct": false
+        },
+        {
+          "value": "молоко",
+          "correct": true
+        },
+        {
+          "value": "компот",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "молоко",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "limonata",
+          "correct": false
+        },
+        {
+          "value": "latte",
+          "correct": true
+        },
+        {
+          "value": "cioccolata calda",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Orange_juice_1_edit1.jpg/960px-Orange_juice_1_edit1.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "молоко",
+          "correct": false
+        },
+        {
+          "value": "сік",
+          "correct": true
+        },
+        {
+          "value": "смузі",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "сік",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "succo",
+          "correct": true
+        },
+        {
+          "value": "tè",
+          "correct": false
+        },
+        {
+          "value": "latte",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "лимонад",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "tè",
+          "correct": false
+        },
+        {
+          "value": "frullato",
+          "correct": false
+        },
+        {
+          "value": "limonata",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "лимонад",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "composta di frutta",
+          "correct": false
+        },
+        {
+          "value": "tè",
+          "correct": false
+        },
+        {
+          "value": "limonata",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "composta di frutta",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "вода",
+          "correct": false
+        },
+        {
+          "value": "компот",
+          "correct": true
+        },
+        {
+          "value": "молоко",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "компот",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "composta di frutta",
+          "correct": true
+        },
+        {
+          "value": "caffè",
+          "correct": false
+        },
+        {
+          "value": "acqua frizzante",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "acqua frizzante",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "компот",
+          "correct": false
+        },
+        {
+          "value": "газована вода",
+          "correct": true
+        },
+        {
+          "value": "сік",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "газована вода",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "cioccolata calda",
+          "correct": false
+        },
+        {
+          "value": "acqua frizzante",
+          "correct": true
+        },
+        {
+          "value": "acqua",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "гаряче какао",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "limonata",
+          "correct": false
+        },
+        {
+          "value": "succo",
+          "correct": false
+        },
+        {
+          "value": "cioccolata calda",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "гаряче какао",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "cioccolata calda",
+          "correct": true
+        },
+        {
+          "value": "acqua",
+          "correct": false
+        },
+        {
+          "value": "succo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Strawberry_smoothie.png",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "кава",
+          "correct": false
+        },
+        {
+          "value": "смузі",
+          "correct": true
+        },
+        {
+          "value": "гаряче какао",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "смузі",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "frullato",
+          "correct": true
+        },
+        {
+          "value": "acqua",
+          "correct": false
+        },
+        {
+          "value": "acqua frizzante",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

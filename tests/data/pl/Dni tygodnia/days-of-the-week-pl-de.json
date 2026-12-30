@@ -1,0 +1,273 @@
+{
+  "id": "test_2580532035688_5d38d4",
+  "title": "Wochentage 🇩🇪",
+  "exercises": [
+    {
+      "question": "poniedziałek",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Montag",
+          "correct": true
+        },
+        {
+          "value": "Mittwoch",
+          "correct": false
+        },
+        {
+          "value": "Donnerstag",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Montag",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "niedziela",
+          "correct": false
+        },
+        {
+          "value": "sobota",
+          "correct": false
+        },
+        {
+          "value": "poniedziałek",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "wtorek",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Donnerstag",
+          "correct": false
+        },
+        {
+          "value": "Dienstag",
+          "correct": true
+        },
+        {
+          "value": "Freitag",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Dienstag",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "sobota",
+          "correct": false
+        },
+        {
+          "value": "niedziela",
+          "correct": false
+        },
+        {
+          "value": "wtorek",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Mittwoch",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "poniedziałek",
+          "correct": false
+        },
+        {
+          "value": "piątek",
+          "correct": false
+        },
+        {
+          "value": "środa",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Mittwoch",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "wtorek",
+          "correct": false
+        },
+        {
+          "value": "czwartek",
+          "correct": false
+        },
+        {
+          "value": "środa",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Donnerstag",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "środa",
+          "correct": false
+        },
+        {
+          "value": "sobota",
+          "correct": false
+        },
+        {
+          "value": "czwartek",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Donnerstag",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "czwartek",
+          "correct": true
+        },
+        {
+          "value": "środa",
+          "correct": false
+        },
+        {
+          "value": "sobota",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "piątek",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Dienstag",
+          "correct": false
+        },
+        {
+          "value": "Freitag",
+          "correct": true
+        },
+        {
+          "value": "Samstag",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Freitag",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "wtorek",
+          "correct": false
+        },
+        {
+          "value": "poniedziałek",
+          "correct": false
+        },
+        {
+          "value": "piątek",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Samstag",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sobota",
+          "correct": true
+        },
+        {
+          "value": "poniedziałek",
+          "correct": false
+        },
+        {
+          "value": "piątek",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Samstag",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "poniedziałek",
+          "correct": false
+        },
+        {
+          "value": "środa",
+          "correct": false
+        },
+        {
+          "value": "sobota",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "niedziela",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Montag",
+          "correct": false
+        },
+        {
+          "value": "Sonntag",
+          "correct": true
+        },
+        {
+          "value": "Mittwoch",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Sonntag",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "wtorek",
+          "correct": false
+        },
+        {
+          "value": "czwartek",
+          "correct": false
+        },
+        {
+          "value": "niedziela",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

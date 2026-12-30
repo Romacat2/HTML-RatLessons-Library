@@ -1,0 +1,387 @@
+{
+  "id": "test_9741503652685_fe0916",
+  "title": "Military vehicles 🇬🇧",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG/960px-Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "aircraft carrier",
+          "correct": false
+        },
+        {
+          "value": "fighter jet",
+          "correct": false
+        },
+        {
+          "value": "tank",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "tank",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "bombardero",
+          "correct": false
+        },
+        {
+          "value": "tanque",
+          "correct": true
+        },
+        {
+          "value": "transporte blindado de personal",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/British_Lynx_landing_on_Kearsarge.jpg/1280px-British_Lynx_landing_on_Kearsarge.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "submarine",
+          "correct": false
+        },
+        {
+          "value": "air defense system",
+          "correct": false
+        },
+        {
+          "value": "helicopter",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "helicopter",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "buque de guerra",
+          "correct": false
+        },
+        {
+          "value": "helicóptero",
+          "correct": true
+        },
+        {
+          "value": "sistema de defensa aérea",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/B-52_Stratofortress_assigned_to_the_307th_Bomb_Wing_%28cropped%29.jpg/1280px-B-52_Stratofortress_assigned_to_the_307th_Bomb_Wing_%28cropped%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "warship",
+          "correct": false
+        },
+        {
+          "value": "aircraft carrier",
+          "correct": false
+        },
+        {
+          "value": "bomber",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "bomber",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "portaaviones",
+          "correct": false
+        },
+        {
+          "value": "artillería autopropulsada",
+          "correct": false
+        },
+        {
+          "value": "bombardero",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/F-22_Raptor.JPG/960px-F-22_Raptor.JPG",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "fighter jet",
+          "correct": true
+        },
+        {
+          "value": "helicopter",
+          "correct": false
+        },
+        {
+          "value": "self-propelled artillery",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "fighter jet",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "caza",
+          "correct": true
+        },
+        {
+          "value": "portaaviones",
+          "correct": false
+        },
+        {
+          "value": "transporte blindado de personal",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Polish_army_conducts_live-fire_training_180613-Z-CN767-067.jpg/1280px-Polish_army_conducts_live-fire_training_180613-Z-CN767-067.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "air defense system",
+          "correct": false
+        },
+        {
+          "value": "bomber",
+          "correct": false
+        },
+        {
+          "value": "armoured personnel carrier",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "armoured personnel carrier",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "transporte blindado de personal",
+          "correct": true
+        },
+        {
+          "value": "portaaviones",
+          "correct": false
+        },
+        {
+          "value": "artillería autopropulsada",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Gepard_1a2_overview.jpg/1280px-Gepard_1a2_overview.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "bomber",
+          "correct": false
+        },
+        {
+          "value": "air defense system",
+          "correct": true
+        },
+        {
+          "value": "warship",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "air defense system",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "bombardero",
+          "correct": false
+        },
+        {
+          "value": "artillería autopropulsada",
+          "correct": false
+        },
+        {
+          "value": "sistema de defensa aérea",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/BB61_USS_Iowa_BB61_broadside_USN.jpg/960px-BB61_USS_Iowa_BB61_broadside_USN.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "warship",
+          "correct": true
+        },
+        {
+          "value": "self-propelled artillery",
+          "correct": false
+        },
+        {
+          "value": "helicopter",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "warship",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "artillería autopropulsada",
+          "correct": false
+        },
+        {
+          "value": "helicóptero",
+          "correct": false
+        },
+        {
+          "value": "buque de guerra",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Artist_rendering_of_a_Columbia-class_ballistic_missile_submarine%2C_2019_%28190306-N-N0101-125%29.jpg/1280px-Artist_rendering_of_a_Columbia-class_ballistic_missile_submarine%2C_2019_%28190306-N-N0101-125%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "self-propelled artillery",
+          "correct": false
+        },
+        {
+          "value": "submarine",
+          "correct": true
+        },
+        {
+          "value": "air defense system",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "submarine",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "tanque",
+          "correct": false
+        },
+        {
+          "value": "helicóptero",
+          "correct": false
+        },
+        {
+          "value": "submarino",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/2013.9.26_%EC%9C%A1%EA%B5%B0_5%EA%B5%B0%EB%8B%A8_%EB%8B%A4%EC%97%B0%EC%9E%A5%EB%A1%9C%EC%BC%93.jpg/1280px-2013.9.26_%EC%9C%A1%EA%B5%B0_5%EA%B5%B0%EB%8B%A8_%EB%8B%A4%EC%97%B0%EC%9E%A5%EB%A1%9C%EC%BC%93.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "self-propelled artillery",
+          "correct": true
+        },
+        {
+          "value": "aircraft carrier",
+          "correct": false
+        },
+        {
+          "value": "warship",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "self-propelled artillery",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "sistema de defensa aérea",
+          "correct": false
+        },
+        {
+          "value": "artillería autopropulsada",
+          "correct": true
+        },
+        {
+          "value": "submarino",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/US_Navy_110129-N-3885H-158_USS_George_H.W._Bush_%28CVN_77%29_is_underway_in_the_Atlantic_Ocean.jpg/1280px-US_Navy_110129-N-3885H-158_USS_George_H.W._Bush_%28CVN_77%29_is_underway_in_the_Atlantic_Ocean.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "aircraft carrier",
+          "correct": true
+        },
+        {
+          "value": "fighter jet",
+          "correct": false
+        },
+        {
+          "value": "warship",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "aircraft carrier",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "portaaviones",
+          "correct": true
+        },
+        {
+          "value": "helicóptero",
+          "correct": false
+        },
+        {
+          "value": "sistema de defensa aérea",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

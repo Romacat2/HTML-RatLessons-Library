@@ -1,0 +1,463 @@
+{
+  "id": "test_9968512034076_602dd7",
+  "title": "Famiglia 🇮🇹",
+  "exercises": [
+    {
+      "question": "madre",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ciocia",
+          "correct": false
+        },
+        {
+          "value": "córka",
+          "correct": false
+        },
+        {
+          "value": "matka",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "madre",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "brat",
+          "correct": false
+        },
+        {
+          "value": "matka",
+          "correct": true
+        },
+        {
+          "value": "dziadek",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "ojciec",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "figlio",
+          "correct": false
+        },
+        {
+          "value": "marito",
+          "correct": false
+        },
+        {
+          "value": "padre",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "padre",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "ojciec",
+          "correct": true
+        },
+        {
+          "value": "mąż",
+          "correct": false
+        },
+        {
+          "value": "brat",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "syn",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "padre",
+          "correct": false
+        },
+        {
+          "value": "nonna",
+          "correct": false
+        },
+        {
+          "value": "figlio",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "figlio",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "syn",
+          "correct": true
+        },
+        {
+          "value": "matka",
+          "correct": false
+        },
+        {
+          "value": "siostra",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "figlia",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "syn",
+          "correct": false
+        },
+        {
+          "value": "córka",
+          "correct": true
+        },
+        {
+          "value": "babcia",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "figlia",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "córka",
+          "correct": true
+        },
+        {
+          "value": "mąż",
+          "correct": false
+        },
+        {
+          "value": "matka",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "fratello",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "syn",
+          "correct": false
+        },
+        {
+          "value": "brat",
+          "correct": true
+        },
+        {
+          "value": "wujek",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "fratello",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "brat",
+          "correct": true
+        },
+        {
+          "value": "syn",
+          "correct": false
+        },
+        {
+          "value": "matka",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "siostra",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "zio",
+          "correct": false
+        },
+        {
+          "value": "sorella",
+          "correct": true
+        },
+        {
+          "value": "nonno",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sorella",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "wujek",
+          "correct": false
+        },
+        {
+          "value": "siostra",
+          "correct": true
+        },
+        {
+          "value": "żona",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "babcia",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "fratello",
+          "correct": false
+        },
+        {
+          "value": "zio",
+          "correct": false
+        },
+        {
+          "value": "nonna",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "nonna",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "siostra",
+          "correct": false
+        },
+        {
+          "value": "ciocia",
+          "correct": false
+        },
+        {
+          "value": "babcia",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "dziadek",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "figlio",
+          "correct": false
+        },
+        {
+          "value": "nonno",
+          "correct": true
+        },
+        {
+          "value": "padre",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "nonno",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "matka",
+          "correct": false
+        },
+        {
+          "value": "dziadek",
+          "correct": true
+        },
+        {
+          "value": "brat",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "zia",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "siostra",
+          "correct": false
+        },
+        {
+          "value": "ciocia",
+          "correct": true
+        },
+        {
+          "value": "wujek",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "zia",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "syn",
+          "correct": false
+        },
+        {
+          "value": "żona",
+          "correct": false
+        },
+        {
+          "value": "ciocia",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "wujek",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "madre",
+          "correct": false
+        },
+        {
+          "value": "zio",
+          "correct": true
+        },
+        {
+          "value": "nonno",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "zio",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "brat",
+          "correct": false
+        },
+        {
+          "value": "ojciec",
+          "correct": false
+        },
+        {
+          "value": "wujek",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "moglie",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "siostra",
+          "correct": false
+        },
+        {
+          "value": "żona",
+          "correct": true
+        },
+        {
+          "value": "babcia",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "moglie",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "żona",
+          "correct": true
+        },
+        {
+          "value": "ojciec",
+          "correct": false
+        },
+        {
+          "value": "ciocia",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "mąż",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "moglie",
+          "correct": false
+        },
+        {
+          "value": "marito",
+          "correct": true
+        },
+        {
+          "value": "figlia",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "marito",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "brat",
+          "correct": false
+        },
+        {
+          "value": "syn",
+          "correct": false
+        },
+        {
+          "value": "mąż",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

@@ -1,0 +1,387 @@
+{
+  "id": "test_3537435838595_8ddd2d",
+  "title": "Птахи 🇺🇦",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg/960px-Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "орел",
+          "correct": true
+        },
+        {
+          "value": "лелека",
+          "correct": false
+        },
+        {
+          "value": "горобець",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "орел",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "gorrión",
+          "correct": false
+        },
+        {
+          "value": "águila",
+          "correct": true
+        },
+        {
+          "value": "grulla",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/d/df/Eurasian_hobby_%28Falco_subbuteo%29_by_Shantanu_Kuveskar.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "горобець",
+          "correct": false
+        },
+        {
+          "value": "сокіл",
+          "correct": true
+        },
+        {
+          "value": "фламінго",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "сокіл",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "halcón",
+          "correct": true
+        },
+        {
+          "value": "flamenco",
+          "correct": false
+        },
+        {
+          "value": "águila",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/White_stork_%28Ciconia_ciconia%29_Bia%C5%82owieza.jpg/960px-White_stork_%28Ciconia_ciconia%29_Bia%C5%82owieza.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "журавель",
+          "correct": false
+        },
+        {
+          "value": "лелека",
+          "correct": true
+        },
+        {
+          "value": "горобець",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "лелека",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "grulla",
+          "correct": false
+        },
+        {
+          "value": "cigüeña",
+          "correct": true
+        },
+        {
+          "value": "pavo real",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Common_crane_grus_grus.jpg/960px-Common_crane_grus_grus.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "журавель",
+          "correct": true
+        },
+        {
+          "value": "лелека",
+          "correct": false
+        },
+        {
+          "value": "орел",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "журавель",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "flamenco",
+          "correct": false
+        },
+        {
+          "value": "grulla",
+          "correct": true
+        },
+        {
+          "value": "cigüeña",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Bristol.zoo.greater.flamingo.arp.jpg/1280px-Bristol.zoo.greater.flamingo.arp.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "журавель",
+          "correct": false
+        },
+        {
+          "value": "фламінго",
+          "correct": true
+        },
+        {
+          "value": "орел",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "фламінго",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "colibrí",
+          "correct": false
+        },
+        {
+          "value": "flamenco",
+          "correct": true
+        },
+        {
+          "value": "gorrión",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Peacock_Plumage_%28Unsplash%29.jpg/1280px-Peacock_Plumage_%28Unsplash%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "лебідь",
+          "correct": false
+        },
+        {
+          "value": "колібрі",
+          "correct": false
+        },
+        {
+          "value": "павич",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "павич",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "pavo real",
+          "correct": true
+        },
+        {
+          "value": "cuervo",
+          "correct": false
+        },
+        {
+          "value": "cigüeña",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Mute_Swan_Emsworth2.JPG/960px-Mute_Swan_Emsworth2.JPG",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "павич",
+          "correct": false
+        },
+        {
+          "value": "лебідь",
+          "correct": true
+        },
+        {
+          "value": "крук",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "лебідь",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "cisne",
+          "correct": true
+        },
+        {
+          "value": "águila",
+          "correct": false
+        },
+        {
+          "value": "cuervo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Corvus_corax_%28Common_Raven%29%2C_Yosemite_NP%2C_CA%2C_US_-_Diliff.jpg/1280px-Corvus_corax_%28Common_Raven%29%2C_Yosemite_NP%2C_CA%2C_US_-_Diliff.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "крук",
+          "correct": true
+        },
+        {
+          "value": "лелека",
+          "correct": false
+        },
+        {
+          "value": "журавель",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "крук",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "pavo real",
+          "correct": false
+        },
+        {
+          "value": "gorrión",
+          "correct": false
+        },
+        {
+          "value": "cuervo",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Tree_Sparrow_August_2007_Osaka_Japan.jpg/1280px-Tree_Sparrow_August_2007_Osaka_Japan.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "орел",
+          "correct": false
+        },
+        {
+          "value": "горобець",
+          "correct": true
+        },
+        {
+          "value": "павич",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "горобець",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "flamenco",
+          "correct": false
+        },
+        {
+          "value": "gorrión",
+          "correct": true
+        },
+        {
+          "value": "cigüeña",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Bee_hummingbird_%28Mellisuga_helenae%29_adult_male_non-breeding.jpg/1280px-Bee_hummingbird_%28Mellisuga_helenae%29_adult_male_non-breeding.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "колібрі",
+          "correct": true
+        },
+        {
+          "value": "фламінго",
+          "correct": false
+        },
+        {
+          "value": "крук",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "колібрі",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "flamenco",
+          "correct": false
+        },
+        {
+          "value": "colibrí",
+          "correct": true
+        },
+        {
+          "value": "grulla",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

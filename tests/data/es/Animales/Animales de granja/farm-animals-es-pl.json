@@ -1,0 +1,387 @@
+{
+  "id": "test_4229966764389_942e6d",
+  "title": "Zwierzęta gospodarskie 🇵🇱",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Sus_scrofa_scrofa.jpg/960px-Sus_scrofa_scrofa.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "kaczka",
+          "correct": false
+        },
+        {
+          "value": "owca",
+          "correct": false
+        },
+        {
+          "value": "świnia",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "świnia",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "cabra",
+          "correct": false
+        },
+        {
+          "value": "cerdo",
+          "correct": true
+        },
+        {
+          "value": "ganso",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Grey_horse_1567.jpg/960px-Grey_horse_1567.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "kura",
+          "correct": false
+        },
+        {
+          "value": "koń",
+          "correct": true
+        },
+        {
+          "value": "indyk",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "koń",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "caballo",
+          "correct": true
+        },
+        {
+          "value": "cabra",
+          "correct": false
+        },
+        {
+          "value": "oveja",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Cow_female_black_white.jpg/1280px-Cow_female_black_white.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "owca",
+          "correct": false
+        },
+        {
+          "value": "krowa",
+          "correct": true
+        },
+        {
+          "value": "indyk",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "krowa",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "pavo",
+          "correct": false
+        },
+        {
+          "value": "vaca",
+          "correct": true
+        },
+        {
+          "value": "pato",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flock_of_sheep.jpg/500px-Flock_of_sheep.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "koń",
+          "correct": false
+        },
+        {
+          "value": "krowa",
+          "correct": false
+        },
+        {
+          "value": "owca",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "owca",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "oveja",
+          "correct": true
+        },
+        {
+          "value": "gallina",
+          "correct": false
+        },
+        {
+          "value": "ganso",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Domestic_Goat_Portrait_%28aka%29.jpg/1280px-Domestic_Goat_Portrait_%28aka%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "koń",
+          "correct": false
+        },
+        {
+          "value": "krowa",
+          "correct": false
+        },
+        {
+          "value": "koza",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "koza",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "pavo",
+          "correct": false
+        },
+        {
+          "value": "cabra",
+          "correct": true
+        },
+        {
+          "value": "cerdo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Chicken_on_the_grounds_of_Melville_Castle.jpg/1920px-Chicken_on_the_grounds_of_Melville_Castle.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "królik",
+          "correct": false
+        },
+        {
+          "value": "kura",
+          "correct": true
+        },
+        {
+          "value": "owca",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "kura",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "pato",
+          "correct": false
+        },
+        {
+          "value": "gallina",
+          "correct": true
+        },
+        {
+          "value": "oveja",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ducks_in_plymouth%2C_massachusetts.jpg/500px-Ducks_in_plymouth%2C_massachusetts.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "kura",
+          "correct": false
+        },
+        {
+          "value": "krowa",
+          "correct": false
+        },
+        {
+          "value": "kaczka",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "kaczka",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "caballo",
+          "correct": false
+        },
+        {
+          "value": "cerdo",
+          "correct": false
+        },
+        {
+          "value": "pato",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Oryctolagus_cuniculus_Rcdo.jpg/960px-Oryctolagus_cuniculus_Rcdo.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "królik",
+          "correct": true
+        },
+        {
+          "value": "koza",
+          "correct": false
+        },
+        {
+          "value": "gęś",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "królik",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "vaca",
+          "correct": false
+        },
+        {
+          "value": "cabra",
+          "correct": false
+        },
+        {
+          "value": "conejo",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Anser_albifrons_30050.JPG/960px-Anser_albifrons_30050.JPG",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "gęś",
+          "correct": true
+        },
+        {
+          "value": "kura",
+          "correct": false
+        },
+        {
+          "value": "świnia",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "gęś",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "pavo",
+          "correct": false
+        },
+        {
+          "value": "ganso",
+          "correct": true
+        },
+        {
+          "value": "cerdo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Male_wild_turkey_%28Meleagris_gallopavo%29_strutting.jpg/960px-Male_wild_turkey_%28Meleagris_gallopavo%29_strutting.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "kaczka",
+          "correct": false
+        },
+        {
+          "value": "indyk",
+          "correct": true
+        },
+        {
+          "value": "królik",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "indyk",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "conejo",
+          "correct": false
+        },
+        {
+          "value": "pavo",
+          "correct": true
+        },
+        {
+          "value": "ganso",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

@@ -1,0 +1,387 @@
+{
+  "id": "test_3198967236373_6067e5",
+  "title": "Forest animals 🇬🇧",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2010-kodiak-bear-1.jpg/1280px-2010-kodiak-bear-1.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "deer",
+          "correct": false
+        },
+        {
+          "value": "wolf",
+          "correct": false
+        },
+        {
+          "value": "bear",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "bear",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "Specht",
+          "correct": false
+        },
+        {
+          "value": "Hirsch",
+          "correct": false
+        },
+        {
+          "value": "Bär",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Eurasian_Wolf_in_Skansen_Zoo_1.jpg/1280px-Eurasian_Wolf_in_Skansen_Zoo_1.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "bear",
+          "correct": false
+        },
+        {
+          "value": "wolf",
+          "correct": true
+        },
+        {
+          "value": "bat",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "wolf",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "Wolf",
+          "correct": true
+        },
+        {
+          "value": "Specht",
+          "correct": false
+        },
+        {
+          "value": "Fledermaus",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%284%C3%973%29.jpg/1920px-Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%284%C3%973%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "fox",
+          "correct": true
+        },
+        {
+          "value": "wolf",
+          "correct": false
+        },
+        {
+          "value": "bear",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "fox",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "Specht",
+          "correct": false
+        },
+        {
+          "value": "Fuchs",
+          "correct": true
+        },
+        {
+          "value": "Eule",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Cervus_elaphus_LC0367.jpg/960px-Cervus_elaphus_LC0367.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "deer",
+          "correct": true
+        },
+        {
+          "value": "wolf",
+          "correct": false
+        },
+        {
+          "value": "woodpecker",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "deer",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "Eichhörnchen",
+          "correct": false
+        },
+        {
+          "value": "Hirsch",
+          "correct": true
+        },
+        {
+          "value": "Eule",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Eichh%C3%B6rnchen_D%C3%BCsseldorf_Hofgarten_edit.jpg/1280px-Eichh%C3%B6rnchen_D%C3%BCsseldorf_Hofgarten_edit.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "deer",
+          "correct": false
+        },
+        {
+          "value": "squirrel",
+          "correct": true
+        },
+        {
+          "value": "woodpecker",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "squirrel",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "Eichhörnchen",
+          "correct": true
+        },
+        {
+          "value": "Igel",
+          "correct": false
+        },
+        {
+          "value": "Fuchs",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Hedgehog_%2842787816054%29.jpg/1280px-Hedgehog_%2842787816054%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "hedgehog",
+          "correct": true
+        },
+        {
+          "value": "fox",
+          "correct": false
+        },
+        {
+          "value": "moose",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "hedgehog",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "Hirsch",
+          "correct": false
+        },
+        {
+          "value": "Igel",
+          "correct": true
+        },
+        {
+          "value": "Fledermaus",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Bubo_bubo_sibiricus_-_01.JPG/500px-Bubo_bubo_sibiricus_-_01.JPG",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "owl",
+          "correct": true
+        },
+        {
+          "value": "fox",
+          "correct": false
+        },
+        {
+          "value": "hedgehog",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "owl",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "Eule",
+          "correct": true
+        },
+        {
+          "value": "Wolf",
+          "correct": false
+        },
+        {
+          "value": "Igel",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Nyctalus_noctula.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "owl",
+          "correct": false
+        },
+        {
+          "value": "woodpecker",
+          "correct": false
+        },
+        {
+          "value": "bat",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "bat",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "Igel",
+          "correct": false
+        },
+        {
+          "value": "Eichhörnchen",
+          "correct": false
+        },
+        {
+          "value": "Fledermaus",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/White-backed_woodpecker_%2851277473958%29.jpg/1280px-White-backed_woodpecker_%2851277473958%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "squirrel",
+          "correct": false
+        },
+        {
+          "value": "wolf",
+          "correct": false
+        },
+        {
+          "value": "woodpecker",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "woodpecker",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "Eichhörnchen",
+          "correct": false
+        },
+        {
+          "value": "Eule",
+          "correct": false
+        },
+        {
+          "value": "Specht",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Bigbullmoose.jpg/960px-Bigbullmoose.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "moose",
+          "correct": true
+        },
+        {
+          "value": "deer",
+          "correct": false
+        },
+        {
+          "value": "woodpecker",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "moose",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "Bär",
+          "correct": false
+        },
+        {
+          "value": "Elch",
+          "correct": true
+        },
+        {
+          "value": "Igel",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

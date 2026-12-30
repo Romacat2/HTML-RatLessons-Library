@@ -1,0 +1,169 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "tests/data/de/Familie",
+    "en": "tests/data/en/Family",
+    "es": "tests/data/es/Familia",
+    "fr": "tests/data/fr/Famille",
+    "it": "tests/data/it/Famiglia",
+    "pl": "tests/data/pl/Rodzina",
+    "pt": "tests/data/pt/Família",
+    "uk": "tests/data/uk/Родина"
+  },
+  "titles": {
+    "de": "Familie",
+    "en": "Family",
+    "es": "Familia",
+    "fr": "Famille",
+    "it": "Famiglia",
+    "pl": "Rodzina",
+    "pt": "Família",
+    "uk": "Родина"
+  },
+  "words": [
+    {
+      "translations": {
+        "de": "Mutter",
+        "en": "mother",
+        "es": "madre",
+        "fr": "mère",
+        "it": "madre",
+        "pl": "matka",
+        "pt": "mãe",
+        "uk": "мати"
+      }
+    },
+    {
+      "translations": {
+        "de": "Vater",
+        "en": "father",
+        "es": "padre",
+        "fr": "père",
+        "it": "padre",
+        "pl": "ojciec",
+        "pt": "pai",
+        "uk": "батько"
+      }
+    },
+    {
+      "translations": {
+        "de": "Sohn",
+        "en": "son",
+        "es": "hijo",
+        "fr": "fils",
+        "it": "figlio",
+        "pl": "syn",
+        "pt": "filho",
+        "uk": "син"
+      }
+    },
+    {
+      "translations": {
+        "de": "Tochter",
+        "en": "daughter",
+        "es": "hija",
+        "fr": "fille",
+        "it": "figlia",
+        "pl": "córka",
+        "pt": "filha",
+        "uk": "дочка"
+      }
+    },
+    {
+      "translations": {
+        "de": "Bruder",
+        "en": "brother",
+        "es": "hermano",
+        "fr": "frère",
+        "it": "fratello",
+        "pl": "brat",
+        "pt": "irmão",
+        "uk": "брат"
+      }
+    },
+    {
+      "translations": {
+        "de": "Schwester",
+        "en": "sister",
+        "es": "hermana",
+        "fr": "sœur",
+        "it": "sorella",
+        "pl": "siostra",
+        "pt": "irmã",
+        "uk": "сестра"
+      }
+    },
+    {
+      "translations": {
+        "de": "Großmutter",
+        "en": "grandmother",
+        "es": "abuela",
+        "fr": "grand-mère",
+        "it": "nonna",
+        "pl": "babcia",
+        "pt": "avó",
+        "uk": "бабуся"
+      }
+    },
+    {
+      "translations": {
+        "de": "Großvater",
+        "en": "grandfather",
+        "es": "abuelo",
+        "fr": "grand-père",
+        "it": "nonno",
+        "pl": "dziadek",
+        "pt": "avô",
+        "uk": "дідусь"
+      }
+    },
+    {
+      "translations": {
+        "de": "Tante",
+        "en": "aunt",
+        "es": "tía",
+        "fr": "tante",
+        "it": "zia",
+        "pl": "ciocia",
+        "pt": "tia",
+        "uk": "тітка"
+      }
+    },
+    {
+      "translations": {
+        "de": "Onkel",
+        "en": "uncle",
+        "es": "tío",
+        "fr": "oncle",
+        "it": "zio",
+        "pl": "wujek",
+        "pt": "tio",
+        "uk": "дядько"
+      }
+    },
+    {
+      "translations": {
+        "de": "Ehefrau",
+        "en": "wife",
+        "es": "esposa",
+        "fr": "épouse",
+        "it": "moglie",
+        "pl": "żona",
+        "pt": "esposa",
+        "uk": "дружина"
+      }
+    },
+    {
+      "translations": {
+        "de": "Ehemann",
+        "en": "husband",
+        "es": "esposo",
+        "fr": "mari",
+        "it": "marito",
+        "pl": "mąż",
+        "pt": "marido",
+        "uk": "чоловік"
+      }
+    }
+  ]
+}

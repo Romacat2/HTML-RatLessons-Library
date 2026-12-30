@@ -1,0 +1,387 @@
+{
+  "id": "test_8603838232274_1a989b",
+  "title": "Animaux tropicaux 🇫🇷",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent_%28cropped%29.jpg/1280px-006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent_%28cropped%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "toucan",
+          "correct": true
+        },
+        {
+          "value": "tortue",
+          "correct": false
+        },
+        {
+          "value": "ara",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "toucan",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "tucano",
+          "correct": true
+        },
+        {
+          "value": "preguiça",
+          "correct": false
+        },
+        {
+          "value": "camaleão",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Florida_Box_Turtle_Digon3.jpg/1280px-Florida_Box_Turtle_Digon3.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "tortue",
+          "correct": true
+        },
+        {
+          "value": "jaguar",
+          "correct": false
+        },
+        {
+          "value": "paresseux",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "tortue",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "camaleão",
+          "correct": false
+        },
+        {
+          "value": "crocodilo",
+          "correct": false
+        },
+        {
+          "value": "tartaruga",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg/1280px-Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "tortue",
+          "correct": false
+        },
+        {
+          "value": "toucan",
+          "correct": false
+        },
+        {
+          "value": "tigre",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "tigre",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "preguiça",
+          "correct": false
+        },
+        {
+          "value": "tigre",
+          "correct": true
+        },
+        {
+          "value": "tartaruga",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Schimpanse_Zoo_Leipzig.jpg/960px-Schimpanse_Zoo_Leipzig.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ara",
+          "correct": false
+        },
+        {
+          "value": "jaguar",
+          "correct": false
+        },
+        {
+          "value": "chimpanzé",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "chimpanzé",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "onça-pintada",
+          "correct": false
+        },
+        {
+          "value": "tartaruga",
+          "correct": false
+        },
+        {
+          "value": "chimpanzé",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/0/01/Ara_chloroptera_-Gatorland-6.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "serpent",
+          "correct": false
+        },
+        {
+          "value": "ara",
+          "correct": true
+        },
+        {
+          "value": "crocodile",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "ara",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "arara",
+          "correct": true
+        },
+        {
+          "value": "preguiça",
+          "correct": false
+        },
+        {
+          "value": "onça-pintada",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/NileCrocodile.jpg/960px-NileCrocodile.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "toucan",
+          "correct": false
+        },
+        {
+          "value": "ara",
+          "correct": false
+        },
+        {
+          "value": "crocodile",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "crocodile",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "onça-pintada",
+          "correct": false
+        },
+        {
+          "value": "tigre",
+          "correct": false
+        },
+        {
+          "value": "crocodilo",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Trimeresurus_sabahi_fucatus%2C_Banded_pit_viper_-_Takua_Pa_District%2C_Phang-nga_Province_%2846710893582%29.jpg/1920px-Trimeresurus_sabahi_fucatus%2C_Banded_pit_viper_-_Takua_Pa_District%2C_Phang-nga_Province_%2846710893582%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "serpent",
+          "correct": true
+        },
+        {
+          "value": "tortue",
+          "correct": false
+        },
+        {
+          "value": "crocodile",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "serpent",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "cobra",
+          "correct": true
+        },
+        {
+          "value": "camaleão",
+          "correct": false
+        },
+        {
+          "value": "preguiça",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Jaguar_%28Panthera_onca_palustris%29_male_Three_Brothers_River_2.jpg/1280px-Jaguar_%28Panthera_onca_palustris%29_male_Three_Brothers_River_2.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "chimpanzé",
+          "correct": false
+        },
+        {
+          "value": "ara",
+          "correct": false
+        },
+        {
+          "value": "jaguar",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "jaguar",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "preguiça",
+          "correct": false
+        },
+        {
+          "value": "camaleão",
+          "correct": false
+        },
+        {
+          "value": "onça-pintada",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Bicho-pregui%C3%A7a_3.jpg/1280px-Bicho-pregui%C3%A7a_3.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "paresseux",
+          "correct": true
+        },
+        {
+          "value": "serpent",
+          "correct": false
+        },
+        {
+          "value": "toucan",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "paresseux",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "onça-pintada",
+          "correct": false
+        },
+        {
+          "value": "preguiça",
+          "correct": true
+        },
+        {
+          "value": "crocodilo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Panther_Chameleon_738367_%28cropped%29.jpg/1280px-Panther_Chameleon_738367_%28cropped%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ara",
+          "correct": false
+        },
+        {
+          "value": "caméléon",
+          "correct": true
+        },
+        {
+          "value": "paresseux",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "caméléon",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "tartaruga",
+          "correct": false
+        },
+        {
+          "value": "preguiça",
+          "correct": false
+        },
+        {
+          "value": "camaleão",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

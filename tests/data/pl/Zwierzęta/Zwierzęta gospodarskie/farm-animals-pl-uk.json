@@ -1,0 +1,387 @@
+{
+  "id": "test_8227353285583_9270ff",
+  "title": "Свійські тварини 🇺🇦",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Sus_scrofa_scrofa.jpg/960px-Sus_scrofa_scrofa.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "свиня",
+          "correct": true
+        },
+        {
+          "value": "коза",
+          "correct": false
+        },
+        {
+          "value": "курка",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "свиня",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "świnia",
+          "correct": true
+        },
+        {
+          "value": "owca",
+          "correct": false
+        },
+        {
+          "value": "królik",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Grey_horse_1567.jpg/960px-Grey_horse_1567.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "коза",
+          "correct": false
+        },
+        {
+          "value": "кінь",
+          "correct": true
+        },
+        {
+          "value": "свиня",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "кінь",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "świnia",
+          "correct": false
+        },
+        {
+          "value": "owca",
+          "correct": false
+        },
+        {
+          "value": "koń",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Cow_female_black_white.jpg/1280px-Cow_female_black_white.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "гусак",
+          "correct": false
+        },
+        {
+          "value": "кінь",
+          "correct": false
+        },
+        {
+          "value": "корова",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "корова",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "krowa",
+          "correct": true
+        },
+        {
+          "value": "kura",
+          "correct": false
+        },
+        {
+          "value": "koń",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flock_of_sheep.jpg/500px-Flock_of_sheep.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "кінь",
+          "correct": false
+        },
+        {
+          "value": "вівця",
+          "correct": true
+        },
+        {
+          "value": "качка",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "вівця",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "owca",
+          "correct": true
+        },
+        {
+          "value": "koza",
+          "correct": false
+        },
+        {
+          "value": "świnia",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Domestic_Goat_Portrait_%28aka%29.jpg/1280px-Domestic_Goat_Portrait_%28aka%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "качка",
+          "correct": false
+        },
+        {
+          "value": "коза",
+          "correct": true
+        },
+        {
+          "value": "індик",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "коза",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "koza",
+          "correct": true
+        },
+        {
+          "value": "gęś",
+          "correct": false
+        },
+        {
+          "value": "kaczka",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Chicken_on_the_grounds_of_Melville_Castle.jpg/1920px-Chicken_on_the_grounds_of_Melville_Castle.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "корова",
+          "correct": false
+        },
+        {
+          "value": "свиня",
+          "correct": false
+        },
+        {
+          "value": "курка",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "курка",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "koń",
+          "correct": false
+        },
+        {
+          "value": "koza",
+          "correct": false
+        },
+        {
+          "value": "kura",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ducks_in_plymouth%2C_massachusetts.jpg/500px-Ducks_in_plymouth%2C_massachusetts.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "свиня",
+          "correct": false
+        },
+        {
+          "value": "качка",
+          "correct": true
+        },
+        {
+          "value": "індик",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "качка",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "indyk",
+          "correct": false
+        },
+        {
+          "value": "koń",
+          "correct": false
+        },
+        {
+          "value": "kaczka",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Oryctolagus_cuniculus_Rcdo.jpg/960px-Oryctolagus_cuniculus_Rcdo.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "гусак",
+          "correct": false
+        },
+        {
+          "value": "коза",
+          "correct": false
+        },
+        {
+          "value": "кролик",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "кролик",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "krowa",
+          "correct": false
+        },
+        {
+          "value": "królik",
+          "correct": true
+        },
+        {
+          "value": "gęś",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Anser_albifrons_30050.JPG/960px-Anser_albifrons_30050.JPG",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "кінь",
+          "correct": false
+        },
+        {
+          "value": "гусак",
+          "correct": true
+        },
+        {
+          "value": "качка",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "гусак",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "koń",
+          "correct": false
+        },
+        {
+          "value": "krowa",
+          "correct": false
+        },
+        {
+          "value": "gęś",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Male_wild_turkey_%28Meleagris_gallopavo%29_strutting.jpg/960px-Male_wild_turkey_%28Meleagris_gallopavo%29_strutting.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "свиня",
+          "correct": false
+        },
+        {
+          "value": "коза",
+          "correct": false
+        },
+        {
+          "value": "індик",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "індик",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "indyk",
+          "correct": true
+        },
+        {
+          "value": "krowa",
+          "correct": false
+        },
+        {
+          "value": "koza",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

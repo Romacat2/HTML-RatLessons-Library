@@ -1,0 +1,145 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "tests/data/de/Charaktereigenschaften",
+    "en": "tests/data/en/Character traits",
+    "es": "tests/data/es/Rasgos de carácter",
+    "fr": "tests/data/fr/Traits de caractère",
+    "it": "tests/data/it/Tratti caratteriali",
+    "pl": "tests/data/pl/Cechy charakteru",
+    "pt": "tests/data/pt/Traços de caráter",
+    "uk": "tests/data/uk/Риси характеру"
+  },
+  "titles": {
+    "de": "Charaktereigenschaften",
+    "en": "Character traits",
+    "es": "Rasgos de carácter",
+    "fr": "Traits de caractère",
+    "it": "Tratti caratteriali",
+    "pl": "Cechy charakteru",
+    "pt": "Traços de caráter",
+    "uk": "Риси характеру"
+  },
+  "words": [
+    {
+      "translations": {
+        "de": "freundlich",
+        "en": "friendly",
+        "es": "amable",
+        "fr": "amical",
+        "it": "amichevole",
+        "pl": "przyjazny",
+        "pt": "amigável",
+        "uk": "дружелюбний"
+      }
+    },
+    {
+      "translations": {
+        "de": "ehrlich",
+        "en": "honest",
+        "es": "honesto",
+        "fr": "honnête",
+        "it": "onesto",
+        "pl": "uczciwy",
+        "pt": "honesto",
+        "uk": "чесний"
+      }
+    },
+    {
+      "translations": {
+        "de": "geduldig",
+        "en": "patient",
+        "es": "paciente",
+        "fr": "patient",
+        "it": "paziente",
+        "pl": "cierpliwy",
+        "pt": "paciente",
+        "uk": "терплячий"
+      }
+    },
+    {
+      "translations": {
+        "de": "mutig",
+        "en": "brave",
+        "es": "valiente",
+        "fr": "courageux",
+        "it": "coraggioso",
+        "pl": "odważny",
+        "pt": "corajoso",
+        "uk": "сміливий"
+      }
+    },
+    {
+      "translations": {
+        "de": "großzügig",
+        "en": "generous",
+        "es": "generoso",
+        "fr": "généreux",
+        "it": "generoso",
+        "pl": "hojny",
+        "pt": "generoso",
+        "uk": "щедрий"
+      }
+    },
+    {
+      "translations": {
+        "de": "faul",
+        "en": "lazy",
+        "es": "perezoso",
+        "fr": "paresseux",
+        "it": "pigro",
+        "pl": "leniwy",
+        "pt": "preguiçoso",
+        "uk": "лінивий"
+      }
+    },
+    {
+      "translations": {
+        "de": "schüchtern",
+        "en": "shy",
+        "es": "tímido",
+        "fr": "timide",
+        "it": "timido",
+        "pl": "nieśmiały",
+        "pt": "tímido",
+        "uk": "сором'язливий"
+      }
+    },
+    {
+      "translations": {
+        "de": "neugierig",
+        "en": "curious",
+        "es": "curioso",
+        "fr": "curieux",
+        "it": "curioso",
+        "pl": "ciekawski",
+        "pt": "curioso",
+        "uk": "допитливий"
+      }
+    },
+    {
+      "translations": {
+        "de": "stur",
+        "en": "stubborn",
+        "es": "testarudo",
+        "fr": "têtu",
+        "it": "testardo",
+        "pl": "uparty",
+        "pt": "teimoso",
+        "uk": "впертий"
+      }
+    },
+    {
+      "translations": {
+        "de": "zuverlässig",
+        "en": "reliable",
+        "es": "fiable",
+        "fr": "fiable",
+        "it": "affidabile",
+        "pl": "niezawodny",
+        "pt": "confiável",
+        "uk": "надійний"
+      }
+    }
+  ]
+}

@@ -1,0 +1,463 @@
+{
+  "id": "test_7060879136589_13edfc",
+  "title": "Родина 🇺🇦",
+  "exercises": [
+    {
+      "question": "мати",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "filha",
+          "correct": false
+        },
+        {
+          "value": "mãe",
+          "correct": true
+        },
+        {
+          "value": "tia",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "мати",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "filho",
+          "correct": false
+        },
+        {
+          "value": "mãe",
+          "correct": true
+        },
+        {
+          "value": "esposa",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "pai",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "бабуся",
+          "correct": false
+        },
+        {
+          "value": "батько",
+          "correct": true
+        },
+        {
+          "value": "дідусь",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "батько",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "filha",
+          "correct": false
+        },
+        {
+          "value": "irmã",
+          "correct": false
+        },
+        {
+          "value": "pai",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "син",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "avô",
+          "correct": false
+        },
+        {
+          "value": "esposa",
+          "correct": false
+        },
+        {
+          "value": "filho",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "син",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "esposa",
+          "correct": false
+        },
+        {
+          "value": "filho",
+          "correct": true
+        },
+        {
+          "value": "tia",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "дочка",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "tio",
+          "correct": false
+        },
+        {
+          "value": "filha",
+          "correct": true
+        },
+        {
+          "value": "avó",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "дочка",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "filha",
+          "correct": true
+        },
+        {
+          "value": "pai",
+          "correct": false
+        },
+        {
+          "value": "avô",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "irmão",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "брат",
+          "correct": true
+        },
+        {
+          "value": "батько",
+          "correct": false
+        },
+        {
+          "value": "сестра",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "брат",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "tia",
+          "correct": false
+        },
+        {
+          "value": "irmão",
+          "correct": true
+        },
+        {
+          "value": "pai",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "irmã",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "бабуся",
+          "correct": false
+        },
+        {
+          "value": "чоловік",
+          "correct": false
+        },
+        {
+          "value": "сестра",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "сестра",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "filho",
+          "correct": false
+        },
+        {
+          "value": "irmã",
+          "correct": true
+        },
+        {
+          "value": "irmão",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "avó",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "бабуся",
+          "correct": true
+        },
+        {
+          "value": "брат",
+          "correct": false
+        },
+        {
+          "value": "дочка",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "бабуся",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "pai",
+          "correct": false
+        },
+        {
+          "value": "avó",
+          "correct": true
+        },
+        {
+          "value": "filho",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "avô",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "батько",
+          "correct": false
+        },
+        {
+          "value": "чоловік",
+          "correct": false
+        },
+        {
+          "value": "дідусь",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "дідусь",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "irmão",
+          "correct": false
+        },
+        {
+          "value": "tia",
+          "correct": false
+        },
+        {
+          "value": "avô",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "tia",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "син",
+          "correct": false
+        },
+        {
+          "value": "дочка",
+          "correct": false
+        },
+        {
+          "value": "тітка",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "тітка",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "tia",
+          "correct": true
+        },
+        {
+          "value": "irmão",
+          "correct": false
+        },
+        {
+          "value": "pai",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "дядько",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "marido",
+          "correct": false
+        },
+        {
+          "value": "avô",
+          "correct": false
+        },
+        {
+          "value": "tio",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "дядько",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "irmão",
+          "correct": false
+        },
+        {
+          "value": "irmã",
+          "correct": false
+        },
+        {
+          "value": "tio",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "esposa",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "дочка",
+          "correct": false
+        },
+        {
+          "value": "дружина",
+          "correct": true
+        },
+        {
+          "value": "чоловік",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "дружина",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "filho",
+          "correct": false
+        },
+        {
+          "value": "esposa",
+          "correct": true
+        },
+        {
+          "value": "marido",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "чоловік",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "marido",
+          "correct": true
+        },
+        {
+          "value": "mãe",
+          "correct": false
+        },
+        {
+          "value": "filho",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "чоловік",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "pai",
+          "correct": false
+        },
+        {
+          "value": "tio",
+          "correct": false
+        },
+        {
+          "value": "marido",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

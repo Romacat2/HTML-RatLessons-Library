@@ -1,0 +1,387 @@
+{
+  "id": "test_6497170162462_c15d29",
+  "title": "Emocje 🇵🇱",
+  "exercises": [
+    {
+      "question": "😊",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "szczęśliwy",
+          "correct": true
+        },
+        {
+          "value": "spokojny",
+          "correct": false
+        },
+        {
+          "value": "znudzony",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "szczęśliwy",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "glücklich",
+          "correct": true
+        },
+        {
+          "value": "traurig",
+          "correct": false
+        },
+        {
+          "value": "gelangweilt",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "😢",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "zły",
+          "correct": false
+        },
+        {
+          "value": "smutny",
+          "correct": true
+        },
+        {
+          "value": "zaskoczony",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "smutny",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "traurig",
+          "correct": true
+        },
+        {
+          "value": "wütend",
+          "correct": false
+        },
+        {
+          "value": "ruhig",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "😠",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "zazdrosny",
+          "correct": false
+        },
+        {
+          "value": "zły",
+          "correct": true
+        },
+        {
+          "value": "przestraszony",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "zły",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "glücklich",
+          "correct": false
+        },
+        {
+          "value": "wütend",
+          "correct": true
+        },
+        {
+          "value": "stolz",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "😨",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "przestraszony",
+          "correct": true
+        },
+        {
+          "value": "zdezorientowany",
+          "correct": false
+        },
+        {
+          "value": "dumny",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "przestraszony",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "ängstlich",
+          "correct": true
+        },
+        {
+          "value": "traurig",
+          "correct": false
+        },
+        {
+          "value": "überrascht",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "😲",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "przestraszony",
+          "correct": false
+        },
+        {
+          "value": "zły",
+          "correct": false
+        },
+        {
+          "value": "zaskoczony",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "zaskoczony",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "ängstlich",
+          "correct": false
+        },
+        {
+          "value": "wütend",
+          "correct": false
+        },
+        {
+          "value": "überrascht",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "🥱",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "przestraszony",
+          "correct": false
+        },
+        {
+          "value": "znudzony",
+          "correct": true
+        },
+        {
+          "value": "zazdrosny",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "znudzony",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "überrascht",
+          "correct": false
+        },
+        {
+          "value": "verwirrt",
+          "correct": false
+        },
+        {
+          "value": "gelangweilt",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "zdezorientowany",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "stolz",
+          "correct": false
+        },
+        {
+          "value": "verwirrt",
+          "correct": true
+        },
+        {
+          "value": "überrascht",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "zdezorientowany",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "wütend",
+          "correct": false
+        },
+        {
+          "value": "stolz",
+          "correct": false
+        },
+        {
+          "value": "verwirrt",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "spokojny",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ruhig",
+          "correct": true
+        },
+        {
+          "value": "überrascht",
+          "correct": false
+        },
+        {
+          "value": "glücklich",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "spokojny",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "eifersüchtig",
+          "correct": false
+        },
+        {
+          "value": "gelangweilt",
+          "correct": false
+        },
+        {
+          "value": "ruhig",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "zazdrosny",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "wütend",
+          "correct": false
+        },
+        {
+          "value": "stolz",
+          "correct": false
+        },
+        {
+          "value": "eifersüchtig",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "zazdrosny",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "überrascht",
+          "correct": false
+        },
+        {
+          "value": "eifersüchtig",
+          "correct": true
+        },
+        {
+          "value": "ruhig",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "stolz",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "dumny",
+          "correct": true
+        },
+        {
+          "value": "znudzony",
+          "correct": false
+        },
+        {
+          "value": "zaskoczony",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "dumny",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "glücklich",
+          "correct": false
+        },
+        {
+          "value": "stolz",
+          "correct": true
+        },
+        {
+          "value": "verwirrt",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

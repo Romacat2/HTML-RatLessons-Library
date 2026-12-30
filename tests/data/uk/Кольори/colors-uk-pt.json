@@ -1,0 +1,387 @@
+{
+  "id": "test_3592197194396_3d65b6",
+  "title": "Cores 🇵🇹",
+  "exercises": [
+    {
+      "question": "🔴",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "vermelho",
+          "correct": true
+        },
+        {
+          "value": "rosa",
+          "correct": false
+        },
+        {
+          "value": "roxo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "vermelho",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "червоний",
+          "correct": true
+        },
+        {
+          "value": "жовтий",
+          "correct": false
+        },
+        {
+          "value": "помаранчевий",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🟠",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "laranja",
+          "correct": true
+        },
+        {
+          "value": "azul",
+          "correct": false
+        },
+        {
+          "value": "marrom",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "laranja",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "чорний",
+          "correct": false
+        },
+        {
+          "value": "помаранчевий",
+          "correct": true
+        },
+        {
+          "value": "жовтий",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🟡",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "rosa",
+          "correct": false
+        },
+        {
+          "value": "amarelo",
+          "correct": true
+        },
+        {
+          "value": "marrom",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "amarelo",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "рожевий",
+          "correct": false
+        },
+        {
+          "value": "жовтий",
+          "correct": true
+        },
+        {
+          "value": "червоний",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🟢",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "verde",
+          "correct": true
+        },
+        {
+          "value": "vermelho",
+          "correct": false
+        },
+        {
+          "value": "roxo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "verde",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "зелений",
+          "correct": true
+        },
+        {
+          "value": "синій",
+          "correct": false
+        },
+        {
+          "value": "білий",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🔵",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "azul",
+          "correct": true
+        },
+        {
+          "value": "roxo",
+          "correct": false
+        },
+        {
+          "value": "preto",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "azul",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "фіолетовий",
+          "correct": false
+        },
+        {
+          "value": "жовтий",
+          "correct": false
+        },
+        {
+          "value": "синій",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "🟣",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "verde",
+          "correct": false
+        },
+        {
+          "value": "azul",
+          "correct": false
+        },
+        {
+          "value": "roxo",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "roxo",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "фіолетовий",
+          "correct": true
+        },
+        {
+          "value": "коричневий",
+          "correct": false
+        },
+        {
+          "value": "зелений",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🟤",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "marrom",
+          "correct": true
+        },
+        {
+          "value": "rosa",
+          "correct": false
+        },
+        {
+          "value": "azul",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "marrom",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "фіолетовий",
+          "correct": false
+        },
+        {
+          "value": "червоний",
+          "correct": false
+        },
+        {
+          "value": "коричневий",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "⚫",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "preto",
+          "correct": true
+        },
+        {
+          "value": "marrom",
+          "correct": false
+        },
+        {
+          "value": "azul",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "preto",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "чорний",
+          "correct": true
+        },
+        {
+          "value": "коричневий",
+          "correct": false
+        },
+        {
+          "value": "синій",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "⚪",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "rosa",
+          "correct": false
+        },
+        {
+          "value": "vermelho",
+          "correct": false
+        },
+        {
+          "value": "branco",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "branco",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "білий",
+          "correct": true
+        },
+        {
+          "value": "зелений",
+          "correct": false
+        },
+        {
+          "value": "фіолетовий",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🩷",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "vermelho",
+          "correct": false
+        },
+        {
+          "value": "azul",
+          "correct": false
+        },
+        {
+          "value": "rosa",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "rosa",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "рожевий",
+          "correct": true
+        },
+        {
+          "value": "фіолетовий",
+          "correct": false
+        },
+        {
+          "value": "зелений",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

@@ -1,0 +1,387 @@
+{
+  "id": "test_5993515562368_0e0c3d",
+  "title": "Boissons 🇫🇷",
+  "exercises": [
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Glass_Half_Full_bw_1.JPG",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "eau",
+          "correct": true
+        },
+        {
+          "value": "compote de fruits",
+          "correct": false
+        },
+        {
+          "value": "eau gazeuse",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "eau",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "gorąca czekolada",
+          "correct": false
+        },
+        {
+          "value": "woda",
+          "correct": true
+        },
+        {
+          "value": "lemoniada",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Wiki_stammtisch_stuttgart_2007_02_15_11.jpg/960px-Wiki_stammtisch_stuttgart_2007_02_15_11.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "chocolat chaud",
+          "correct": false
+        },
+        {
+          "value": "café",
+          "correct": true
+        },
+        {
+          "value": "compote de fruits",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "café",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "smoothie",
+          "correct": false
+        },
+        {
+          "value": "kawa",
+          "correct": true
+        },
+        {
+          "value": "mleko",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/9/92/Cup_of_tea_isolated_on_white_background_-_Petr_Kratochvil.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "café",
+          "correct": false
+        },
+        {
+          "value": "thé",
+          "correct": true
+        },
+        {
+          "value": "jus",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "thé",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "lemoniada",
+          "correct": false
+        },
+        {
+          "value": "herbata",
+          "correct": true
+        },
+        {
+          "value": "kawa",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/4/42/Milk_-_olly_claxton.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "limonade",
+          "correct": false
+        },
+        {
+          "value": "lait",
+          "correct": true
+        },
+        {
+          "value": "thé",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "lait",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "lemoniada",
+          "correct": false
+        },
+        {
+          "value": "mleko",
+          "correct": true
+        },
+        {
+          "value": "woda gazowana",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Orange_juice_1_edit1.jpg/960px-Orange_juice_1_edit1.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "lait",
+          "correct": false
+        },
+        {
+          "value": "jus",
+          "correct": true
+        },
+        {
+          "value": "compote de fruits",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "jus",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "sok",
+          "correct": true
+        },
+        {
+          "value": "gorąca czekolada",
+          "correct": false
+        },
+        {
+          "value": "kompot",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "lemoniada",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "café",
+          "correct": false
+        },
+        {
+          "value": "limonade",
+          "correct": true
+        },
+        {
+          "value": "lait",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "limonade",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "kawa",
+          "correct": false
+        },
+        {
+          "value": "lemoniada",
+          "correct": true
+        },
+        {
+          "value": "woda gazowana",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "kompot",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "thé",
+          "correct": false
+        },
+        {
+          "value": "compote de fruits",
+          "correct": true
+        },
+        {
+          "value": "smoothie",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "compote de fruits",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "kompot",
+          "correct": true
+        },
+        {
+          "value": "lemoniada",
+          "correct": false
+        },
+        {
+          "value": "woda",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "woda gazowana",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "eau",
+          "correct": false
+        },
+        {
+          "value": "eau gazeuse",
+          "correct": true
+        },
+        {
+          "value": "compote de fruits",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "eau gazeuse",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "woda",
+          "correct": false
+        },
+        {
+          "value": "woda gazowana",
+          "correct": true
+        },
+        {
+          "value": "kompot",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "chocolat chaud",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "gorąca czekolada",
+          "correct": true
+        },
+        {
+          "value": "kawa",
+          "correct": false
+        },
+        {
+          "value": "sok",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "chocolat chaud",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "mleko",
+          "correct": false
+        },
+        {
+          "value": "gorąca czekolada",
+          "correct": true
+        },
+        {
+          "value": "smoothie",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Strawberry_smoothie.png",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "eau gazeuse",
+          "correct": false
+        },
+        {
+          "value": "limonade",
+          "correct": false
+        },
+        {
+          "value": "smoothie",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "smoothie",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "herbata",
+          "correct": false
+        },
+        {
+          "value": "smoothie",
+          "correct": true
+        },
+        {
+          "value": "woda",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

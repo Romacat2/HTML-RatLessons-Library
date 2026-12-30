@@ -1,0 +1,463 @@
+{
+  "id": "test_3962912571533_2cc936",
+  "title": "Mois 🇫🇷",
+  "exercises": [
+    {
+      "question": "janvier",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "липень",
+          "correct": false
+        },
+        {
+          "value": "січень",
+          "correct": true
+        },
+        {
+          "value": "травень",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "janvier",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "липень",
+          "correct": false
+        },
+        {
+          "value": "листопад",
+          "correct": false
+        },
+        {
+          "value": "січень",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "février",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "травень",
+          "correct": false
+        },
+        {
+          "value": "лютий",
+          "correct": true
+        },
+        {
+          "value": "квітень",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "février",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "лютий",
+          "correct": true
+        },
+        {
+          "value": "листопад",
+          "correct": false
+        },
+        {
+          "value": "січень",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "mars",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "травень",
+          "correct": false
+        },
+        {
+          "value": "березень",
+          "correct": true
+        },
+        {
+          "value": "січень",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "mars",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "червень",
+          "correct": false
+        },
+        {
+          "value": "листопад",
+          "correct": false
+        },
+        {
+          "value": "березень",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "квітень",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "février",
+          "correct": false
+        },
+        {
+          "value": "janvier",
+          "correct": false
+        },
+        {
+          "value": "avril",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "avril",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "лютий",
+          "correct": false
+        },
+        {
+          "value": "листопад",
+          "correct": false
+        },
+        {
+          "value": "квітень",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "mai",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "лютий",
+          "correct": false
+        },
+        {
+          "value": "грудень",
+          "correct": false
+        },
+        {
+          "value": "травень",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "mai",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "грудень",
+          "correct": false
+        },
+        {
+          "value": "травень",
+          "correct": true
+        },
+        {
+          "value": "червень",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "червень",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "février",
+          "correct": false
+        },
+        {
+          "value": "juin",
+          "correct": true
+        },
+        {
+          "value": "août",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "juin",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "червень",
+          "correct": true
+        },
+        {
+          "value": "квітень",
+          "correct": false
+        },
+        {
+          "value": "листопад",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "липень",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "novembre",
+          "correct": false
+        },
+        {
+          "value": "juillet",
+          "correct": true
+        },
+        {
+          "value": "août",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "juillet",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "липень",
+          "correct": true
+        },
+        {
+          "value": "березень",
+          "correct": false
+        },
+        {
+          "value": "грудень",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "серпень",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "février",
+          "correct": false
+        },
+        {
+          "value": "juin",
+          "correct": false
+        },
+        {
+          "value": "août",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "août",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "квітень",
+          "correct": false
+        },
+        {
+          "value": "серпень",
+          "correct": true
+        },
+        {
+          "value": "вересень",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "вересень",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "octobre",
+          "correct": false
+        },
+        {
+          "value": "septembre",
+          "correct": true
+        },
+        {
+          "value": "janvier",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "septembre",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "вересень",
+          "correct": true
+        },
+        {
+          "value": "січень",
+          "correct": false
+        },
+        {
+          "value": "грудень",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "жовтень",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "février",
+          "correct": false
+        },
+        {
+          "value": "octobre",
+          "correct": true
+        },
+        {
+          "value": "août",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "octobre",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "квітень",
+          "correct": false
+        },
+        {
+          "value": "січень",
+          "correct": false
+        },
+        {
+          "value": "жовтень",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "листопад",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "mai",
+          "correct": false
+        },
+        {
+          "value": "juin",
+          "correct": false
+        },
+        {
+          "value": "novembre",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "novembre",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "лютий",
+          "correct": false
+        },
+        {
+          "value": "листопад",
+          "correct": true
+        },
+        {
+          "value": "січень",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "décembre",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "березень",
+          "correct": false
+        },
+        {
+          "value": "грудень",
+          "correct": true
+        },
+        {
+          "value": "серпень",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "décembre",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "травень",
+          "correct": false
+        },
+        {
+          "value": "січень",
+          "correct": false
+        },
+        {
+          "value": "грудень",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

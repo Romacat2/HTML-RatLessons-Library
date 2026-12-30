@@ -1,0 +1,387 @@
+{
+  "id": "test_4961849087391_fafbc1",
+  "title": "Oiseaux 🇫🇷",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg/960px-Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "paon",
+          "correct": false
+        },
+        {
+          "value": "colibri",
+          "correct": false
+        },
+        {
+          "value": "aigle",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "aigle",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "cisne",
+          "correct": false
+        },
+        {
+          "value": "águia",
+          "correct": true
+        },
+        {
+          "value": "pavão",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/d/df/Eurasian_hobby_%28Falco_subbuteo%29_by_Shantanu_Kuveskar.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "faucon",
+          "correct": true
+        },
+        {
+          "value": "flamant rose",
+          "correct": false
+        },
+        {
+          "value": "cigogne",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "faucon",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "falcão",
+          "correct": true
+        },
+        {
+          "value": "beija-flor",
+          "correct": false
+        },
+        {
+          "value": "cegonha",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/White_stork_%28Ciconia_ciconia%29_Bia%C5%82owieza.jpg/960px-White_stork_%28Ciconia_ciconia%29_Bia%C5%82owieza.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "faucon",
+          "correct": false
+        },
+        {
+          "value": "corbeau",
+          "correct": false
+        },
+        {
+          "value": "cigogne",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "cigogne",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "falcão",
+          "correct": false
+        },
+        {
+          "value": "cisne",
+          "correct": false
+        },
+        {
+          "value": "cegonha",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Common_crane_grus_grus.jpg/960px-Common_crane_grus_grus.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "corbeau",
+          "correct": false
+        },
+        {
+          "value": "cygne",
+          "correct": false
+        },
+        {
+          "value": "grue",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "grue",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "flamingo",
+          "correct": false
+        },
+        {
+          "value": "águia",
+          "correct": false
+        },
+        {
+          "value": "grou",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Bristol.zoo.greater.flamingo.arp.jpg/1280px-Bristol.zoo.greater.flamingo.arp.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "moineau",
+          "correct": false
+        },
+        {
+          "value": "cygne",
+          "correct": false
+        },
+        {
+          "value": "flamant rose",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "flamant rose",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "águia",
+          "correct": false
+        },
+        {
+          "value": "flamingo",
+          "correct": true
+        },
+        {
+          "value": "beija-flor",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Peacock_Plumage_%28Unsplash%29.jpg/1280px-Peacock_Plumage_%28Unsplash%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "cygne",
+          "correct": false
+        },
+        {
+          "value": "paon",
+          "correct": true
+        },
+        {
+          "value": "aigle",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "paon",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "águia",
+          "correct": false
+        },
+        {
+          "value": "pavão",
+          "correct": true
+        },
+        {
+          "value": "grou",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Mute_Swan_Emsworth2.JPG/960px-Mute_Swan_Emsworth2.JPG",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "corbeau",
+          "correct": false
+        },
+        {
+          "value": "cygne",
+          "correct": true
+        },
+        {
+          "value": "flamant rose",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "cygne",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "pavão",
+          "correct": false
+        },
+        {
+          "value": "pardal",
+          "correct": false
+        },
+        {
+          "value": "cisne",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Corvus_corax_%28Common_Raven%29%2C_Yosemite_NP%2C_CA%2C_US_-_Diliff.jpg/1280px-Corvus_corax_%28Common_Raven%29%2C_Yosemite_NP%2C_CA%2C_US_-_Diliff.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "faucon",
+          "correct": false
+        },
+        {
+          "value": "aigle",
+          "correct": false
+        },
+        {
+          "value": "corbeau",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "corbeau",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "cisne",
+          "correct": false
+        },
+        {
+          "value": "corvo",
+          "correct": true
+        },
+        {
+          "value": "pavão",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Tree_Sparrow_August_2007_Osaka_Japan.jpg/1280px-Tree_Sparrow_August_2007_Osaka_Japan.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "flamant rose",
+          "correct": false
+        },
+        {
+          "value": "cigogne",
+          "correct": false
+        },
+        {
+          "value": "moineau",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "moineau",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "pardal",
+          "correct": true
+        },
+        {
+          "value": "flamingo",
+          "correct": false
+        },
+        {
+          "value": "cisne",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Bee_hummingbird_%28Mellisuga_helenae%29_adult_male_non-breeding.jpg/1280px-Bee_hummingbird_%28Mellisuga_helenae%29_adult_male_non-breeding.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "aigle",
+          "correct": false
+        },
+        {
+          "value": "colibri",
+          "correct": true
+        },
+        {
+          "value": "faucon",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "colibri",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "flamingo",
+          "correct": false
+        },
+        {
+          "value": "beija-flor",
+          "correct": true
+        },
+        {
+          "value": "pardal",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

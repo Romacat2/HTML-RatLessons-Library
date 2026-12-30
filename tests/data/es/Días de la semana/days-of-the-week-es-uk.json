@@ -1,0 +1,273 @@
+{
+  "id": "test_2288415089245_50f7ed",
+  "title": "Дні тижня 🇺🇦",
+  "exercises": [
+    {
+      "question": "понеділок",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sábado",
+          "correct": false
+        },
+        {
+          "value": "viernes",
+          "correct": false
+        },
+        {
+          "value": "lunes",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "понеділок",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "lunes",
+          "correct": true
+        },
+        {
+          "value": "jueves",
+          "correct": false
+        },
+        {
+          "value": "miércoles",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "martes",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "вівторок",
+          "correct": true
+        },
+        {
+          "value": "четвер",
+          "correct": false
+        },
+        {
+          "value": "п'ятниця",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "вівторок",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "lunes",
+          "correct": false
+        },
+        {
+          "value": "miércoles",
+          "correct": false
+        },
+        {
+          "value": "martes",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "miércoles",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "п'ятниця",
+          "correct": false
+        },
+        {
+          "value": "субота",
+          "correct": false
+        },
+        {
+          "value": "середа",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "середа",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "domingo",
+          "correct": false
+        },
+        {
+          "value": "miércoles",
+          "correct": true
+        },
+        {
+          "value": "sábado",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "четвер",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "jueves",
+          "correct": true
+        },
+        {
+          "value": "sábado",
+          "correct": false
+        },
+        {
+          "value": "domingo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "четвер",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "lunes",
+          "correct": false
+        },
+        {
+          "value": "miércoles",
+          "correct": false
+        },
+        {
+          "value": "jueves",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "п'ятниця",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "viernes",
+          "correct": true
+        },
+        {
+          "value": "lunes",
+          "correct": false
+        },
+        {
+          "value": "miércoles",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "п'ятниця",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "viernes",
+          "correct": true
+        },
+        {
+          "value": "martes",
+          "correct": false
+        },
+        {
+          "value": "miércoles",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sábado",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "понеділок",
+          "correct": false
+        },
+        {
+          "value": "п'ятниця",
+          "correct": false
+        },
+        {
+          "value": "субота",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "субота",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "sábado",
+          "correct": true
+        },
+        {
+          "value": "domingo",
+          "correct": false
+        },
+        {
+          "value": "miércoles",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "неділя",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "jueves",
+          "correct": false
+        },
+        {
+          "value": "domingo",
+          "correct": true
+        },
+        {
+          "value": "martes",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "неділя",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "lunes",
+          "correct": false
+        },
+        {
+          "value": "domingo",
+          "correct": true
+        },
+        {
+          "value": "sábado",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

@@ -1,0 +1,150 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "tests/data/de/Berufe",
+    "en": "tests/data/en/Professions",
+    "es": "tests/data/es/Profesiones",
+    "fr": "tests/data/fr/Professions",
+    "it": "tests/data/it/Professioni",
+    "pl": "tests/data/pl/Zawody",
+    "pt": "tests/data/pt/Profissões",
+    "uk": "tests/data/uk/Професії"
+  },
+  "titles": {
+    "de": "Berufe",
+    "en": "Professions",
+    "es": "Profesiones",
+    "fr": "Professions",
+    "it": "Professioni",
+    "pl": "Zawody",
+    "pt": "Profissões",
+    "uk": "Професії"
+  },
+  "words": [
+    {
+      "emoji": "🧑‍⚕️",
+      "translations": {
+        "de": "Arzt",
+        "en": "doctor",
+        "es": "médico",
+        "fr": "médecin",
+        "it": "medico",
+        "pl": "lekarz",
+        "pt": "médico",
+        "uk": "лікар"
+      }
+    },
+    {
+      "emoji": "👩‍🏫",
+      "translations": {
+        "de": "Lehrerin",
+        "en": "teacher",
+        "es": "profesora",
+        "fr": "enseignante",
+        "it": "insegnante",
+        "pl": "nauczycielka",
+        "pt": "professora",
+        "uk": "вчителька"
+      }
+    },
+    {
+      "emoji": "👮",
+      "translations": {
+        "de": "Polizist",
+        "en": "police officer",
+        "es": "policía",
+        "fr": "policier",
+        "it": "poliziotto",
+        "pl": "policjant",
+        "pt": "policial",
+        "uk": "поліцейський"
+      }
+    },
+    {
+      "translations": {
+        "de": "Feuerwehrmann",
+        "en": "firefighter",
+        "es": "bombero",
+        "fr": "pompier",
+        "it": "pompiere",
+        "pl": "strażak",
+        "pt": "bombeiro",
+        "uk": "пожежник"
+      }
+    },
+    {
+      "emoji": "👨‍🍳",
+      "translations": {
+        "de": "Koch",
+        "en": "cook",
+        "es": "cocinero",
+        "fr": "cuisinier",
+        "it": "cuoco",
+        "pl": "kucharz",
+        "pt": "cozinheiro",
+        "uk": "кухар"
+      }
+    },
+    {
+      "emoji": "👨‍🌾",
+      "translations": {
+        "de": "Landwirt",
+        "en": "farmer",
+        "es": "agricultor",
+        "fr": "agriculteur",
+        "it": "agricoltore",
+        "pl": "rolnik",
+        "pt": "agricultor",
+        "uk": "фермер"
+      }
+    },
+    {
+      "translations": {
+        "de": "Pilot",
+        "en": "pilot",
+        "es": "piloto",
+        "fr": "pilote",
+        "it": "pilota",
+        "pl": "pilot",
+        "pt": "piloto",
+        "uk": "пілот"
+      }
+    },
+    {
+      "translations": {
+        "de": "Anwalt",
+        "en": "lawyer",
+        "es": "abogado",
+        "fr": "avocat",
+        "it": "avvocato",
+        "pl": "prawnik",
+        "pt": "advogado",
+        "uk": "юрист"
+      }
+    },
+    {
+      "translations": {
+        "de": "Ingenieur",
+        "en": "engineer",
+        "es": "ingeniero",
+        "fr": "ingénieur",
+        "it": "ingegnere",
+        "pl": "inżynier",
+        "pt": "engenheiro",
+        "uk": "інженер"
+      }
+    },
+    {
+      "translations": {
+        "de": "Buchhalter",
+        "en": "accountant",
+        "es": "contador",
+        "fr": "comptable",
+        "it": "contabile",
+        "pl": "księgowy",
+        "pt": "contador",
+        "uk": "бухгалтер"
+      }
+    }
+  ]
+}

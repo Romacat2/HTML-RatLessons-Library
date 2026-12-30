@@ -1,0 +1,95 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "tests/data/de/Tiere/Waldtiere",
+    "en": "tests/data/en/Animals/Forest animals",
+    "es": "tests/data/es/Animales/Animales del bosque",
+    "fr": "tests/data/fr/Animaux/Animaux de la forêt",
+    "it": "tests/data/it/Animali/Animali del bosco",
+    "pl": "tests/data/pl/Zwierzęta/Zwierzęta leśne",
+    "pt": "tests/data/pt/Animais/Animais da floresta",
+    "uk": "tests/data/uk/Тварини/Лісові тварини"
+  },
+  "titles": {
+    "de": "Waldtiere",
+    "en": "Forest animals",
+    "es": "Animales del bosque",
+    "fr": "Animaux de la forêt",
+    "it": "Animali del bosco",
+    "pl": "Zwierzęta leśne",
+    "pt": "Animais da floresta",
+    "uk": "Лісові тварини"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2010-kodiak-bear-1.jpg/1280px-2010-kodiak-bear-1.jpg",
+      "photo_description": "Kodiak bear",
+      "author": "Yathin S Krishnappa",
+      "license": "CC BY-SA 3.0",
+      "translations": {"de": "Bär", "en": "bear", "es": "oso", "fr": "ours", "it": "orso", "pl": "niedźwiedź", "pt": "urso", "uk": "ведмідь"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Eurasian_Wolf_in_Skansen_Zoo_1.jpg/1280px-Eurasian_Wolf_in_Skansen_Zoo_1.jpg",
+      "photo_description": "Eurasian Wolf in Skansen Zoo",
+      "author": "Johan Fredriksson",
+      "license": "CC BY-SA 3.0",
+      "translations": {"de": "Wolf", "en": "wolf", "es": "lobo", "fr": "loup", "it": "lupo", "pl": "wilk", "pt": "lobo", "uk": "вовк"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%284%C3%973%29.jpg/1920px-Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%284%C3%973%29.jpg",
+      "photo_description": "Portrait of a red fox in Rautas fjällurskog",
+      "author": "ClaudiaTen",
+      "license": "CC BY-SA 4.0",
+      "translations": {"de": "Fuchs", "en": "fox", "es": "zorro", "fr": "renard", "it": "volpe", "pl": "lis", "pt": "raposa", "uk": "лисиця"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Cervus_elaphus_LC0367.jpg/960px-Cervus_elaphus_LC0367.jpg",
+      "photo_description": "Cervus elaphus",
+      "author": "Jörg Hempel",
+      "license": "CC BY-SA 3.0 de",
+      "translations": {"de": "Hirsch", "en": "deer", "es": "ciervo", "fr": "cerf", "it": "cervo", "pl": "jeleń", "pt": "veado", "uk": "олень"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Eichh%C3%B6rnchen_D%C3%BCsseldorf_Hofgarten_edit.jpg/1280px-Eichh%C3%B6rnchen_D%C3%BCsseldorf_Hofgarten_edit.jpg",
+      "photo_description": "Eichhörnchen, Düsseldorf Hofgarten",
+      "author": "Ray eye",
+      "license": "CC BY-SA 2.0 DE",
+      "translations": {"de": "Eichhörnchen", "en": "squirrel", "es": "ardilla", "fr": "écureuil", "it": "scoiattolo", "pl": "wiewiórka", "pt": "esquilo", "uk": "білка"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Hedgehog_%2842787816054%29.jpg/1280px-Hedgehog_%2842787816054%29.jpg",
+      "photo_description": "Hedgehog",
+      "author": "hedera.baltica",
+      "license": "CC BY-SA 2.0",
+      "translations": {"de": "Igel", "en": "hedgehog", "es": "erizo", "fr": "hérisson", "it": "riccio", "pl": "jeż", "pt": "ouriço-cacheiro", "uk": "їжак"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Bubo_bubo_sibiricus_-_01.JPG/500px-Bubo_bubo_sibiricus_-_01.JPG",
+      "photo_description": "Bubo bubo sibiricus",
+      "author": "Carlos Delgado",
+      "license": "CC BY-SA 4.0",
+      "translations": {"de": "Eule", "en": "owl", "es": "búho", "fr": "hibou", "it": "gufo", "pl": "sowa", "pt": "coruja", "uk": "сова"}
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Nyctalus_noctula.jpg",
+      "photo_description": "Nyctalus noctula",
+      "author": "Mnolf",
+      "license": "CC BY-SA 3.0",
+      "translations": {"de": "Fledermaus", "en": "bat", "es": "murciélago", "fr": "chauve-souris", "it": "pipistrello", "pl": "nietoperz", "pt": "morcego", "uk": "кажан"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/White-backed_woodpecker_%2851277473958%29.jpg/1280px-White-backed_woodpecker_%2851277473958%29.jpg",
+      "photo_description": "White-backed woodpecker",
+      "author": "Andrey Gulivanov",
+      "license": "CC BY 2.0",
+      "translations": {"de": "Specht", "en": "woodpecker", "es": "pájaro carpintero", "fr": "pic", "it": "picchio", "pl": "dzięcioł", "pt": "pica-pau", "uk": "дятел"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Bigbullmoose.jpg/960px-Bigbullmoose.jpg",
+      "photo_description": "Big bull moose",
+      "author": "Donna Dewhurst",
+      "license": "Public Domain",
+      "translations": {"de": "Elch", "en": "moose", "es": "alce", "fr": "orignal", "it": "alce", "pl": "łoś", "pt": "alce", "uk": "лось"}
+    }
+  ]
+}

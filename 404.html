@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+		<title data-i18n="library.404.title">404 — Roma's Rat Games - RatLessons</title>
+		<link rel="icon" href="icons/favicon.png">
+		<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+		<script>
+			var base = location.hostname.endsWith("github.io") ? "/HTML-RatLessons-Library/" : "./";
+		</script>
+		<script>
+			document.write('<link rel="stylesheet" href="' + base + 'style.css">');
+		</script>
+		<meta name="theme-color" content="#121212">
+		<script src="locales.js"></script>
+		<script src="i18n.js"></script>
+		<script>I18N.detectAndLoad();</script>
+		<script src="nav.js"></script>
+		<style>
+			.hero {
+				margin-top: -5rem;
+			}
+		</style>
+	</head>
+	<body>
+		<nav>
+			<div></div>
+			<app-nav></app-nav>
+		</nav>
+		<div class="main-content">
+			<div class="hero">
+				<h1 style="
+                        font-size: clamp(8rem, 30vw, 16rem);
+                        margin: 0;
+                        line-height: 1;
+                        color: #ff2222;
+                    ">
+					404
+				</h1>
+				<p class="hero-text" data-i18n="library.404.notFound">Сторінку не знайдено!</p>
+				<a href="index.html"
+				   class="csharp-btn"
+				   style="background: #ff2222"
+				   data-i18n="library.404.backHome"
+				>← На головну</a>
+			</div>
+		</div>
+		<script>I18N.init();</script>
+	</body>
+</html>

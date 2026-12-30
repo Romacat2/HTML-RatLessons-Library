@@ -1,0 +1,109 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "tests/data/de/Wochentage",
+    "en": "tests/data/en/Days of the week",
+    "es": "tests/data/es/Días de la semana",
+    "fr": "tests/data/fr/Jours de la semaine",
+    "it": "tests/data/it/Giorni della settimana",
+    "pl": "tests/data/pl/Dni tygodnia",
+    "pt": "tests/data/pt/Dias da semana",
+    "uk": "tests/data/uk/Дні тижня"
+  },
+  "titles": {
+    "de": "Wochentage",
+    "en": "Days of the week",
+    "es": "Días de la semana",
+    "fr": "Jours de la semaine",
+    "it": "Giorni della settimana",
+    "pl": "Dni tygodnia",
+    "pt": "Dias da semana",
+    "uk": "Дні тижня"
+  },
+  "words": [
+    {
+      "translations": {
+        "de": "Montag",
+        "en": "Monday",
+        "es": "lunes",
+        "fr": "lundi",
+        "it": "lunedì",
+        "pl": "poniedziałek",
+        "pt": "segunda-feira",
+        "uk": "понеділок"
+      }
+    },
+    {
+      "translations": {
+        "de": "Dienstag",
+        "en": "Tuesday",
+        "es": "martes",
+        "fr": "mardi",
+        "it": "martedì",
+        "pl": "wtorek",
+        "pt": "terça-feira",
+        "uk": "вівторок"
+      }
+    },
+    {
+      "translations": {
+        "de": "Mittwoch",
+        "en": "Wednesday",
+        "es": "miércoles",
+        "fr": "mercredi",
+        "it": "mercoledì",
+        "pl": "środa",
+        "pt": "quarta-feira",
+        "uk": "середа"
+      }
+    },
+    {
+      "translations": {
+        "de": "Donnerstag",
+        "en": "Thursday",
+        "es": "jueves",
+        "fr": "jeudi",
+        "it": "giovedì",
+        "pl": "czwartek",
+        "pt": "quinta-feira",
+        "uk": "четвер"
+      }
+    },
+    {
+      "translations": {
+        "de": "Freitag",
+        "en": "Friday",
+        "es": "viernes",
+        "fr": "vendredi",
+        "it": "venerdì",
+        "pl": "piątek",
+        "pt": "sexta-feira",
+        "uk": "п'ятниця"
+      }
+    },
+    {
+      "translations": {
+        "de": "Samstag",
+        "en": "Saturday",
+        "es": "sábado",
+        "fr": "samedi",
+        "it": "sabato",
+        "pl": "sobota",
+        "pt": "sábado",
+        "uk": "субота"
+      }
+    },
+    {
+      "translations": {
+        "de": "Sonntag",
+        "en": "Sunday",
+        "es": "domingo",
+        "fr": "dimanche",
+        "it": "domenica",
+        "pl": "niedziela",
+        "pt": "domingo",
+        "uk": "неділя"
+      }
+    }
+  ]
+}

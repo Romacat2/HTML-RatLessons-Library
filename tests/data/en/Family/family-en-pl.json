@@ -1,0 +1,463 @@
+{
+  "id": "test_9842140467936_d5afd3",
+  "title": "Rodzina 🇵🇱",
+  "exercises": [
+    {
+      "question": "mother",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "brat",
+          "correct": false
+        },
+        {
+          "value": "siostra",
+          "correct": false
+        },
+        {
+          "value": "matka",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "matka",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "uncle",
+          "correct": false
+        },
+        {
+          "value": "brother",
+          "correct": false
+        },
+        {
+          "value": "mother",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "ojciec",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "mother",
+          "correct": false
+        },
+        {
+          "value": "husband",
+          "correct": false
+        },
+        {
+          "value": "father",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "ojciec",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "father",
+          "correct": true
+        },
+        {
+          "value": "daughter",
+          "correct": false
+        },
+        {
+          "value": "grandmother",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "syn",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "son",
+          "correct": true
+        },
+        {
+          "value": "grandmother",
+          "correct": false
+        },
+        {
+          "value": "brother",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "syn",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "grandfather",
+          "correct": false
+        },
+        {
+          "value": "brother",
+          "correct": false
+        },
+        {
+          "value": "son",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "córka",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "grandmother",
+          "correct": false
+        },
+        {
+          "value": "daughter",
+          "correct": true
+        },
+        {
+          "value": "brother",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "córka",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "brother",
+          "correct": false
+        },
+        {
+          "value": "daughter",
+          "correct": true
+        },
+        {
+          "value": "uncle",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "brother",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ciocia",
+          "correct": false
+        },
+        {
+          "value": "mąż",
+          "correct": false
+        },
+        {
+          "value": "brat",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "brat",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "wife",
+          "correct": false
+        },
+        {
+          "value": "brother",
+          "correct": true
+        },
+        {
+          "value": "son",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sister",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "wujek",
+          "correct": false
+        },
+        {
+          "value": "siostra",
+          "correct": true
+        },
+        {
+          "value": "syn",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "siostra",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "wife",
+          "correct": false
+        },
+        {
+          "value": "uncle",
+          "correct": false
+        },
+        {
+          "value": "sister",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "grandmother",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "córka",
+          "correct": false
+        },
+        {
+          "value": "babcia",
+          "correct": true
+        },
+        {
+          "value": "brat",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "babcia",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "grandfather",
+          "correct": false
+        },
+        {
+          "value": "grandmother",
+          "correct": true
+        },
+        {
+          "value": "uncle",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "dziadek",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "son",
+          "correct": false
+        },
+        {
+          "value": "mother",
+          "correct": false
+        },
+        {
+          "value": "grandfather",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "dziadek",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "grandfather",
+          "correct": true
+        },
+        {
+          "value": "wife",
+          "correct": false
+        },
+        {
+          "value": "grandmother",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "ciocia",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "wife",
+          "correct": false
+        },
+        {
+          "value": "aunt",
+          "correct": true
+        },
+        {
+          "value": "mother",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "ciocia",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "wife",
+          "correct": false
+        },
+        {
+          "value": "aunt",
+          "correct": true
+        },
+        {
+          "value": "husband",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "wujek",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "mother",
+          "correct": false
+        },
+        {
+          "value": "sister",
+          "correct": false
+        },
+        {
+          "value": "uncle",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "wujek",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "uncle",
+          "correct": true
+        },
+        {
+          "value": "grandmother",
+          "correct": false
+        },
+        {
+          "value": "mother",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "wife",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "siostra",
+          "correct": false
+        },
+        {
+          "value": "żona",
+          "correct": true
+        },
+        {
+          "value": "matka",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "żona",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "wife",
+          "correct": true
+        },
+        {
+          "value": "brother",
+          "correct": false
+        },
+        {
+          "value": "daughter",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "husband",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "mąż",
+          "correct": true
+        },
+        {
+          "value": "babcia",
+          "correct": false
+        },
+        {
+          "value": "brat",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "mąż",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "son",
+          "correct": false
+        },
+        {
+          "value": "mother",
+          "correct": false
+        },
+        {
+          "value": "husband",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

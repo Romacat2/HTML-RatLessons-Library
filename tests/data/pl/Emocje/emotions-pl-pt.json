@@ -1,0 +1,387 @@
+{
+  "id": "test_8504690704594_582558",
+  "title": "Emoções 🇵🇹",
+  "exercises": [
+    {
+      "question": "😊",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ciumento",
+          "correct": false
+        },
+        {
+          "value": "surpreso",
+          "correct": false
+        },
+        {
+          "value": "feliz",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "feliz",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "dumny",
+          "correct": false
+        },
+        {
+          "value": "znudzony",
+          "correct": false
+        },
+        {
+          "value": "szczęśliwy",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "😢",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "triste",
+          "correct": true
+        },
+        {
+          "value": "feliz",
+          "correct": false
+        },
+        {
+          "value": "calmo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "triste",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "zdezorientowany",
+          "correct": false
+        },
+        {
+          "value": "zły",
+          "correct": false
+        },
+        {
+          "value": "smutny",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "😠",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ciumento",
+          "correct": false
+        },
+        {
+          "value": "assustado",
+          "correct": false
+        },
+        {
+          "value": "zangado",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "zangado",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "zdezorientowany",
+          "correct": false
+        },
+        {
+          "value": "spokojny",
+          "correct": false
+        },
+        {
+          "value": "zły",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "😨",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "feliz",
+          "correct": false
+        },
+        {
+          "value": "orgulhoso",
+          "correct": false
+        },
+        {
+          "value": "assustado",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "assustado",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "zły",
+          "correct": false
+        },
+        {
+          "value": "przestraszony",
+          "correct": true
+        },
+        {
+          "value": "dumny",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "😲",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "surpreso",
+          "correct": true
+        },
+        {
+          "value": "calmo",
+          "correct": false
+        },
+        {
+          "value": "ciumento",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "surpreso",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "zaskoczony",
+          "correct": true
+        },
+        {
+          "value": "smutny",
+          "correct": false
+        },
+        {
+          "value": "zdezorientowany",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🥱",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "surpreso",
+          "correct": false
+        },
+        {
+          "value": "calmo",
+          "correct": false
+        },
+        {
+          "value": "entediado",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "entediado",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "przestraszony",
+          "correct": false
+        },
+        {
+          "value": "dumny",
+          "correct": false
+        },
+        {
+          "value": "znudzony",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "confuso",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "dumny",
+          "correct": false
+        },
+        {
+          "value": "zdezorientowany",
+          "correct": true
+        },
+        {
+          "value": "smutny",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "confuso",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "przestraszony",
+          "correct": false
+        },
+        {
+          "value": "zdezorientowany",
+          "correct": true
+        },
+        {
+          "value": "smutny",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "spokojny",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "confuso",
+          "correct": false
+        },
+        {
+          "value": "calmo",
+          "correct": true
+        },
+        {
+          "value": "triste",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "calmo",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "zaskoczony",
+          "correct": false
+        },
+        {
+          "value": "spokojny",
+          "correct": true
+        },
+        {
+          "value": "przestraszony",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "zazdrosny",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ciumento",
+          "correct": true
+        },
+        {
+          "value": "assustado",
+          "correct": false
+        },
+        {
+          "value": "calmo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "ciumento",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "zdezorientowany",
+          "correct": false
+        },
+        {
+          "value": "smutny",
+          "correct": false
+        },
+        {
+          "value": "zazdrosny",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "dumny",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "zangado",
+          "correct": false
+        },
+        {
+          "value": "orgulhoso",
+          "correct": true
+        },
+        {
+          "value": "surpreso",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "orgulhoso",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "znudzony",
+          "correct": false
+        },
+        {
+          "value": "dumny",
+          "correct": true
+        },
+        {
+          "value": "zły",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

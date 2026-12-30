@@ -1,0 +1,387 @@
+{
+  "id": "test_1200686533710_e76b67",
+  "title": "Числа 1-10 🇺🇦",
+  "exercises": [
+    {
+      "question": "jeden",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "один",
+          "correct": true
+        },
+        {
+          "value": "десять",
+          "correct": false
+        },
+        {
+          "value": "шість",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "один",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "jeden",
+          "correct": true
+        },
+        {
+          "value": "sześć",
+          "correct": false
+        },
+        {
+          "value": "dziesięć",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "dwa",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "три",
+          "correct": false
+        },
+        {
+          "value": "два",
+          "correct": true
+        },
+        {
+          "value": "шість",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "два",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "jeden",
+          "correct": false
+        },
+        {
+          "value": "trzy",
+          "correct": false
+        },
+        {
+          "value": "dwa",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "три",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "cztery",
+          "correct": false
+        },
+        {
+          "value": "trzy",
+          "correct": true
+        },
+        {
+          "value": "sześć",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "три",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "dziesięć",
+          "correct": false
+        },
+        {
+          "value": "trzy",
+          "correct": true
+        },
+        {
+          "value": "dwa",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "чотири",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "cztery",
+          "correct": true
+        },
+        {
+          "value": "pięć",
+          "correct": false
+        },
+        {
+          "value": "dwa",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "чотири",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "dwa",
+          "correct": false
+        },
+        {
+          "value": "cztery",
+          "correct": true
+        },
+        {
+          "value": "pięć",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "pięć",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "дев'ять",
+          "correct": false
+        },
+        {
+          "value": "сім",
+          "correct": false
+        },
+        {
+          "value": "п'ять",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "п'ять",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "pięć",
+          "correct": true
+        },
+        {
+          "value": "cztery",
+          "correct": false
+        },
+        {
+          "value": "siedem",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "шість",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sześć",
+          "correct": true
+        },
+        {
+          "value": "dwa",
+          "correct": false
+        },
+        {
+          "value": "dziewięć",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "шість",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "jeden",
+          "correct": false
+        },
+        {
+          "value": "dwa",
+          "correct": false
+        },
+        {
+          "value": "sześć",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "siedem",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "чотири",
+          "correct": false
+        },
+        {
+          "value": "сім",
+          "correct": true
+        },
+        {
+          "value": "п'ять",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "сім",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "dziewięć",
+          "correct": false
+        },
+        {
+          "value": "dziesięć",
+          "correct": false
+        },
+        {
+          "value": "siedem",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "osiem",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "вісім",
+          "correct": true
+        },
+        {
+          "value": "десять",
+          "correct": false
+        },
+        {
+          "value": "два",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "вісім",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "osiem",
+          "correct": true
+        },
+        {
+          "value": "dziewięć",
+          "correct": false
+        },
+        {
+          "value": "siedem",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "dziewięć",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "дев'ять",
+          "correct": true
+        },
+        {
+          "value": "вісім",
+          "correct": false
+        },
+        {
+          "value": "п'ять",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "дев'ять",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "dziewięć",
+          "correct": true
+        },
+        {
+          "value": "jeden",
+          "correct": false
+        },
+        {
+          "value": "osiem",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "dziesięć",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "шість",
+          "correct": false
+        },
+        {
+          "value": "вісім",
+          "correct": false
+        },
+        {
+          "value": "десять",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "десять",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "dwa",
+          "correct": false
+        },
+        {
+          "value": "trzy",
+          "correct": false
+        },
+        {
+          "value": "dziesięć",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

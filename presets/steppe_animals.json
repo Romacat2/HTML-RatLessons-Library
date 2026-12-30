@@ -1,0 +1,95 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "tests/data/de/Tiere/Steppentiere",
+    "en": "tests/data/en/Animals/Steppe animals",
+    "es": "tests/data/es/Animales/Animales de la estepa",
+    "fr": "tests/data/fr/Animaux/Animaux de la steppe",
+    "it": "tests/data/it/Animali/Animali della steppa",
+    "pl": "tests/data/pl/Zwierzęta/Zwierzęta stepowe",
+    "pt": "tests/data/pt/Animais/Animais da estepe",
+    "uk": "tests/data/uk/Тварини/Степові тварини"
+  },
+  "titles": {
+    "de": "Steppentiere",
+    "en": "Steppe animals",
+    "es": "Animales de la estepa",
+    "fr": "Animaux de la steppe",
+    "it": "Animali della steppa",
+    "pl": "Zwierzęta stepowe",
+    "pt": "Animais da estepe",
+    "uk": "Степові тварини"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Marmotte-bobak.png/960px-Marmotte-bobak.png",
+      "photo_description": "Marmotte bobak (steppe marmot)",
+      "author": "Petroscan",
+      "license": "CC BY-SA 4.0",
+      "translations": {"de": "Steppenmurmeltier", "en": "steppe marmot", "es": "marmota de las estepas", "fr": "marmotte bobak", "it": "marmotta della steppa", "pl": "świstak stepowy", "pt": "marmota-das-estepes", "uk": "байбак"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/European_souslik_%28Spermophilus_citellus%29_Obrovisko.jpg/1280px-European_souslik_%28Spermophilus_citellus%29_Obrovisko.jpg",
+      "photo_description": "European souslik (Spermophilus citellus), Obrovisko",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "translations": {"de": "Ziesel", "en": "souslik", "es": "suslik europeo", "fr": "souslik", "it": "souslik", "pl": "suseł", "pt": "suslik", "uk": "ховрах"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Scarturus_euphraticus_438215030_%28cropped%29.jpg/1280px-Scarturus_euphraticus_438215030_%28cropped%29.jpg",
+      "photo_description": "Scarturus euphraticus (jerboa)",
+      "author": "Marius Burger",
+      "license": "Public Domain",
+      "translations": {"de": "Springmaus", "en": "jerboa", "es": "jerbo", "fr": "gerboise", "it": "gerboa", "pl": "skoczek pustynny", "pt": "jerboa", "uk": "тушканчик"}
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Drop_f%C3%BAzat%C3%BD_%28Otis_tarda%29_%282416576086%29.jpg",
+      "photo_description": "Drop fúzatý (Otis tarda)",
+      "author": "Andrej Chudý",
+      "license": "CC BY-SA 2.0",
+      "translations": {"de": "Großtrappe", "en": "great bustard", "es": "avutarda", "fr": "outarde barbue", "it": "otarda", "pl": "drop zwyczajny", "pt": "abetarda", "uk": "дрохва"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Steppe_Eagle_Portrait.jpg/500px-Steppe_Eagle_Portrait.jpg",
+      "photo_description": "Steppe Eagle Portrait",
+      "author": "Sumeet Moghe",
+      "license": "CC BY-SA 3.0",
+      "translations": {"de": "Steppenadler", "en": "steppe eagle", "es": "águila esteparia", "fr": "aigle des steppes", "it": "aquila della steppa", "pl": "orzeł stepowy", "pt": "águia-da-estepe", "uk": "степовий орел"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Short_Eared_Owl_on_the_Ground.jpg/960px-Short_Eared_Owl_on_the_Ground.jpg",
+      "photo_description": "Short Eared Owl on the Ground",
+      "author": "Sumeet Moghe",
+      "license": "CC BY-SA 4.0",
+      "translations": {"de": "Sumpfohreule", "en": "short-eared owl", "es": "búho campestre", "fr": "hibou des marais", "it": "gufo di palude", "pl": "uszatka błotna", "pt": "coruja-do-nabal", "uk": "сова болотяна"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Viper2.jpg/960px-Viper2.jpg",
+      "photo_description": "Steppe viper",
+      "author": "Chasovskikh",
+      "license": "CC BY-SA 3.0",
+      "translations": {"de": "Steppenotter", "en": "steppe viper", "es": "víbora de las estepas", "fr": "vipère des steppes", "it": "vipera della steppa", "pl": "żmija stepowa", "pt": "víbora-da-estepe", "uk": "гадюка степова"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pallid_harrier.jpg/1280px-Pallid_harrier.jpg",
+      "photo_description": "Pallid harrier",
+      "author": "Shiv's fotografia",
+      "license": "CC BY 4.0",
+      "translations": {"de": "Steppenweihe", "en": "pallid harrier", "es": "aguilucho papialbo", "fr": "busard pâle", "it": "albanella pallida", "pl": "błotniak stepowy", "pt": "tartaranhão-pálido", "uk": "степовий лунь"}
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Wild_steppe_polecat_%28cropped%29.jpg",
+      "photo_description": "Wild steppe polecat (marbled polecat)",
+      "author": "Andrey Giljov",
+      "license": "CC BY-SA 4.0",
+      "translations": {"de": "Tigeriltis", "en": "marbled polecat", "es": "turón pintado", "fr": "putois marbré", "it": "puzzola screziata", "pl": "perewiaska", "pt": "furão-malhado", "uk": "перев'язка"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Skylark_2%2C_Lake_District%2C_England_-_June_2009.jpg/960px-Skylark_2%2C_Lake_District%2C_England_-_June_2009.jpg",
+      "photo_description": "Skylark, Lake District, England",
+      "author": "Diliff",
+      "license": "CC BY-SA 3.0",
+      "translations": {"de": "Feldlerche", "en": "skylark", "es": "alondra común", "fr": "alouette des champs", "it": "allodola", "pl": "skowronek", "pt": "laverca", "uk": "жайворонок"}
+    }
+  ]
+}

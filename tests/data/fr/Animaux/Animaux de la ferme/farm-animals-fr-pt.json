@@ -1,0 +1,387 @@
+{
+  "id": "test_9383601958458_0ef1ce",
+  "title": "Animais de fazenda 🇵🇹",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Sus_scrofa_scrofa.jpg/960px-Sus_scrofa_scrofa.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "porco",
+          "correct": true
+        },
+        {
+          "value": "cabra",
+          "correct": false
+        },
+        {
+          "value": "vaca",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "porco",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "cochon",
+          "correct": true
+        },
+        {
+          "value": "dindon",
+          "correct": false
+        },
+        {
+          "value": "chèvre",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Grey_horse_1567.jpg/960px-Grey_horse_1567.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "cabra",
+          "correct": false
+        },
+        {
+          "value": "cavalo",
+          "correct": true
+        },
+        {
+          "value": "vaca",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "cavalo",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "mouton",
+          "correct": false
+        },
+        {
+          "value": "canard",
+          "correct": false
+        },
+        {
+          "value": "cheval",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Cow_female_black_white.jpg/1280px-Cow_female_black_white.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "coelho",
+          "correct": false
+        },
+        {
+          "value": "vaca",
+          "correct": true
+        },
+        {
+          "value": "peru",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "vaca",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "dindon",
+          "correct": false
+        },
+        {
+          "value": "poule",
+          "correct": false
+        },
+        {
+          "value": "vache",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flock_of_sheep.jpg/500px-Flock_of_sheep.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "cavalo",
+          "correct": false
+        },
+        {
+          "value": "porco",
+          "correct": false
+        },
+        {
+          "value": "ovelha",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "ovelha",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "vache",
+          "correct": false
+        },
+        {
+          "value": "mouton",
+          "correct": true
+        },
+        {
+          "value": "lapin",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Domestic_Goat_Portrait_%28aka%29.jpg/1280px-Domestic_Goat_Portrait_%28aka%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "cabra",
+          "correct": true
+        },
+        {
+          "value": "porco",
+          "correct": false
+        },
+        {
+          "value": "ganso",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "cabra",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "lapin",
+          "correct": false
+        },
+        {
+          "value": "chèvre",
+          "correct": true
+        },
+        {
+          "value": "vache",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Chicken_on_the_grounds_of_Melville_Castle.jpg/1920px-Chicken_on_the_grounds_of_Melville_Castle.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "porco",
+          "correct": false
+        },
+        {
+          "value": "pato",
+          "correct": false
+        },
+        {
+          "value": "galinha",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "galinha",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "oie",
+          "correct": false
+        },
+        {
+          "value": "poule",
+          "correct": true
+        },
+        {
+          "value": "cochon",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ducks_in_plymouth%2C_massachusetts.jpg/500px-Ducks_in_plymouth%2C_massachusetts.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ovelha",
+          "correct": false
+        },
+        {
+          "value": "pato",
+          "correct": true
+        },
+        {
+          "value": "porco",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "pato",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "poule",
+          "correct": false
+        },
+        {
+          "value": "canard",
+          "correct": true
+        },
+        {
+          "value": "chèvre",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Oryctolagus_cuniculus_Rcdo.jpg/960px-Oryctolagus_cuniculus_Rcdo.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "porco",
+          "correct": false
+        },
+        {
+          "value": "coelho",
+          "correct": true
+        },
+        {
+          "value": "pato",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "coelho",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "lapin",
+          "correct": true
+        },
+        {
+          "value": "chèvre",
+          "correct": false
+        },
+        {
+          "value": "poule",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Anser_albifrons_30050.JPG/960px-Anser_albifrons_30050.JPG",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "cabra",
+          "correct": false
+        },
+        {
+          "value": "ganso",
+          "correct": true
+        },
+        {
+          "value": "porco",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "ganso",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "vache",
+          "correct": false
+        },
+        {
+          "value": "poule",
+          "correct": false
+        },
+        {
+          "value": "oie",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Male_wild_turkey_%28Meleagris_gallopavo%29_strutting.jpg/960px-Male_wild_turkey_%28Meleagris_gallopavo%29_strutting.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "cabra",
+          "correct": false
+        },
+        {
+          "value": "ganso",
+          "correct": false
+        },
+        {
+          "value": "peru",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "peru",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "vache",
+          "correct": false
+        },
+        {
+          "value": "dindon",
+          "correct": true
+        },
+        {
+          "value": "cochon",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

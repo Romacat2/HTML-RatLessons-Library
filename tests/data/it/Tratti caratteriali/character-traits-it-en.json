@@ -1,0 +1,387 @@
+{
+  "id": "test_1859308565390_331de2",
+  "title": "Character traits 🇬🇧",
+  "exercises": [
+    {
+      "question": "friendly",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "testardo",
+          "correct": false
+        },
+        {
+          "value": "generoso",
+          "correct": false
+        },
+        {
+          "value": "amichevole",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "friendly",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "onesto",
+          "correct": false
+        },
+        {
+          "value": "amichevole",
+          "correct": true
+        },
+        {
+          "value": "affidabile",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "onesto",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "honest",
+          "correct": true
+        },
+        {
+          "value": "brave",
+          "correct": false
+        },
+        {
+          "value": "stubborn",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "honest",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "pigro",
+          "correct": false
+        },
+        {
+          "value": "onesto",
+          "correct": true
+        },
+        {
+          "value": "affidabile",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "patient",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "paziente",
+          "correct": true
+        },
+        {
+          "value": "amichevole",
+          "correct": false
+        },
+        {
+          "value": "affidabile",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "patient",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "testardo",
+          "correct": false
+        },
+        {
+          "value": "pigro",
+          "correct": false
+        },
+        {
+          "value": "paziente",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "brave",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "amichevole",
+          "correct": false
+        },
+        {
+          "value": "coraggioso",
+          "correct": true
+        },
+        {
+          "value": "testardo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "brave",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "testardo",
+          "correct": false
+        },
+        {
+          "value": "timido",
+          "correct": false
+        },
+        {
+          "value": "coraggioso",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "generous",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "paziente",
+          "correct": false
+        },
+        {
+          "value": "pigro",
+          "correct": false
+        },
+        {
+          "value": "generoso",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "generous",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "coraggioso",
+          "correct": false
+        },
+        {
+          "value": "curioso",
+          "correct": false
+        },
+        {
+          "value": "generoso",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "lazy",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "paziente",
+          "correct": false
+        },
+        {
+          "value": "coraggioso",
+          "correct": false
+        },
+        {
+          "value": "pigro",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "lazy",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "coraggioso",
+          "correct": false
+        },
+        {
+          "value": "pigro",
+          "correct": true
+        },
+        {
+          "value": "affidabile",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "shy",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "timido",
+          "correct": true
+        },
+        {
+          "value": "pigro",
+          "correct": false
+        },
+        {
+          "value": "onesto",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "shy",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "testardo",
+          "correct": false
+        },
+        {
+          "value": "timido",
+          "correct": true
+        },
+        {
+          "value": "curioso",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "curious",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "curioso",
+          "correct": true
+        },
+        {
+          "value": "testardo",
+          "correct": false
+        },
+        {
+          "value": "paziente",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "curious",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "curioso",
+          "correct": true
+        },
+        {
+          "value": "amichevole",
+          "correct": false
+        },
+        {
+          "value": "coraggioso",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "stubborn",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "timido",
+          "correct": false
+        },
+        {
+          "value": "testardo",
+          "correct": true
+        },
+        {
+          "value": "generoso",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "stubborn",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "testardo",
+          "correct": true
+        },
+        {
+          "value": "affidabile",
+          "correct": false
+        },
+        {
+          "value": "generoso",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "affidabile",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "reliable",
+          "correct": true
+        },
+        {
+          "value": "shy",
+          "correct": false
+        },
+        {
+          "value": "curious",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "reliable",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "timido",
+          "correct": false
+        },
+        {
+          "value": "amichevole",
+          "correct": false
+        },
+        {
+          "value": "affidabile",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

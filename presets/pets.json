@@ -1,0 +1,95 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "tests/data/de/Tiere/Haustiere",
+    "en": "tests/data/en/Animals/Pets",
+    "es": "tests/data/es/Animales/Mascotas",
+    "fr": "tests/data/fr/Animaux/Animaux de compagnie",
+    "it": "tests/data/it/Animali/Animali domestici",
+    "pl": "tests/data/pl/Zwierzęta/Zwierzęta domowe",
+    "pt": "tests/data/pt/Animais/Animais de estimação",
+    "uk": "tests/data/uk/Тварини/Домашні тварини"
+  },
+  "titles": {
+    "de": "Haustiere",
+    "en": "Pets",
+    "es": "Mascotas",
+    "fr": "Animaux de compagnie",
+    "it": "Animali domestici",
+    "pl": "Zwierzęta domowe",
+    "pt": "Animais de estimação",
+    "uk": "Домашні тварини"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Felis_silvestris_silvestris.jpg/960px-Felis_silvestris_silvestris.jpg",
+      "photo_description": "Felis silvestris silvestris",
+      "author": "Michael Gäbler",
+      "license": "CC BY 3.0",
+      "translations": {"de": "Katze", "en": "cat", "es": "gato", "fr": "chat", "it": "gatto", "pl": "kot", "pt": "gato", "uk": "кіт"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Labrador_on_Quantock_%282175262184%29.jpg/1280px-Labrador_on_Quantock_%282175262184%29.jpg",
+      "photo_description": "Labrador on Quantock",
+      "author": "IDS.photos",
+      "license": "CC BY-SA 2.0",
+      "translations": {"de": "Hund", "en": "dog", "es": "perro", "fr": "chien", "it": "cane", "pl": "pies", "pt": "cão", "uk": "собака"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Golden_hamster_front_1.jpg/960px-Golden_hamster_front_1.jpg",
+      "photo_description": "Golden hamster",
+      "author": "Adamjennison111",
+      "license": "CC BY 2.5",
+      "translations": {"de": "Hamster", "en": "hamster", "es": "hámster", "fr": "hamster", "it": "criceto", "pl": "chomik", "pt": "hamster", "uk": "хом'як"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Guinea_pig_Lucas.JPG/1280px-Guinea_pig_Lucas.JPG",
+      "photo_description": "Guinea pig Lucas",
+      "author": "Kurre92",
+      "license": "CC BY-SA 4.0",
+      "translations": {"de": "Meerschweinchen", "en": "guinea pig", "es": "cobaya", "fr": "cochon d'Inde", "it": "porcellino d'India", "pl": "świnka morska", "pt": "porquinho-da-índia", "uk": "морська свинка"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Melopsittacus_undulatus_Alice_Springs_Desert_Park_%28crop_1%29.jpg/500px-Melopsittacus_undulatus_Alice_Springs_Desert_Park_%28crop_1%29.jpg",
+      "photo_description": "Melopsittacus undulatus, Alice Springs Desert Park",
+      "author": "Richard.Fisher",
+      "license": "CC BY 2.0",
+      "translations": {"de": "Wellensittich", "en": "parrot", "es": "periquito", "fr": "perruche", "it": "pappagallo", "pl": "papuga", "pt": "periquito", "uk": "папуга"}
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Domesticcometgoldfish.jpg",
+      "photo_description": "Domestic comet goldfish",
+      "author": "Cassandra Tiensivu",
+      "license": "Public Domain",
+      "translations": {"de": "Goldfisch", "en": "goldfish", "es": "pez dorado", "fr": "poisson rouge", "it": "pesce rosso", "pl": "złota rybka", "pt": "peixe-dourado", "uk": "золота рибка"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Lyonblackandwhitehoodedrat_%28cropped%29.jpg/1920px-Lyonblackandwhitehoodedrat_%28cropped%29.jpg",
+      "photo_description": "Lyon black and white hooded rat",
+      "author": "Editor012456",
+      "license": "CC BY-SA 4.0",
+      "translations": {"de": "Ratte", "en": "rat", "es": "rata", "fr": "rat", "it": "ratto", "pl": "szczur", "pt": "rato", "uk": "щур"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Serinus_canaria_-Parque_Rural_del_Nublo%2C_Gran_Canaria%2C_Spain_-male-8a.jpg/1280px-Serinus_canaria_-Parque_Rural_del_Nublo%2C_Gran_Canaria%2C_Spain_-male-8a.jpg",
+      "photo_description": "Serinus canaria, Parque Rural del Nublo, Gran Canaria",
+      "author": "Juan Emilio",
+      "license": "CC BY-SA 2.0",
+      "translations": {"de": "Kanarienvogel", "en": "canary", "es": "canario", "fr": "canari", "it": "canarino", "pl": "kanarek", "pt": "canário", "uk": "канарка"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Meriones_unguiculatus_%28wild%29.jpg/1280px-Meriones_unguiculatus_%28wild%29.jpg",
+      "photo_description": "Meriones unguiculatus (wild)",
+      "author": "Alastair Rae",
+      "license": "Public Domain",
+      "translations": {"de": "Rennmaus", "en": "gerbil", "es": "jerbo", "fr": "gerbille", "it": "gerbillo", "pl": "myszoskoczek", "pt": "gerbo", "uk": "піщанка"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/YukiTheChinchilla_crop.jpg/960px-YukiTheChinchilla_crop.jpg",
+      "photo_description": "Yuki the Chinchilla",
+      "author": "Maxunbanned",
+      "license": "CC BY-SA 4.0",
+      "translations": {"de": "Chinchilla", "en": "chinchilla", "es": "chinchilla", "fr": "chinchilla", "it": "cincillà", "pl": "szynszyla", "pt": "chinchila", "uk": "шиншила"}
+    }
+  ]
+}

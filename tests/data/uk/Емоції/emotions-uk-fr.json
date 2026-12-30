@@ -1,0 +1,387 @@
+{
+  "id": "test_8235221469139_f853e2",
+  "title": "Émotions 🇫🇷",
+  "exercises": [
+    {
+      "question": "😊",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "en colère",
+          "correct": false
+        },
+        {
+          "value": "heureux",
+          "correct": true
+        },
+        {
+          "value": "triste",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "heureux",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "щасливий",
+          "correct": true
+        },
+        {
+          "value": "злий",
+          "correct": false
+        },
+        {
+          "value": "гордий",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "😢",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "effrayé",
+          "correct": false
+        },
+        {
+          "value": "confus",
+          "correct": false
+        },
+        {
+          "value": "triste",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "triste",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "здивований",
+          "correct": false
+        },
+        {
+          "value": "ревнивий",
+          "correct": false
+        },
+        {
+          "value": "сумний",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "😠",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "en colère",
+          "correct": true
+        },
+        {
+          "value": "ennuyé",
+          "correct": false
+        },
+        {
+          "value": "heureux",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "en colère",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "збентежений",
+          "correct": false
+        },
+        {
+          "value": "знуджений",
+          "correct": false
+        },
+        {
+          "value": "злий",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "😨",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "confus",
+          "correct": false
+        },
+        {
+          "value": "surpris",
+          "correct": false
+        },
+        {
+          "value": "effrayé",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "effrayé",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "знуджений",
+          "correct": false
+        },
+        {
+          "value": "збентежений",
+          "correct": false
+        },
+        {
+          "value": "наляканий",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "😲",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "surpris",
+          "correct": true
+        },
+        {
+          "value": "calme",
+          "correct": false
+        },
+        {
+          "value": "jaloux",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "surpris",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "здивований",
+          "correct": true
+        },
+        {
+          "value": "щасливий",
+          "correct": false
+        },
+        {
+          "value": "збентежений",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🥱",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "calme",
+          "correct": false
+        },
+        {
+          "value": "ennuyé",
+          "correct": true
+        },
+        {
+          "value": "fier",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "ennuyé",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "здивований",
+          "correct": false
+        },
+        {
+          "value": "наляканий",
+          "correct": false
+        },
+        {
+          "value": "знуджений",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "confus",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "злий",
+          "correct": false
+        },
+        {
+          "value": "збентежений",
+          "correct": true
+        },
+        {
+          "value": "знуджений",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "confus",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "щасливий",
+          "correct": false
+        },
+        {
+          "value": "гордий",
+          "correct": false
+        },
+        {
+          "value": "збентежений",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "спокійний",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "en colère",
+          "correct": false
+        },
+        {
+          "value": "calme",
+          "correct": true
+        },
+        {
+          "value": "effrayé",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "calme",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "спокійний",
+          "correct": true
+        },
+        {
+          "value": "здивований",
+          "correct": false
+        },
+        {
+          "value": "гордий",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "jaloux",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "здивований",
+          "correct": false
+        },
+        {
+          "value": "гордий",
+          "correct": false
+        },
+        {
+          "value": "ревнивий",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "jaloux",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "ревнивий",
+          "correct": true
+        },
+        {
+          "value": "здивований",
+          "correct": false
+        },
+        {
+          "value": "збентежений",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "fier",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "сумний",
+          "correct": false
+        },
+        {
+          "value": "гордий",
+          "correct": true
+        },
+        {
+          "value": "здивований",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "fier",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "сумний",
+          "correct": false
+        },
+        {
+          "value": "гордий",
+          "correct": true
+        },
+        {
+          "value": "спокійний",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

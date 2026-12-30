@@ -1,0 +1,463 @@
+{
+  "id": "test_5378055162280_81fde4",
+  "title": "Famille 🇫🇷",
+  "exercises": [
+    {
+      "question": "Mutter",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "fils",
+          "correct": false
+        },
+        {
+          "value": "mère",
+          "correct": true
+        },
+        {
+          "value": "tante",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "mère",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "Ehefrau",
+          "correct": false
+        },
+        {
+          "value": "Mutter",
+          "correct": true
+        },
+        {
+          "value": "Tante",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Vater",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "père",
+          "correct": true
+        },
+        {
+          "value": "grand-père",
+          "correct": false
+        },
+        {
+          "value": "tante",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "père",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "Vater",
+          "correct": true
+        },
+        {
+          "value": "Großvater",
+          "correct": false
+        },
+        {
+          "value": "Mutter",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "fils",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Vater",
+          "correct": false
+        },
+        {
+          "value": "Sohn",
+          "correct": true
+        },
+        {
+          "value": "Mutter",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "fils",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "Ehefrau",
+          "correct": false
+        },
+        {
+          "value": "Vater",
+          "correct": false
+        },
+        {
+          "value": "Sohn",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Tochter",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "fille",
+          "correct": true
+        },
+        {
+          "value": "oncle",
+          "correct": false
+        },
+        {
+          "value": "fils",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "fille",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "Vater",
+          "correct": false
+        },
+        {
+          "value": "Tochter",
+          "correct": true
+        },
+        {
+          "value": "Mutter",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "frère",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Großmutter",
+          "correct": false
+        },
+        {
+          "value": "Bruder",
+          "correct": true
+        },
+        {
+          "value": "Mutter",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "frère",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "Bruder",
+          "correct": true
+        },
+        {
+          "value": "Schwester",
+          "correct": false
+        },
+        {
+          "value": "Ehemann",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Schwester",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sœur",
+          "correct": true
+        },
+        {
+          "value": "fille",
+          "correct": false
+        },
+        {
+          "value": "grand-mère",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sœur",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "Mutter",
+          "correct": false
+        },
+        {
+          "value": "Sohn",
+          "correct": false
+        },
+        {
+          "value": "Schwester",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Großmutter",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "tante",
+          "correct": false
+        },
+        {
+          "value": "frère",
+          "correct": false
+        },
+        {
+          "value": "grand-mère",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "grand-mère",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "Großmutter",
+          "correct": true
+        },
+        {
+          "value": "Ehefrau",
+          "correct": false
+        },
+        {
+          "value": "Vater",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Großvater",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "oncle",
+          "correct": false
+        },
+        {
+          "value": "grand-père",
+          "correct": true
+        },
+        {
+          "value": "grand-mère",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "grand-père",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "Schwester",
+          "correct": false
+        },
+        {
+          "value": "Ehemann",
+          "correct": false
+        },
+        {
+          "value": "Großvater",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Tante",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "frère",
+          "correct": false
+        },
+        {
+          "value": "tante",
+          "correct": true
+        },
+        {
+          "value": "père",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "tante",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "Tante",
+          "correct": true
+        },
+        {
+          "value": "Großvater",
+          "correct": false
+        },
+        {
+          "value": "Ehefrau",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "oncle",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Großvater",
+          "correct": false
+        },
+        {
+          "value": "Onkel",
+          "correct": true
+        },
+        {
+          "value": "Ehefrau",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "oncle",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "Onkel",
+          "correct": true
+        },
+        {
+          "value": "Mutter",
+          "correct": false
+        },
+        {
+          "value": "Ehemann",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Ehefrau",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "épouse",
+          "correct": true
+        },
+        {
+          "value": "père",
+          "correct": false
+        },
+        {
+          "value": "sœur",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "épouse",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "Ehefrau",
+          "correct": true
+        },
+        {
+          "value": "Tante",
+          "correct": false
+        },
+        {
+          "value": "Tochter",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Ehemann",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "fille",
+          "correct": false
+        },
+        {
+          "value": "mari",
+          "correct": true
+        },
+        {
+          "value": "mère",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "mari",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "Schwester",
+          "correct": false
+        },
+        {
+          "value": "Ehemann",
+          "correct": true
+        },
+        {
+          "value": "Mutter",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

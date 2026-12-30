@@ -1,0 +1,95 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "tests/data/de/Tiere/Vögel",
+    "en": "tests/data/en/Animals/Birds",
+    "es": "tests/data/es/Animales/Aves",
+    "fr": "tests/data/fr/Animaux/Oiseaux",
+    "it": "tests/data/it/Animali/Uccelli",
+    "pl": "tests/data/pl/Zwierzęta/Ptaki",
+    "pt": "tests/data/pt/Animais/Aves",
+    "uk": "tests/data/uk/Тварини/Птахи"
+  },
+  "titles": {
+    "de": "Vögel",
+    "en": "Birds",
+    "es": "Aves",
+    "fr": "Oiseaux",
+    "it": "Uccelli",
+    "pl": "Ptaki",
+    "pt": "Aves",
+    "uk": "Птахи"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg/960px-Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg",
+      "photo_description": "Bald eagle about to fly in Alaska",
+      "author": "Andy Morffew",
+      "license": "CC BY 2.0",
+      "translations": {"de": "Adler", "en": "eagle", "es": "águila", "fr": "aigle", "it": "aquila", "pl": "orzeł", "pt": "águia", "uk": "орел"}
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Eurasian_hobby_%28Falco_subbuteo%29_by_Shantanu_Kuveskar.jpg",
+      "photo_description": "Eurasian hobby (Falco subbuteo)",
+      "author": "Shantanu Kuveskar",
+      "license": "CC BY-SA 4.0",
+      "translations": {"de": "Falke", "en": "falcon", "es": "halcón", "fr": "faucon", "it": "falco", "pl": "sokół", "pt": "falcão", "uk": "сокіл"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/White_stork_%28Ciconia_ciconia%29_Bia%C5%82owieza.jpg/960px-White_stork_%28Ciconia_ciconia%29_Bia%C5%82owieza.jpg",
+      "photo_description": "White stork (Ciconia ciconia), Białowieża",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "translations": {"de": "Storch", "en": "stork", "es": "cigüeña", "fr": "cigogne", "it": "cicogna", "pl": "bocian", "pt": "cegonha", "uk": "лелека"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Common_crane_grus_grus.jpg/960px-Common_crane_grus_grus.jpg",
+      "photo_description": "Common crane (Grus grus)",
+      "author": "Andreas Trepte",
+      "license": "CC BY-SA 2.5",
+      "translations": {"de": "Kranich", "en": "crane", "es": "grulla", "fr": "grue", "it": "gru", "pl": "żuraw", "pt": "grou", "uk": "журавель"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Bristol.zoo.greater.flamingo.arp.jpg/1280px-Bristol.zoo.greater.flamingo.arp.jpg",
+      "photo_description": "Greater flamingo, Bristol Zoo",
+      "author": "Arpingstone",
+      "license": "Public Domain",
+      "translations": {"de": "Flamingo", "en": "flamingo", "es": "flamenco", "fr": "flamant rose", "it": "fenicottero", "pl": "flaming", "pt": "flamingo", "uk": "фламінго"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Peacock_Plumage_%28Unsplash%29.jpg/1280px-Peacock_Plumage_%28Unsplash%29.jpg",
+      "photo_description": "Peacock plumage",
+      "author": "Dean Nahum",
+      "license": "CC0",
+      "translations": {"de": "Pfau", "en": "peacock", "es": "pavo real", "fr": "paon", "it": "pavone", "pl": "paw", "pt": "pavão", "uk": "павич"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Mute_Swan_Emsworth2.JPG/960px-Mute_Swan_Emsworth2.JPG",
+      "photo_description": "Mute Swan, Emsworth",
+      "author": "Geni",
+      "license": "CC BY-SA 4.0",
+      "translations": {"de": "Schwan", "en": "swan", "es": "cisne", "fr": "cygne", "it": "cigno", "pl": "łabędź", "pt": "cisne", "uk": "лебідь"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Corvus_corax_%28Common_Raven%29%2C_Yosemite_NP%2C_CA%2C_US_-_Diliff.jpg/1280px-Corvus_corax_%28Common_Raven%29%2C_Yosemite_NP%2C_CA%2C_US_-_Diliff.jpg",
+      "photo_description": "Corvus corax (Common Raven), Yosemite NP",
+      "author": "Diliff",
+      "license": "CC BY-SA 3.0",
+      "translations": {"de": "Rabe", "en": "raven", "es": "cuervo", "fr": "corbeau", "it": "corvo", "pl": "kruk", "pt": "corvo", "uk": "крук"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Tree_Sparrow_August_2007_Osaka_Japan.jpg/1280px-Tree_Sparrow_August_2007_Osaka_Japan.jpg",
+      "photo_description": "Tree Sparrow, Osaka",
+      "author": "Laitche",
+      "license": "Public Domain",
+      "translations": {"de": "Spatz", "en": "sparrow", "es": "gorrión", "fr": "moineau", "it": "passero", "pl": "wróbel", "pt": "pardal", "uk": "горобець"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Bee_hummingbird_%28Mellisuga_helenae%29_adult_male_non-breeding.jpg/1280px-Bee_hummingbird_%28Mellisuga_helenae%29_adult_male_non-breeding.jpg",
+      "photo_description": "Bee hummingbird (Mellisuga helenae), adult male",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "translations": {"de": "Kolibri", "en": "hummingbird", "es": "colibrí", "fr": "colibri", "it": "colibrì", "pl": "koliber", "pt": "beija-flor", "uk": "колібрі"}
+    }
+  ]
+}

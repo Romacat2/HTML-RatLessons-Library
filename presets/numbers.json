@@ -1,0 +1,145 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "tests/data/de/Zahlen",
+    "en": "tests/data/en/Numbers",
+    "es": "tests/data/es/Números",
+    "fr": "tests/data/fr/Nombres",
+    "it": "tests/data/it/Numeri",
+    "pl": "tests/data/pl/Liczby",
+    "pt": "tests/data/pt/Números",
+    "uk": "tests/data/uk/Числа"
+  },
+  "titles": {
+    "de": "Zahlen 1-10",
+    "en": "Numbers 1-10",
+    "es": "Números 1-10",
+    "fr": "Nombres 1-10",
+    "it": "Numeri 1-10",
+    "pl": "Liczby 1-10",
+    "pt": "Números 1-10",
+    "uk": "Числа 1-10"
+  },
+  "words": [
+    {
+      "translations": {
+        "de": "eins",
+        "en": "one",
+        "es": "uno",
+        "fr": "un",
+        "it": "uno",
+        "pl": "jeden",
+        "pt": "um",
+        "uk": "один"
+      }
+    },
+    {
+      "translations": {
+        "de": "zwei",
+        "en": "two",
+        "es": "dos",
+        "fr": "deux",
+        "it": "due",
+        "pl": "dwa",
+        "pt": "dois",
+        "uk": "два"
+      }
+    },
+    {
+      "translations": {
+        "de": "drei",
+        "en": "three",
+        "es": "tres",
+        "fr": "trois",
+        "it": "tre",
+        "pl": "trzy",
+        "pt": "três",
+        "uk": "три"
+      }
+    },
+    {
+      "translations": {
+        "de": "vier",
+        "en": "four",
+        "es": "cuatro",
+        "fr": "quatre",
+        "it": "quattro",
+        "pl": "cztery",
+        "pt": "quatro",
+        "uk": "чотири"
+      }
+    },
+    {
+      "translations": {
+        "de": "fünf",
+        "en": "five",
+        "es": "cinco",
+        "fr": "cinq",
+        "it": "cinque",
+        "pl": "pięć",
+        "pt": "cinco",
+        "uk": "п'ять"
+      }
+    },
+    {
+      "translations": {
+        "de": "sechs",
+        "en": "six",
+        "es": "seis",
+        "fr": "six",
+        "it": "sei",
+        "pl": "sześć",
+        "pt": "seis",
+        "uk": "шість"
+      }
+    },
+    {
+      "translations": {
+        "de": "sieben",
+        "en": "seven",
+        "es": "siete",
+        "fr": "sept",
+        "it": "sette",
+        "pl": "siedem",
+        "pt": "sete",
+        "uk": "сім"
+      }
+    },
+    {
+      "translations": {
+        "de": "acht",
+        "en": "eight",
+        "es": "ocho",
+        "fr": "huit",
+        "it": "otto",
+        "pl": "osiem",
+        "pt": "oito",
+        "uk": "вісім"
+      }
+    },
+    {
+      "translations": {
+        "de": "neun",
+        "en": "nine",
+        "es": "nueve",
+        "fr": "neuf",
+        "it": "nove",
+        "pl": "dziewięć",
+        "pt": "nove",
+        "uk": "дев'ять"
+      }
+    },
+    {
+      "translations": {
+        "de": "zehn",
+        "en": "ten",
+        "es": "diez",
+        "fr": "dix",
+        "it": "dieci",
+        "pl": "dziesięć",
+        "pt": "dez",
+        "uk": "десять"
+      }
+    }
+  ]
+}

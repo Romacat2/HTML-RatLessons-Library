@@ -1,0 +1,95 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "tests/data/de/Tiere/Nutztiere",
+    "en": "tests/data/en/Animals/Farm animals",
+    "es": "tests/data/es/Animales/Animales de granja",
+    "fr": "tests/data/fr/Animaux/Animaux de la ferme",
+    "it": "tests/data/it/Animali/Animali da fattoria",
+    "pl": "tests/data/pl/Zwierzęta/Zwierzęta gospodarskie",
+    "pt": "tests/data/pt/Animais/Animais de fazenda",
+    "uk": "tests/data/uk/Тварини/Свійські тварини"
+  },
+  "titles": {
+    "de": "Nutztiere",
+    "en": "Farm animals",
+    "es": "Animales de granja",
+    "fr": "Animaux de la ferme",
+    "it": "Animali da fattoria",
+    "pl": "Zwierzęta gospodarskie",
+    "pt": "Animais de fazenda",
+    "uk": "Свійські тварини"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Sus_scrofa_scrofa.jpg/960px-Sus_scrofa_scrofa.jpg",
+      "photo_description": "Sus scrofa scrofa",
+      "author": "Joshua Lutz",
+      "license": "Public Domain",
+      "translations": {"de": "Schwein", "en": "pig", "es": "cerdo", "fr": "cochon", "it": "maiale", "pl": "świnia", "pt": "porco", "uk": "свиня"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Grey_horse_1567.jpg/960px-Grey_horse_1567.jpg",
+      "photo_description": "Grey horse",
+      "author": "Athineos",
+      "license": "Public Domain",
+      "translations": {"de": "Pferd", "en": "horse", "es": "caballo", "fr": "cheval", "it": "cavallo", "pl": "koń", "pt": "cavalo", "uk": "кінь"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Cow_female_black_white.jpg/1280px-Cow_female_black_white.jpg",
+      "photo_description": "Cow female black white",
+      "author": "Keith Weller",
+      "license": "Public Domain",
+      "translations": {"de": "Kuh", "en": "cow", "es": "vaca", "fr": "vache", "it": "mucca", "pl": "krowa", "pt": "vaca", "uk": "корова"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flock_of_sheep.jpg/500px-Flock_of_sheep.jpg",
+      "photo_description": "Flock of sheep",
+      "author": "Keith Weller",
+      "license": "Public Domain",
+      "translations": {"de": "Schaf", "en": "sheep", "es": "oveja", "fr": "mouton", "it": "pecora", "pl": "owca", "pt": "ovelha", "uk": "вівця"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Domestic_Goat_Portrait_%28aka%29.jpg/1280px-Domestic_Goat_Portrait_%28aka%29.jpg",
+      "photo_description": "Domestic Goat Portrait",
+      "author": "André Karwath aka Aka",
+      "license": "CC BY-SA 2.5",
+      "translations": {"de": "Ziege", "en": "goat", "es": "cabra", "fr": "chèvre", "it": "capra", "pl": "koza", "pt": "cabra", "uk": "коза"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Chicken_on_the_grounds_of_Melville_Castle.jpg/1920px-Chicken_on_the_grounds_of_Melville_Castle.jpg",
+      "photo_description": "Chicken on the grounds of Melville Castle",
+      "author": "Grendelkhan",
+      "license": "CC BY-SA 4.0",
+      "translations": {"de": "Huhn", "en": "chicken", "es": "gallina", "fr": "poule", "it": "gallina", "pl": "kura", "pt": "galinha", "uk": "курка"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ducks_in_plymouth%2C_massachusetts.jpg/500px-Ducks_in_plymouth%2C_massachusetts.jpg",
+      "photo_description": "Ducks in Plymouth, Massachusetts",
+      "author": "Diliff",
+      "license": "CC BY 2.5",
+      "translations": {"de": "Ente", "en": "duck", "es": "pato", "fr": "canard", "it": "anatra", "pl": "kaczka", "pt": "pato", "uk": "качка"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Oryctolagus_cuniculus_Rcdo.jpg/960px-Oryctolagus_cuniculus_Rcdo.jpg",
+      "photo_description": "Oryctolagus cuniculus Rcdo",
+      "author": "JM Ligero Loarte",
+      "license": "CC BY 3.0",
+      "translations": {"de": "Kaninchen", "en": "rabbit", "es": "conejo", "fr": "lapin", "it": "coniglio", "pl": "królik", "pt": "coelho", "uk": "кролик"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Anser_albifrons_30050.JPG/960px-Anser_albifrons_30050.JPG",
+      "photo_description": "Anser albifrons",
+      "author": "Walter Siegmund",
+      "license": "CC BY 2.5",
+      "translations": {"de": "Gans", "en": "goose", "es": "ganso", "fr": "oie", "it": "oca", "pl": "gęś", "pt": "ganso", "uk": "гусак"}
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Male_wild_turkey_%28Meleagris_gallopavo%29_strutting.jpg/960px-Male_wild_turkey_%28Meleagris_gallopavo%29_strutting.jpg",
+      "photo_description": "Male wild turkey (Meleagris gallopavo) strutting",
+      "author": "Frank Schulenburg",
+      "license": "CC BY-SA 4.0",
+      "translations": {"de": "Truthahn", "en": "turkey", "es": "pavo", "fr": "dindon", "it": "tacchino", "pl": "indyk", "pt": "peru", "uk": "індик"}
+    }
+  ]
+}

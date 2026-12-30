@@ -1,0 +1,387 @@
+{
+  "id": "test_8581261879368_091494",
+  "title": "Tratti caratteriali 🇮🇹",
+  "exercises": [
+    {
+      "question": "amichevole",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "przyjazny",
+          "correct": true
+        },
+        {
+          "value": "nieśmiały",
+          "correct": false
+        },
+        {
+          "value": "cierpliwy",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "amichevole",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "przyjazny",
+          "correct": true
+        },
+        {
+          "value": "ciekawski",
+          "correct": false
+        },
+        {
+          "value": "leniwy",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "uczciwy",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "curioso",
+          "correct": false
+        },
+        {
+          "value": "affidabile",
+          "correct": false
+        },
+        {
+          "value": "onesto",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "onesto",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "cierpliwy",
+          "correct": false
+        },
+        {
+          "value": "nieśmiały",
+          "correct": false
+        },
+        {
+          "value": "uczciwy",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "paziente",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ciekawski",
+          "correct": false
+        },
+        {
+          "value": "odważny",
+          "correct": false
+        },
+        {
+          "value": "cierpliwy",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "paziente",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "nieśmiały",
+          "correct": false
+        },
+        {
+          "value": "cierpliwy",
+          "correct": true
+        },
+        {
+          "value": "leniwy",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "odważny",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "amichevole",
+          "correct": false
+        },
+        {
+          "value": "coraggioso",
+          "correct": true
+        },
+        {
+          "value": "pigro",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "coraggioso",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "przyjazny",
+          "correct": false
+        },
+        {
+          "value": "ciekawski",
+          "correct": false
+        },
+        {
+          "value": "odważny",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "generoso",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "odważny",
+          "correct": false
+        },
+        {
+          "value": "hojny",
+          "correct": true
+        },
+        {
+          "value": "cierpliwy",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "generoso",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "hojny",
+          "correct": true
+        },
+        {
+          "value": "odważny",
+          "correct": false
+        },
+        {
+          "value": "przyjazny",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "pigro",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "leniwy",
+          "correct": true
+        },
+        {
+          "value": "nieśmiały",
+          "correct": false
+        },
+        {
+          "value": "niezawodny",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "pigro",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "leniwy",
+          "correct": true
+        },
+        {
+          "value": "hojny",
+          "correct": false
+        },
+        {
+          "value": "odważny",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "timido",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "nieśmiały",
+          "correct": true
+        },
+        {
+          "value": "leniwy",
+          "correct": false
+        },
+        {
+          "value": "ciekawski",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "timido",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "nieśmiały",
+          "correct": true
+        },
+        {
+          "value": "odważny",
+          "correct": false
+        },
+        {
+          "value": "leniwy",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "curioso",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "niezawodny",
+          "correct": false
+        },
+        {
+          "value": "nieśmiały",
+          "correct": false
+        },
+        {
+          "value": "ciekawski",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "curioso",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "odważny",
+          "correct": false
+        },
+        {
+          "value": "nieśmiały",
+          "correct": false
+        },
+        {
+          "value": "ciekawski",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "uparty",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "pigro",
+          "correct": false
+        },
+        {
+          "value": "generoso",
+          "correct": false
+        },
+        {
+          "value": "testardo",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "testardo",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "uparty",
+          "correct": true
+        },
+        {
+          "value": "niezawodny",
+          "correct": false
+        },
+        {
+          "value": "odważny",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "affidabile",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "cierpliwy",
+          "correct": false
+        },
+        {
+          "value": "niezawodny",
+          "correct": true
+        },
+        {
+          "value": "nieśmiały",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "affidabile",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "hojny",
+          "correct": false
+        },
+        {
+          "value": "niezawodny",
+          "correct": true
+        },
+        {
+          "value": "nieśmiały",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

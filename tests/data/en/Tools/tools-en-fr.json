@@ -1,0 +1,387 @@
+{
+  "id": "test_2602109790164_f87fc4",
+  "title": "Outils 🇫🇷",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Claw-hammer.jpg/1920px-Claw-hammer.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "tournevis",
+          "correct": false
+        },
+        {
+          "value": "clé",
+          "correct": false
+        },
+        {
+          "value": "marteau",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "marteau",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "nail",
+          "correct": false
+        },
+        {
+          "value": "screwdriver",
+          "correct": false
+        },
+        {
+          "value": "hammer",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/CordlessDrill.jpg/960px-CordlessDrill.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "perceuse",
+          "correct": true
+        },
+        {
+          "value": "marteau",
+          "correct": false
+        },
+        {
+          "value": "mètre ruban",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "perceuse",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "ladder",
+          "correct": false
+        },
+        {
+          "value": "drill",
+          "correct": true
+        },
+        {
+          "value": "pliers",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Big_flat_screwdriver.jpg/960px-Big_flat_screwdriver.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "clé",
+          "correct": false
+        },
+        {
+          "value": "mètre ruban",
+          "correct": false
+        },
+        {
+          "value": "tournevis",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "tournevis",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "drill",
+          "correct": false
+        },
+        {
+          "value": "nail",
+          "correct": false
+        },
+        {
+          "value": "screwdriver",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Pily_rozplatnice.jpg/1280px-Pily_rozplatnice.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "scie",
+          "correct": true
+        },
+        {
+          "value": "tournevis",
+          "correct": false
+        },
+        {
+          "value": "mètre ruban",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "scie",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "nail",
+          "correct": false
+        },
+        {
+          "value": "saw",
+          "correct": true
+        },
+        {
+          "value": "screw",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Cl%C3%A9_plate.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "scie",
+          "correct": false
+        },
+        {
+          "value": "clé",
+          "correct": true
+        },
+        {
+          "value": "pinces",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "clé",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "pliers",
+          "correct": false
+        },
+        {
+          "value": "drill",
+          "correct": false
+        },
+        {
+          "value": "wrench",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/PINZE_UNIV_VARIE.jpg/500px-PINZE_UNIV_VARIE.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "pinces",
+          "correct": true
+        },
+        {
+          "value": "marteau",
+          "correct": false
+        },
+        {
+          "value": "scie",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "pinces",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "pliers",
+          "correct": true
+        },
+        {
+          "value": "screw",
+          "correct": false
+        },
+        {
+          "value": "drill",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Senkschraube.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "mètre ruban",
+          "correct": false
+        },
+        {
+          "value": "échelle",
+          "correct": false
+        },
+        {
+          "value": "vis",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "vis",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "hammer",
+          "correct": false
+        },
+        {
+          "value": "screw",
+          "correct": true
+        },
+        {
+          "value": "wrench",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Clou_127.jpg/1280px-Clou_127.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "clou",
+          "correct": true
+        },
+        {
+          "value": "vis",
+          "correct": false
+        },
+        {
+          "value": "mètre ruban",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "clou",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "wrench",
+          "correct": false
+        },
+        {
+          "value": "nail",
+          "correct": true
+        },
+        {
+          "value": "screwdriver",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Tape_measure_colored.jpeg/1280px-Tape_measure_colored.jpeg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "clou",
+          "correct": false
+        },
+        {
+          "value": "mètre ruban",
+          "correct": true
+        },
+        {
+          "value": "clé",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "mètre ruban",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "tape measure",
+          "correct": true
+        },
+        {
+          "value": "saw",
+          "correct": false
+        },
+        {
+          "value": "drill",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Berlin_-_Kaiser-Wilhelm-Nationaldenkmal_-_Gew%C3%B6lbe_6.jpg/960px-Berlin_-_Kaiser-Wilhelm-Nationaldenkmal_-_Gew%C3%B6lbe_6.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "échelle",
+          "correct": true
+        },
+        {
+          "value": "marteau",
+          "correct": false
+        },
+        {
+          "value": "vis",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "échelle",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "hammer",
+          "correct": false
+        },
+        {
+          "value": "ladder",
+          "correct": true
+        },
+        {
+          "value": "screwdriver",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

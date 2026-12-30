@@ -1,0 +1,387 @@
+{
+  "id": "test_7298243932964_c3975b",
+  "title": "Їжа 🇺🇦",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Wiener_Wuerstchen_%28fcm%29.jpg/960px-Wiener_Wuerstchen_%28fcm%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ковбаса",
+          "correct": true
+        },
+        {
+          "value": "борошно",
+          "correct": false
+        },
+        {
+          "value": "цукор",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "ковбаса",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "farine",
+          "correct": false
+        },
+        {
+          "value": "saucisse",
+          "correct": true
+        },
+        {
+          "value": "sucre",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Glass_of_Milk_%2833657535532%29.jpg/960px-Glass_of_Milk_%2833657535532%29.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "молоко",
+          "correct": true
+        },
+        {
+          "value": "борошно",
+          "correct": false
+        },
+        {
+          "value": "хліб",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "молоко",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "œuf",
+          "correct": false
+        },
+        {
+          "value": "lait",
+          "correct": true
+        },
+        {
+          "value": "saucisse",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Assorted_bread.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "хліб",
+          "correct": true
+        },
+        {
+          "value": "цукор",
+          "correct": false
+        },
+        {
+          "value": "ковбаса",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "хліб",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "pain",
+          "correct": true
+        },
+        {
+          "value": "farine",
+          "correct": false
+        },
+        {
+          "value": "lait",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Emmentaler.jpg/500px-Emmentaler.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "цукор",
+          "correct": false
+        },
+        {
+          "value": "яйце",
+          "correct": false
+        },
+        {
+          "value": "сир",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "сир",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "miel",
+          "correct": false
+        },
+        {
+          "value": "fromage",
+          "correct": true
+        },
+        {
+          "value": "sucre",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Maslo_002.jpg/500px-Maslo_002.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "масло",
+          "correct": true
+        },
+        {
+          "value": "ковбаса",
+          "correct": false
+        },
+        {
+          "value": "борошно",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "масло",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "beurre",
+          "correct": true
+        },
+        {
+          "value": "pain",
+          "correct": false
+        },
+        {
+          "value": "farine",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Eggs-5486.JPG/500px-Eggs-5486.JPG?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "яйце",
+          "correct": true
+        },
+        {
+          "value": "цукор",
+          "correct": false
+        },
+        {
+          "value": "молоко",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "яйце",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "saucisse",
+          "correct": false
+        },
+        {
+          "value": "pain",
+          "correct": false
+        },
+        {
+          "value": "œuf",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/MielCristalizada.jpg/500px-MielCristalizada.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "мед",
+          "correct": true
+        },
+        {
+          "value": "цукор",
+          "correct": false
+        },
+        {
+          "value": "хліб",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "мед",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "œuf",
+          "correct": false
+        },
+        {
+          "value": "miel",
+          "correct": true
+        },
+        {
+          "value": "saucisse",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sugar-01.jpg/960px-Sugar-01.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "борошно",
+          "correct": false
+        },
+        {
+          "value": "цукор",
+          "correct": true
+        },
+        {
+          "value": "молоко",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "цукор",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "sucre",
+          "correct": true
+        },
+        {
+          "value": "miel",
+          "correct": false
+        },
+        {
+          "value": "fromage",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Salt_-_grinding_1.jpg/960px-Salt_-_grinding_1.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "сіль",
+          "correct": true
+        },
+        {
+          "value": "хліб",
+          "correct": false
+        },
+        {
+          "value": "борошно",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "сіль",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "sucre",
+          "correct": false
+        },
+        {
+          "value": "sel",
+          "correct": true
+        },
+        {
+          "value": "lait",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/All-Purpose_Flour_%284107895947%29.jpg/1280px-All-Purpose_Flour_%284107895947%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "борошно",
+          "correct": true
+        },
+        {
+          "value": "молоко",
+          "correct": false
+        },
+        {
+          "value": "цукор",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "борошно",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "saucisse",
+          "correct": false
+        },
+        {
+          "value": "farine",
+          "correct": true
+        },
+        {
+          "value": "sel",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

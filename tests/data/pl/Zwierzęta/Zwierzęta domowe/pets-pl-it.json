@@ -1,0 +1,387 @@
+{
+  "id": "test_6060442373591_1fc19b",
+  "title": "Animali domestici 🇮🇹",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Felis_silvestris_silvestris.jpg/960px-Felis_silvestris_silvestris.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "gatto",
+          "correct": true
+        },
+        {
+          "value": "ratto",
+          "correct": false
+        },
+        {
+          "value": "pesce rosso",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "gatto",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "szczur",
+          "correct": false
+        },
+        {
+          "value": "chomik",
+          "correct": false
+        },
+        {
+          "value": "kot",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Labrador_on_Quantock_%282175262184%29.jpg/1280px-Labrador_on_Quantock_%282175262184%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "pappagallo",
+          "correct": false
+        },
+        {
+          "value": "gatto",
+          "correct": false
+        },
+        {
+          "value": "cane",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "cane",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "chomik",
+          "correct": false
+        },
+        {
+          "value": "pies",
+          "correct": true
+        },
+        {
+          "value": "złota rybka",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Golden_hamster_front_1.jpg/960px-Golden_hamster_front_1.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "criceto",
+          "correct": true
+        },
+        {
+          "value": "pappagallo",
+          "correct": false
+        },
+        {
+          "value": "pesce rosso",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "criceto",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "szczur",
+          "correct": false
+        },
+        {
+          "value": "świnka morska",
+          "correct": false
+        },
+        {
+          "value": "chomik",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Guinea_pig_Lucas.JPG/1280px-Guinea_pig_Lucas.JPG",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "porcellino d'India",
+          "correct": true
+        },
+        {
+          "value": "cincillà",
+          "correct": false
+        },
+        {
+          "value": "pappagallo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "porcellino d'India",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "szynszyla",
+          "correct": false
+        },
+        {
+          "value": "świnka morska",
+          "correct": true
+        },
+        {
+          "value": "chomik",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Melopsittacus_undulatus_Alice_Springs_Desert_Park_%28crop_1%29.jpg/500px-Melopsittacus_undulatus_Alice_Springs_Desert_Park_%28crop_1%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "gerbillo",
+          "correct": false
+        },
+        {
+          "value": "pappagallo",
+          "correct": true
+        },
+        {
+          "value": "criceto",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "pappagallo",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "chomik",
+          "correct": false
+        },
+        {
+          "value": "szynszyla",
+          "correct": false
+        },
+        {
+          "value": "papuga",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/8/88/Domesticcometgoldfish.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "pappagallo",
+          "correct": false
+        },
+        {
+          "value": "pesce rosso",
+          "correct": true
+        },
+        {
+          "value": "gatto",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "pesce rosso",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "chomik",
+          "correct": false
+        },
+        {
+          "value": "pies",
+          "correct": false
+        },
+        {
+          "value": "złota rybka",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Lyonblackandwhitehoodedrat_%28cropped%29.jpg/1920px-Lyonblackandwhitehoodedrat_%28cropped%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "cane",
+          "correct": false
+        },
+        {
+          "value": "criceto",
+          "correct": false
+        },
+        {
+          "value": "ratto",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "ratto",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "szczur",
+          "correct": true
+        },
+        {
+          "value": "szynszyla",
+          "correct": false
+        },
+        {
+          "value": "kot",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Serinus_canaria_-Parque_Rural_del_Nublo%2C_Gran_Canaria%2C_Spain_-male-8a.jpg/1280px-Serinus_canaria_-Parque_Rural_del_Nublo%2C_Gran_Canaria%2C_Spain_-male-8a.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "criceto",
+          "correct": false
+        },
+        {
+          "value": "porcellino d'India",
+          "correct": false
+        },
+        {
+          "value": "canarino",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "canarino",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "kanarek",
+          "correct": true
+        },
+        {
+          "value": "szynszyla",
+          "correct": false
+        },
+        {
+          "value": "kot",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Meriones_unguiculatus_%28wild%29.jpg/1280px-Meriones_unguiculatus_%28wild%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "gerbillo",
+          "correct": true
+        },
+        {
+          "value": "pesce rosso",
+          "correct": false
+        },
+        {
+          "value": "pappagallo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "gerbillo",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "pies",
+          "correct": false
+        },
+        {
+          "value": "myszoskoczek",
+          "correct": true
+        },
+        {
+          "value": "chomik",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/YukiTheChinchilla_crop.jpg/960px-YukiTheChinchilla_crop.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ratto",
+          "correct": false
+        },
+        {
+          "value": "cane",
+          "correct": false
+        },
+        {
+          "value": "cincillà",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "cincillà",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "szynszyla",
+          "correct": true
+        },
+        {
+          "value": "myszoskoczek",
+          "correct": false
+        },
+        {
+          "value": "złota rybka",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

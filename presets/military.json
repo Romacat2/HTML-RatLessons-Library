@@ -1,0 +1,185 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "tests/data/de/Militärfahrzeuge",
+    "en": "tests/data/en/Military vehicles",
+    "es": "tests/data/es/Vehículos militares",
+    "fr": "tests/data/fr/Véhicules militaires",
+    "it": "tests/data/it/Veicoli militari",
+    "pl": "tests/data/pl/Pojazdy wojskowe",
+    "pt": "tests/data/pt/Veículos militares",
+    "uk": "tests/data/uk/Військова техніка"
+  },
+  "titles": {
+    "de": "Militärfahrzeuge",
+    "en": "Military vehicles",
+    "es": "Vehículos militares",
+    "fr": "Véhicules militaires",
+    "it": "Veicoli militari",
+    "pl": "Pojazdy wojskowe",
+    "pt": "Veículos militares",
+    "uk": "Військова техніка"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG/960px-Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG",
+      "photo_description": "Leopard 2 A7V",
+      "author": "Boevaya mashina",
+      "license": "CC BY-SA 3.0 de",
+      "translations": {
+        "de": "Panzer",
+        "en": "tank",
+        "es": "tanque",
+        "fr": "char d'assaut",
+        "it": "carro armato",
+        "pl": "czołg",
+        "pt": "tanque",
+        "uk": "танк"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/British_Lynx_landing_on_Kearsarge.jpg/1280px-British_Lynx_landing_on_Kearsarge.jpg",
+      "photo_description": "British Lynx landing on Kearsarge",
+      "author": "Sgt. Christopher Q. Stone",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Hubschrauber",
+        "en": "helicopter",
+        "es": "helicóptero",
+        "fr": "hélicoptère",
+        "it": "elicottero",
+        "pl": "śmigłowiec",
+        "pt": "helicóptero",
+        "uk": "вертоліт"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/B-52_Stratofortress_assigned_to_the_307th_Bomb_Wing_%28cropped%29.jpg/1280px-B-52_Stratofortress_assigned_to_the_307th_Bomb_Wing_%28cropped%29.jpg",
+      "photo_description": "B-52 Stratofortress assigned to the 307th Bomb Wing",
+      "author": "Airman 1st Class Victor J. Caputo",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Bomber",
+        "en": "bomber",
+        "es": "bombardero",
+        "fr": "bombardier",
+        "it": "bombardiere",
+        "pl": "bombowiec",
+        "pt": "bombardeiro",
+        "uk": "бомбардувальник"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/F-22_Raptor.JPG/960px-F-22_Raptor.JPG",
+      "photo_description": "F-22 Raptor",
+      "author": "Master Sgt. Andy Dunaway",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Kampfjet",
+        "en": "fighter jet",
+        "es": "caza",
+        "fr": "avion de chasse",
+        "it": "caccia",
+        "pl": "myśliwiec",
+        "pt": "caça",
+        "uk": "винищувач"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Polish_army_conducts_live-fire_training_180613-Z-CN767-067.jpg/1280px-Polish_army_conducts_live-fire_training_180613-Z-CN767-067.jpg",
+      "photo_description": "Polish army conducts live-fire training",
+      "author": "Spc. Robert Douglas, Michigan Army National Guard",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Schützenpanzer",
+        "en": "armoured personnel carrier",
+        "es": "transporte blindado de personal",
+        "fr": "véhicule blindé de transport de troupes",
+        "it": "veicolo blindato da trasporto truppe",
+        "pl": "transporter opancerzony",
+        "pt": "veículo blindado de transporte de pessoal",
+        "uk": "бронетранспортер"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Gepard_1a2_overview.jpg/1280px-Gepard_1a2_overview.jpg",
+      "photo_description": "Gepard 1A2",
+      "author": "Hans-Hermann Bühling",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Luftabwehrsystem",
+        "en": "air defense system",
+        "es": "sistema de defensa aérea",
+        "fr": "système de défense aérienne",
+        "it": "sistema di difesa aerea",
+        "pl": "system obrony powietrznej",
+        "pt": "sistema de defesa aérea",
+        "uk": "система протиповітряної оборони"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/BB61_USS_Iowa_BB61_broadside_USN.jpg/960px-BB61_USS_Iowa_BB61_broadside_USN.jpg",
+      "photo_description": "USS Iowa (BB-61) broadside",
+      "author": "PH1 Jeff Hilton",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Kriegsschiff",
+        "en": "warship",
+        "es": "buque de guerra",
+        "fr": "navire de guerre",
+        "it": "nave da guerra",
+        "pl": "okręt wojenny",
+        "pt": "navio de guerra",
+        "uk": "військовий корабель"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Artist_rendering_of_a_Columbia-class_ballistic_missile_submarine%2C_2019_%28190306-N-N0101-125%29.jpg/1280px-Artist_rendering_of_a_Columbia-class_ballistic_missile_submarine%2C_2019_%28190306-N-N0101-125%29.jpg",
+      "photo_description": "Artist rendering of a Columbia-class ballistic missile submarine",
+      "author": "U.S. Navy illustration/released",
+      "license": "Public Domain",
+      "translations": {
+        "de": "U-Boot",
+        "en": "submarine",
+        "es": "submarino",
+        "fr": "sous-marin",
+        "it": "sottomarino",
+        "pl": "okręt podwodny",
+        "pt": "submarino",
+        "uk": "підводний човен"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/2013.9.26_%EC%9C%A1%EA%B5%B0_5%EA%B5%B0%EB%8B%A8_%EB%8B%A4%EC%97%B0%EC%9E%A5%EB%A1%9C%EC%BC%93.jpg/1280px-2013.9.26_%EC%9C%A1%EA%B5%B0_5%EA%B5%B0%EB%8B%A8_%EB%8B%A4%EC%97%B0%EC%9E%A5%EB%A1%9C%EC%BC%93.jpg",
+      "photo_description": "ROK Army self-propelled multiple rocket launcher",
+      "author": "촬영 - 김태형 기자",
+      "license": "CC BY-SA 2.0",
+      "translations": {
+        "de": "Panzerhaubitze",
+        "en": "self-propelled artillery",
+        "es": "artillería autopropulsada",
+        "fr": "artillerie automotrice",
+        "it": "artiglieria semovente",
+        "pl": "artyleria samobieżna",
+        "pt": "artilharia autopropulsada",
+        "uk": "самохідна артилерія"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/US_Navy_110129-N-3885H-158_USS_George_H.W._Bush_%28CVN_77%29_is_underway_in_the_Atlantic_Ocean.jpg/1280px-US_Navy_110129-N-3885H-158_USS_George_H.W._Bush_%28CVN_77%29_is_underway_in_the_Atlantic_Ocean.jpg",
+      "photo_description": "USS George H.W. Bush (CVN 77) underway in the Atlantic Ocean",
+      "author": "U.S. Navy photo by Mass Communication Specialist 3rd Class Nicholas Hall",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Flugzeugträger",
+        "en": "aircraft carrier",
+        "es": "portaaviones",
+        "fr": "porte-avions",
+        "it": "portaerei",
+        "pl": "lotniskowiec",
+        "pt": "porta-aviões",
+        "uk": "авіаносець"
+      }
+    }
+  ]
+}

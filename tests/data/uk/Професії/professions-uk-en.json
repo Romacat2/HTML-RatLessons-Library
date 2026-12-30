@@ -1,0 +1,387 @@
+{
+  "id": "test_7479658738688_ae2a81",
+  "title": "Professions 🇬🇧",
+  "exercises": [
+    {
+      "question": "🧑‍⚕️",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "police officer",
+          "correct": false
+        },
+        {
+          "value": "farmer",
+          "correct": false
+        },
+        {
+          "value": "doctor",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "doctor",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "пілот",
+          "correct": false
+        },
+        {
+          "value": "кухар",
+          "correct": false
+        },
+        {
+          "value": "лікар",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "👩‍🏫",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "teacher",
+          "correct": true
+        },
+        {
+          "value": "police officer",
+          "correct": false
+        },
+        {
+          "value": "farmer",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "teacher",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "бухгалтер",
+          "correct": false
+        },
+        {
+          "value": "вчителька",
+          "correct": true
+        },
+        {
+          "value": "юрист",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "👮",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "engineer",
+          "correct": false
+        },
+        {
+          "value": "lawyer",
+          "correct": false
+        },
+        {
+          "value": "police officer",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "police officer",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "поліцейський",
+          "correct": true
+        },
+        {
+          "value": "лікар",
+          "correct": false
+        },
+        {
+          "value": "пожежник",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "пожежник",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "teacher",
+          "correct": false
+        },
+        {
+          "value": "firefighter",
+          "correct": true
+        },
+        {
+          "value": "farmer",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "firefighter",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "пожежник",
+          "correct": true
+        },
+        {
+          "value": "фермер",
+          "correct": false
+        },
+        {
+          "value": "кухар",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "👨‍🍳",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "cook",
+          "correct": true
+        },
+        {
+          "value": "teacher",
+          "correct": false
+        },
+        {
+          "value": "accountant",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "cook",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "кухар",
+          "correct": true
+        },
+        {
+          "value": "фермер",
+          "correct": false
+        },
+        {
+          "value": "пожежник",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "👨‍🌾",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "farmer",
+          "correct": true
+        },
+        {
+          "value": "engineer",
+          "correct": false
+        },
+        {
+          "value": "police officer",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "farmer",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "пілот",
+          "correct": false
+        },
+        {
+          "value": "лікар",
+          "correct": false
+        },
+        {
+          "value": "фермер",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "pilot",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "інженер",
+          "correct": false
+        },
+        {
+          "value": "фермер",
+          "correct": false
+        },
+        {
+          "value": "пілот",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "pilot",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "фермер",
+          "correct": false
+        },
+        {
+          "value": "пожежник",
+          "correct": false
+        },
+        {
+          "value": "пілот",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "юрист",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "police officer",
+          "correct": false
+        },
+        {
+          "value": "farmer",
+          "correct": false
+        },
+        {
+          "value": "lawyer",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "lawyer",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "пожежник",
+          "correct": false
+        },
+        {
+          "value": "юрист",
+          "correct": true
+        },
+        {
+          "value": "кухар",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "інженер",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "firefighter",
+          "correct": false
+        },
+        {
+          "value": "engineer",
+          "correct": true
+        },
+        {
+          "value": "farmer",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "engineer",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "лікар",
+          "correct": false
+        },
+        {
+          "value": "юрист",
+          "correct": false
+        },
+        {
+          "value": "інженер",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "бухгалтер",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "accountant",
+          "correct": true
+        },
+        {
+          "value": "police officer",
+          "correct": false
+        },
+        {
+          "value": "pilot",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "accountant",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "бухгалтер",
+          "correct": true
+        },
+        {
+          "value": "лікар",
+          "correct": false
+        },
+        {
+          "value": "інженер",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

@@ -1,0 +1,387 @@
+{
+  "id": "test_9526076033452_202d3e",
+  "title": "Zwierzęta domowe 🇵🇱",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Felis_silvestris_silvestris.jpg/960px-Felis_silvestris_silvestris.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "kot",
+          "correct": true
+        },
+        {
+          "value": "chomik",
+          "correct": false
+        },
+        {
+          "value": "papuga",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "kot",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Hund",
+          "correct": false
+        },
+        {
+          "value": "Katze",
+          "correct": true
+        },
+        {
+          "value": "Meerschweinchen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Labrador_on_Quantock_%282175262184%29.jpg/1280px-Labrador_on_Quantock_%282175262184%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "pies",
+          "correct": true
+        },
+        {
+          "value": "szczur",
+          "correct": false
+        },
+        {
+          "value": "kot",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "pies",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Katze",
+          "correct": false
+        },
+        {
+          "value": "Hamster",
+          "correct": false
+        },
+        {
+          "value": "Hund",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Golden_hamster_front_1.jpg/960px-Golden_hamster_front_1.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "szynszyla",
+          "correct": false
+        },
+        {
+          "value": "chomik",
+          "correct": true
+        },
+        {
+          "value": "kanarek",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "chomik",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Rennmaus",
+          "correct": false
+        },
+        {
+          "value": "Katze",
+          "correct": false
+        },
+        {
+          "value": "Hamster",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Guinea_pig_Lucas.JPG/1280px-Guinea_pig_Lucas.JPG",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "kanarek",
+          "correct": false
+        },
+        {
+          "value": "myszoskoczek",
+          "correct": false
+        },
+        {
+          "value": "świnka morska",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "świnka morska",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Meerschweinchen",
+          "correct": true
+        },
+        {
+          "value": "Ratte",
+          "correct": false
+        },
+        {
+          "value": "Rennmaus",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Melopsittacus_undulatus_Alice_Springs_Desert_Park_%28crop_1%29.jpg/500px-Melopsittacus_undulatus_Alice_Springs_Desert_Park_%28crop_1%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "szynszyla",
+          "correct": false
+        },
+        {
+          "value": "papuga",
+          "correct": true
+        },
+        {
+          "value": "kot",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "papuga",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Chinchilla",
+          "correct": false
+        },
+        {
+          "value": "Wellensittich",
+          "correct": true
+        },
+        {
+          "value": "Rennmaus",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/8/88/Domesticcometgoldfish.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "kanarek",
+          "correct": false
+        },
+        {
+          "value": "szynszyla",
+          "correct": false
+        },
+        {
+          "value": "złota rybka",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "złota rybka",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Hamster",
+          "correct": false
+        },
+        {
+          "value": "Katze",
+          "correct": false
+        },
+        {
+          "value": "Goldfisch",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Lyonblackandwhitehoodedrat_%28cropped%29.jpg/1920px-Lyonblackandwhitehoodedrat_%28cropped%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "myszoskoczek",
+          "correct": false
+        },
+        {
+          "value": "szczur",
+          "correct": true
+        },
+        {
+          "value": "chomik",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "szczur",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Kanarienvogel",
+          "correct": false
+        },
+        {
+          "value": "Chinchilla",
+          "correct": false
+        },
+        {
+          "value": "Ratte",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Serinus_canaria_-Parque_Rural_del_Nublo%2C_Gran_Canaria%2C_Spain_-male-8a.jpg/1280px-Serinus_canaria_-Parque_Rural_del_Nublo%2C_Gran_Canaria%2C_Spain_-male-8a.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "szynszyla",
+          "correct": false
+        },
+        {
+          "value": "myszoskoczek",
+          "correct": false
+        },
+        {
+          "value": "kanarek",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "kanarek",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Chinchilla",
+          "correct": false
+        },
+        {
+          "value": "Meerschweinchen",
+          "correct": false
+        },
+        {
+          "value": "Kanarienvogel",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Meriones_unguiculatus_%28wild%29.jpg/1280px-Meriones_unguiculatus_%28wild%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "szczur",
+          "correct": false
+        },
+        {
+          "value": "myszoskoczek",
+          "correct": true
+        },
+        {
+          "value": "chomik",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "myszoskoczek",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Rennmaus",
+          "correct": true
+        },
+        {
+          "value": "Hund",
+          "correct": false
+        },
+        {
+          "value": "Katze",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/YukiTheChinchilla_crop.jpg/960px-YukiTheChinchilla_crop.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "świnka morska",
+          "correct": false
+        },
+        {
+          "value": "szynszyla",
+          "correct": true
+        },
+        {
+          "value": "myszoskoczek",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "szynszyla",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Hamster",
+          "correct": false
+        },
+        {
+          "value": "Goldfisch",
+          "correct": false
+        },
+        {
+          "value": "Chinchilla",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

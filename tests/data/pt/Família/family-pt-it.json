@@ -1,0 +1,463 @@
+{
+  "id": "test_3081534827638_4af585",
+  "title": "Famiglia 🇮🇹",
+  "exercises": [
+    {
+      "question": "mãe",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "nonno",
+          "correct": false
+        },
+        {
+          "value": "madre",
+          "correct": true
+        },
+        {
+          "value": "zia",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "madre",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "mãe",
+          "correct": true
+        },
+        {
+          "value": "tio",
+          "correct": false
+        },
+        {
+          "value": "avô",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "padre",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "irmão",
+          "correct": false
+        },
+        {
+          "value": "avó",
+          "correct": false
+        },
+        {
+          "value": "pai",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "padre",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "irmão",
+          "correct": false
+        },
+        {
+          "value": "filho",
+          "correct": false
+        },
+        {
+          "value": "pai",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "filho",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "nonno",
+          "correct": false
+        },
+        {
+          "value": "moglie",
+          "correct": false
+        },
+        {
+          "value": "figlio",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "figlio",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "filho",
+          "correct": true
+        },
+        {
+          "value": "avô",
+          "correct": false
+        },
+        {
+          "value": "avó",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "figlia",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "filha",
+          "correct": true
+        },
+        {
+          "value": "tia",
+          "correct": false
+        },
+        {
+          "value": "esposa",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "figlia",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "irmão",
+          "correct": false
+        },
+        {
+          "value": "filha",
+          "correct": true
+        },
+        {
+          "value": "irmã",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "irmão",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "fratello",
+          "correct": true
+        },
+        {
+          "value": "madre",
+          "correct": false
+        },
+        {
+          "value": "sorella",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "fratello",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "avó",
+          "correct": false
+        },
+        {
+          "value": "marido",
+          "correct": false
+        },
+        {
+          "value": "irmão",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "irmã",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sorella",
+          "correct": true
+        },
+        {
+          "value": "fratello",
+          "correct": false
+        },
+        {
+          "value": "figlia",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sorella",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "irmã",
+          "correct": true
+        },
+        {
+          "value": "filho",
+          "correct": false
+        },
+        {
+          "value": "marido",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "avó",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sorella",
+          "correct": false
+        },
+        {
+          "value": "zia",
+          "correct": false
+        },
+        {
+          "value": "nonna",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "nonna",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "mãe",
+          "correct": false
+        },
+        {
+          "value": "avó",
+          "correct": true
+        },
+        {
+          "value": "marido",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "avô",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "nonno",
+          "correct": true
+        },
+        {
+          "value": "madre",
+          "correct": false
+        },
+        {
+          "value": "fratello",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "nonno",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "tia",
+          "correct": false
+        },
+        {
+          "value": "avô",
+          "correct": true
+        },
+        {
+          "value": "esposa",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "tia",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "zio",
+          "correct": false
+        },
+        {
+          "value": "zia",
+          "correct": true
+        },
+        {
+          "value": "figlia",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "zia",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "pai",
+          "correct": false
+        },
+        {
+          "value": "tia",
+          "correct": true
+        },
+        {
+          "value": "irmã",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "zio",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "tio",
+          "correct": true
+        },
+        {
+          "value": "pai",
+          "correct": false
+        },
+        {
+          "value": "irmã",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "zio",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "tio",
+          "correct": true
+        },
+        {
+          "value": "tia",
+          "correct": false
+        },
+        {
+          "value": "avô",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "esposa",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "zia",
+          "correct": false
+        },
+        {
+          "value": "moglie",
+          "correct": true
+        },
+        {
+          "value": "figlia",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "moglie",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "esposa",
+          "correct": true
+        },
+        {
+          "value": "pai",
+          "correct": false
+        },
+        {
+          "value": "mãe",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "marito",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "filha",
+          "correct": false
+        },
+        {
+          "value": "irmão",
+          "correct": false
+        },
+        {
+          "value": "marido",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "marito",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "avô",
+          "correct": false
+        },
+        {
+          "value": "irmão",
+          "correct": false
+        },
+        {
+          "value": "marido",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

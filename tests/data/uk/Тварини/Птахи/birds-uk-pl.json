@@ -1,0 +1,387 @@
+{
+  "id": "test_1622515936755_dda5dc",
+  "title": "Ptaki 🇵🇱",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg/960px-Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "bocian",
+          "correct": false
+        },
+        {
+          "value": "wróbel",
+          "correct": false
+        },
+        {
+          "value": "orzeł",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "orzeł",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "орел",
+          "correct": true
+        },
+        {
+          "value": "горобець",
+          "correct": false
+        },
+        {
+          "value": "лебідь",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/d/df/Eurasian_hobby_%28Falco_subbuteo%29_by_Shantanu_Kuveskar.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sokół",
+          "correct": true
+        },
+        {
+          "value": "koliber",
+          "correct": false
+        },
+        {
+          "value": "wróbel",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sokół",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "сокіл",
+          "correct": true
+        },
+        {
+          "value": "фламінго",
+          "correct": false
+        },
+        {
+          "value": "крук",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/White_stork_%28Ciconia_ciconia%29_Bia%C5%82owieza.jpg/960px-White_stork_%28Ciconia_ciconia%29_Bia%C5%82owieza.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "bocian",
+          "correct": true
+        },
+        {
+          "value": "łabędź",
+          "correct": false
+        },
+        {
+          "value": "orzeł",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "bocian",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "колібрі",
+          "correct": false
+        },
+        {
+          "value": "павич",
+          "correct": false
+        },
+        {
+          "value": "лелека",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Common_crane_grus_grus.jpg/960px-Common_crane_grus_grus.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sokół",
+          "correct": false
+        },
+        {
+          "value": "kruk",
+          "correct": false
+        },
+        {
+          "value": "żuraw",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "żuraw",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "журавель",
+          "correct": true
+        },
+        {
+          "value": "орел",
+          "correct": false
+        },
+        {
+          "value": "крук",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Bristol.zoo.greater.flamingo.arp.jpg/1280px-Bristol.zoo.greater.flamingo.arp.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "żuraw",
+          "correct": false
+        },
+        {
+          "value": "łabędź",
+          "correct": false
+        },
+        {
+          "value": "flaming",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "flaming",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "фламінго",
+          "correct": true
+        },
+        {
+          "value": "журавель",
+          "correct": false
+        },
+        {
+          "value": "орел",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Peacock_Plumage_%28Unsplash%29.jpg/1280px-Peacock_Plumage_%28Unsplash%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "paw",
+          "correct": true
+        },
+        {
+          "value": "żuraw",
+          "correct": false
+        },
+        {
+          "value": "kruk",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "paw",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "павич",
+          "correct": true
+        },
+        {
+          "value": "горобець",
+          "correct": false
+        },
+        {
+          "value": "фламінго",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Mute_Swan_Emsworth2.JPG/960px-Mute_Swan_Emsworth2.JPG",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "łabędź",
+          "correct": true
+        },
+        {
+          "value": "wróbel",
+          "correct": false
+        },
+        {
+          "value": "koliber",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "łabędź",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "орел",
+          "correct": false
+        },
+        {
+          "value": "лебідь",
+          "correct": true
+        },
+        {
+          "value": "фламінго",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Corvus_corax_%28Common_Raven%29%2C_Yosemite_NP%2C_CA%2C_US_-_Diliff.jpg/1280px-Corvus_corax_%28Common_Raven%29%2C_Yosemite_NP%2C_CA%2C_US_-_Diliff.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "łabędź",
+          "correct": false
+        },
+        {
+          "value": "flaming",
+          "correct": false
+        },
+        {
+          "value": "kruk",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "kruk",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "лелека",
+          "correct": false
+        },
+        {
+          "value": "крук",
+          "correct": true
+        },
+        {
+          "value": "павич",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Tree_Sparrow_August_2007_Osaka_Japan.jpg/1280px-Tree_Sparrow_August_2007_Osaka_Japan.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "żuraw",
+          "correct": false
+        },
+        {
+          "value": "wróbel",
+          "correct": true
+        },
+        {
+          "value": "koliber",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "wróbel",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "лелека",
+          "correct": false
+        },
+        {
+          "value": "крук",
+          "correct": false
+        },
+        {
+          "value": "горобець",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Bee_hummingbird_%28Mellisuga_helenae%29_adult_male_non-breeding.jpg/1280px-Bee_hummingbird_%28Mellisuga_helenae%29_adult_male_non-breeding.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "wróbel",
+          "correct": false
+        },
+        {
+          "value": "koliber",
+          "correct": true
+        },
+        {
+          "value": "flaming",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "koliber",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "павич",
+          "correct": false
+        },
+        {
+          "value": "фламінго",
+          "correct": false
+        },
+        {
+          "value": "колібрі",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

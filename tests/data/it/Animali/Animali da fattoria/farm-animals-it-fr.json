@@ -1,0 +1,387 @@
+{
+  "id": "test_2371680577763_d59f32",
+  "title": "Animaux de la ferme 🇫🇷",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Sus_scrofa_scrofa.jpg/960px-Sus_scrofa_scrofa.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "cochon",
+          "correct": true
+        },
+        {
+          "value": "oie",
+          "correct": false
+        },
+        {
+          "value": "mouton",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "cochon",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "pecora",
+          "correct": false
+        },
+        {
+          "value": "maiale",
+          "correct": true
+        },
+        {
+          "value": "oca",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Grey_horse_1567.jpg/960px-Grey_horse_1567.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "mouton",
+          "correct": false
+        },
+        {
+          "value": "vache",
+          "correct": false
+        },
+        {
+          "value": "cheval",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "cheval",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "oca",
+          "correct": false
+        },
+        {
+          "value": "anatra",
+          "correct": false
+        },
+        {
+          "value": "cavallo",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Cow_female_black_white.jpg/1280px-Cow_female_black_white.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "vache",
+          "correct": true
+        },
+        {
+          "value": "chèvre",
+          "correct": false
+        },
+        {
+          "value": "cochon",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "vache",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "tacchino",
+          "correct": false
+        },
+        {
+          "value": "mucca",
+          "correct": true
+        },
+        {
+          "value": "pecora",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flock_of_sheep.jpg/500px-Flock_of_sheep.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "canard",
+          "correct": false
+        },
+        {
+          "value": "cheval",
+          "correct": false
+        },
+        {
+          "value": "mouton",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "mouton",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "gallina",
+          "correct": false
+        },
+        {
+          "value": "oca",
+          "correct": false
+        },
+        {
+          "value": "pecora",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Domestic_Goat_Portrait_%28aka%29.jpg/1280px-Domestic_Goat_Portrait_%28aka%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "chèvre",
+          "correct": true
+        },
+        {
+          "value": "dindon",
+          "correct": false
+        },
+        {
+          "value": "canard",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "chèvre",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "coniglio",
+          "correct": false
+        },
+        {
+          "value": "capra",
+          "correct": true
+        },
+        {
+          "value": "oca",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Chicken_on_the_grounds_of_Melville_Castle.jpg/1920px-Chicken_on_the_grounds_of_Melville_Castle.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "vache",
+          "correct": false
+        },
+        {
+          "value": "lapin",
+          "correct": false
+        },
+        {
+          "value": "poule",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "poule",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "cavallo",
+          "correct": false
+        },
+        {
+          "value": "gallina",
+          "correct": true
+        },
+        {
+          "value": "anatra",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ducks_in_plymouth%2C_massachusetts.jpg/500px-Ducks_in_plymouth%2C_massachusetts.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "canard",
+          "correct": true
+        },
+        {
+          "value": "mouton",
+          "correct": false
+        },
+        {
+          "value": "oie",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "canard",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "anatra",
+          "correct": true
+        },
+        {
+          "value": "mucca",
+          "correct": false
+        },
+        {
+          "value": "maiale",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Oryctolagus_cuniculus_Rcdo.jpg/960px-Oryctolagus_cuniculus_Rcdo.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "lapin",
+          "correct": true
+        },
+        {
+          "value": "chèvre",
+          "correct": false
+        },
+        {
+          "value": "mouton",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "lapin",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "coniglio",
+          "correct": true
+        },
+        {
+          "value": "gallina",
+          "correct": false
+        },
+        {
+          "value": "tacchino",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Anser_albifrons_30050.JPG/960px-Anser_albifrons_30050.JPG",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "oie",
+          "correct": true
+        },
+        {
+          "value": "chèvre",
+          "correct": false
+        },
+        {
+          "value": "cochon",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "oie",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "mucca",
+          "correct": false
+        },
+        {
+          "value": "capra",
+          "correct": false
+        },
+        {
+          "value": "oca",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Male_wild_turkey_%28Meleagris_gallopavo%29_strutting.jpg/960px-Male_wild_turkey_%28Meleagris_gallopavo%29_strutting.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "dindon",
+          "correct": true
+        },
+        {
+          "value": "oie",
+          "correct": false
+        },
+        {
+          "value": "mouton",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "dindon",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "tacchino",
+          "correct": true
+        },
+        {
+          "value": "maiale",
+          "correct": false
+        },
+        {
+          "value": "pecora",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

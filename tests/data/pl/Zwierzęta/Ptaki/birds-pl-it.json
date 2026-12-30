@@ -1,0 +1,387 @@
+{
+  "id": "test_2889388940653_ff33d9",
+  "title": "Uccelli 🇮🇹",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg/960px-Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "falco",
+          "correct": false
+        },
+        {
+          "value": "aquila",
+          "correct": true
+        },
+        {
+          "value": "pavone",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "aquila",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "kruk",
+          "correct": false
+        },
+        {
+          "value": "orzeł",
+          "correct": true
+        },
+        {
+          "value": "bocian",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/d/df/Eurasian_hobby_%28Falco_subbuteo%29_by_Shantanu_Kuveskar.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "aquila",
+          "correct": false
+        },
+        {
+          "value": "falco",
+          "correct": true
+        },
+        {
+          "value": "cicogna",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "falco",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "bocian",
+          "correct": false
+        },
+        {
+          "value": "sokół",
+          "correct": true
+        },
+        {
+          "value": "flaming",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/White_stork_%28Ciconia_ciconia%29_Bia%C5%82owieza.jpg/960px-White_stork_%28Ciconia_ciconia%29_Bia%C5%82owieza.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "cicogna",
+          "correct": true
+        },
+        {
+          "value": "fenicottero",
+          "correct": false
+        },
+        {
+          "value": "pavone",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "cicogna",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "flaming",
+          "correct": false
+        },
+        {
+          "value": "bocian",
+          "correct": true
+        },
+        {
+          "value": "sokół",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Common_crane_grus_grus.jpg/960px-Common_crane_grus_grus.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "cicogna",
+          "correct": false
+        },
+        {
+          "value": "fenicottero",
+          "correct": false
+        },
+        {
+          "value": "gru",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "gru",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "łabędź",
+          "correct": false
+        },
+        {
+          "value": "żuraw",
+          "correct": true
+        },
+        {
+          "value": "kruk",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Bristol.zoo.greater.flamingo.arp.jpg/1280px-Bristol.zoo.greater.flamingo.arp.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "aquila",
+          "correct": false
+        },
+        {
+          "value": "fenicottero",
+          "correct": true
+        },
+        {
+          "value": "colibrì",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "fenicottero",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "orzeł",
+          "correct": false
+        },
+        {
+          "value": "bocian",
+          "correct": false
+        },
+        {
+          "value": "flaming",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Peacock_Plumage_%28Unsplash%29.jpg/1280px-Peacock_Plumage_%28Unsplash%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "colibrì",
+          "correct": false
+        },
+        {
+          "value": "pavone",
+          "correct": true
+        },
+        {
+          "value": "aquila",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "pavone",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "koliber",
+          "correct": false
+        },
+        {
+          "value": "bocian",
+          "correct": false
+        },
+        {
+          "value": "paw",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Mute_Swan_Emsworth2.JPG/960px-Mute_Swan_Emsworth2.JPG",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "cigno",
+          "correct": true
+        },
+        {
+          "value": "gru",
+          "correct": false
+        },
+        {
+          "value": "passero",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "cigno",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "sokół",
+          "correct": false
+        },
+        {
+          "value": "łabędź",
+          "correct": true
+        },
+        {
+          "value": "bocian",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Corvus_corax_%28Common_Raven%29%2C_Yosemite_NP%2C_CA%2C_US_-_Diliff.jpg/1280px-Corvus_corax_%28Common_Raven%29%2C_Yosemite_NP%2C_CA%2C_US_-_Diliff.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "corvo",
+          "correct": true
+        },
+        {
+          "value": "colibrì",
+          "correct": false
+        },
+        {
+          "value": "aquila",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "corvo",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "kruk",
+          "correct": true
+        },
+        {
+          "value": "koliber",
+          "correct": false
+        },
+        {
+          "value": "sokół",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Tree_Sparrow_August_2007_Osaka_Japan.jpg/1280px-Tree_Sparrow_August_2007_Osaka_Japan.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "gru",
+          "correct": false
+        },
+        {
+          "value": "cigno",
+          "correct": false
+        },
+        {
+          "value": "passero",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "passero",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "wróbel",
+          "correct": true
+        },
+        {
+          "value": "żuraw",
+          "correct": false
+        },
+        {
+          "value": "flaming",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Bee_hummingbird_%28Mellisuga_helenae%29_adult_male_non-breeding.jpg/1280px-Bee_hummingbird_%28Mellisuga_helenae%29_adult_male_non-breeding.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "cicogna",
+          "correct": false
+        },
+        {
+          "value": "colibrì",
+          "correct": true
+        },
+        {
+          "value": "gru",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "colibrì",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "łabędź",
+          "correct": false
+        },
+        {
+          "value": "koliber",
+          "correct": true
+        },
+        {
+          "value": "paw",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

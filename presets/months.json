@@ -1,0 +1,169 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "tests/data/de/Monate",
+    "en": "tests/data/en/Months",
+    "es": "tests/data/es/Meses",
+    "fr": "tests/data/fr/Mois",
+    "it": "tests/data/it/Mesi",
+    "pl": "tests/data/pl/Miesiące",
+    "pt": "tests/data/pt/Meses",
+    "uk": "tests/data/uk/Місяці"
+  },
+  "titles": {
+    "de": "Monate",
+    "en": "Months",
+    "es": "Meses",
+    "fr": "Mois",
+    "it": "Mesi",
+    "pl": "Miesiące",
+    "pt": "Meses",
+    "uk": "Місяці"
+  },
+  "words": [
+    {
+      "translations": {
+        "de": "Januar",
+        "en": "January",
+        "es": "enero",
+        "fr": "janvier",
+        "it": "gennaio",
+        "pl": "styczeń",
+        "pt": "janeiro",
+        "uk": "січень"
+      }
+    },
+    {
+      "translations": {
+        "de": "Februar",
+        "en": "February",
+        "es": "febrero",
+        "fr": "février",
+        "it": "febbraio",
+        "pl": "luty",
+        "pt": "fevereiro",
+        "uk": "лютий"
+      }
+    },
+    {
+      "translations": {
+        "de": "März",
+        "en": "March",
+        "es": "marzo",
+        "fr": "mars",
+        "it": "marzo",
+        "pl": "marzec",
+        "pt": "março",
+        "uk": "березень"
+      }
+    },
+    {
+      "translations": {
+        "de": "April",
+        "en": "April",
+        "es": "abril",
+        "fr": "avril",
+        "it": "aprile",
+        "pl": "kwiecień",
+        "pt": "abril",
+        "uk": "квітень"
+      }
+    },
+    {
+      "translations": {
+        "de": "Mai",
+        "en": "May",
+        "es": "mayo",
+        "fr": "mai",
+        "it": "maggio",
+        "pl": "maj",
+        "pt": "maio",
+        "uk": "травень"
+      }
+    },
+    {
+      "translations": {
+        "de": "Juni",
+        "en": "June",
+        "es": "junio",
+        "fr": "juin",
+        "it": "giugno",
+        "pl": "czerwiec",
+        "pt": "junho",
+        "uk": "червень"
+      }
+    },
+    {
+      "translations": {
+        "de": "Juli",
+        "en": "July",
+        "es": "julio",
+        "fr": "juillet",
+        "it": "luglio",
+        "pl": "lipiec",
+        "pt": "julho",
+        "uk": "липень"
+      }
+    },
+    {
+      "translations": {
+        "de": "August",
+        "en": "August",
+        "es": "agosto",
+        "fr": "août",
+        "it": "agosto",
+        "pl": "sierpień",
+        "pt": "agosto",
+        "uk": "серпень"
+      }
+    },
+    {
+      "translations": {
+        "de": "September",
+        "en": "September",
+        "es": "septiembre",
+        "fr": "septembre",
+        "it": "settembre",
+        "pl": "wrzesień",
+        "pt": "setembro",
+        "uk": "вересень"
+      }
+    },
+    {
+      "translations": {
+        "de": "Oktober",
+        "en": "October",
+        "es": "octubre",
+        "fr": "octobre",
+        "it": "ottobre",
+        "pl": "październik",
+        "pt": "outubro",
+        "uk": "жовтень"
+      }
+    },
+    {
+      "translations": {
+        "de": "November",
+        "en": "November",
+        "es": "noviembre",
+        "fr": "novembre",
+        "it": "novembre",
+        "pl": "listopad",
+        "pt": "novembro",
+        "uk": "листопад"
+      }
+    },
+    {
+      "translations": {
+        "de": "Dezember",
+        "en": "December",
+        "es": "diciembre",
+        "fr": "décembre",
+        "it": "dicembre",
+        "pl": "grudzień",
+        "pt": "dezembro",
+        "uk": "грудень"
+      }
+    }
+  ]
+}

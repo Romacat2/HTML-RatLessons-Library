@@ -1,0 +1,463 @@
+{
+  "id": "test_7692846188851_b364fb",
+  "title": "Rodzina 🇵🇱",
+  "exercises": [
+    {
+      "question": "Mutter",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "córka",
+          "correct": false
+        },
+        {
+          "value": "siostra",
+          "correct": false
+        },
+        {
+          "value": "matka",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "matka",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Sohn",
+          "correct": false
+        },
+        {
+          "value": "Mutter",
+          "correct": true
+        },
+        {
+          "value": "Ehemann",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Vater",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ojciec",
+          "correct": true
+        },
+        {
+          "value": "córka",
+          "correct": false
+        },
+        {
+          "value": "mąż",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "ojciec",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Tante",
+          "correct": false
+        },
+        {
+          "value": "Ehemann",
+          "correct": false
+        },
+        {
+          "value": "Vater",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "syn",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Onkel",
+          "correct": false
+        },
+        {
+          "value": "Vater",
+          "correct": false
+        },
+        {
+          "value": "Sohn",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "syn",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Sohn",
+          "correct": true
+        },
+        {
+          "value": "Schwester",
+          "correct": false
+        },
+        {
+          "value": "Tante",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "córka",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Tochter",
+          "correct": true
+        },
+        {
+          "value": "Onkel",
+          "correct": false
+        },
+        {
+          "value": "Mutter",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "córka",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Tochter",
+          "correct": true
+        },
+        {
+          "value": "Großvater",
+          "correct": false
+        },
+        {
+          "value": "Ehefrau",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Bruder",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "brat",
+          "correct": true
+        },
+        {
+          "value": "ojciec",
+          "correct": false
+        },
+        {
+          "value": "matka",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "brat",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Großmutter",
+          "correct": false
+        },
+        {
+          "value": "Bruder",
+          "correct": true
+        },
+        {
+          "value": "Tante",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "siostra",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Großvater",
+          "correct": false
+        },
+        {
+          "value": "Ehemann",
+          "correct": false
+        },
+        {
+          "value": "Schwester",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "siostra",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Schwester",
+          "correct": true
+        },
+        {
+          "value": "Sohn",
+          "correct": false
+        },
+        {
+          "value": "Ehemann",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Großmutter",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "babcia",
+          "correct": true
+        },
+        {
+          "value": "brat",
+          "correct": false
+        },
+        {
+          "value": "siostra",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "babcia",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Schwester",
+          "correct": false
+        },
+        {
+          "value": "Großmutter",
+          "correct": true
+        },
+        {
+          "value": "Sohn",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Großvater",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "dziadek",
+          "correct": true
+        },
+        {
+          "value": "syn",
+          "correct": false
+        },
+        {
+          "value": "córka",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "dziadek",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Großmutter",
+          "correct": false
+        },
+        {
+          "value": "Großvater",
+          "correct": true
+        },
+        {
+          "value": "Ehemann",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "ciocia",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Tante",
+          "correct": true
+        },
+        {
+          "value": "Sohn",
+          "correct": false
+        },
+        {
+          "value": "Ehefrau",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "ciocia",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Ehemann",
+          "correct": false
+        },
+        {
+          "value": "Tante",
+          "correct": true
+        },
+        {
+          "value": "Großmutter",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Onkel",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "wujek",
+          "correct": true
+        },
+        {
+          "value": "ciocia",
+          "correct": false
+        },
+        {
+          "value": "córka",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "wujek",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Ehefrau",
+          "correct": false
+        },
+        {
+          "value": "Onkel",
+          "correct": true
+        },
+        {
+          "value": "Sohn",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "żona",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Bruder",
+          "correct": false
+        },
+        {
+          "value": "Ehefrau",
+          "correct": true
+        },
+        {
+          "value": "Schwester",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "żona",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Vater",
+          "correct": false
+        },
+        {
+          "value": "Bruder",
+          "correct": false
+        },
+        {
+          "value": "Ehefrau",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Ehemann",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "syn",
+          "correct": false
+        },
+        {
+          "value": "siostra",
+          "correct": false
+        },
+        {
+          "value": "mąż",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "mąż",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Ehemann",
+          "correct": true
+        },
+        {
+          "value": "Tante",
+          "correct": false
+        },
+        {
+          "value": "Großvater",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

@@ -1,0 +1,387 @@
+{
+  "id": "test_4868579496193_af0542",
+  "title": "Cechy charakteru 🇵🇱",
+  "exercises": [
+    {
+      "question": "przyjazny",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "valiente",
+          "correct": false
+        },
+        {
+          "value": "amable",
+          "correct": true
+        },
+        {
+          "value": "paciente",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "przyjazny",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "honesto",
+          "correct": false
+        },
+        {
+          "value": "amable",
+          "correct": true
+        },
+        {
+          "value": "curioso",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "uczciwy",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "generoso",
+          "correct": false
+        },
+        {
+          "value": "honesto",
+          "correct": true
+        },
+        {
+          "value": "valiente",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "uczciwy",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "honesto",
+          "correct": true
+        },
+        {
+          "value": "valiente",
+          "correct": false
+        },
+        {
+          "value": "paciente",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "cierpliwy",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "paciente",
+          "correct": true
+        },
+        {
+          "value": "perezoso",
+          "correct": false
+        },
+        {
+          "value": "generoso",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "cierpliwy",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "perezoso",
+          "correct": false
+        },
+        {
+          "value": "fiable",
+          "correct": false
+        },
+        {
+          "value": "paciente",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "odważny",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "testarudo",
+          "correct": false
+        },
+        {
+          "value": "valiente",
+          "correct": true
+        },
+        {
+          "value": "perezoso",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "odważny",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "fiable",
+          "correct": false
+        },
+        {
+          "value": "valiente",
+          "correct": true
+        },
+        {
+          "value": "generoso",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "hojny",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "amable",
+          "correct": false
+        },
+        {
+          "value": "curioso",
+          "correct": false
+        },
+        {
+          "value": "generoso",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "hojny",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "generoso",
+          "correct": true
+        },
+        {
+          "value": "honesto",
+          "correct": false
+        },
+        {
+          "value": "perezoso",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "leniwy",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "perezoso",
+          "correct": true
+        },
+        {
+          "value": "honesto",
+          "correct": false
+        },
+        {
+          "value": "generoso",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "leniwy",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "perezoso",
+          "correct": true
+        },
+        {
+          "value": "paciente",
+          "correct": false
+        },
+        {
+          "value": "generoso",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "tímido",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ciekawski",
+          "correct": false
+        },
+        {
+          "value": "cierpliwy",
+          "correct": false
+        },
+        {
+          "value": "nieśmiały",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "nieśmiały",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "tímido",
+          "correct": true
+        },
+        {
+          "value": "perezoso",
+          "correct": false
+        },
+        {
+          "value": "curioso",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "ciekawski",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "amable",
+          "correct": false
+        },
+        {
+          "value": "curioso",
+          "correct": true
+        },
+        {
+          "value": "tímido",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "ciekawski",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "amable",
+          "correct": false
+        },
+        {
+          "value": "honesto",
+          "correct": false
+        },
+        {
+          "value": "curioso",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "uparty",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "testarudo",
+          "correct": true
+        },
+        {
+          "value": "valiente",
+          "correct": false
+        },
+        {
+          "value": "fiable",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "uparty",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "curioso",
+          "correct": false
+        },
+        {
+          "value": "testarudo",
+          "correct": true
+        },
+        {
+          "value": "tímido",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "niezawodny",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "amable",
+          "correct": false
+        },
+        {
+          "value": "fiable",
+          "correct": true
+        },
+        {
+          "value": "tímido",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "niezawodny",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "paciente",
+          "correct": false
+        },
+        {
+          "value": "honesto",
+          "correct": false
+        },
+        {
+          "value": "fiable",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

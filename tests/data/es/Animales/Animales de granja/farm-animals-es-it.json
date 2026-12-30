@@ -1,0 +1,387 @@
+{
+  "id": "test_6342493946577_59f676",
+  "title": "Animali da fattoria 🇮🇹",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Sus_scrofa_scrofa.jpg/960px-Sus_scrofa_scrofa.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "maiale",
+          "correct": true
+        },
+        {
+          "value": "tacchino",
+          "correct": false
+        },
+        {
+          "value": "coniglio",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "maiale",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "cerdo",
+          "correct": true
+        },
+        {
+          "value": "conejo",
+          "correct": false
+        },
+        {
+          "value": "pavo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Grey_horse_1567.jpg/960px-Grey_horse_1567.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "maiale",
+          "correct": false
+        },
+        {
+          "value": "cavallo",
+          "correct": true
+        },
+        {
+          "value": "oca",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "cavallo",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "caballo",
+          "correct": true
+        },
+        {
+          "value": "conejo",
+          "correct": false
+        },
+        {
+          "value": "pato",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Cow_female_black_white.jpg/1280px-Cow_female_black_white.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "mucca",
+          "correct": true
+        },
+        {
+          "value": "pecora",
+          "correct": false
+        },
+        {
+          "value": "tacchino",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "mucca",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "caballo",
+          "correct": false
+        },
+        {
+          "value": "vaca",
+          "correct": true
+        },
+        {
+          "value": "cabra",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flock_of_sheep.jpg/500px-Flock_of_sheep.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "pecora",
+          "correct": true
+        },
+        {
+          "value": "coniglio",
+          "correct": false
+        },
+        {
+          "value": "maiale",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "pecora",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "oveja",
+          "correct": true
+        },
+        {
+          "value": "caballo",
+          "correct": false
+        },
+        {
+          "value": "pavo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Domestic_Goat_Portrait_%28aka%29.jpg/1280px-Domestic_Goat_Portrait_%28aka%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "coniglio",
+          "correct": false
+        },
+        {
+          "value": "pecora",
+          "correct": false
+        },
+        {
+          "value": "capra",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "capra",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "cabra",
+          "correct": true
+        },
+        {
+          "value": "ganso",
+          "correct": false
+        },
+        {
+          "value": "cerdo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Chicken_on_the_grounds_of_Melville_Castle.jpg/1920px-Chicken_on_the_grounds_of_Melville_Castle.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "gallina",
+          "correct": true
+        },
+        {
+          "value": "pecora",
+          "correct": false
+        },
+        {
+          "value": "capra",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "gallina",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "ganso",
+          "correct": false
+        },
+        {
+          "value": "pavo",
+          "correct": false
+        },
+        {
+          "value": "gallina",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ducks_in_plymouth%2C_massachusetts.jpg/500px-Ducks_in_plymouth%2C_massachusetts.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "anatra",
+          "correct": true
+        },
+        {
+          "value": "oca",
+          "correct": false
+        },
+        {
+          "value": "pecora",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "anatra",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "conejo",
+          "correct": false
+        },
+        {
+          "value": "pato",
+          "correct": true
+        },
+        {
+          "value": "cabra",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Oryctolagus_cuniculus_Rcdo.jpg/960px-Oryctolagus_cuniculus_Rcdo.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "anatra",
+          "correct": false
+        },
+        {
+          "value": "pecora",
+          "correct": false
+        },
+        {
+          "value": "coniglio",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "coniglio",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "conejo",
+          "correct": true
+        },
+        {
+          "value": "cerdo",
+          "correct": false
+        },
+        {
+          "value": "pavo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Anser_albifrons_30050.JPG/960px-Anser_albifrons_30050.JPG",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "mucca",
+          "correct": false
+        },
+        {
+          "value": "oca",
+          "correct": true
+        },
+        {
+          "value": "tacchino",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "oca",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "ganso",
+          "correct": true
+        },
+        {
+          "value": "pavo",
+          "correct": false
+        },
+        {
+          "value": "gallina",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Male_wild_turkey_%28Meleagris_gallopavo%29_strutting.jpg/960px-Male_wild_turkey_%28Meleagris_gallopavo%29_strutting.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "maiale",
+          "correct": false
+        },
+        {
+          "value": "tacchino",
+          "correct": true
+        },
+        {
+          "value": "cavallo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "tacchino",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "pavo",
+          "correct": true
+        },
+        {
+          "value": "cerdo",
+          "correct": false
+        },
+        {
+          "value": "conejo",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

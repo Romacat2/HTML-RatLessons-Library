@@ -1,0 +1,169 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "tests/data/de/Getränke",
+    "en": "tests/data/en/Drinks",
+    "es": "tests/data/es/Bebidas",
+    "fr": "tests/data/fr/Boissons",
+    "it": "tests/data/it/Bevande",
+    "pl": "tests/data/pl/Napoje",
+    "pt": "tests/data/pt/Bebidas",
+    "uk": "tests/data/uk/Напої"
+  },
+  "titles": {
+    "de": "Getränke",
+    "en": "Drinks",
+    "es": "Bebidas",
+    "fr": "Boissons",
+    "it": "Bevande",
+    "pl": "Napoje",
+    "pt": "Bebidas",
+    "uk": "Напої"
+  },
+  "words": [
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Glass_Half_Full_bw_1.JPG",
+      "photo_description": "Glass half full of water",
+      "author": "S nova",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Wasser",
+        "en": "water",
+        "es": "agua",
+        "fr": "eau",
+        "it": "acqua",
+        "pl": "woda",
+        "pt": "água",
+        "uk": "вода"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Wiki_stammtisch_stuttgart_2007_02_15_11.jpg/960px-Wiki_stammtisch_stuttgart_2007_02_15_11.jpg",
+      "photo_description": "Coffee at Wiki Stammtisch Stuttgart",
+      "author": "Ra Boe",
+      "license": "CC BY-SA 2.5",
+      "translations": {
+        "de": "Kaffee",
+        "en": "coffee",
+        "es": "café",
+        "fr": "café",
+        "it": "caffè",
+        "pl": "kawa",
+        "pt": "café",
+        "uk": "кава"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Cup_of_tea_isolated_on_white_background_-_Petr_Kratochvil.jpg",
+      "photo_description": "Cup of tea isolated on white background",
+      "author": "Petr Kratochvil",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Tee",
+        "en": "tea",
+        "es": "té",
+        "fr": "thé",
+        "it": "tè",
+        "pl": "herbata",
+        "pt": "chá",
+        "uk": "чай"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Milk_-_olly_claxton.jpg",
+      "photo_description": "Glass of milk",
+      "author": "Pingpongwill",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Milch",
+        "en": "milk",
+        "es": "leche",
+        "fr": "lait",
+        "it": "latte",
+        "pl": "mleko",
+        "pt": "leite",
+        "uk": "молоко"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Orange_juice_1_edit1.jpg/960px-Orange_juice_1_edit1.jpg",
+      "photo_description": "Orange juice",
+      "author": "USDA",
+      "license": "Public Domain",
+      "translations": {
+        "de": "Saft",
+        "en": "juice",
+        "es": "zumo",
+        "fr": "jus",
+        "it": "succo",
+        "pl": "sok",
+        "pt": "suco",
+        "uk": "сік"
+      }
+    },
+    {
+      "translations": {
+        "de": "Limonade",
+        "en": "lemonade",
+        "es": "limonada",
+        "fr": "limonade",
+        "it": "limonata",
+        "pl": "lemoniada",
+        "pt": "limonada",
+        "uk": "лимонад"
+      }
+    },
+    {
+      "translations": {
+        "de": "Fruchtkompott",
+        "en": "fruit compote",
+        "es": "compota de frutas",
+        "fr": "compote de fruits",
+        "it": "composta di frutta",
+        "pl": "kompot",
+        "pt": "compota de frutas",
+        "uk": "компот"
+      }
+    },
+    {
+      "translations": {
+        "de": "Mineralwasser",
+        "en": "sparkling water",
+        "es": "agua con gas",
+        "fr": "eau gazeuse",
+        "it": "acqua frizzante",
+        "pl": "woda gazowana",
+        "pt": "água com gás",
+        "uk": "газована вода"
+      }
+    },
+    {
+      "translations": {
+        "de": "heiße Schokolade",
+        "en": "hot chocolate",
+        "es": "chocolate caliente",
+        "fr": "chocolat chaud",
+        "it": "cioccolata calda",
+        "pl": "gorąca czekolada",
+        "pt": "chocolate quente",
+        "uk": "гаряче какао"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Strawberry_smoothie.png",
+      "photo_description": "Strawberry smoothie",
+      "author": "Tiia Monto",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Smoothie",
+        "en": "smoothie",
+        "es": "batido",
+        "fr": "smoothie",
+        "it": "frullato",
+        "pl": "smoothie",
+        "pt": "vitamina",
+        "uk": "смузі"
+      }
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "id": "test_7021513354547_251086",
+  "title": "Zahlen 1-10 🇩🇪",
+  "exercises": [
+    {
+      "question": "eins",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "uno",
+          "correct": true
+        },
+        {
+          "value": "sette",
+          "correct": false
+        },
+        {
+          "value": "cinque",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "eins",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "sette",
+          "correct": false
+        },
+        {
+          "value": "nove",
+          "correct": false
+        },
+        {
+          "value": "uno",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "zwei",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "nove",
+          "correct": false
+        },
+        {
+          "value": "sei",
+          "correct": false
+        },
+        {
+          "value": "due",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "zwei",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "due",
+          "correct": true
+        },
+        {
+          "value": "sette",
+          "correct": false
+        },
+        {
+          "value": "dieci",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "drei",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "otto",
+          "correct": false
+        },
+        {
+          "value": "cinque",
+          "correct": false
+        },
+        {
+          "value": "tre",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "drei",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "tre",
+          "correct": true
+        },
+        {
+          "value": "otto",
+          "correct": false
+        },
+        {
+          "value": "due",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "vier",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "uno",
+          "correct": false
+        },
+        {
+          "value": "tre",
+          "correct": false
+        },
+        {
+          "value": "quattro",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "vier",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "nove",
+          "correct": false
+        },
+        {
+          "value": "dieci",
+          "correct": false
+        },
+        {
+          "value": "quattro",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "cinque",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "zehn",
+          "correct": false
+        },
+        {
+          "value": "fünf",
+          "correct": true
+        },
+        {
+          "value": "drei",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "fünf",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "otto",
+          "correct": false
+        },
+        {
+          "value": "nove",
+          "correct": false
+        },
+        {
+          "value": "cinque",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "sechs",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sette",
+          "correct": false
+        },
+        {
+          "value": "quattro",
+          "correct": false
+        },
+        {
+          "value": "sei",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "sechs",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "sei",
+          "correct": true
+        },
+        {
+          "value": "nove",
+          "correct": false
+        },
+        {
+          "value": "otto",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sieben",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "uno",
+          "correct": false
+        },
+        {
+          "value": "tre",
+          "correct": false
+        },
+        {
+          "value": "sette",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "sieben",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "nove",
+          "correct": false
+        },
+        {
+          "value": "sette",
+          "correct": true
+        },
+        {
+          "value": "otto",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "otto",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "zehn",
+          "correct": false
+        },
+        {
+          "value": "drei",
+          "correct": false
+        },
+        {
+          "value": "acht",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "acht",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "sei",
+          "correct": false
+        },
+        {
+          "value": "otto",
+          "correct": true
+        },
+        {
+          "value": "sette",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "neun",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "nove",
+          "correct": true
+        },
+        {
+          "value": "uno",
+          "correct": false
+        },
+        {
+          "value": "cinque",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "neun",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "nove",
+          "correct": true
+        },
+        {
+          "value": "uno",
+          "correct": false
+        },
+        {
+          "value": "quattro",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "dieci",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "eins",
+          "correct": false
+        },
+        {
+          "value": "fünf",
+          "correct": false
+        },
+        {
+          "value": "zehn",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "zehn",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "quattro",
+          "correct": false
+        },
+        {
+          "value": "dieci",
+          "correct": true
+        },
+        {
+          "value": "due",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

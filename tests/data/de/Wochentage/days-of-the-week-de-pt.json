@@ -1,0 +1,273 @@
+{
+  "id": "test_7631495681865_c018ff",
+  "title": "Dias da semana 🇵🇹",
+  "exercises": [
+    {
+      "question": "Montag",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "quarta-feira",
+          "correct": false
+        },
+        {
+          "value": "sábado",
+          "correct": false
+        },
+        {
+          "value": "segunda-feira",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "segunda-feira",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "Sonntag",
+          "correct": false
+        },
+        {
+          "value": "Montag",
+          "correct": true
+        },
+        {
+          "value": "Freitag",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "terça-feira",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Mittwoch",
+          "correct": false
+        },
+        {
+          "value": "Sonntag",
+          "correct": false
+        },
+        {
+          "value": "Dienstag",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "terça-feira",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "Montag",
+          "correct": false
+        },
+        {
+          "value": "Mittwoch",
+          "correct": false
+        },
+        {
+          "value": "Dienstag",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "quarta-feira",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Sonntag",
+          "correct": false
+        },
+        {
+          "value": "Mittwoch",
+          "correct": true
+        },
+        {
+          "value": "Donnerstag",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "quarta-feira",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "Samstag",
+          "correct": false
+        },
+        {
+          "value": "Mittwoch",
+          "correct": true
+        },
+        {
+          "value": "Dienstag",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "quinta-feira",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Freitag",
+          "correct": false
+        },
+        {
+          "value": "Dienstag",
+          "correct": false
+        },
+        {
+          "value": "Donnerstag",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "quinta-feira",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "Mittwoch",
+          "correct": false
+        },
+        {
+          "value": "Dienstag",
+          "correct": false
+        },
+        {
+          "value": "Donnerstag",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "sexta-feira",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Samstag",
+          "correct": false
+        },
+        {
+          "value": "Freitag",
+          "correct": true
+        },
+        {
+          "value": "Sonntag",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sexta-feira",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "Montag",
+          "correct": false
+        },
+        {
+          "value": "Freitag",
+          "correct": true
+        },
+        {
+          "value": "Samstag",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Samstag",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "segunda-feira",
+          "correct": false
+        },
+        {
+          "value": "sábado",
+          "correct": true
+        },
+        {
+          "value": "terça-feira",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sábado",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "Donnerstag",
+          "correct": false
+        },
+        {
+          "value": "Samstag",
+          "correct": true
+        },
+        {
+          "value": "Mittwoch",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "domingo",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Freitag",
+          "correct": false
+        },
+        {
+          "value": "Sonntag",
+          "correct": true
+        },
+        {
+          "value": "Montag",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "domingo",
+      "audio": true,
+      "lang": "pt-pt",
+      "options": [
+        {
+          "value": "Donnerstag",
+          "correct": false
+        },
+        {
+          "value": "Sonntag",
+          "correct": true
+        },
+        {
+          "value": "Dienstag",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

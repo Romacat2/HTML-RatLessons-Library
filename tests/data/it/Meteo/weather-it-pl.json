@@ -1,0 +1,387 @@
+{
+  "id": "test_6080302342578_56e177",
+  "title": "Pogoda 🇵🇱",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Hard_rain_on_a_roof.jpg/1280px-Hard_rain_on_a_roof.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Tęcza",
+          "correct": false
+        },
+        {
+          "value": "deszcz",
+          "correct": true
+        },
+        {
+          "value": "Wiatr",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "deszcz",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "sole",
+          "correct": false
+        },
+        {
+          "value": "Arcobaleno",
+          "correct": false
+        },
+        {
+          "value": "pioggia",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Eiskristalle_in_der_Eish%C3%B6hle.JPG/1280px-Eiskristalle_in_der_Eish%C3%B6hle.JPG?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Burza",
+          "correct": false
+        },
+        {
+          "value": "Lód",
+          "correct": true
+        },
+        {
+          "value": "Błyskawica",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Lód",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Arcobaleno",
+          "correct": false
+        },
+        {
+          "value": "Neve",
+          "correct": false
+        },
+        {
+          "value": "Ghiaccio",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Wea00816.jpg/1280px-Wea00816.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Burza",
+          "correct": true
+        },
+        {
+          "value": "Wiatr",
+          "correct": false
+        },
+        {
+          "value": "Tęcza",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Burza",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Tempesta",
+          "correct": true
+        },
+        {
+          "value": "Arcobaleno",
+          "correct": false
+        },
+        {
+          "value": "Nuvola",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/0/0f/%D0%A6%D0%92%D0%9A_%D0%B2_%D1%82%D1%83%D0%BC%D0%B0%D0%BD%D1%96.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Burza",
+          "correct": false
+        },
+        {
+          "value": "Mgła",
+          "correct": true
+        },
+        {
+          "value": "deszcz",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Mgła",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Arcobaleno",
+          "correct": false
+        },
+        {
+          "value": "Vento",
+          "correct": false
+        },
+        {
+          "value": "Nebbia",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Cherry_tree_moving_in_the_wind_1.gif?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Wiatr",
+          "correct": true
+        },
+        {
+          "value": "deszcz",
+          "correct": false
+        },
+        {
+          "value": "Burza",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Wiatr",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Vento",
+          "correct": true
+        },
+        {
+          "value": "Arcobaleno",
+          "correct": false
+        },
+        {
+          "value": "Neve",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Lightning_02.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Błyskawica",
+          "correct": true
+        },
+        {
+          "value": "deszcz",
+          "correct": false
+        },
+        {
+          "value": "Burza",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Błyskawica",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Fulmine",
+          "correct": true
+        },
+        {
+          "value": "sole",
+          "correct": false
+        },
+        {
+          "value": "Nebbia",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/WhereRainbowRises.jpg/500px-WhereRainbowRises.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Lód",
+          "correct": false
+        },
+        {
+          "value": "Śnieg",
+          "correct": false
+        },
+        {
+          "value": "Tęcza",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Tęcza",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "sole",
+          "correct": false
+        },
+        {
+          "value": "Arcobaleno",
+          "correct": true
+        },
+        {
+          "value": "Vento",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Clouds_over_Africa.jpg/1280px-Clouds_over_Africa.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Śnieg",
+          "correct": false
+        },
+        {
+          "value": "Chmura",
+          "correct": true
+        },
+        {
+          "value": "Wiatr",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Chmura",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "Nuvola",
+          "correct": true
+        },
+        {
+          "value": "Neve",
+          "correct": false
+        },
+        {
+          "value": "pioggia",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/D%C3%BCsseldorf_Hofgarten_2009.jpg/960px-D%C3%BCsseldorf_Hofgarten_2009.jpg?utm_source=uk.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Śnieg",
+          "correct": true
+        },
+        {
+          "value": "Tęcza",
+          "correct": false
+        },
+        {
+          "value": "Wiatr",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Śnieg",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "sole",
+          "correct": false
+        },
+        {
+          "value": "Neve",
+          "correct": true
+        },
+        {
+          "value": "Ghiaccio",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/-_panoramio_%28785%29.jpg/960px--_panoramio_%28785%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "słońce",
+          "correct": true
+        },
+        {
+          "value": "deszcz",
+          "correct": false
+        },
+        {
+          "value": "Chmura",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "słońce",
+      "audio": true,
+      "lang": "pl-pl",
+      "options": [
+        {
+          "value": "sole",
+          "correct": true
+        },
+        {
+          "value": "Arcobaleno",
+          "correct": false
+        },
+        {
+          "value": "Nebbia",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

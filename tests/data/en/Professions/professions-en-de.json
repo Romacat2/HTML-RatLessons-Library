@@ -1,0 +1,387 @@
+{
+  "id": "test_2726221300497_39315a",
+  "title": "Berufe 🇩🇪",
+  "exercises": [
+    {
+      "question": "🧑‍⚕️",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Ingenieur",
+          "correct": false
+        },
+        {
+          "value": "Arzt",
+          "correct": true
+        },
+        {
+          "value": "Koch",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Arzt",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "doctor",
+          "correct": true
+        },
+        {
+          "value": "cook",
+          "correct": false
+        },
+        {
+          "value": "police officer",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "👩‍🏫",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Lehrerin",
+          "correct": true
+        },
+        {
+          "value": "Arzt",
+          "correct": false
+        },
+        {
+          "value": "Anwalt",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Lehrerin",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "teacher",
+          "correct": true
+        },
+        {
+          "value": "doctor",
+          "correct": false
+        },
+        {
+          "value": "pilot",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "👮",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Arzt",
+          "correct": false
+        },
+        {
+          "value": "Polizist",
+          "correct": true
+        },
+        {
+          "value": "Buchhalter",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Polizist",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "teacher",
+          "correct": false
+        },
+        {
+          "value": "police officer",
+          "correct": true
+        },
+        {
+          "value": "doctor",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Feuerwehrmann",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "firefighter",
+          "correct": true
+        },
+        {
+          "value": "police officer",
+          "correct": false
+        },
+        {
+          "value": "lawyer",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Feuerwehrmann",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "accountant",
+          "correct": false
+        },
+        {
+          "value": "firefighter",
+          "correct": true
+        },
+        {
+          "value": "lawyer",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "👨‍🍳",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Polizist",
+          "correct": false
+        },
+        {
+          "value": "Koch",
+          "correct": true
+        },
+        {
+          "value": "Arzt",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Koch",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "doctor",
+          "correct": false
+        },
+        {
+          "value": "cook",
+          "correct": true
+        },
+        {
+          "value": "lawyer",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "👨‍🌾",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Arzt",
+          "correct": false
+        },
+        {
+          "value": "Landwirt",
+          "correct": true
+        },
+        {
+          "value": "Buchhalter",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Landwirt",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "farmer",
+          "correct": true
+        },
+        {
+          "value": "doctor",
+          "correct": false
+        },
+        {
+          "value": "lawyer",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Pilot",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "accountant",
+          "correct": false
+        },
+        {
+          "value": "pilot",
+          "correct": true
+        },
+        {
+          "value": "engineer",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Pilot",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "lawyer",
+          "correct": false
+        },
+        {
+          "value": "police officer",
+          "correct": false
+        },
+        {
+          "value": "pilot",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "lawyer",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Polizist",
+          "correct": false
+        },
+        {
+          "value": "Anwalt",
+          "correct": true
+        },
+        {
+          "value": "Ingenieur",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Anwalt",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "accountant",
+          "correct": false
+        },
+        {
+          "value": "lawyer",
+          "correct": true
+        },
+        {
+          "value": "farmer",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Ingenieur",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "farmer",
+          "correct": false
+        },
+        {
+          "value": "engineer",
+          "correct": true
+        },
+        {
+          "value": "cook",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Ingenieur",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "engineer",
+          "correct": true
+        },
+        {
+          "value": "doctor",
+          "correct": false
+        },
+        {
+          "value": "firefighter",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Buchhalter",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "engineer",
+          "correct": false
+        },
+        {
+          "value": "doctor",
+          "correct": false
+        },
+        {
+          "value": "accountant",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Buchhalter",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "pilot",
+          "correct": false
+        },
+        {
+          "value": "accountant",
+          "correct": true
+        },
+        {
+          "value": "cook",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

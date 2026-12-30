@@ -1,0 +1,387 @@
+{
+  "id": "test_3380892097821_6fec2c",
+  "title": "Boissons 🇫🇷",
+  "exercises": [
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Glass_Half_Full_bw_1.JPG",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "jus",
+          "correct": false
+        },
+        {
+          "value": "eau",
+          "correct": true
+        },
+        {
+          "value": "chocolat chaud",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "eau",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "caffè",
+          "correct": false
+        },
+        {
+          "value": "succo",
+          "correct": false
+        },
+        {
+          "value": "acqua",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Wiki_stammtisch_stuttgart_2007_02_15_11.jpg/960px-Wiki_stammtisch_stuttgart_2007_02_15_11.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "jus",
+          "correct": false
+        },
+        {
+          "value": "compote de fruits",
+          "correct": false
+        },
+        {
+          "value": "café",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "café",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "succo",
+          "correct": false
+        },
+        {
+          "value": "latte",
+          "correct": false
+        },
+        {
+          "value": "caffè",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/9/92/Cup_of_tea_isolated_on_white_background_-_Petr_Kratochvil.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "café",
+          "correct": false
+        },
+        {
+          "value": "thé",
+          "correct": true
+        },
+        {
+          "value": "smoothie",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "thé",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "tè",
+          "correct": true
+        },
+        {
+          "value": "succo",
+          "correct": false
+        },
+        {
+          "value": "acqua",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/4/42/Milk_-_olly_claxton.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "lait",
+          "correct": true
+        },
+        {
+          "value": "eau gazeuse",
+          "correct": false
+        },
+        {
+          "value": "limonade",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "lait",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "succo",
+          "correct": false
+        },
+        {
+          "value": "latte",
+          "correct": true
+        },
+        {
+          "value": "tè",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Orange_juice_1_edit1.jpg/960px-Orange_juice_1_edit1.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "jus",
+          "correct": true
+        },
+        {
+          "value": "chocolat chaud",
+          "correct": false
+        },
+        {
+          "value": "compote de fruits",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "jus",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "latte",
+          "correct": false
+        },
+        {
+          "value": "succo",
+          "correct": true
+        },
+        {
+          "value": "composta di frutta",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "limonata",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "jus",
+          "correct": false
+        },
+        {
+          "value": "limonade",
+          "correct": true
+        },
+        {
+          "value": "smoothie",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "limonade",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "composta di frutta",
+          "correct": false
+        },
+        {
+          "value": "limonata",
+          "correct": true
+        },
+        {
+          "value": "caffè",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "composta di frutta",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "compote de fruits",
+          "correct": true
+        },
+        {
+          "value": "jus",
+          "correct": false
+        },
+        {
+          "value": "eau gazeuse",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "compote de fruits",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "tè",
+          "correct": false
+        },
+        {
+          "value": "composta di frutta",
+          "correct": true
+        },
+        {
+          "value": "caffè",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "acqua frizzante",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "café",
+          "correct": false
+        },
+        {
+          "value": "limonade",
+          "correct": false
+        },
+        {
+          "value": "eau gazeuse",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "eau gazeuse",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "caffè",
+          "correct": false
+        },
+        {
+          "value": "acqua frizzante",
+          "correct": true
+        },
+        {
+          "value": "composta di frutta",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "chocolat chaud",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "cioccolata calda",
+          "correct": true
+        },
+        {
+          "value": "frullato",
+          "correct": false
+        },
+        {
+          "value": "tè",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "chocolat chaud",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "latte",
+          "correct": false
+        },
+        {
+          "value": "limonata",
+          "correct": false
+        },
+        {
+          "value": "cioccolata calda",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Strawberry_smoothie.png",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "smoothie",
+          "correct": true
+        },
+        {
+          "value": "café",
+          "correct": false
+        },
+        {
+          "value": "chocolat chaud",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "smoothie",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "tè",
+          "correct": false
+        },
+        {
+          "value": "composta di frutta",
+          "correct": false
+        },
+        {
+          "value": "frullato",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

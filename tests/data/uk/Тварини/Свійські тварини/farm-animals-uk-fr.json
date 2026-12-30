@@ -1,0 +1,387 @@
+{
+  "id": "test_9281840323959_ac715d",
+  "title": "Animaux de la ferme 🇫🇷",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Sus_scrofa_scrofa.jpg/960px-Sus_scrofa_scrofa.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "oie",
+          "correct": false
+        },
+        {
+          "value": "cochon",
+          "correct": true
+        },
+        {
+          "value": "lapin",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "cochon",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "вівця",
+          "correct": false
+        },
+        {
+          "value": "індик",
+          "correct": false
+        },
+        {
+          "value": "свиня",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Grey_horse_1567.jpg/960px-Grey_horse_1567.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "chèvre",
+          "correct": false
+        },
+        {
+          "value": "cochon",
+          "correct": false
+        },
+        {
+          "value": "cheval",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "cheval",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "кінь",
+          "correct": true
+        },
+        {
+          "value": "гусак",
+          "correct": false
+        },
+        {
+          "value": "кролик",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Cow_female_black_white.jpg/1280px-Cow_female_black_white.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "dindon",
+          "correct": false
+        },
+        {
+          "value": "vache",
+          "correct": true
+        },
+        {
+          "value": "cheval",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "vache",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "курка",
+          "correct": false
+        },
+        {
+          "value": "корова",
+          "correct": true
+        },
+        {
+          "value": "вівця",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flock_of_sheep.jpg/500px-Flock_of_sheep.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "oie",
+          "correct": false
+        },
+        {
+          "value": "mouton",
+          "correct": true
+        },
+        {
+          "value": "vache",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "mouton",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "вівця",
+          "correct": true
+        },
+        {
+          "value": "кролик",
+          "correct": false
+        },
+        {
+          "value": "індик",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Domestic_Goat_Portrait_%28aka%29.jpg/1280px-Domestic_Goat_Portrait_%28aka%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "oie",
+          "correct": false
+        },
+        {
+          "value": "chèvre",
+          "correct": true
+        },
+        {
+          "value": "cheval",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "chèvre",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "коза",
+          "correct": true
+        },
+        {
+          "value": "кролик",
+          "correct": false
+        },
+        {
+          "value": "курка",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Chicken_on_the_grounds_of_Melville_Castle.jpg/1920px-Chicken_on_the_grounds_of_Melville_Castle.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "poule",
+          "correct": true
+        },
+        {
+          "value": "cochon",
+          "correct": false
+        },
+        {
+          "value": "chèvre",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "poule",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "індик",
+          "correct": false
+        },
+        {
+          "value": "курка",
+          "correct": true
+        },
+        {
+          "value": "корова",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ducks_in_plymouth%2C_massachusetts.jpg/500px-Ducks_in_plymouth%2C_massachusetts.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "canard",
+          "correct": true
+        },
+        {
+          "value": "vache",
+          "correct": false
+        },
+        {
+          "value": "oie",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "canard",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "коза",
+          "correct": false
+        },
+        {
+          "value": "кінь",
+          "correct": false
+        },
+        {
+          "value": "качка",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Oryctolagus_cuniculus_Rcdo.jpg/960px-Oryctolagus_cuniculus_Rcdo.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "oie",
+          "correct": false
+        },
+        {
+          "value": "canard",
+          "correct": false
+        },
+        {
+          "value": "lapin",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "lapin",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "кролик",
+          "correct": true
+        },
+        {
+          "value": "свиня",
+          "correct": false
+        },
+        {
+          "value": "вівця",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Anser_albifrons_30050.JPG/960px-Anser_albifrons_30050.JPG",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "oie",
+          "correct": true
+        },
+        {
+          "value": "vache",
+          "correct": false
+        },
+        {
+          "value": "lapin",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "oie",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "індик",
+          "correct": false
+        },
+        {
+          "value": "гусак",
+          "correct": true
+        },
+        {
+          "value": "качка",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Male_wild_turkey_%28Meleagris_gallopavo%29_strutting.jpg/960px-Male_wild_turkey_%28Meleagris_gallopavo%29_strutting.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "canard",
+          "correct": false
+        },
+        {
+          "value": "vache",
+          "correct": false
+        },
+        {
+          "value": "dindon",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "dindon",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "гусак",
+          "correct": false
+        },
+        {
+          "value": "курка",
+          "correct": false
+        },
+        {
+          "value": "індик",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

@@ -1,0 +1,387 @@
+{
+  "id": "test_2279073113490_b9e55e",
+  "title": "Zahlen 1-10 🇩🇪",
+  "exercises": [
+    {
+      "question": "jeden",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "eins",
+          "correct": true
+        },
+        {
+          "value": "neun",
+          "correct": false
+        },
+        {
+          "value": "fünf",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "eins",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "dwa",
+          "correct": false
+        },
+        {
+          "value": "trzy",
+          "correct": false
+        },
+        {
+          "value": "jeden",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "dwa",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sieben",
+          "correct": false
+        },
+        {
+          "value": "zwei",
+          "correct": true
+        },
+        {
+          "value": "drei",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "zwei",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "siedem",
+          "correct": false
+        },
+        {
+          "value": "dwa",
+          "correct": true
+        },
+        {
+          "value": "cztery",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "trzy",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "drei",
+          "correct": true
+        },
+        {
+          "value": "neun",
+          "correct": false
+        },
+        {
+          "value": "fünf",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "drei",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "trzy",
+          "correct": true
+        },
+        {
+          "value": "dziesięć",
+          "correct": false
+        },
+        {
+          "value": "siedem",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "vier",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "dziewięć",
+          "correct": false
+        },
+        {
+          "value": "cztery",
+          "correct": true
+        },
+        {
+          "value": "jeden",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "vier",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "siedem",
+          "correct": false
+        },
+        {
+          "value": "cztery",
+          "correct": true
+        },
+        {
+          "value": "dziesięć",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "fünf",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "dziewięć",
+          "correct": false
+        },
+        {
+          "value": "pięć",
+          "correct": true
+        },
+        {
+          "value": "jeden",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "fünf",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "trzy",
+          "correct": false
+        },
+        {
+          "value": "pięć",
+          "correct": true
+        },
+        {
+          "value": "dwa",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sechs",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sześć",
+          "correct": true
+        },
+        {
+          "value": "dziewięć",
+          "correct": false
+        },
+        {
+          "value": "dziesięć",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sechs",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "dziesięć",
+          "correct": false
+        },
+        {
+          "value": "sześć",
+          "correct": true
+        },
+        {
+          "value": "dwa",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sieben",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "dziewięć",
+          "correct": false
+        },
+        {
+          "value": "siedem",
+          "correct": true
+        },
+        {
+          "value": "sześć",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sieben",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "trzy",
+          "correct": false
+        },
+        {
+          "value": "sześć",
+          "correct": false
+        },
+        {
+          "value": "siedem",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "acht",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "osiem",
+          "correct": true
+        },
+        {
+          "value": "dziesięć",
+          "correct": false
+        },
+        {
+          "value": "sześć",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "acht",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "osiem",
+          "correct": true
+        },
+        {
+          "value": "jeden",
+          "correct": false
+        },
+        {
+          "value": "dziewięć",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "dziewięć",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "neun",
+          "correct": true
+        },
+        {
+          "value": "vier",
+          "correct": false
+        },
+        {
+          "value": "zehn",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "neun",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "dziesięć",
+          "correct": false
+        },
+        {
+          "value": "sześć",
+          "correct": false
+        },
+        {
+          "value": "dziewięć",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "zehn",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "trzy",
+          "correct": false
+        },
+        {
+          "value": "dziewięć",
+          "correct": false
+        },
+        {
+          "value": "dziesięć",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "zehn",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "trzy",
+          "correct": false
+        },
+        {
+          "value": "jeden",
+          "correct": false
+        },
+        {
+          "value": "dziesięć",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

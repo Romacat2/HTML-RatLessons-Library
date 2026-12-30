@@ -1,0 +1,185 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "tests/data/de/Tiere/Tropische Tiere",
+    "en": "tests/data/en/Animals/Tropical animals",
+    "es": "tests/data/es/Animales/Animales tropicales",
+    "fr": "tests/data/fr/Animaux/Animaux tropicaux",
+    "it": "tests/data/it/Animali/Animali tropicali",
+    "pl": "tests/data/pl/Zwierzęta/Zwierzęta tropikalne",
+    "pt": "tests/data/pt/Animais/Animais tropicais",
+    "uk": "tests/data/uk/Тварини/Тропічні тварини"
+  },
+  "titles": {
+    "de": "Tropische Tiere",
+    "en": "Tropical animals",
+    "es": "Animales tropicales",
+    "fr": "Animaux tropicaux",
+    "it": "Animali tropicali",
+    "pl": "Zwierzęta tropikalne",
+    "pt": "Animais tropicais",
+    "uk": "Тропічні тварини"
+  },
+  "words": [
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent_%28cropped%29.jpg/1280px-006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent_%28cropped%29.jpg",
+      "photo_description": "Toco toucan, Encontro das Águas State Park",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Tukan",
+        "en": "toucan",
+        "es": "tucán",
+        "fr": "toucan",
+        "it": "tucano",
+        "pl": "tukan",
+        "pt": "tucano",
+        "uk": "тукан"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Florida_Box_Turtle_Digon3.jpg/1280px-Florida_Box_Turtle_Digon3.jpg",
+      "photo_description": "Florida Box Turtle",
+      "author": "Jonathan Zander",
+      "license": "CC BY-SA 3.0",
+      "translations": {
+        "de": "Schildkröte",
+        "en": "turtle",
+        "es": "tortuga",
+        "fr": "tortue",
+        "it": "tartaruga",
+        "pl": "żółw",
+        "pt": "tartaruga",
+        "uk": "черепаха"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg/1280px-Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg",
+      "photo_description": "Bengal tiger in Sanjay Dubri Tiger Reserve",
+      "author": "Tisha Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Tiger",
+        "en": "tiger",
+        "es": "tigre",
+        "fr": "tigre",
+        "it": "tigre",
+        "pl": "tygrys",
+        "pt": "tigre",
+        "uk": "тигр"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Schimpanse_Zoo_Leipzig.jpg/960px-Schimpanse_Zoo_Leipzig.jpg",
+      "photo_description": "Schimpanse, Zoo Leipzig",
+      "author": "Thomas Lersch",
+      "license": "CC BY 2.5",
+      "translations": {
+        "de": "Schimpanse",
+        "en": "chimpanzee",
+        "es": "chimpancé",
+        "fr": "chimpanzé",
+        "it": "scimpanzé",
+        "pl": "szympans",
+        "pt": "chimpanzé",
+        "uk": "шимпанзе"
+      }
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Ara_chloroptera_-Gatorland-6.jpg",
+      "photo_description": "Ara chloroptera, Gatorland",
+      "author": "Josh Hallett & Gatorland",
+      "license": "CC BY 2.0",
+      "translations": {
+        "de": "Ara",
+        "en": "macaw",
+        "es": "guacamayo",
+        "fr": "ara",
+        "it": "ara",
+        "pl": "ara",
+        "pt": "arara",
+        "uk": "папуга ара"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/NileCrocodile.jpg/960px-NileCrocodile.jpg",
+      "photo_description": "Nile Crocodile",
+      "author": "Dewet",
+      "license": "CC BY-SA 2.0",
+      "translations": {
+        "de": "Krokodil",
+        "en": "crocodile",
+        "es": "cocodrilo",
+        "fr": "crocodile",
+        "it": "coccodrillo",
+        "pl": "krokodyl",
+        "pt": "crocodilo",
+        "uk": "крокодил"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Trimeresurus_sabahi_fucatus%2C_Banded_pit_viper_-_Takua_Pa_District%2C_Phang-nga_Province_%2846710893582%29.jpg/1920px-Trimeresurus_sabahi_fucatus%2C_Banded_pit_viper_-_Takua_Pa_District%2C_Phang-nga_Province_%2846710893582%29.jpg",
+      "photo_description": "Trimeresurus sabahi fucatus, Banded pit viper",
+      "author": "Rushenb",
+      "license": "CC BY-SA 2.0",
+      "translations": {
+        "de": "Schlange",
+        "en": "snake",
+        "es": "serpiente",
+        "fr": "serpent",
+        "it": "serpente",
+        "pl": "wąż",
+        "pt": "cobra",
+        "uk": "змія"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Jaguar_%28Panthera_onca_palustris%29_male_Three_Brothers_River_2.jpg/1280px-Jaguar_%28Panthera_onca_palustris%29_male_Three_Brothers_River_2.jpg",
+      "photo_description": "Jaguar (Panthera onca palustris) male, Three Brothers River",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Jaguar",
+        "en": "jaguar",
+        "es": "jaguar",
+        "fr": "jaguar",
+        "it": "giaguaro",
+        "pl": "jaguar",
+        "pt": "onça-pintada",
+        "uk": "ягуар"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Bicho-pregui%C3%A7a_3.jpg/1280px-Bicho-pregui%C3%A7a_3.jpg",
+      "photo_description": "Bicho-preguiça (sloth)",
+      "author": "Daniella Maraschiello",
+      "license": "CC BY-SA 4.0",
+      "translations": {
+        "de": "Faultier",
+        "en": "sloth",
+        "es": "perezoso",
+        "fr": "paresseux",
+        "it": "bradipo",
+        "pl": "leniwiec",
+        "pt": "preguiça",
+        "uk": "лінивець"
+      }
+    },
+    {
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Panther_Chameleon_738367_%28cropped%29.jpg/1280px-Panther_Chameleon_738367_%28cropped%29.jpg",
+      "photo_description": "Panther Chameleon",
+      "author": "Rod Waddington",
+      "license": "CC BY-SA 2.0",
+      "translations": {
+        "de": "Chamäleon",
+        "en": "chameleon",
+        "es": "camaleón",
+        "fr": "caméléon",
+        "it": "camaleonte",
+        "pl": "kameleon",
+        "pt": "camaleão",
+        "uk": "хамелеон"
+      }
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "id": "test_6496037043747_fb4817",
+  "title": "Animaux de la forêt 🇫🇷",
+  "exercises": [
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2010-kodiak-bear-1.jpg/1280px-2010-kodiak-bear-1.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ours",
+          "correct": true
+        },
+        {
+          "value": "écureuil",
+          "correct": false
+        },
+        {
+          "value": "hérisson",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "ours",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "вовк",
+          "correct": false
+        },
+        {
+          "value": "білка",
+          "correct": false
+        },
+        {
+          "value": "ведмідь",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Eurasian_Wolf_in_Skansen_Zoo_1.jpg/1280px-Eurasian_Wolf_in_Skansen_Zoo_1.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "hibou",
+          "correct": false
+        },
+        {
+          "value": "chauve-souris",
+          "correct": false
+        },
+        {
+          "value": "loup",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "loup",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "ведмідь",
+          "correct": false
+        },
+        {
+          "value": "вовк",
+          "correct": true
+        },
+        {
+          "value": "їжак",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%284%C3%973%29.jpg/1920px-Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%284%C3%973%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "renard",
+          "correct": true
+        },
+        {
+          "value": "cerf",
+          "correct": false
+        },
+        {
+          "value": "écureuil",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "renard",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "лисиця",
+          "correct": true
+        },
+        {
+          "value": "лось",
+          "correct": false
+        },
+        {
+          "value": "білка",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Cervus_elaphus_LC0367.jpg/960px-Cervus_elaphus_LC0367.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "cerf",
+          "correct": true
+        },
+        {
+          "value": "hérisson",
+          "correct": false
+        },
+        {
+          "value": "chauve-souris",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "cerf",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "дятел",
+          "correct": false
+        },
+        {
+          "value": "олень",
+          "correct": true
+        },
+        {
+          "value": "кажан",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Eichh%C3%B6rnchen_D%C3%BCsseldorf_Hofgarten_edit.jpg/1280px-Eichh%C3%B6rnchen_D%C3%BCsseldorf_Hofgarten_edit.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ours",
+          "correct": false
+        },
+        {
+          "value": "écureuil",
+          "correct": true
+        },
+        {
+          "value": "hérisson",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "écureuil",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "лисиця",
+          "correct": false
+        },
+        {
+          "value": "білка",
+          "correct": true
+        },
+        {
+          "value": "їжак",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Hedgehog_%2842787816054%29.jpg/1280px-Hedgehog_%2842787816054%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "cerf",
+          "correct": false
+        },
+        {
+          "value": "chauve-souris",
+          "correct": false
+        },
+        {
+          "value": "hérisson",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "hérisson",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "олень",
+          "correct": false
+        },
+        {
+          "value": "їжак",
+          "correct": true
+        },
+        {
+          "value": "ведмідь",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Bubo_bubo_sibiricus_-_01.JPG/500px-Bubo_bubo_sibiricus_-_01.JPG",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "orignal",
+          "correct": false
+        },
+        {
+          "value": "hérisson",
+          "correct": false
+        },
+        {
+          "value": "hibou",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "hibou",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "ведмідь",
+          "correct": false
+        },
+        {
+          "value": "кажан",
+          "correct": false
+        },
+        {
+          "value": "сова",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Nyctalus_noctula.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "renard",
+          "correct": false
+        },
+        {
+          "value": "ours",
+          "correct": false
+        },
+        {
+          "value": "chauve-souris",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "chauve-souris",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "дятел",
+          "correct": false
+        },
+        {
+          "value": "ведмідь",
+          "correct": false
+        },
+        {
+          "value": "кажан",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/White-backed_woodpecker_%2851277473958%29.jpg/1280px-White-backed_woodpecker_%2851277473958%29.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "hibou",
+          "correct": false
+        },
+        {
+          "value": "pic",
+          "correct": true
+        },
+        {
+          "value": "écureuil",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "pic",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "олень",
+          "correct": false
+        },
+        {
+          "value": "ведмідь",
+          "correct": false
+        },
+        {
+          "value": "дятел",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Bigbullmoose.jpg/960px-Bigbullmoose.jpg",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "hibou",
+          "correct": false
+        },
+        {
+          "value": "pic",
+          "correct": false
+        },
+        {
+          "value": "orignal",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "orignal",
+      "audio": true,
+      "lang": "fr-fr",
+      "options": [
+        {
+          "value": "кажан",
+          "correct": false
+        },
+        {
+          "value": "лось",
+          "correct": true
+        },
+        {
+          "value": "сова",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}
