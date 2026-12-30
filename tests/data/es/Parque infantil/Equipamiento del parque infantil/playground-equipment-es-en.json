@@ -1,0 +1,387 @@
+{
+  "id": "test_2559798104331_f43a62",
+  "title": "Playground equipment 🇬🇧",
+  "exercises": [
+    {
+      "question": "columpio",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "swing",
+          "correct": true
+        },
+        {
+          "value": "bench",
+          "correct": false
+        },
+        {
+          "value": "climbing net",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "swing",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "banco",
+          "correct": false
+        },
+        {
+          "value": "columpio",
+          "correct": true
+        },
+        {
+          "value": "piscina de bolas",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🛝",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "merry-go-round",
+          "correct": false
+        },
+        {
+          "value": "slide",
+          "correct": true
+        },
+        {
+          "value": "ball pit",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "slide",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "columpio",
+          "correct": false
+        },
+        {
+          "value": "cajón de arena",
+          "correct": false
+        },
+        {
+          "value": "tobogán",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "cajón de arena",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "slide",
+          "correct": false
+        },
+        {
+          "value": "sandbox",
+          "correct": true
+        },
+        {
+          "value": "merry-go-round",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sandbox",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "cajón de arena",
+          "correct": true
+        },
+        {
+          "value": "columpio",
+          "correct": false
+        },
+        {
+          "value": "cama elástica",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "merry-go-round",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "banco",
+          "correct": false
+        },
+        {
+          "value": "tiovivo",
+          "correct": true
+        },
+        {
+          "value": "piscina de bolas",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "merry-go-round",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "tiovivo",
+          "correct": true
+        },
+        {
+          "value": "banco",
+          "correct": false
+        },
+        {
+          "value": "piscina de bolas",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "horizontal bar",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "barra fija",
+          "correct": true
+        },
+        {
+          "value": "cama elástica",
+          "correct": false
+        },
+        {
+          "value": "tiovivo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "horizontal bar",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "cama elástica",
+          "correct": false
+        },
+        {
+          "value": "barra fija",
+          "correct": true
+        },
+        {
+          "value": "piscina de bolas",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "climbing frame",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "tiovivo",
+          "correct": false
+        },
+        {
+          "value": "estructura para escalar",
+          "correct": true
+        },
+        {
+          "value": "cama elástica",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "climbing frame",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "piscina de bolas",
+          "correct": false
+        },
+        {
+          "value": "estructura para escalar",
+          "correct": true
+        },
+        {
+          "value": "banco",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "cama elástica",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "trampoline",
+          "correct": true
+        },
+        {
+          "value": "bench",
+          "correct": false
+        },
+        {
+          "value": "swing",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "trampoline",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "barra fija",
+          "correct": false
+        },
+        {
+          "value": "tobogán",
+          "correct": false
+        },
+        {
+          "value": "cama elástica",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "bench",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "columpio",
+          "correct": false
+        },
+        {
+          "value": "banco",
+          "correct": true
+        },
+        {
+          "value": "estructura para escalar",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "bench",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "banco",
+          "correct": true
+        },
+        {
+          "value": "cama elástica",
+          "correct": false
+        },
+        {
+          "value": "columpio",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "ball pit",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "piscina de bolas",
+          "correct": true
+        },
+        {
+          "value": "barra fija",
+          "correct": false
+        },
+        {
+          "value": "estructura para escalar",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "ball pit",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "piscina de bolas",
+          "correct": true
+        },
+        {
+          "value": "barra fija",
+          "correct": false
+        },
+        {
+          "value": "tiovivo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "climbing net",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "red para trepar",
+          "correct": true
+        },
+        {
+          "value": "tiovivo",
+          "correct": false
+        },
+        {
+          "value": "barra fija",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "climbing net",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "banco",
+          "correct": false
+        },
+        {
+          "value": "cama elástica",
+          "correct": false
+        },
+        {
+          "value": "red para trepar",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

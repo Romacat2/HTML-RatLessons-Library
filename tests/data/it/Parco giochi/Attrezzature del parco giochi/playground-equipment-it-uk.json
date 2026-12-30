@@ -1,0 +1,387 @@
+{
+  "id": "test_2537032693022_379744",
+  "title": "Дитячий майданчик 🇺🇦",
+  "exercises": [
+    {
+      "question": "altalena",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "гойдалка",
+          "correct": true
+        },
+        {
+          "value": "пісочниця",
+          "correct": false
+        },
+        {
+          "value": "гірка",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "гойдалка",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "altalena",
+          "correct": true
+        },
+        {
+          "value": "panchina",
+          "correct": false
+        },
+        {
+          "value": "scivolo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🛝",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "турнік",
+          "correct": false
+        },
+        {
+          "value": "гірка",
+          "correct": true
+        },
+        {
+          "value": "басейн з кульками",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "гірка",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "scivolo",
+          "correct": true
+        },
+        {
+          "value": "trampolino",
+          "correct": false
+        },
+        {
+          "value": "piscina di palline",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "пісочниця",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sabbionaia",
+          "correct": true
+        },
+        {
+          "value": "sbarra",
+          "correct": false
+        },
+        {
+          "value": "giostra",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "пісочниця",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "sabbionaia",
+          "correct": true
+        },
+        {
+          "value": "sbarra",
+          "correct": false
+        },
+        {
+          "value": "trampolino",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "giostra",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "гірка",
+          "correct": false
+        },
+        {
+          "value": "гойдалка",
+          "correct": false
+        },
+        {
+          "value": "карусель",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "карусель",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "giostra",
+          "correct": true
+        },
+        {
+          "value": "piscina di palline",
+          "correct": false
+        },
+        {
+          "value": "trampolino",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sbarra",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "пісочниця",
+          "correct": false
+        },
+        {
+          "value": "турнік",
+          "correct": true
+        },
+        {
+          "value": "гойдалка",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "турнік",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "sbarra",
+          "correct": true
+        },
+        {
+          "value": "altalena",
+          "correct": false
+        },
+        {
+          "value": "rete per arrampicata",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "struttura per arrampicata",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "карусель",
+          "correct": false
+        },
+        {
+          "value": "лавка",
+          "correct": false
+        },
+        {
+          "value": "драбинка",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "драбинка",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "altalena",
+          "correct": false
+        },
+        {
+          "value": "rete per arrampicata",
+          "correct": false
+        },
+        {
+          "value": "struttura per arrampicata",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "батут",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "piscina di palline",
+          "correct": false
+        },
+        {
+          "value": "trampolino",
+          "correct": true
+        },
+        {
+          "value": "scivolo",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "батут",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "struttura per arrampicata",
+          "correct": false
+        },
+        {
+          "value": "trampolino",
+          "correct": true
+        },
+        {
+          "value": "rete per arrampicata",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "лавка",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "rete per arrampicata",
+          "correct": false
+        },
+        {
+          "value": "panchina",
+          "correct": true
+        },
+        {
+          "value": "struttura per arrampicata",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "лавка",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "trampolino",
+          "correct": false
+        },
+        {
+          "value": "panchina",
+          "correct": true
+        },
+        {
+          "value": "giostra",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "piscina di palline",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "басейн з кульками",
+          "correct": true
+        },
+        {
+          "value": "турнік",
+          "correct": false
+        },
+        {
+          "value": "батут",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "басейн з кульками",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "piscina di palline",
+          "correct": true
+        },
+        {
+          "value": "trampolino",
+          "correct": false
+        },
+        {
+          "value": "giostra",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "rete per arrampicata",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "пісочниця",
+          "correct": false
+        },
+        {
+          "value": "арка для лазіння",
+          "correct": true
+        },
+        {
+          "value": "турнік",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "арка для лазіння",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "rete per arrampicata",
+          "correct": true
+        },
+        {
+          "value": "sabbionaia",
+          "correct": false
+        },
+        {
+          "value": "altalena",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

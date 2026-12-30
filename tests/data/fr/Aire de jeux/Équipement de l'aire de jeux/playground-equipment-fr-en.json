@@ -1,0 +1,387 @@
+{
+  "id": "test_6430292750535_3da70a",
+  "title": "Playground equipment 🇬🇧",
+  "exercises": [
+    {
+      "question": "balançoire",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ball pit",
+          "correct": false
+        },
+        {
+          "value": "trampoline",
+          "correct": false
+        },
+        {
+          "value": "swing",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "swing",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "filet d'escalade",
+          "correct": false
+        },
+        {
+          "value": "banc",
+          "correct": false
+        },
+        {
+          "value": "balançoire",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "🛝",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ball pit",
+          "correct": false
+        },
+        {
+          "value": "slide",
+          "correct": true
+        },
+        {
+          "value": "horizontal bar",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "slide",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "trampoline",
+          "correct": false
+        },
+        {
+          "value": "toboggan",
+          "correct": true
+        },
+        {
+          "value": "filet d'escalade",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "bac à sable",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "trampoline",
+          "correct": false
+        },
+        {
+          "value": "climbing net",
+          "correct": false
+        },
+        {
+          "value": "sandbox",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "sandbox",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "bac à sable",
+          "correct": true
+        },
+        {
+          "value": "banc",
+          "correct": false
+        },
+        {
+          "value": "barre fixe",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "manège",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "merry-go-round",
+          "correct": true
+        },
+        {
+          "value": "slide",
+          "correct": false
+        },
+        {
+          "value": "ball pit",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "merry-go-round",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "manège",
+          "correct": true
+        },
+        {
+          "value": "toboggan",
+          "correct": false
+        },
+        {
+          "value": "trampoline",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "barre fixe",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "climbing net",
+          "correct": false
+        },
+        {
+          "value": "ball pit",
+          "correct": false
+        },
+        {
+          "value": "horizontal bar",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "horizontal bar",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "barre fixe",
+          "correct": true
+        },
+        {
+          "value": "filet d'escalade",
+          "correct": false
+        },
+        {
+          "value": "manège",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "climbing frame",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "cage à écureuil",
+          "correct": true
+        },
+        {
+          "value": "bac à sable",
+          "correct": false
+        },
+        {
+          "value": "filet d'escalade",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "climbing frame",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "cage à écureuil",
+          "correct": true
+        },
+        {
+          "value": "balançoire",
+          "correct": false
+        },
+        {
+          "value": "toboggan",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "trampoline",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "balançoire",
+          "correct": false
+        },
+        {
+          "value": "trampoline",
+          "correct": true
+        },
+        {
+          "value": "barre fixe",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "trampoline",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "trampoline",
+          "correct": true
+        },
+        {
+          "value": "toboggan",
+          "correct": false
+        },
+        {
+          "value": "barre fixe",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "banc",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "bench",
+          "correct": true
+        },
+        {
+          "value": "horizontal bar",
+          "correct": false
+        },
+        {
+          "value": "slide",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "bench",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "bac à sable",
+          "correct": false
+        },
+        {
+          "value": "banc",
+          "correct": true
+        },
+        {
+          "value": "cage à écureuil",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "piscine à balles",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "climbing net",
+          "correct": false
+        },
+        {
+          "value": "merry-go-round",
+          "correct": false
+        },
+        {
+          "value": "ball pit",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "ball pit",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "piscine à balles",
+          "correct": true
+        },
+        {
+          "value": "trampoline",
+          "correct": false
+        },
+        {
+          "value": "cage à écureuil",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "climbing net",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "barre fixe",
+          "correct": false
+        },
+        {
+          "value": "filet d'escalade",
+          "correct": true
+        },
+        {
+          "value": "bac à sable",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "climbing net",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "manège",
+          "correct": false
+        },
+        {
+          "value": "filet d'escalade",
+          "correct": true
+        },
+        {
+          "value": "cage à écureuil",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

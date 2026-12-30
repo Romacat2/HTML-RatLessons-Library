@@ -1,0 +1,387 @@
+{
+  "id": "test_6821210255396_a2fa13",
+  "title": "Attrezzature del parco giochi 🇮🇹",
+  "exercises": [
+    {
+      "question": "altalena",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sandbox",
+          "correct": false
+        },
+        {
+          "value": "slide",
+          "correct": false
+        },
+        {
+          "value": "swing",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "altalena",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "sandbox",
+          "correct": false
+        },
+        {
+          "value": "swing",
+          "correct": true
+        },
+        {
+          "value": "ball pit",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🛝",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "scivolo",
+          "correct": true
+        },
+        {
+          "value": "panchina",
+          "correct": false
+        },
+        {
+          "value": "struttura per arrampicata",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "scivolo",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "slide",
+          "correct": true
+        },
+        {
+          "value": "climbing frame",
+          "correct": false
+        },
+        {
+          "value": "ball pit",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sabbionaia",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "climbing frame",
+          "correct": false
+        },
+        {
+          "value": "ball pit",
+          "correct": false
+        },
+        {
+          "value": "sandbox",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "sabbionaia",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "sandbox",
+          "correct": true
+        },
+        {
+          "value": "slide",
+          "correct": false
+        },
+        {
+          "value": "trampoline",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "merry-go-round",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "giostra",
+          "correct": true
+        },
+        {
+          "value": "sabbionaia",
+          "correct": false
+        },
+        {
+          "value": "piscina di palline",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "giostra",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "sandbox",
+          "correct": false
+        },
+        {
+          "value": "ball pit",
+          "correct": false
+        },
+        {
+          "value": "merry-go-round",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "sbarra",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "trampoline",
+          "correct": false
+        },
+        {
+          "value": "ball pit",
+          "correct": false
+        },
+        {
+          "value": "horizontal bar",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "sbarra",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "merry-go-round",
+          "correct": false
+        },
+        {
+          "value": "horizontal bar",
+          "correct": true
+        },
+        {
+          "value": "sandbox",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "climbing frame",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "struttura per arrampicata",
+          "correct": true
+        },
+        {
+          "value": "panchina",
+          "correct": false
+        },
+        {
+          "value": "sbarra",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "struttura per arrampicata",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "trampoline",
+          "correct": false
+        },
+        {
+          "value": "climbing net",
+          "correct": false
+        },
+        {
+          "value": "climbing frame",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "trampolino",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sandbox",
+          "correct": false
+        },
+        {
+          "value": "trampoline",
+          "correct": true
+        },
+        {
+          "value": "swing",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "trampolino",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "sandbox",
+          "correct": false
+        },
+        {
+          "value": "trampoline",
+          "correct": true
+        },
+        {
+          "value": "bench",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "panchina",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "bench",
+          "correct": true
+        },
+        {
+          "value": "ball pit",
+          "correct": false
+        },
+        {
+          "value": "horizontal bar",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "panchina",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "bench",
+          "correct": true
+        },
+        {
+          "value": "climbing net",
+          "correct": false
+        },
+        {
+          "value": "horizontal bar",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "piscina di palline",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "horizontal bar",
+          "correct": false
+        },
+        {
+          "value": "ball pit",
+          "correct": true
+        },
+        {
+          "value": "merry-go-round",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "piscina di palline",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "climbing net",
+          "correct": false
+        },
+        {
+          "value": "merry-go-round",
+          "correct": false
+        },
+        {
+          "value": "ball pit",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "rete per arrampicata",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "swing",
+          "correct": false
+        },
+        {
+          "value": "bench",
+          "correct": false
+        },
+        {
+          "value": "climbing net",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "rete per arrampicata",
+      "audio": true,
+      "lang": "it-it",
+      "options": [
+        {
+          "value": "climbing frame",
+          "correct": false
+        },
+        {
+          "value": "climbing net",
+          "correct": true
+        },
+        {
+          "value": "trampoline",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

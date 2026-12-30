@@ -1,0 +1,387 @@
+{
+  "id": "test_5966278797988_da925d",
+  "title": "Дитячий майданчик 🇺🇦",
+  "exercises": [
+    {
+      "question": "swing",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "турнік",
+          "correct": false
+        },
+        {
+          "value": "пісочниця",
+          "correct": false
+        },
+        {
+          "value": "гойдалка",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "гойдалка",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "horizontal bar",
+          "correct": false
+        },
+        {
+          "value": "swing",
+          "correct": true
+        },
+        {
+          "value": "climbing net",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🛝",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "арка для лазіння",
+          "correct": false
+        },
+        {
+          "value": "драбинка",
+          "correct": false
+        },
+        {
+          "value": "гірка",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "гірка",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "climbing net",
+          "correct": false
+        },
+        {
+          "value": "climbing frame",
+          "correct": false
+        },
+        {
+          "value": "slide",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "пісочниця",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ball pit",
+          "correct": false
+        },
+        {
+          "value": "merry-go-round",
+          "correct": false
+        },
+        {
+          "value": "sandbox",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "пісочниця",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "sandbox",
+          "correct": true
+        },
+        {
+          "value": "climbing net",
+          "correct": false
+        },
+        {
+          "value": "horizontal bar",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "merry-go-round",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "пісочниця",
+          "correct": false
+        },
+        {
+          "value": "драбинка",
+          "correct": false
+        },
+        {
+          "value": "карусель",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "карусель",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "merry-go-round",
+          "correct": true
+        },
+        {
+          "value": "bench",
+          "correct": false
+        },
+        {
+          "value": "sandbox",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "horizontal bar",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "турнік",
+          "correct": true
+        },
+        {
+          "value": "карусель",
+          "correct": false
+        },
+        {
+          "value": "гойдалка",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "турнік",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "horizontal bar",
+          "correct": true
+        },
+        {
+          "value": "trampoline",
+          "correct": false
+        },
+        {
+          "value": "climbing frame",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "climbing frame",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "басейн з кульками",
+          "correct": false
+        },
+        {
+          "value": "гойдалка",
+          "correct": false
+        },
+        {
+          "value": "драбинка",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "драбинка",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "climbing frame",
+          "correct": true
+        },
+        {
+          "value": "bench",
+          "correct": false
+        },
+        {
+          "value": "ball pit",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "trampoline",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "лавка",
+          "correct": false
+        },
+        {
+          "value": "пісочниця",
+          "correct": false
+        },
+        {
+          "value": "батут",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "батут",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "trampoline",
+          "correct": true
+        },
+        {
+          "value": "climbing net",
+          "correct": false
+        },
+        {
+          "value": "merry-go-round",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "bench",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "лавка",
+          "correct": true
+        },
+        {
+          "value": "драбинка",
+          "correct": false
+        },
+        {
+          "value": "турнік",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "лавка",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "trampoline",
+          "correct": false
+        },
+        {
+          "value": "bench",
+          "correct": true
+        },
+        {
+          "value": "climbing frame",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "басейн з кульками",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "horizontal bar",
+          "correct": false
+        },
+        {
+          "value": "ball pit",
+          "correct": true
+        },
+        {
+          "value": "climbing net",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "басейн з кульками",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "horizontal bar",
+          "correct": false
+        },
+        {
+          "value": "ball pit",
+          "correct": true
+        },
+        {
+          "value": "slide",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "арка для лазіння",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "climbing frame",
+          "correct": false
+        },
+        {
+          "value": "bench",
+          "correct": false
+        },
+        {
+          "value": "climbing net",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "арка для лазіння",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "merry-go-round",
+          "correct": false
+        },
+        {
+          "value": "climbing net",
+          "correct": true
+        },
+        {
+          "value": "ball pit",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

@@ -1,0 +1,151 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "tests/data/de/Körper/Körperteile",
+    "en": "tests/data/en/Body/Body parts",
+    "es": "tests/data/es/Cuerpo/Partes del cuerpo",
+    "fr": "tests/data/fr/Corps/Parties du corps",
+    "it": "tests/data/it/Corpo/Parti del corpo",
+    "pl": "tests/data/pl/Ciało/Części ciała",
+    "pt": "tests/data/pt/Corpo/Partes do corpo",
+    "uk": "tests/data/uk/Тіло/Частини тіла"
+  },
+  "titles": {
+    "de": "Körperteile",
+    "en": "Body parts",
+    "es": "Partes del cuerpo",
+    "fr": "Parties du corps",
+    "it": "Parti del corpo",
+    "pl": "Części ciała",
+    "pt": "Partes do corpo",
+    "uk": "Частини тіла"
+  },
+  "words": [
+    {
+      "translations": {
+        "de": "Kopf",
+        "en": "head",
+        "es": "cabeza",
+        "fr": "tête",
+        "it": "testa",
+        "pl": "głowa",
+        "pt": "cabeça",
+        "uk": "голова"
+      }
+    },
+    {
+      "emoji": "👀",
+      "translations": {
+        "de": "Augen",
+        "en": "eyes",
+        "es": "ojos",
+        "fr": "yeux",
+        "it": "occhi",
+        "pl": "oczy",
+        "pt": "olhos",
+        "uk": "очі"
+      }
+    },
+    {
+      "emoji": "👃",
+      "translations": {
+        "de": "Nase",
+        "en": "nose",
+        "es": "nariz",
+        "fr": "nez",
+        "it": "naso",
+        "pl": "nos",
+        "pt": "nariz",
+        "uk": "ніс"
+      }
+    },
+    {
+      "emoji": "👄",
+      "translations": {
+        "de": "Mund",
+        "en": "mouth",
+        "es": "boca",
+        "fr": "bouche",
+        "it": "bocca",
+        "pl": "usta",
+        "pt": "boca",
+        "uk": "рот"
+      }
+    },
+    {
+      "emoji": "👂",
+      "translations": {
+        "de": "Ohr",
+        "en": "ear",
+        "es": "oreja",
+        "fr": "oreille",
+        "it": "orecchio",
+        "pl": "ucho",
+        "pt": "orelha",
+        "uk": "вухо"
+      }
+    },
+    {
+      "emoji": "🤚",
+      "translations": {
+        "de": "Hand",
+        "en": "hand",
+        "es": "mano",
+        "fr": "main",
+        "it": "mano",
+        "pl": "ręka",
+        "pt": "mão",
+        "uk": "долоня"
+      }
+    },
+    {
+      "emoji": "🦵",
+      "translations": {
+        "de": "Bein",
+        "en": "leg",
+        "es": "pierna",
+        "fr": "jambe",
+        "it": "gamba",
+        "pl": "noga",
+        "pt": "perna",
+        "uk": "нога"
+      }
+    },
+    {
+      "translations": {
+        "de": "Finger",
+        "en": "finger",
+        "es": "dedo",
+        "fr": "doigt",
+        "it": "dito",
+        "pl": "palec",
+        "pt": "dedo",
+        "uk": "палець"
+      }
+    },
+    {
+      "translations": {
+        "de": "Bauch",
+        "en": "belly",
+        "es": "barriga",
+        "fr": "ventre",
+        "it": "pancia",
+        "pl": "brzuch",
+        "pt": "barriga",
+        "uk": "живіт"
+      }
+    },
+    {
+      "translations": {
+        "de": "Rücken",
+        "en": "back",
+        "es": "espalda",
+        "fr": "dos",
+        "it": "schiena",
+        "pl": "plecy",
+        "pt": "costas",
+        "uk": "спина"
+      }
+    }
+  ]
+}

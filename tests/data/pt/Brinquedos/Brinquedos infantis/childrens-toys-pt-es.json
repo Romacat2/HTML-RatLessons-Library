@@ -1,0 +1,387 @@
+{
+  "id": "test_1430345068560_b2aa35",
+  "title": "Juguetes infantiles 🇪🇸",
+  "exercises": [
+    {
+      "question": "⚽",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "pelota",
+          "correct": true
+        },
+        {
+          "value": "muñeca",
+          "correct": false
+        },
+        {
+          "value": "cuerda para saltar",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "pelota",
+      "audio": true,
+      "lang": "es-es",
+      "options": [
+        {
+          "value": "boneca",
+          "correct": false
+        },
+        {
+          "value": "bola",
+          "correct": true
+        },
+        {
+          "value": "conjunto de construção",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "boneca",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "set de construcción",
+          "correct": false
+        },
+        {
+          "value": "oso de peluche",
+          "correct": false
+        },
+        {
+          "value": "muñeca",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "muñeca",
+      "audio": true,
+      "lang": "es-es",
+      "options": [
+        {
+          "value": "carrinho de brinquedo",
+          "correct": false
+        },
+        {
+          "value": "boneca",
+          "correct": true
+        },
+        {
+          "value": "bola",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🧸",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "muñeca",
+          "correct": false
+        },
+        {
+          "value": "oso de peluche",
+          "correct": true
+        },
+        {
+          "value": "bloques de construcción",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "oso de peluche",
+      "audio": true,
+      "lang": "es-es",
+      "options": [
+        {
+          "value": "corda de pular",
+          "correct": false
+        },
+        {
+          "value": "ursinho de pelúcia",
+          "correct": true
+        },
+        {
+          "value": "blocos de construção",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "bloques de construcción",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "corda de pular",
+          "correct": false
+        },
+        {
+          "value": "blocos de construção",
+          "correct": true
+        },
+        {
+          "value": "boneca",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "bloques de construcción",
+      "audio": true,
+      "lang": "es-es",
+      "options": [
+        {
+          "value": "conjunto de construção",
+          "correct": false
+        },
+        {
+          "value": "blocos de construção",
+          "correct": true
+        },
+        {
+          "value": "pião",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "coche de juguete",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "carrinho de brinquedo",
+          "correct": true
+        },
+        {
+          "value": "corda de pular",
+          "correct": false
+        },
+        {
+          "value": "boneca",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "coche de juguete",
+      "audio": true,
+      "lang": "es-es",
+      "options": [
+        {
+          "value": "blocos de construção",
+          "correct": false
+        },
+        {
+          "value": "carrinho de brinquedo",
+          "correct": true
+        },
+        {
+          "value": "balão",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🎈",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "globo",
+          "correct": true
+        },
+        {
+          "value": "pelota",
+          "correct": false
+        },
+        {
+          "value": "rompecabezas",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "globo",
+      "audio": true,
+      "lang": "es-es",
+      "options": [
+        {
+          "value": "balão",
+          "correct": true
+        },
+        {
+          "value": "bola",
+          "correct": false
+        },
+        {
+          "value": "conjunto de construção",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "corda de pular",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "oso de peluche",
+          "correct": false
+        },
+        {
+          "value": "cuerda para saltar",
+          "correct": true
+        },
+        {
+          "value": "rompecabezas",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "cuerda para saltar",
+      "audio": true,
+      "lang": "es-es",
+      "options": [
+        {
+          "value": "corda de pular",
+          "correct": true
+        },
+        {
+          "value": "conjunto de construção",
+          "correct": false
+        },
+        {
+          "value": "quebra-cabeça",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "conjunto de construção",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "coche de juguete",
+          "correct": false
+        },
+        {
+          "value": "set de construcción",
+          "correct": true
+        },
+        {
+          "value": "bloques de construcción",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "set de construcción",
+      "audio": true,
+      "lang": "es-es",
+      "options": [
+        {
+          "value": "pião",
+          "correct": false
+        },
+        {
+          "value": "quebra-cabeça",
+          "correct": false
+        },
+        {
+          "value": "conjunto de construção",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "🧩",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "trompo",
+          "correct": false
+        },
+        {
+          "value": "muñeca",
+          "correct": false
+        },
+        {
+          "value": "rompecabezas",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "rompecabezas",
+      "audio": true,
+      "lang": "es-es",
+      "options": [
+        {
+          "value": "ursinho de pelúcia",
+          "correct": false
+        },
+        {
+          "value": "quebra-cabeça",
+          "correct": true
+        },
+        {
+          "value": "balão",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "trompo",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "pião",
+          "correct": true
+        },
+        {
+          "value": "conjunto de construção",
+          "correct": false
+        },
+        {
+          "value": "balão",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "trompo",
+      "audio": true,
+      "lang": "es-es",
+      "options": [
+        {
+          "value": "pião",
+          "correct": true
+        },
+        {
+          "value": "boneca",
+          "correct": false
+        },
+        {
+          "value": "bola",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

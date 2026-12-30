@@ -1,0 +1,387 @@
+{
+  "id": "test_3644178225678_f1552e",
+  "title": "Körperteile 🇩🇪",
+  "exercises": [
+    {
+      "question": "Kopf",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "живіт",
+          "correct": false
+        },
+        {
+          "value": "голова",
+          "correct": true
+        },
+        {
+          "value": "вухо",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Kopf",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "голова",
+          "correct": true
+        },
+        {
+          "value": "спина",
+          "correct": false
+        },
+        {
+          "value": "рот",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "👀",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Rücken",
+          "correct": false
+        },
+        {
+          "value": "Nase",
+          "correct": false
+        },
+        {
+          "value": "Augen",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Augen",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "палець",
+          "correct": false
+        },
+        {
+          "value": "голова",
+          "correct": false
+        },
+        {
+          "value": "очі",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "👃",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Bauch",
+          "correct": false
+        },
+        {
+          "value": "Finger",
+          "correct": false
+        },
+        {
+          "value": "Nase",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Nase",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "ніс",
+          "correct": true
+        },
+        {
+          "value": "нога",
+          "correct": false
+        },
+        {
+          "value": "палець",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "👄",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Mund",
+          "correct": true
+        },
+        {
+          "value": "Rücken",
+          "correct": false
+        },
+        {
+          "value": "Ohr",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Mund",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "ніс",
+          "correct": false
+        },
+        {
+          "value": "рот",
+          "correct": true
+        },
+        {
+          "value": "очі",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "👂",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Augen",
+          "correct": false
+        },
+        {
+          "value": "Mund",
+          "correct": false
+        },
+        {
+          "value": "Ohr",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Ohr",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "ніс",
+          "correct": false
+        },
+        {
+          "value": "палець",
+          "correct": false
+        },
+        {
+          "value": "вухо",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "🤚",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Kopf",
+          "correct": false
+        },
+        {
+          "value": "Hand",
+          "correct": true
+        },
+        {
+          "value": "Bauch",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Hand",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "палець",
+          "correct": false
+        },
+        {
+          "value": "очі",
+          "correct": false
+        },
+        {
+          "value": "долоня",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "🦵",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Bein",
+          "correct": true
+        },
+        {
+          "value": "Bauch",
+          "correct": false
+        },
+        {
+          "value": "Augen",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Bein",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "долоня",
+          "correct": false
+        },
+        {
+          "value": "нога",
+          "correct": true
+        },
+        {
+          "value": "очі",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Finger",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "очі",
+          "correct": false
+        },
+        {
+          "value": "ніс",
+          "correct": false
+        },
+        {
+          "value": "палець",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Finger",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "палець",
+          "correct": true
+        },
+        {
+          "value": "спина",
+          "correct": false
+        },
+        {
+          "value": "очі",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "живіт",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Augen",
+          "correct": false
+        },
+        {
+          "value": "Finger",
+          "correct": false
+        },
+        {
+          "value": "Bauch",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Bauch",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "живіт",
+          "correct": true
+        },
+        {
+          "value": "очі",
+          "correct": false
+        },
+        {
+          "value": "палець",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Rücken",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "вухо",
+          "correct": false
+        },
+        {
+          "value": "живіт",
+          "correct": false
+        },
+        {
+          "value": "спина",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Rücken",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "голова",
+          "correct": false
+        },
+        {
+          "value": "рот",
+          "correct": false
+        },
+        {
+          "value": "спина",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

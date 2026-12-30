@@ -1,0 +1,387 @@
+{
+  "id": "test_6592518336050_b0bba7",
+  "title": "Дитячий майданчик 🇺🇦",
+  "exercises": [
+    {
+      "question": "гойдалка",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "huśtawka",
+          "correct": true
+        },
+        {
+          "value": "trampolina",
+          "correct": false
+        },
+        {
+          "value": "drabinka",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "гойдалка",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "siatka do wspinaczki",
+          "correct": false
+        },
+        {
+          "value": "huśtawka",
+          "correct": true
+        },
+        {
+          "value": "ławka",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🛝",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "гірка",
+          "correct": true
+        },
+        {
+          "value": "гойдалка",
+          "correct": false
+        },
+        {
+          "value": "арка для лазіння",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "гірка",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "siatka do wspinaczki",
+          "correct": false
+        },
+        {
+          "value": "ławka",
+          "correct": false
+        },
+        {
+          "value": "zjeżdżalnia",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "пісочниця",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "karuzela",
+          "correct": false
+        },
+        {
+          "value": "huśtawka",
+          "correct": false
+        },
+        {
+          "value": "piaskownica",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "пісочниця",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "karuzela",
+          "correct": false
+        },
+        {
+          "value": "drążek",
+          "correct": false
+        },
+        {
+          "value": "piaskownica",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "карусель",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "karuzela",
+          "correct": true
+        },
+        {
+          "value": "huśtawka",
+          "correct": false
+        },
+        {
+          "value": "ławka",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "карусель",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "drążek",
+          "correct": false
+        },
+        {
+          "value": "karuzela",
+          "correct": true
+        },
+        {
+          "value": "siatka do wspinaczki",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "турнік",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "drążek",
+          "correct": true
+        },
+        {
+          "value": "zjeżdżalnia",
+          "correct": false
+        },
+        {
+          "value": "siatka do wspinaczki",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "турнік",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "drążek",
+          "correct": true
+        },
+        {
+          "value": "siatka do wspinaczki",
+          "correct": false
+        },
+        {
+          "value": "trampolina",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "drabinka",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "пісочниця",
+          "correct": false
+        },
+        {
+          "value": "турнік",
+          "correct": false
+        },
+        {
+          "value": "драбинка",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "драбинка",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "huśtawka",
+          "correct": false
+        },
+        {
+          "value": "drabinka",
+          "correct": true
+        },
+        {
+          "value": "karuzela",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "trampolina",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "гойдалка",
+          "correct": false
+        },
+        {
+          "value": "батут",
+          "correct": true
+        },
+        {
+          "value": "турнік",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "батут",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "huśtawka",
+          "correct": false
+        },
+        {
+          "value": "trampolina",
+          "correct": true
+        },
+        {
+          "value": "basen z piłkami",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "ławka",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "арка для лазіння",
+          "correct": false
+        },
+        {
+          "value": "турнік",
+          "correct": false
+        },
+        {
+          "value": "лавка",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "лавка",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "karuzela",
+          "correct": false
+        },
+        {
+          "value": "piaskownica",
+          "correct": false
+        },
+        {
+          "value": "ławka",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "басейн з кульками",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "huśtawka",
+          "correct": false
+        },
+        {
+          "value": "piaskownica",
+          "correct": false
+        },
+        {
+          "value": "basen z piłkami",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "басейн з кульками",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "basen z piłkami",
+          "correct": true
+        },
+        {
+          "value": "karuzela",
+          "correct": false
+        },
+        {
+          "value": "siatka do wspinaczki",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "арка для лазіння",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "siatka do wspinaczki",
+          "correct": true
+        },
+        {
+          "value": "huśtawka",
+          "correct": false
+        },
+        {
+          "value": "zjeżdżalnia",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "арка для лазіння",
+      "audio": true,
+      "lang": "uk-ua",
+      "options": [
+        {
+          "value": "huśtawka",
+          "correct": false
+        },
+        {
+          "value": "drabinka",
+          "correct": false
+        },
+        {
+          "value": "siatka do wspinaczki",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

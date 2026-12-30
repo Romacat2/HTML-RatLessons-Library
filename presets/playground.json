@@ -1,0 +1,56 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "tests/data/de/Spielplatz/Spielplatzgeräte",
+    "en": "tests/data/en/Playground/Playground equipment",
+    "es": "tests/data/es/Parque infantil/Equipamiento del parque infantil",
+    "fr": "tests/data/fr/Aire de jeux/Équipement de l'aire de jeux",
+    "it": "tests/data/it/Parco giochi/Attrezzature del parco giochi",
+    "pl": "tests/data/pl/Plac zabaw/Wyposażenie placu zabaw",
+    "pt": "tests/data/pt/Parque infantil/Equipamento do parque infantil",
+    "uk": "tests/data/uk/Майданчик/Дитячий майданчик"
+  },
+  "titles": {
+    "de": "Spielplatzgeräte",
+    "en": "Playground equipment",
+    "es": "Equipamiento del parque infantil",
+    "fr": "Équipement de l'aire de jeux",
+    "it": "Attrezzature del parco giochi",
+    "pl": "Wyposażenie placu zabaw",
+    "pt": "Equipamento do parque infantil",
+    "uk": "Дитячий майданчик"
+  },
+  "words": [
+    {
+      "translations": {"de": "Schaukel", "en": "swing", "es": "columpio", "fr": "balançoire", "it": "altalena", "pl": "huśtawka", "pt": "balanço", "uk": "гойдалка"}
+    },
+    {
+      "emoji": "🛝",
+      "translations": {"de": "Rutsche", "en": "slide", "es": "tobogán", "fr": "toboggan", "it": "scivolo", "pl": "zjeżdżalnia", "pt": "escorrega", "uk": "гірка"}
+    },
+    {
+      "translations": {"de": "Sandkasten", "en": "sandbox", "es": "cajón de arena", "fr": "bac à sable", "it": "sabbionaia", "pl": "piaskownica", "pt": "caixa de areia", "uk": "пісочниця"}
+    },
+    {
+      "translations": {"de": "Karussell", "en": "merry-go-round", "es": "tiovivo", "fr": "manège", "it": "giostra", "pl": "karuzela", "pt": "carrossel", "uk": "карусель"}
+    },
+    {
+      "translations": {"de": "Reck", "en": "horizontal bar", "es": "barra fija", "fr": "barre fixe", "it": "sbarra", "pl": "drążek", "pt": "barra fixa", "uk": "турнік"}
+    },
+    {
+      "translations": {"de": "Klettergerüst", "en": "climbing frame", "es": "estructura para escalar", "fr": "cage à écureuil", "it": "struttura per arrampicata", "pl": "drabinka", "pt": "estrutura de escalada", "uk": "драбинка"}
+    },
+    {
+      "translations": {"de": "Trampolin", "en": "trampoline", "es": "cama elástica", "fr": "trampoline", "it": "trampolino", "pl": "trampolina", "pt": "trampolim", "uk": "батут"}
+    },
+    {
+      "translations": {"de": "Bank", "en": "bench", "es": "banco", "fr": "banc", "it": "panchina", "pl": "ławka", "pt": "banco", "uk": "лавка"}
+    },
+    {
+      "translations": {"de": "Bällebad", "en": "ball pit", "es": "piscina de bolas", "fr": "piscine à balles", "it": "piscina di palline", "pl": "basen z piłkami", "pt": "piscina de bolinhas", "uk": "басейн з кульками"}
+    },
+    {
+      "translations": {"de": "Kletternetz", "en": "climbing net", "es": "red para trepar", "fr": "filet d'escalade", "it": "rete per arrampicata", "pl": "siatka do wspinaczki", "pt": "rede de escalada", "uk": "арка для лазіння"}
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "id": "test_3599360395354_24353f",
+  "title": "Playground equipment 🇬🇧",
+  "exercises": [
+    {
+      "question": "balanço",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "climbing net",
+          "correct": false
+        },
+        {
+          "value": "trampoline",
+          "correct": false
+        },
+        {
+          "value": "swing",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "swing",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "carrossel",
+          "correct": false
+        },
+        {
+          "value": "estrutura de escalada",
+          "correct": false
+        },
+        {
+          "value": "balanço",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "🛝",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "slide",
+          "correct": true
+        },
+        {
+          "value": "swing",
+          "correct": false
+        },
+        {
+          "value": "climbing net",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "slide",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "escorrega",
+          "correct": true
+        },
+        {
+          "value": "rede de escalada",
+          "correct": false
+        },
+        {
+          "value": "trampolim",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sandbox",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "balanço",
+          "correct": false
+        },
+        {
+          "value": "caixa de areia",
+          "correct": true
+        },
+        {
+          "value": "piscina de bolinhas",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "sandbox",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "piscina de bolinhas",
+          "correct": false
+        },
+        {
+          "value": "caixa de areia",
+          "correct": true
+        },
+        {
+          "value": "carrossel",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "carrossel",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "climbing frame",
+          "correct": false
+        },
+        {
+          "value": "climbing net",
+          "correct": false
+        },
+        {
+          "value": "merry-go-round",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "merry-go-round",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "estrutura de escalada",
+          "correct": false
+        },
+        {
+          "value": "carrossel",
+          "correct": true
+        },
+        {
+          "value": "barra fixa",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "barra fixa",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "horizontal bar",
+          "correct": true
+        },
+        {
+          "value": "climbing frame",
+          "correct": false
+        },
+        {
+          "value": "swing",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "horizontal bar",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "barra fixa",
+          "correct": true
+        },
+        {
+          "value": "trampolim",
+          "correct": false
+        },
+        {
+          "value": "estrutura de escalada",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "climbing frame",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "caixa de areia",
+          "correct": false
+        },
+        {
+          "value": "estrutura de escalada",
+          "correct": true
+        },
+        {
+          "value": "balanço",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "climbing frame",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "estrutura de escalada",
+          "correct": true
+        },
+        {
+          "value": "banco",
+          "correct": false
+        },
+        {
+          "value": "caixa de areia",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "trampoline",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "balanço",
+          "correct": false
+        },
+        {
+          "value": "trampolim",
+          "correct": true
+        },
+        {
+          "value": "piscina de bolinhas",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "trampoline",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "trampolim",
+          "correct": true
+        },
+        {
+          "value": "balanço",
+          "correct": false
+        },
+        {
+          "value": "banco",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "banco",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sandbox",
+          "correct": false
+        },
+        {
+          "value": "bench",
+          "correct": true
+        },
+        {
+          "value": "trampoline",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "bench",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "banco",
+          "correct": true
+        },
+        {
+          "value": "estrutura de escalada",
+          "correct": false
+        },
+        {
+          "value": "escorrega",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "piscina de bolinhas",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ball pit",
+          "correct": true
+        },
+        {
+          "value": "slide",
+          "correct": false
+        },
+        {
+          "value": "merry-go-round",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "ball pit",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "piscina de bolinhas",
+          "correct": true
+        },
+        {
+          "value": "rede de escalada",
+          "correct": false
+        },
+        {
+          "value": "estrutura de escalada",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "climbing net",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "piscina de bolinhas",
+          "correct": false
+        },
+        {
+          "value": "barra fixa",
+          "correct": false
+        },
+        {
+          "value": "rede de escalada",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "climbing net",
+      "audio": true,
+      "lang": "en-us",
+      "options": [
+        {
+          "value": "rede de escalada",
+          "correct": true
+        },
+        {
+          "value": "escorrega",
+          "correct": false
+        },
+        {
+          "value": "barra fixa",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

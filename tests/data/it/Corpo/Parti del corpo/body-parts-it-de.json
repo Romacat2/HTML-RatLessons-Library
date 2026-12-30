@@ -1,0 +1,387 @@
+{
+  "id": "test_7106286734311_5824f7",
+  "title": "Körperteile 🇩🇪",
+  "exercises": [
+    {
+      "question": "testa",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Mund",
+          "correct": false
+        },
+        {
+          "value": "Bein",
+          "correct": false
+        },
+        {
+          "value": "Kopf",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Kopf",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "schiena",
+          "correct": false
+        },
+        {
+          "value": "testa",
+          "correct": true
+        },
+        {
+          "value": "orecchio",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "👀",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Augen",
+          "correct": true
+        },
+        {
+          "value": "Bauch",
+          "correct": false
+        },
+        {
+          "value": "Hand",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Augen",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "occhi",
+          "correct": true
+        },
+        {
+          "value": "testa",
+          "correct": false
+        },
+        {
+          "value": "gamba",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "👃",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Bein",
+          "correct": false
+        },
+        {
+          "value": "Nase",
+          "correct": true
+        },
+        {
+          "value": "Finger",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Nase",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "naso",
+          "correct": true
+        },
+        {
+          "value": "dito",
+          "correct": false
+        },
+        {
+          "value": "bocca",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "👄",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Rücken",
+          "correct": false
+        },
+        {
+          "value": "Augen",
+          "correct": false
+        },
+        {
+          "value": "Mund",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Mund",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "bocca",
+          "correct": true
+        },
+        {
+          "value": "schiena",
+          "correct": false
+        },
+        {
+          "value": "occhi",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "👂",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Ohr",
+          "correct": true
+        },
+        {
+          "value": "Kopf",
+          "correct": false
+        },
+        {
+          "value": "Nase",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Ohr",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "naso",
+          "correct": false
+        },
+        {
+          "value": "schiena",
+          "correct": false
+        },
+        {
+          "value": "orecchio",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "🤚",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Hand",
+          "correct": true
+        },
+        {
+          "value": "Rücken",
+          "correct": false
+        },
+        {
+          "value": "Bauch",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Hand",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "naso",
+          "correct": false
+        },
+        {
+          "value": "mano",
+          "correct": true
+        },
+        {
+          "value": "gamba",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🦵",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Augen",
+          "correct": false
+        },
+        {
+          "value": "Bein",
+          "correct": true
+        },
+        {
+          "value": "Rücken",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Bein",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "gamba",
+          "correct": true
+        },
+        {
+          "value": "bocca",
+          "correct": false
+        },
+        {
+          "value": "naso",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Finger",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "gamba",
+          "correct": false
+        },
+        {
+          "value": "occhi",
+          "correct": false
+        },
+        {
+          "value": "dito",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Finger",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "testa",
+          "correct": false
+        },
+        {
+          "value": "dito",
+          "correct": true
+        },
+        {
+          "value": "mano",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "pancia",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Finger",
+          "correct": false
+        },
+        {
+          "value": "Bein",
+          "correct": false
+        },
+        {
+          "value": "Bauch",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Bauch",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "pancia",
+          "correct": true
+        },
+        {
+          "value": "mano",
+          "correct": false
+        },
+        {
+          "value": "bocca",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "schiena",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Rücken",
+          "correct": true
+        },
+        {
+          "value": "Bein",
+          "correct": false
+        },
+        {
+          "value": "Kopf",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Rücken",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "schiena",
+          "correct": true
+        },
+        {
+          "value": "testa",
+          "correct": false
+        },
+        {
+          "value": "occhi",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

@@ -1,0 +1,387 @@
+{
+  "id": "test_7915455769658_1258b1",
+  "title": "Spielplatzgeräte 🇩🇪",
+  "exercises": [
+    {
+      "question": "swing",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Schaukel",
+          "correct": true
+        },
+        {
+          "value": "Karussell",
+          "correct": false
+        },
+        {
+          "value": "Trampolin",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Schaukel",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "horizontal bar",
+          "correct": false
+        },
+        {
+          "value": "swing",
+          "correct": true
+        },
+        {
+          "value": "sandbox",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "🛝",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Schaukel",
+          "correct": false
+        },
+        {
+          "value": "Bällebad",
+          "correct": false
+        },
+        {
+          "value": "Rutsche",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Rutsche",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "slide",
+          "correct": true
+        },
+        {
+          "value": "swing",
+          "correct": false
+        },
+        {
+          "value": "climbing frame",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Sandkasten",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "slide",
+          "correct": false
+        },
+        {
+          "value": "horizontal bar",
+          "correct": false
+        },
+        {
+          "value": "sandbox",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Sandkasten",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "merry-go-round",
+          "correct": false
+        },
+        {
+          "value": "swing",
+          "correct": false
+        },
+        {
+          "value": "sandbox",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "merry-go-round",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Karussell",
+          "correct": true
+        },
+        {
+          "value": "Schaukel",
+          "correct": false
+        },
+        {
+          "value": "Reck",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Karussell",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "bench",
+          "correct": false
+        },
+        {
+          "value": "merry-go-round",
+          "correct": true
+        },
+        {
+          "value": "climbing frame",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "horizontal bar",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Klettergerüst",
+          "correct": false
+        },
+        {
+          "value": "Reck",
+          "correct": true
+        },
+        {
+          "value": "Sandkasten",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Reck",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "horizontal bar",
+          "correct": true
+        },
+        {
+          "value": "climbing frame",
+          "correct": false
+        },
+        {
+          "value": "trampoline",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Klettergerüst",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "ball pit",
+          "correct": false
+        },
+        {
+          "value": "climbing frame",
+          "correct": true
+        },
+        {
+          "value": "horizontal bar",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Klettergerüst",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "climbing frame",
+          "correct": true
+        },
+        {
+          "value": "climbing net",
+          "correct": false
+        },
+        {
+          "value": "trampoline",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "trampoline",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "Reck",
+          "correct": false
+        },
+        {
+          "value": "Sandkasten",
+          "correct": false
+        },
+        {
+          "value": "Trampolin",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Trampolin",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "trampoline",
+          "correct": true
+        },
+        {
+          "value": "climbing net",
+          "correct": false
+        },
+        {
+          "value": "bench",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Bank",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "bench",
+          "correct": true
+        },
+        {
+          "value": "merry-go-round",
+          "correct": false
+        },
+        {
+          "value": "slide",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Bank",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "bench",
+          "correct": true
+        },
+        {
+          "value": "horizontal bar",
+          "correct": false
+        },
+        {
+          "value": "trampoline",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Bällebad",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "sandbox",
+          "correct": false
+        },
+        {
+          "value": "trampoline",
+          "correct": false
+        },
+        {
+          "value": "ball pit",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "question": "Bällebad",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "merry-go-round",
+          "correct": false
+        },
+        {
+          "value": "ball pit",
+          "correct": true
+        },
+        {
+          "value": "swing",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Kletternetz",
+      "audio": false,
+      "lang": null,
+      "options": [
+        {
+          "value": "merry-go-round",
+          "correct": false
+        },
+        {
+          "value": "climbing net",
+          "correct": true
+        },
+        {
+          "value": "swing",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "question": "Kletternetz",
+      "audio": true,
+      "lang": "de-de",
+      "options": [
+        {
+          "value": "climbing frame",
+          "correct": false
+        },
+        {
+          "value": "climbing net",
+          "correct": true
+        },
+        {
+          "value": "swing",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "type": "tests"
+}

@@ -1,0 +1,59 @@
+{
+  "native_langs": ["de", "en", "es", "fr", "it", "pl", "pt", "uk"],
+  "folders": {
+    "de": "tests/data/de/Spielzeug/Kinderspielzeug",
+    "en": "tests/data/en/Toys/Children's toys",
+    "es": "tests/data/es/Juguetes/Juguetes infantiles",
+    "fr": "tests/data/fr/Jouets/Jouets pour enfants",
+    "it": "tests/data/it/Giocattoli/Giocattoli per bambini",
+    "pl": "tests/data/pl/Zabawki/Zabawki dziecięce",
+    "pt": "tests/data/pt/Brinquedos/Brinquedos infantis",
+    "uk": "tests/data/uk/Іграшки/Дитячі іграшки"
+  },
+  "titles": {
+    "de": "Kinderspielzeug",
+    "en": "Children's toys",
+    "es": "Juguetes infantiles",
+    "fr": "Jouets pour enfants",
+    "it": "Giocattoli per bambini",
+    "pl": "Zabawki dziecięce",
+    "pt": "Brinquedos infantis",
+    "uk": "Дитячі іграшки"
+  },
+  "words": [
+    {
+      "emoji": "⚽",
+      "translations": {"de": "Ball", "en": "ball", "es": "pelota", "fr": "ballon", "it": "palla", "pl": "piłka", "pt": "bola", "uk": "м'яч"}
+    },
+    {
+      "translations": {"de": "Puppe", "en": "doll", "es": "muñeca", "fr": "poupée", "it": "bambola", "pl": "lalka", "pt": "boneca", "uk": "лялька"}
+    },
+    {
+      "emoji": "🧸",
+      "translations": {"de": "Teddybär", "en": "teddy bear", "es": "oso de peluche", "fr": "ours en peluche", "it": "orsacchiotto", "pl": "pluszowy miś", "pt": "ursinho de pelúcia", "uk": "плюшевий ведмедик"}
+    },
+    {
+      "translations": {"de": "Bauklötze", "en": "building blocks", "es": "bloques de construcción", "fr": "cubes de construction", "it": "cubi da costruzione", "pl": "klocki", "pt": "blocos de construção", "uk": "кубики"}
+    },
+    {
+      "translations": {"de": "Spielzeugauto", "en": "toy car", "es": "coche de juguete", "fr": "voiture jouet", "it": "macchinina", "pl": "samochodzik", "pt": "carrinho de brinquedo", "uk": "машинка"}
+    },
+    {
+      "emoji": "🎈",
+      "translations": {"de": "Luftballon", "en": "balloon", "es": "globo", "fr": "ballon de baudruche", "it": "palloncino", "pl": "balonik", "pt": "balão", "uk": "повітряна кулька"}
+    },
+    {
+      "translations": {"de": "Springseil", "en": "jump rope", "es": "cuerda para saltar", "fr": "corde à sauter", "it": "corda per saltare", "pl": "skakanka", "pt": "corda de pular", "uk": "скакалка"}
+    },
+    {
+      "translations": {"de": "Baukasten", "en": "building set", "es": "set de construcción", "fr": "jeu de construction", "it": "set da costruzione", "pl": "zestaw konstrukcyjny", "pt": "conjunto de construção", "uk": "конструктор"}
+    },
+    {
+      "emoji": "🧩",
+      "translations": {"de": "Puzzle", "en": "puzzle", "es": "rompecabezas", "fr": "puzzle", "it": "puzzle", "pl": "puzzle", "pt": "quebra-cabeça", "uk": "пазл"}
+    },
+    {
+      "translations": {"de": "Kreisel", "en": "spinning top", "es": "trompo", "fr": "toupie", "it": "trottola", "pl": "bączek", "pt": "pião", "uk": "дзиґа"}
+    }
+  ]
+}
